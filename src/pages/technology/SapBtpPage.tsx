@@ -84,7 +84,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Seamlessly bridge cloud and on-premise landscapes. Connect SAP to Salesforce, Workday, ServiceNow, and banking gateways with guaranteed persistent message delivery.',
       costModel: 'Tenant Base + Monthly Message Volume Tiers',
       useCase: 'Quote-to-Cash automation, B2B EDI Peppol compliance, event-driven inventory synchronization.',
-      image: '/images/sap_integration_suite_hub.png',
+      image: '/images/sap_btp_integration_suite_hub.jpg?v=2',
       cleanCoreRating: 'Decoupled API-Only Interfaces'
     },
     {

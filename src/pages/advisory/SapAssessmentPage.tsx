@@ -358,14 +358,7 @@ export const SapAssessmentPage: React.FC<SapAssessmentPageProps> = ({ onOpenCont
             </p>
           </div>
 
-          {/* IMAGE 4: Enterprise SAP Integration Assessment Diagram */}
-          <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 shadow-md bg-white">
-            <img
-              src="/images/assessment/sap-assessment-integration.jpg"
-              alt="Enterprise SAP Integration Assessment Diagram"
-              className="w-full h-auto object-cover"
-            />
-          </div>
+
 
           <div className="rounded-3xl border border-slate-200 bg-slate-50 overflow-hidden shadow-sm">
             <div className="divide-y divide-slate-200">

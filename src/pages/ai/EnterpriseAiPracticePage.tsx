@@ -1460,7 +1460,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 relative h-72 sm:h-80 lg:h-96 overflow-hidden">
                 <img
-                  src="/images/enterprise_ai_clean_core_gateway.png"
+                  src="/images/enterprise_ai_clean_core_gateway.png?v=2"
                   alt="Enterprise AI Core & Clean Core Gateway"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />

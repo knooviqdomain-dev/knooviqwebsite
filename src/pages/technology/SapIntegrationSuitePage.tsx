@@ -586,7 +586,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
                 <img
-                  src="/images/sap_integration_suite_pipo_migration_framework.png"
+                  src="/images/sap_integration_suite_pipo_migration_framework.jpg?v=2"
                   alt="SAP PI/PO 7.5 to Integration Suite Migration Framework"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

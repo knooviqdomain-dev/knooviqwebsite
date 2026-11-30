@@ -496,7 +496,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
 
                 <div className="p-3 bg-[#060D1A]">
                   <img
-                    src="/images/sap_data_migration_pipeline.jpg"
+                    src="/images/sap_data_migration_pipeline.jpg?v=2"
                     alt="SAP Data Migration Pipeline and Cleansing Staging Architecture"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-80 object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950"
                   />

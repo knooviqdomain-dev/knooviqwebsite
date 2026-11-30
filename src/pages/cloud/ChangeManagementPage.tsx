@@ -165,7 +165,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Document proposed modifications, categorize by risk profile, assign ownership, and establish scope.',
       description:
         'Knooviq helps organizations establish standardized change intake workflows. Every proposal is documented using clear parameters that capture technical intent, business justification, affected configuration items, and target deployment windows. Changes are classified into standard, normal, or emergency tracks to apply the right balance of governance and delivery velocity.',
-      image: '/images/cloud/change_mgmt_request.jpg',
+      image: '/images/cloud/change_mgmt_request.jpg?v=2',
       points: [
         'Standardized Request for Change (RFC) templates ensuring consistent baseline information',
         'Categorization into standard, normal, and emergency paths based on risk and repeatability',
@@ -180,7 +180,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Evaluate potential service disruption, technical dependencies, business consequences, and rollback feasibility.',
       description:
         'Before any change proceeds to review, its potential operational reach must be evaluated. We guide teams through structured dependency mapping, analyzing whether a modification touches mission-critical transactions, external API contracts, or high-availability databases, and determining the feasibility of a clean rollback if unforeseen anomalies occur.',
-      image: '/images/cloud/change_mgmt_risk.jpg',
+      image: '/images/cloud/change_mgmt_risk.jpg?v=2',
       points: [
         'Multi-tier dependency mapping to identify upstream triggers and downstream blast radius',
         'Risk-scoring matrices evaluating technical complexity, user impact, and regulatory sensitivity',

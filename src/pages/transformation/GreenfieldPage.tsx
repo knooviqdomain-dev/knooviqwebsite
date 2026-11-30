@@ -238,7 +238,7 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
                 <div className="relative p-2.5 bg-slate-950">
                   <div className="relative overflow-hidden rounded-2xl border border-slate-800 bg-[#06101E] flex items-center justify-center">
                     <img
-                      src="/images/sap_greenfield_enterprise_choice.png"
+                      src="/images/sap_greenfield_enterprise_choice.jpg?v=2"
                       alt="What is Greenfield & Why High-Growth Enterprises Choose It - Strategic Enterprise Architecture"
                       className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain transition-transform duration-700 group-hover:scale-105"
                     />

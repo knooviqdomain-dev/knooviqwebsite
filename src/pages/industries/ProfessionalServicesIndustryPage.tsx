@@ -206,7 +206,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'IFRS 15 / ASC 606 Standards',
       desc: 'Post automated contractual revenue recognitions based on completion milestones and work-in-progress (WIP) valuations.',
       tech: 'SAP Event-Based Revenue Recognition',
-      image: '/images/professional-services/stage4_revenue_recognition.png',
+      image: '/images/professional-services/stage4_revenue_recognition.png?v=2',
       icon: Scale
     },
     {
@@ -345,7 +345,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'IFRS 15 / ASC 606',
       title: 'SAP Event-Based Revenue Recognition',
       description: 'Continuous revenue recognition recognizing earnings upon milestone signoffs without month-end batch calculations.',
-      image: '/images/professional-services/solution_event_based_revenue_recognition.png',
+      image: '/images/professional-services/solution_event_based_revenue_recognition.png?v=2',
       icon: Scale,
       highlights: ['Percentage of Completion (PoC)', 'Real-Time WIP Asset Postings', 'Contract Asset & Liability Ledger']
     },

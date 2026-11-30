@@ -196,7 +196,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Global Cash Optimization',
       desc: 'Aggregate global Nostro accounts and central bank reserves continuously to eliminate intraday liquidity shortfall penalties.',
       tech: 'SAP Cash Management & Treasury',
-      image: '/images/banking/stage3_intraday_liquidity.png',
+      image: '/images/banking/stage3_intraday_liquidity.png?v=2',
       icon: Coins
     },
     {

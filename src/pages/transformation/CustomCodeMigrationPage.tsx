@@ -227,7 +227,7 @@ export const CustomCodeMigrationPage: React.FC<CustomCodeMigrationPageProps> = (
               <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-900 group">
                 <div className="relative">
                   <img
-                    src="/images/clean_core_remediation.jpg"
+                    src="/images/clean_core_remediation.jpg?v=2"
                     alt="SAP Clean Core ABAP Modernization and Code Remediation"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[440px] object-contain sm:object-cover transition-transform duration-700 group-hover:scale-105"
                   />

@@ -240,7 +240,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Digital Twin Delivery',
       tech: 'SAP Asset Central Hub',
       desc: 'Consolidating operational manuals, certified inspection certificates, and asset tag hierarchies for smooth customer handover.',
-      image: '/images/engineering_asset_central_commissioning.jpg',
+      image: '/images/engineering_asset_central_commissioning.jpg?v=2',
       icon: ShieldCheck
     }
   ];
@@ -379,7 +379,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'DIGITAL TWIN',
       title: 'As-Built Commissioning & Handover Hub',
       description: 'Compiles technical dossiers, inspection certs, asset tag hierarchies, and warranty documentation into a compliant digital twin for client operations.',
-      image: '/images/knooviq_asbuilt_handover_hub.jpg',
+      image: '/images/knooviq_asbuilt_handover_hub.jpg?v=2',
       icon: ShieldCheck,
       highlights: ['Automated tag-to-equipment mapping', 'Digital vendor sign-off punch lists', 'Accelerated contract closeout cycles']
     }

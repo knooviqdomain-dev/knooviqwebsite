@@ -529,7 +529,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-100 dark:bg-slate-900 group aspect-[16/10]">
                 <img
-                  src="/images/critical-service-continuity.webp"
+                  src="/images/critical-service-continuity.webp?v=2"
                   alt="Enterprise technology operations team reviewing connected business services and infrastructure dependencies on a large display"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
@@ -819,21 +819,19 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
                   <div
                     key={stage.step}
                     onClick={() => setActiveMethodologyStage(idx)}
-                    className={`p-6 rounded-2xl transition-all duration-300 cursor-pointer text-left flex flex-col justify-between ${
-                      isActive
-                        ? 'bg-white dark:bg-[#0B1528] border-2 border-[#00A3E0] shadow-xl ring-2 ring-[#00A3E0]/20'
-                        : 'bg-white/80 dark:bg-[#0B1528]/60 border border-slate-200 dark:border-white/10 hover:border-slate-300 dark:hover:border-white/20'
-                    }`}
+                    className={`p-6 rounded-2xl transition-all duration-300 cursor-pointer text-left flex flex-col justify-between ${isActive
+                      ? 'bg-white dark:bg-[#0B1528] border-2 border-[#00A3E0] shadow-xl ring-2 ring-[#00A3E0]/20'
+                      : 'bg-white/80 dark:bg-[#0B1528]/60 border border-slate-200 dark:border-white/10 hover:border-slate-300 dark:hover:border-white/20'
+                      }`}
                   >
                     <div className="space-y-4">
                       {/* Step Number & Icon */}
                       <div className="flex items-center justify-between">
                         <div
-                          className={`w-12 h-12 rounded-xl flex items-center justify-center font-bold text-sm transition-colors ${
-                            isActive
-                              ? 'bg-[#00A3E0] text-white shadow-md shadow-cyan-500/20'
-                              : 'bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300'
-                          }`}
+                          className={`w-12 h-12 rounded-xl flex items-center justify-center font-bold text-sm transition-colors ${isActive
+                            ? 'bg-[#00A3E0] text-white shadow-md shadow-cyan-500/20'
+                            : 'bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300'
+                            }`}
                         >
                           <IconComponent className="w-5 h-5" />
                         </div>
@@ -1032,11 +1030,10 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div
                   key={item.id}
                   onClick={() => setActiveDeliverable(isSelected ? null : idx)}
-                  className={`p-6 sm:p-7 rounded-2xl bg-white dark:bg-[#0B1528] border transition-all duration-300 cursor-pointer flex flex-col justify-between space-y-5 ${
-                    isSelected
-                      ? 'border-[#00A3E0] shadow-xl ring-2 ring-[#00A3E0]/20'
-                      : 'border-slate-200 dark:border-white/10 hover:border-slate-300 dark:hover:border-white/20 shadow-sm'
-                  }`}
+                  className={`p-6 sm:p-7 rounded-2xl bg-white dark:bg-[#0B1528] border transition-all duration-300 cursor-pointer flex flex-col justify-between space-y-5 ${isSelected
+                    ? 'border-[#00A3E0] shadow-xl ring-2 ring-[#00A3E0]/20'
+                    : 'border-slate-200 dark:border-white/10 hover:border-slate-300 dark:hover:border-white/20 shadow-sm'
+                    }`}
                 >
                   <div className="space-y-4">
                     {/* Header with Icon and Badge */}

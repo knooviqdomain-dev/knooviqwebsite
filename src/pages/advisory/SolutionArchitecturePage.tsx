@@ -570,14 +570,7 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
             </p>
           </div>
 
-          {/* IMAGE 4: Data Architecture & Pipeline Visual */}
-          <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
-            <img
-              src="/images/architecture/solution-data-fabric.jpg"
-              alt="Enterprise Data Architecture Pipeline & In-Memory Cloud Fabric"
-              className="w-full h-auto object-cover"
-            />
-          </div>
+
 
           {/* 3 Storage Stratification Tiers */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

@@ -996,7 +996,7 @@ export const ContinuousImprovementPage: React.FC<ContinuousImprovementPageProps>
           {/* Architecture Showcase Visual (Image 3) */}
           <div className="rounded-2xl overflow-hidden shadow-2xl border border-slate-800 bg-slate-950 relative group">
             <img
-              src="/images/continuous_improvement_mesh.jpg"
+              src="/images/continuous_improvement_mesh.jpg?v=2"
               alt="Continuous Process Improvement Architectural Blueprint"
               className="w-full h-[280px] sm:h-[360px] lg:h-[420px] object-cover object-center transform group-hover:scale-[1.01] transition-transform duration-700"
             />

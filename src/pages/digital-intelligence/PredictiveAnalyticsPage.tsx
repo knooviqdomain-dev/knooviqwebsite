@@ -684,7 +684,7 @@ export const PredictiveAnalyticsPage: React.FC<PredictiveAnalyticsPageProps> = (
               >
                 {/* IMAGE 2 */}
                 <img
-                  src="/images/predictive-analytics/forecasting_cockpit.jpg"
+                  src="/images/predictive-analytics/forecasting_cockpit.jpg?v=2"
                   alt="Enterprise Predictive Analytics Algorithmic Forecasting Cockpit"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />

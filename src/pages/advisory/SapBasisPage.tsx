@@ -653,86 +653,60 @@ export const SapBasisPage: React.FC<SapBasisPageProps> = ({ onOpenContact }) => 
             </p>
           </div>
 
-          {/* INTERACTIVE HANA ENGINE ARCHITECTURE FLOWCHART + COMPACT IMAGE */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-stretch">
+          {/* INTERACTIVE HANA ENGINE ARCHITECTURE FLOWCHART */}
+          <div className="p-6 sm:p-7 rounded-3xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between space-y-6 mb-12">
+            <div>
+              <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-4">
+                <div className="flex items-center gap-2">
+                  <Database className="w-4 h-4 text-blue-600" />
+                  <span className="text-xs font-mono font-bold text-blue-700 uppercase">
+                    SAP HANA In-Memory Data Flow &amp; Persistence Engine
+                  </span>
+                </div>
+                <span className="text-xs font-mono text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                  Sub-Millisecond Read
+                </span>
+              </div>
 
-            {/* Left 8 Cols: Interactive HANA Memory & Delta Merge Pipeline */}
-            <div className="lg:col-span-8 p-6 sm:p-7 rounded-3xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
-              <div>
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-4">
-                  <div className="flex items-center gap-2">
-                    <Database className="w-4 h-4 text-blue-600" />
-                    <span className="text-xs font-mono font-bold text-blue-700 uppercase">
-                      SAP HANA In-Memory Data Flow &amp; Persistence Engine
+              {/* 5 HANA Flow Steps */}
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                {hanaFlowStages.map((st, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setActiveHanaStage(idx)}
+                    className={`p-3 rounded-2xl text-left border transition-all cursor-pointer ${activeHanaStage === idx
+                        ? 'bg-blue-50 border-blue-500 shadow-xs ring-1 ring-blue-500/20'
+                        : 'bg-slate-50 border-slate-200 hover:border-slate-300'
+                      }`}
+                  >
+                    <span className="text-[10px] font-mono text-blue-700 font-bold block mb-1">
+                      Node {idx + 1}
                     </span>
-                  </div>
-                  <span className="text-xs font-mono text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-                    Sub-Millisecond Read
-                  </span>
-                </div>
-
-                {/* 5 HANA Flow Steps */}
-                <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
-                  {hanaFlowStages.map((st, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setActiveHanaStage(idx)}
-                      className={`p-3 rounded-2xl text-left border transition-all cursor-pointer ${activeHanaStage === idx
-                          ? 'bg-blue-50 border-blue-500 shadow-xs ring-1 ring-blue-500/20'
-                          : 'bg-slate-50 border-slate-200 hover:border-slate-300'
-                        }`}
-                    >
-                      <span className="text-[10px] font-mono text-blue-700 font-bold block mb-1">
-                        Node {idx + 1}
-                      </span>
-                      <h4 className="text-xs font-bold text-slate-900 line-clamp-2 leading-tight">
-                        {st.title}
-                      </h4>
-                      <span className="text-[10px] font-mono text-emerald-700 font-bold block mt-1">
-                        {st.spec}
-                      </span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              {/* Active HANA Node Detail */}
-              <div className="p-4 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-1.5">
-                <div className="flex items-center justify-between">
-                  <h3 className="text-sm font-bold text-slate-900">
-                    {hanaFlowStages[activeHanaStage].engine}
-                  </h3>
-                  <span className="text-xs font-mono font-bold text-blue-700">
-                    {hanaFlowStages[activeHanaStage].spec}
-                  </span>
-                </div>
-                <p className="text-xs text-slate-700 leading-relaxed">
-                  {hanaFlowStages[activeHanaStage].desc}
-                </p>
+                    <h4 className="text-xs font-bold text-slate-900 line-clamp-2 leading-tight">
+                      {st.title}
+                    </h4>
+                    <span className="text-[10px] font-mono text-emerald-700 font-bold block mt-1">
+                      {st.spec}
+                    </span>
+                  </button>
+                ))}
               </div>
             </div>
 
-            {/* Right 4 Cols: SAP HANA Cloud Datacenter & Memory Optimization Visual */}
-            <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
-              <div className="p-6 sm:p-7 relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 text-white flex-1 flex flex-col justify-between min-h-[200px]">
-                <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-4">
-                  <Database className="w-5 h-5" />
-                </div>
-                <div>
-                  <span className="text-[10px] font-mono text-cyan-300 font-bold uppercase block tracking-wider mb-1.5">
-                    SAP HANA INFRASTRUCTURE
-                  </span>
-                  <span className="text-base sm:text-lg font-bold text-white block leading-snug">
-                    In-Memory Engine &amp; Cloud Datacenter
-                  </span>
-                </div>
+            {/* Active HANA Node Detail */}
+            <div className="p-4 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-1.5">
+              <div className="flex items-center justify-between">
+                <h3 className="text-sm font-bold text-slate-900">
+                  {hanaFlowStages[activeHanaStage].engine}
+                </h3>
+                <span className="text-xs font-mono font-bold text-blue-700">
+                  {hanaFlowStages[activeHanaStage].spec}
+                </span>
               </div>
-              <div className="p-4 text-xs text-slate-600 flex items-center justify-between border-t border-slate-100 bg-white">
-                <span>Memory Allocation</span>
-                <span className="text-emerald-700 font-mono font-bold">92% Column Store</span>
-              </div>
+              <p className="text-xs text-slate-700 leading-relaxed">
+                {hanaFlowStages[activeHanaStage].desc}
+              </p>
             </div>
-
           </div>
 
           {/* HANA Components Grid */}
@@ -785,87 +759,61 @@ export const SapBasisPage: React.FC<SapBasisPageProps> = ({ onOpenContact }) => 
             </p>
           </div>
 
-          {/* INTERACTIVE STMS PIPELINE FLOWCHART + COMPACT VISUAL */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-stretch">
-
-            {/* Left 8 Cols: Interactive STMS 3-System Flowchart */}
-            <div className="lg:col-span-8 p-6 sm:p-7 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
-              <div>
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 mb-4">
-                  <div className="flex items-center gap-2">
-                    <GitBranch className="w-4 h-4 text-blue-600" />
-                    <span className="text-xs font-mono font-bold text-blue-700 uppercase">
-                      STMS 3-System Release Pipeline Flowchart
-                    </span>
-                  </div>
-                  <span className="text-xs font-mono text-emerald-700 font-bold bg-emerald-50 px-2.5 py-0.5 rounded border border-emerald-200">
-                    Downdate Protected
+          {/* INTERACTIVE STMS PIPELINE FLOWCHART */}
+          <div className="p-6 sm:p-7 rounded-3xl bg-slate-50 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6 mb-12">
+            <div>
+              <div className="flex items-center justify-between pb-3 border-b border-slate-200 mb-4">
+                <div className="flex items-center gap-2">
+                  <GitBranch className="w-4 h-4 text-blue-600" />
+                  <span className="text-xs font-mono font-bold text-blue-700 uppercase">
+                    STMS 3-System Release Pipeline Flowchart
                   </span>
                 </div>
-
-                {/* 3 Clickable Landscape Nodes */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                  {stmsPipeline.map((pipe, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setActiveStmsStage(idx)}
-                      className={`p-4 rounded-2xl text-left border transition-all cursor-pointer ${activeStmsStage === idx
-                          ? 'bg-blue-50 border-blue-500 shadow-sm ring-2 ring-blue-500/20'
-                          : 'bg-white border-slate-200 hover:border-slate-300'
-                        }`}
-                    >
-                      <div className="flex items-center justify-between mb-1">
-                        <span className="text-[10px] font-mono text-blue-600 font-bold uppercase">
-                          SID: {pipe.sid}
-                        </span>
-                        {activeStmsStage === idx && (
-                          <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
-                        )}
-                      </div>
-                      <h4 className="text-sm font-bold text-slate-900 mb-1">{pipe.env.split(' ')[0]}</h4>
-                      <span className="text-[11px] font-mono text-emerald-700 font-semibold block">{pipe.gate}</span>
-                    </button>
-                  ))}
-                </div>
+                <span className="text-xs font-mono text-emerald-700 font-bold bg-emerald-50 px-2.5 py-0.5 rounded border border-emerald-200">
+                  Downdate Protected
+                </span>
               </div>
 
-              {/* Active Stage Quality Gates */}
-              <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1.5">
-                <div className="flex items-center justify-between">
-                  <h3 className="text-sm font-bold text-slate-900">
-                    {stmsPipeline[activeStmsStage].env} &bull; {stmsPipeline[activeStmsStage].role}
-                  </h3>
-                  <span className="text-xs font-mono font-bold text-blue-700">
-                    Gate: {stmsPipeline[activeStmsStage].gate}
-                  </span>
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  {stmsPipeline[activeStmsStage].checks}
-                </p>
+              {/* 3 Clickable Landscape Nodes */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                {stmsPipeline.map((pipe, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setActiveStmsStage(idx)}
+                    className={`p-4 rounded-2xl text-left border transition-all cursor-pointer ${activeStmsStage === idx
+                        ? 'bg-blue-50 border-blue-500 shadow-sm ring-2 ring-blue-500/20'
+                        : 'bg-white border-slate-200 hover:border-slate-300'
+                      }`}
+                  >
+                    <div className="flex items-center justify-between mb-1">
+                      <span className="text-[10px] font-mono text-blue-600 font-bold uppercase">
+                        SID: {pipe.sid}
+                      </span>
+                      {activeStmsStage === idx && (
+                        <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
+                      )}
+                    </div>
+                    <h4 className="text-sm font-bold text-slate-900 mb-1">{pipe.env.split(' ')[0]}</h4>
+                    <span className="text-[11px] font-mono text-emerald-700 font-semibold block">{pipe.gate}</span>
+                  </button>
+                ))}
               </div>
             </div>
 
-            {/* Right 4 Cols: Compact Landscape Visual */}
-            <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
-              <div className="p-6 sm:p-7 relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 text-white flex-1 flex flex-col justify-between min-h-[180px]">
-                <div className="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-4">
-                  <GitBranch className="w-5 h-5" />
-                </div>
-                <div>
-                  <span className="text-[10px] font-mono text-blue-300 font-bold uppercase block tracking-wider mb-1.5">
-                    LANDSCAPE ARCHITECTURE
-                  </span>
-                  <span className="text-base sm:text-lg font-bold text-white block leading-snug">
-                    DEV &rarr; QAS &rarr; PRD Release Pipeline
-                  </span>
-                </div>
+            {/* Active Stage Quality Gates */}
+            <div className="p-4 rounded-2xl bg-white border border-slate-200 space-y-1.5">
+              <div className="flex items-center justify-between">
+                <h3 className="text-sm font-bold text-slate-900">
+                  {stmsPipeline[activeStmsStage].env} &bull; {stmsPipeline[activeStmsStage].role}
+                </h3>
+                <span className="text-xs font-mono font-bold text-blue-700">
+                  Gate: {stmsPipeline[activeStmsStage].gate}
+                </span>
               </div>
-              <div className="p-4 text-xs text-slate-600 flex items-center justify-between border-t border-slate-100 bg-white">
-                <span>Transport Route</span>
-                <span className="text-emerald-700 font-mono font-bold">Queue Block-Free</span>
-              </div>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                {stmsPipeline[activeStmsStage].checks}
+              </p>
             </div>
-
           </div>
 
           {/* 3-System Stages Grid */}

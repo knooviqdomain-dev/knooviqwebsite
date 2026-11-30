@@ -581,7 +581,7 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
 
                 <div className="relative p-2.5 bg-[#060D1A]">
                   <img
-                    src="/images/system_conversion_sum_dmo_engine.jpg"
+                    src="/images/system_conversion_sum_dmo_engine.jpg?v=2"
                     alt="SAP Software Update Manager SUM 2.0 with Database Migration Option DMO technical architecture showing AnyDB to SAP HANA 2.0 conversion"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
@@ -953,7 +953,7 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
 
                 <div className="p-2.5 bg-[#060D1A]">
                   <img
-                    src="/images/system_conversion_command_cockpit.jpg"
+                    src="/images/system_conversion_command_cockpit.jpg?v=2"
                     alt="SAP Enterprise Migration Command Cockpit displaying Software Update Manager 2.0 conversion progress and ACDOCA table conversion"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
