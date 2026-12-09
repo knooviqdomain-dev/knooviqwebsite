@@ -1,12 +1,44 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, ArrowUp } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUp, Loader2, CheckCircle2 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/knooviqData';
 import { KnooviqLogo } from './KnooviqLogo';
+import { subscribeNewsletter } from '../lib/supabase';
+import { sanitizeInput, validateEmail } from '../lib/validation';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [newsletterStatus, setNewsletterStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
+  const [newsletterMessage, setNewsletterMessage] = useState('');
+
+  const handleNewsletterSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (newsletterStatus === 'submitting') return;
+
+    const cleanEmail = sanitizeInput(newsletterEmail).toLowerCase();
+    const emailErr = validateEmail(cleanEmail);
+    if (emailErr) {
+      setNewsletterStatus('error');
+      setNewsletterMessage(emailErr);
+      return;
+    }
+
+    setNewsletterStatus('submitting');
+    setNewsletterMessage('');
+
+    const res = await subscribeNewsletter(cleanEmail, 'WEBSITE_FOOTER');
+    if (res.success) {
+      setNewsletterStatus('success');
+      setNewsletterMessage(res.error || 'Subscribed. Thank you for joining KNOOVIQ Insights.');
+      setNewsletterEmail('');
+    } else {
+      setNewsletterStatus('error');
+      setNewsletterMessage(res.error || 'Subscription failed. Please try again.');
+    }
   };
 
   return (
@@ -441,6 +473,50 @@ export const Footer: React.FC = () => {
               </div>
             </div>
 
+          </div>
+
+          {/* Newsletter Signup */}
+          <div className="mt-6 rounded-2xl p-5 sm:p-6 bg-slate-50 dark:bg-[#071322] border border-slate-200 dark:border-cyan-500/20">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div className="max-w-md">
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 block mb-1">
+                  KNOOVIQ INSIGHTS
+                </span>
+                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Monthly enterprise SAP, cloud and AI intelligence — no spam.
+                </p>
+              </div>
+              <form onSubmit={handleNewsletterSubmit} className="flex w-full lg:w-auto gap-2" noValidate>
+                <label htmlFor="footer-newsletter-email" className="sr-only">Email address</label>
+                <input
+                  id="footer-newsletter-email"
+                  type="email"
+                  value={newsletterEmail}
+                  onChange={(e) => setNewsletterEmail(e.target.value)}
+                  placeholder="you@company.com"
+                  autoComplete="email"
+                  disabled={newsletterStatus === 'submitting'}
+                  className="w-full lg:w-72 rounded-xl border border-slate-300 dark:border-white/15 bg-white dark:bg-[#0B1528] px-4 py-2.5 text-sm text-[#0F172A] dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-[#0077CC] dark:focus:border-cyan-400 disabled:opacity-60"
+                />
+                <button
+                  type="submit"
+                  disabled={newsletterStatus === 'submitting'}
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0077CC] dark:bg-cyan-500 px-5 py-2.5 text-sm font-semibold text-white dark:text-[#040813] transition-colors hover:bg-[#0063A8] dark:hover:bg-cyan-400 disabled:opacity-60"
+                >
+                  {newsletterStatus === 'submitting' && <Loader2 className="h-4 w-4 animate-spin" />}
+                  Subscribe
+                </button>
+              </form>
+            </div>
+            {newsletterMessage && (
+              <p
+                role="status"
+                className={`mt-3 text-sm font-medium flex items-center gap-1.5 ${newsletterStatus === 'success' ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}
+              >
+                {newsletterStatus === 'success' && <CheckCircle2 className="h-4 w-4 shrink-0" />}
+                {newsletterMessage}
+              </p>
+            )}
           </div>
 
         </div>

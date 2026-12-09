@@ -706,10 +706,15 @@ export async function submitJobApplication(
 
 export async function subscribeNewsletter(email: string, source: string = 'WEBSITE_FOOTER'): Promise<{ success: boolean; error?: string }> {
   try {
+    const cleanEmail = sanitizeInput(email || '').toLowerCase();
+    const emailErr = validateEmail(cleanEmail);
+    if (emailErr) {
+      return { success: false, error: emailErr };
+    }
     if (supabase) {
       const { error } = await supabase.from('newsletter_subscribers').insert([{
-        email,
-        source,
+        email: cleanEmail,
+        source: sanitizeInput(source || 'WEBSITE_FOOTER'),
         status: 'SUBSCRIBED'
       }]);
       if (error) {
@@ -1263,10 +1268,43 @@ export async function adminLogin(
     }
 
     const cleanEmail = email.trim().toLowerCase();
-    const isEmailMatch = cleanEmail === AUTHORIZED_ADMIN_EMAIL;
-    const isPasscodeMatch = verifyAdminPasscode(passcodeOrSecret);
 
-    if (!isEmailMatch || !isPasscodeMatch) {
+    let verifiedProfile: AdminProfile | null = null;
+    let authErrorMessage = 'Invalid email or password.';
+
+    if (supabase) {
+      const { data: authData, error: authErr } = await supabase.auth.signInWithPassword({
+        email: cleanEmail,
+        password: passcodeOrSecret,
+      });
+
+      if (!authErr && authData.user) {
+        const { data: profileRow } = await supabase
+          .from('admin_profiles')
+          .select('*')
+          .eq('user_id', authData.user.id)
+          .eq('is_active', true)
+          .maybeSingle();
+
+        if (profileRow) {
+          verifiedProfile = profileRow as AdminProfile;
+        } else {
+          await supabase.auth.signOut();
+          authErrorMessage = 'This account is not authorized as an administrator.';
+        }
+      }
+    } else {
+      const isEmailMatch = cleanEmail === AUTHORIZED_ADMIN_EMAIL;
+      const isPasscodeMatch = verifyAdminPasscode(passcodeOrSecret);
+      if (isEmailMatch && isPasscodeMatch) {
+        const profiles = getLocalStore<AdminProfile>(LOCAL_ADMIN_PROFILES_KEY, INITIAL_ADMIN_PROFILES);
+        const matchedProfile: AdminProfile =
+          profiles.find(p => p.email.toLowerCase() === AUTHORIZED_ADMIN_EMAIL) || INITIAL_ADMIN_PROFILES[0];
+        verifiedProfile = { ...matchedProfile, email: AUTHORIZED_ADMIN_EMAIL };
+      }
+    }
+
+    if (!verifiedProfile) {
       const nextAttempts = lockout.failedAttempts + 1;
       if (nextAttempts >= ADMIN_MAX_ATTEMPTS) {
         const lockedUntil = Date.now() + ADMIN_LOCKOUT_DURATION_MS;
@@ -1285,20 +1323,15 @@ export async function adminLogin(
         success: false,
         lockedUntil: null,
         remainingAttempts,
-        error: `Invalid email or password. ${remainingAttempts} ${remainingAttempts === 1 ? 'attempt' : 'attempts'} remaining before 45-hour lockout.`
+        error: `${authErrorMessage} ${remainingAttempts} ${remainingAttempts === 1 ? 'attempt' : 'attempts'} remaining before 45-hour lockout.`
       };
     }
 
     // Successful login: clear any failed attempt counter
     writeLockoutState({ failedAttempts: 0, lockedUntil: null });
 
-    const profiles = getLocalStore<AdminProfile>(LOCAL_ADMIN_PROFILES_KEY, INITIAL_ADMIN_PROFILES);
-    const matchedProfile: AdminProfile =
-      profiles.find(p => p.email.toLowerCase() === AUTHORIZED_ADMIN_EMAIL) || INITIAL_ADMIN_PROFILES[0];
-
     const activeSession: AdminProfile = {
-      ...matchedProfile,
-      email: AUTHORIZED_ADMIN_EMAIL,
+      ...verifiedProfile,
       last_login: new Date().toISOString()
     };
 
@@ -1318,6 +1351,9 @@ export function adminLogout(): void {
     recordActivityLog('ADMIN_LOGOUT', 'auth_session', session.id);
   }
   sessionStorage.removeItem(LOCAL_ADMIN_KEY);
+  if (supabase) {
+    void supabase.auth.signOut();
+  }
 }
 
 export async function fetchAdminProfiles(): Promise<AdminProfile[]> {
