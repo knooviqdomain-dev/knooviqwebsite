@@ -47,7 +47,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
       tag: 'CONNECTED YARD',
       categoryLabel: 'Logistics & Transportation',
       description: 'End-to-end yard execution, multi-modal route sequencing, and voice-assisted RF wave picking with zero latency.',
-      image: '/images/home_supply_chain_logistics.jpg',
+      image: '/images/home_supply_chain_logistics.jpg?v=photo',
       highlights: ['SAP TM & EWM', 'Dynamic Route Dispatch', 'Yard Telemetry'],
       icon: Truck,
       link: '/industries/distribution'
@@ -80,7 +80,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
       tag: 'ASSET INTELLIGENCE',
       categoryLabel: 'Capital Projects & Assets',
       description: 'Full lifecycle governance across capital engineering projects, contractor SLAs, and heavy equipment IoT telemetry.',
-      image: '/images/home_infrastructure_utilities.jpg',
+      image: '/images/home_infrastructure_utilities.jpg?v=photo',
       highlights: ['BIM & EPC Systems', 'Fleet Telemetry', 'Contractor SLA Audit'],
       icon: HardHat,
       link: '/industries/oil-gas'

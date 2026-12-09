@@ -294,7 +294,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               {
                 sector: 'Oil & Gas',
                 desc: 'Joint venture accounting (JVA), refinery maintenance workflows, supply contract reconciliation, and hazardous materials governance.',
-                image: '/images/oil_gas.jpg',
+                image: '/images/oil_gas.jpg?v=photo',
                 tag: 'Mission-Critical Ops'
               },
               {
