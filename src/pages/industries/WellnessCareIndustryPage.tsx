@@ -48,7 +48,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       description: 'Regional clinic networks trigger point-of-use inventory replenishments for specialized therapy consumables, vitamins, and skincare regimens from central distribution.',
       tag: 'CLINICAL INTRALOGISTICS',
       icon: Building,
-      image: '/images/wellness/decentralized_clinic_replenishment.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Home Care Fulfillment',
@@ -138,7 +138,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'BILLING',
       categoryLabel: 'Billing & Subscriptions',
       description: 'Automate complex recurring membership plans, usage credits, bundled therapy packages, and integrated payment gateway settlement.',
-      image: '/images/wellness/sap_brim_recurring_membership_engine.jpg',
+      image: '/images/module-details/payment-terminal.webp',
       highlights: ['Tiered Membership Plans', 'Automated Card Tokenization', 'Credit Proration & Upgrades'],
       icon: CreditCard
     },
@@ -158,7 +158,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'FULFILLMENT',
       categoryLabel: 'Fulfillment & Logistics',
       description: 'High-velocity warehouse pick, pack, and ship automation designed for personalized monthly vitamin boxes, test kits, and care regimens.',
-      image: '/images/wellness/personalized_care_kit_fulfillment_hub.png',
+      image: '/images/module-details/clinical-logistics.webp',
       highlights: ['Personalized Regimen Kitting', 'Barcode Verification Flow', 'Carrier Rate Shopping'],
       icon: Package
     },
@@ -178,7 +178,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'CLINIC',
       categoryLabel: 'Clinic Operations',
       description: 'Coordinate physical therapy suites, licensed practitioner shifts, and medical wellness equipment utilization across regional centers.',
-      image: '/images/wellness/provider_scheduling_resource_optimization.png',
+      image: '/images/module-heroes/healthcare.webp',
       highlights: ['Room & Asset Scheduling', 'Provider Availability Matrix', 'Capacity Utilization Analytics'],
       icon: Calendar
     },
@@ -188,7 +188,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'BILLING',
       categoryLabel: 'Billing & Subscriptions',
       description: 'Strict separation of protected health information (PHI) and payment card credentials with audit-ready role-based authorization.',
-      image: '/images/wellness/hipaa_pci_compliance_vault.jpg',
+      image: '/images/module-sections/cyber-governance.webp',
       highlights: ['End-to-End PHI Encryption', 'Tokenized Payment Gateways', 'SOC 2 & HIPAA Ready'],
       icon: ShieldCheck
     }
@@ -283,8 +283,8 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
         {/* Full-Bleed Background Image with Crystal-Clear Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=2000&q=80" 
-            alt="Modern Wellness and Care Center" 
+            src="/images/module-heroes/wellness.webp"
+            alt="A physical therapist helping a client in a wellness studio"
             className="w-full h-full object-cover object-[center_top] lg:object-[68%_top] filter brightness-[1.03] contrast-[1.04]"
           />
           {/* Balanced cinematic scrim: guarantees high contrast on left for typography while keeping center and right clinical wellness clear */}
@@ -326,8 +326,8 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=2000&q=80"
-                alt="Intelligent ERP for Wellness & Care - Architecture Blueprint"
+                src="/images/module-heroes/wellness.webp"
+                alt="A physical therapist helping a client in a wellness studio"
                 className="w-full h-auto block select-none"
               />
             </div>

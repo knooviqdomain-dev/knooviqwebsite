@@ -127,8 +127,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'Consignment & Mobile Inventory',
       role: 'Route Sales Representative',
       icon: Truck,
-      image: '/images/sfa_van_sales_sprinter.png',
-      imageAlt: 'Mercedes Sprinter delivery van and connected field route driver with terminal',
+      image: '/images/module-heroes/warehouse-dispatch.webp',
+      imageAlt: 'Field technicians reviewing a work order beside a service van',
       summary: 'Execute immediate on-spot order fulfillment directly from truck consignment inventory with offline invoicing, thermal printing, and lot traceability.',
       auditTrace: 'Consignment inventory deducted and digital delivery confirmation issued.',
       checkpoint: 'Direct-to-store delivery eliminates stock transit discrepancies',
@@ -142,8 +142,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'SAP Accounts Receivable (FI-AR)',
       role: 'Finance Operations Manager',
       icon: Receipt,
-      image: '/images/sfa_sap_closing_cloud.png?v=2',
-      imageAlt: 'SAP S/4HANA Cloud digital ledger core and financial accounts receivable closing',
+      image: '/images/module-sections/finance-operations.webp',
+      imageAlt: 'Finance staff reconciling invoices and records',
       summary: 'Collect digital payments via QR codes, capture electronic signatures on screen, reconcile daily collections, and post ledger entries directly into SAP FI-AR.',
       auditTrace: 'Digital payment collected and accounts receivable ledger reconciled in real time.',
       checkpoint: 'Instant payment reconciliation shortens working capital cash cycles',
@@ -266,7 +266,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Instant access to past order cadences, average basket sizes, outstanding credit aging invoices, and owner contact details before entering the shop.',
       tag: 'Outlet Intelligence',
       icon: Store,
-      image: '/images/retail_industry.jpg',
+      image: '/images/module-details/store-inventory.webp',
       highlight: 'Full Order History Lineage'
     },
     {
@@ -290,7 +290,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Basement hypermarkets and rural retail corridors often have zero cellular coverage. The app operates flawlessly offline and background-syncs once connected.',
       tag: 'Offline Resilience',
       icon: RefreshCw,
-      image: '/images/sfa_offline_resilient_sync.png',
+      image: '/images/module-heroes/software-engineering.webp',
       highlight: 'Zero Field Interruption'
     }
   ];
@@ -306,7 +306,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       title: 'Productive Call Time',
       tag: 'FIELD VELOCITY',
       icon: Clock,
-      image: '/images/sfa_digital_billing_vs_manual.png',
+      image: '/images/module-details/payment-terminal.webp',
       headline: 'Eliminating Manual Catalog Lookup & Phone Bookings',
       summary: 'Replace cumbersome printed catalogs and telephone confirmation calls with high-speed digital product books, intelligent reorder predictions, and 1-tap cart checkouts.',
       metricsHighlight: 'Accelerated Store Turnaround',
@@ -463,8 +463,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
             <div className="lg:col-span-6 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-100 group">
                 <img
-                  src="/images/fsm_smart_dispatch_map.jpg"
-                  alt="Sales Force Automation Route Telematics Map"
+                  src="/images/module-heroes/field-sales.webp"
+                  alt="A sales representative checking a tablet with a store manager"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>

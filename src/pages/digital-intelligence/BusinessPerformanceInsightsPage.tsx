@@ -217,8 +217,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/digital-intelligence/business_performance_insights_value_driver_trees.png"
-            alt="Enterprise Business Performance Insights & Value Driver Trees"
+            src="/images/module-heroes/data-analytics.webp"
+            alt="Analysts reviewing business data together"
             className="w-full h-full object-cover object-right select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -259,8 +259,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/digital-intelligence/business_performance_insights_value_driver_trees_mobile.png"
-                alt="Enterprise Business Performance Insights & Value Driver Trees - Architecture Blueprint"
+                src="/images/module-heroes/data-analytics.webp"
+                alt="Analysts reviewing business data together"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -393,8 +393,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
                 <img
-                  src="/images/digital-intelligence/connect_frontline_operational_boardroom_performance.jpg"
-                  alt="Connect Frontline Operational Work to Boardroom Performance"
+                  src="/images/module-sections/workplace-collaboration.webp"
+                  alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
@@ -617,8 +617,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
                 <img
-                  src="/images/business-intelligence/augmented_analytics.jpg"
-                  alt="KNOOVIQ Full-Stack Performance Insights Architecture"
+                  src="/images/module-details/cloud-operations-center.webp"
+                  alt="Engineers reviewing system status at an operations center"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"
                 />
               </div>

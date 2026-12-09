@@ -129,7 +129,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Proactive health assessment, availability monitoring, and operational readiness reviews.',
       description:
         'We evaluate end-to-end service health across application components, runtimes, and external dependencies. Our approach incorporates continuous availability monitoring, synthetic transaction testing, and latent failure detection so engineering teams understand operational state before disruptions affect business users.',
-      image: '/images/cloud/avail_service_health_wide.jpg?v=2',
+      image: '/images/module-sections/incident-response.webp',
       points: [
         'Continuous synthetic end-user probing and multi-zone API availability checks',
         'Service health telemetry aggregation tracking golden signals (latency, traffic, errors, saturation)',
@@ -144,7 +144,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Recovery planning, backup verification, and coordinated cross-team restoration procedures.',
       description:
         'Our disaster recovery readiness ensures organizations maintain practical, tested procedures to restore application services after unforeseen outages. We evaluate backup strategies, define recovery sequences, and conduct structured simulation testing between application and infrastructure teams.',
-      image: '/images/cloud/avail_disaster_recovery_wide.jpg?v=2',
+      image: '/images/module-sections/cloud-capacity.webp',
       points: [
         'Assessment of Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO)',
         'Multi-tier backup strategy review including snapshot integrity and retention policies',
@@ -159,7 +159,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Redundant architecture, intelligent traffic distribution, and resilient failover pathways.',
       description:
         'We help teams architect resilient application environments that eliminate single points of failure. By implementing appropriate redundancy, automated failover mechanisms, and graceful degradation patterns, applications withstand infrastructure faults without interrupting customer transactions.',
-      image: '/images/cloud/avail_failover_design_wide.jpg?v=2',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Multi-Availability Zone and hybrid-cloud active-active and active-passive redundancy design',
         'Intelligent traffic routing, load distribution, and automated DNS/ingress failover mechanisms',
@@ -174,7 +174,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Systemic risk assessment, structured incident triage, root-cause analysis, and operational learning.',
       description:
         'Reliability engineering relies on structured risk assessment and disciplined learning from operational incidents. We help organizations establish clear incident response workflows, conduct blameless failure analysis, and turn operational findings into preventative engineering safeguards.',
-      image: '/images/cloud/avail_incident_management_wide.jpg?v=3',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Reliability risk assessment identifying architectural vulnerabilities and operational exposures',
         'Structured incident response protocols with defined commander roles and escalation workflows',
@@ -331,8 +331,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/avail_reliability_hero.png"
-            alt="Availability &amp; Reliability Infrastructure Visual"
+            src="/images/module-heroes/it-operations.webp"
+            alt="IT staff monitoring systems at an operations desk"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -371,8 +371,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/avail_reliability_hero.png"
-                alt="Availability & Reliability - Enterprise Infrastructure Resilience Architecture Blueprint"
+                src="/images/module-heroes/it-operations.webp"
+                alt="IT staff monitoring systems at an operations desk"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -896,8 +896,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
           {/* Wide Technical Illustration */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-square sm:aspect-[16/7] lg:aspect-[21/9] group">
             <img
-              src="/images/cloud/avail_across_environments.jpg"
-              alt="Multi-tier enterprise availability architecture showing relationships between applications, load balancing, compute, storage, recovery, and business users"
+              src="/images/module-sections/cloud-architecture.webp"
+              alt="Cloud architects reviewing plans next to server equipment"
               className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#050B17]/95 via-[#050B17]/40 to-transparent pointer-events-none" />
@@ -1012,8 +1012,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
           <img
-            src="/images/cloud/avail_closing_banner.jpg"
-            alt="Enterprise Technology Visual"
+            src="/images/module-sections/incident-response.webp"
+            alt="An operations team coordinating an incident response"
             className="w-full h-full object-cover"
           />
         </div>

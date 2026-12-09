@@ -218,8 +218,8 @@ export const AiPoweredAutomationPage: React.FC<AiPoweredAutomationPageProps> = (
         {/* Full-Bleed Panoramic Hero Image (Full Screen Edge-to-Edge, No Partition) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/digital-intelligence/ai_powered_automation_cognitive_orchestration.png"
-            alt="Enterprise AI-Powered Automation & Cognitive Orchestration"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right sm:object-[72%_center] lg:object-center brightness-[1.08] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -260,8 +260,8 @@ export const AiPoweredAutomationPage: React.FC<AiPoweredAutomationPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/digital-intelligence/ai_powered_automation_cognitive_orchestration.png"
-                alt="Enterprise AI-Powered Automation & Cognitive Orchestration - Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -394,8 +394,8 @@ export const AiPoweredAutomationPage: React.FC<AiPoweredAutomationPageProps> = (
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
                 <img
-                  src="/images/digital-intelligence/cognitive_self_directing_workflows.png"
-                  alt="Transition from Brittle Scripts to Cognitive Self-Directing Workflows"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
@@ -616,8 +616,8 @@ export const AiPoweredAutomationPage: React.FC<AiPoweredAutomationPageProps> = (
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
                 <img
-                  src="/images/ai_agents_architecture_mesh.jpg"
-                  alt="KNOOVIQ Full-Stack AI-Powered Automation Architecture"
+                  src="/images/module-sections/cloud-networking.webp"
+                  alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"
                 />
               </div>
@@ -762,8 +762,8 @@ export const AiPoweredAutomationPage: React.FC<AiPoweredAutomationPageProps> = (
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/digital-intelligence/ai_powered_automation_cognitive_orchestration.png"
-                alt="Enterprise AI Automation Architecture Full View"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

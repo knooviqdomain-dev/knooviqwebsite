@@ -572,8 +572,8 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
         {/* Crisp Static Background Image */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/enterprise_hyper_personalization_contextual_decisioning_hero.png"
-            alt="Enterprise Hyper-Personalization & Contextual Decisioning"
+            src="/images/module-heroes/retail.webp"
+            alt="A store employee checking shelf inventory"
             className="w-full h-full object-cover object-center lg:object-right brightness-[1.02] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -608,8 +608,8 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/enterprise_hyper_personalization_contextual_decisioning_hero.png"
-                alt="Enterprise Hyper-Personalization & Contextual Decisioning - Architecture Blueprint"
+                src="/images/module-heroes/retail.webp"
+                alt="A store employee checking shelf inventory"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -728,8 +728,8 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
                 title="Click image to advance to next decisioning step"
               >
                 <img
-                  src="/images/personalization_console.jpg"
-                  alt="Enterprise Hyper-Personalization Management Cockpit"
+                  src="/images/module-sections/data-controls.webp"
+                  alt="Analysts checking a data report against a printed checklist"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1157,8 +1157,8 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
                 {/* Blueprint Image */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/personalization_mesh.jpg"
-                    alt="Enterprise Hyper-Personalization Architecture Blueprint"
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1547,8 +1547,8 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
             {/* Modal Image Container */}
             <div className="p-3 sm:p-6 w-full flex items-center justify-center overflow-auto max-h-[calc(92vh-120px)] bg-slate-950">
               <img
-                src="/images/enterprise_hyper_personalization_contextual_decisioning_hero.png"
-                alt="Enterprise Hyper-Personalization & Contextual Decisioning"
+                src="/images/module-heroes/retail.webp"
+                alt="A store employee checking shelf inventory"
                 className="max-w-full max-h-[76vh] object-contain rounded-xl shadow-2xl border border-white/10"
               />
             </div>

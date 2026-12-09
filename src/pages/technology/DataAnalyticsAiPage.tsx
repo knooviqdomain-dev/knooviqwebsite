@@ -65,7 +65,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Infuse purpose-built artificial intelligence directly into core SAP transactional workflows. Automate routine reconciliations, extract unstructured document data, and surface contextual recommendations via Joule across finance and supply chain.',
       costModel: 'AI Units (AIUs) & User Entitlement',
       useCase: 'Intelligent cash application matching, touchless AP invoice processing, predictive stock replenishment, and contract compliance auditing.',
-      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       cleanCoreRating: 'Native S/4HANA Embedded AI'
     },
     {
@@ -76,7 +76,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Orchestrate premier foundational LLMs (GPT-4o, Claude 3.5 Sonnet, Mistral Large) inside the SAP BTP security perimeter, grounded on real-time enterprise SAP business data without ever training external public models on corporate intellectual property.',
       costModel: 'Token Consumption & Inference Units',
       useCase: 'Multi-lingual supplier RFP evaluation, automated financial variance narration, complex contract clause extraction, and conversational customer support.',
-      image: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/data-controls.webp',
       cleanCoreRating: 'Sovereign Enterprise AI Boundary'
     },
     {
@@ -111,17 +111,13 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
           ========================================================================= */}
       <section className="relative w-full min-h-[600px] lg:min-h-[660px] flex items-center pt-28 sm:pt-32 lg:pt-36 pb-14 overflow-hidden bg-[#0A1E3F]">
 
-        {/* Background Image with Deep Blue Scrim */}
-        <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 z-0 hidden lg:block">
           <img
-            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=80"
-            alt="SAP Data, Analytics & AI Cloud Architecture"
-            className="w-full h-full object-cover object-center opacity-30"
+            src="/images/module-heroes/data-analytics.webp"
+            alt=""
+            className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A1E3F]/90 via-[#0A1E3F]/70 sm:via-[#0A1E3F]/50 to-transparent pointer-events-none" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0A1E3F] via-transparent to-[#0A1E3F]/40 pointer-events-none" />
-          {/* Subtle cyber mesh overlay */}
-          <div className="absolute inset-0 bg-[radial-gradient(#00A3E0_1px,transparent_1px)] [background-size:32px_32px] opacity-15 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0A1E3F] from-35% via-[#0A1E3F]/85 via-55% to-transparent to-90% pointer-events-none" />
           {/* Top Hairline Accent */}
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
         </div>
@@ -150,6 +146,12 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
                 Harmonize Data Fabrics. Democratize Analytics. Deploy Sovereign Business AI.
               </p>
             </motion.div>
+
+            <img
+              src="/images/module-heroes/data-analytics.webp"
+              alt="Analysts reviewing business data together"
+              className="block w-full rounded-2xl lg:hidden"
+            />
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -580,8 +582,8 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80"
-                    alt="Enterprise Grounded RAG Copilot Architecture"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">

@@ -207,7 +207,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       sublabel: 'Pyrometallurgy',
       desc: 'Heat-by-heat ladling chemistry tracking, submerged arc furnace electrode consumption, and finished slab/billet serialization.',
       tech: 'SAP Digital Manufacturing (DMC)',
-      image: '/images/mining-metals/pyrometallurgical_mes_billet_serialization.jpg',
+      image: '/images/module-heroes/industrial-manufacturing.webp',
       icon: Factory
     },
     {
@@ -216,7 +216,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       sublabel: 'Commercial Contracts',
       desc: 'Provisional invoicing based on discharge port dry weight certificates, LME quotation periods, and automated penalty deductions.',
       tech: 'SAP Commodity Management',
-      image: '/images/mining-metals/sap_commodity_sales_offtake_billing.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: FileText
     },
     {
@@ -347,7 +347,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       tag: 'MINE-05',
       title: 'Mineral Commodity Management & LME Pricing',
       description: 'Automates complex multi-month provisional pricing, assay penalty adjustments, and final commercial settlement invoicing for concentrates.',
-      image: '/images/mining-metals/mineral_commodity_management_lme_pricing.jpg',
+      image: '/images/module-heroes/mining.webp',
       highlights: ['LME & Shanghai Metal Pricing Feeds', 'Penalty Moisture & Deleterious Element Deductions', 'Automated Letters of Credit Sync']
     },
     {
@@ -506,8 +506,8 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/mining-metals/mining_metals_hero_widescreen.jpg"
-            alt="Intelligent ERP for Mining & Metals"
+            src="/images/module-heroes/mining.webp"
+            alt="Workers and heavy machinery at an open-pit mine"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -554,8 +554,8 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/mining-metals/mining_metals_hero_widescreen.jpg"
-                alt="Intelligent ERP for Mining & Metals"
+                src="/images/module-heroes/mining.webp"
+                alt="Workers and heavy machinery at an open-pit mine"
                 className="w-full h-auto block select-none"
               />
             </div>

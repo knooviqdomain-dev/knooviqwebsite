@@ -280,8 +280,8 @@ export const AutomationStudioPage: React.FC<AutomationStudioPageProps> = ({ onOp
                   
                   {/* User-Provided AI Workflow Automation Image */}
                   <img
-                    src="/images/automation_studio_workspace.png"
-                    alt="Knooviq Automation Studio - Intelligent Enterprise Workflow Automation"
+                    src="/images/module-heroes/software-engineering.webp"
+                    alt="Software engineers collaborating at their workstations"
                     className="w-full h-full object-cover object-top select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />
 

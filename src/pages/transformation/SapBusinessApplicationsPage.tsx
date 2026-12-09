@@ -169,7 +169,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS DATA CONSISTENCY',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/universal_journal_architecture.png'
+        image: '/images/module-sections/finance-operations.webp'
       },
       {
         title: 'Embedded Machine Reasoning',
@@ -178,7 +178,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'CONTINUOUS INTELLIGENCE',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/embedded_machine_reasoning.png'
+        image: '/images/module-sections/enterprise-machine-learning.webp'
       },
       {
         title: 'Clean Core Extensibility',
@@ -187,7 +187,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'DECOUPLED AGILITY',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/clean_core_extensibility.jpg'
+        image: '/images/module-sections/cloud-migration.webp'
       },
       {
         title: 'Hybrid Cloud Orchestration',
@@ -196,7 +196,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'MAXIMUM RESILIENCE',
         iconBg: 'bg-indigo-50 dark:bg-indigo-950/60',
         iconColor: 'text-indigo-500',
-        image: '/images/hybrid_cloud_orchestration.jpg'
+        image: '/images/module-sections/cloud-networking.webp'
       }
     ],
 
@@ -431,7 +431,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PERPETUAL CLOSE',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/sap_app_finance_3d.jpg'
+        image: '/images/module-details/billing-operations.webp'
       },
       {
         title: 'Central Finance Architecture',
@@ -449,7 +449,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'REAL-TIME LIQUIDITY',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/sap_app_finance_3d.jpg'
+        image: '/images/module-heroes/finance.webp'
       },
       {
         title: 'Automated Multi-GAAP Governance',
@@ -458,7 +458,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'UNCOMPROMISING COMPLIANCE',
         iconBg: 'bg-amber-50 dark:bg-amber-950/60',
         iconColor: 'text-amber-500',
-        image: '/images/sap_app_s4hana_3d.jpg'
+        image: '/images/module-heroes/bank-branch.webp'
       }
     ],
 
@@ -693,7 +693,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PREDICTIVE S&OP',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/sap_app_supplychain_3d.jpg'
+        image: '/images/module-details/warehouse-distribution.webp'
       },
       {
         title: 'SAP Extended Warehouse Management (EWM)',
@@ -702,7 +702,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'AUTONOMOUS FULFILLMENT',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/sap_app_supplychain_3d.jpg'
+        image: '/images/module-sections/warehouse-controls.webp'
       },
       {
         title: 'SAP Transportation Management (TM)',
@@ -711,7 +711,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'OPTIMIZED TRANSIT',
         iconBg: 'bg-blue-50 dark:bg-blue-950/60',
         iconColor: 'text-blue-500',
-        image: '/images/distribution_global_net.jpg'
+        image: '/images/module-heroes/sea-freight.webp'
       },
       {
         title: 'Logistics Business Network (LBN)',
@@ -720,7 +720,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'COLLABORATIVE NETWORK',
         iconBg: 'bg-teal-50 dark:bg-teal-950/60',
         iconColor: 'text-teal-500',
-        image: '/images/distribution_hero_3d.jpg'
+        image: '/images/module-heroes/transport.webp'
       }
     ],
 
@@ -955,7 +955,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'GLOBAL SYSTEM OF RECORD',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/sap_app_humancapital_3d.jpg'
+        image: '/images/module-heroes/education.webp'
       },
       {
         title: 'Dynamic Talent & Skills Intelligence',
@@ -964,7 +964,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'SKILLS-FIRST CULTURE',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/sap_business_ai_skills_ontology_mobility.png'
+        image: '/images/module-heroes/human-resources.webp'
       },
       {
         title: 'Global Employee Payroll Engine',
@@ -973,7 +973,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS PAYROLL',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/sap_app_humancapital_3d.jpg'
+        image: '/images/module-sections/workplace-collaboration.webp'
       },
       {
         title: 'Continuous Employee Listening',
@@ -982,7 +982,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'ACTIONABLE SENTIMENT',
         iconBg: 'bg-purple-50 dark:bg-purple-950/60',
         iconColor: 'text-purple-500',
-        image: '/images/sap_business_ai_skills_ontology_mobility.png'
+        image: '/images/module-details/training-workshop.webp'
       }
     ],
 
@@ -1217,7 +1217,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'COMPOSABLE COMMERCE',
         iconBg: 'bg-amber-50 dark:bg-amber-950/60',
         iconColor: 'text-amber-500',
-        image: '/images/sap_app_cx_3d.jpg'
+        image: '/images/module-heroes/customer-experience.webp'
       },
       {
         title: 'SAP Customer Data Platform (CDP)',
@@ -1226,7 +1226,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'VERIFIED CUSTOMER 360',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/sap_business_ai_predictive_sales_win_probability.png'
+        image: '/images/module-sections/finance-operations.webp'
       },
       {
         title: 'Intelligent Service Cloud',
@@ -1235,7 +1235,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS RESOLUTION',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/sap_app_cx_3d.jpg'
+        image: '/images/module-details/payment-terminal.webp'
       },
       {
         title: 'Omnichannel Marketing Automation',
@@ -1244,7 +1244,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PRECISION ENGAGEMENT',
         iconBg: 'bg-rose-50 dark:bg-rose-950/60',
         iconColor: 'text-rose-500',
-        image: '/images/sap_business_ai_predictive_sales_win_probability.png'
+        image: '/images/module-details/financial-review.webp'
       }
     ],
 
@@ -1490,7 +1490,7 @@ interface HeroVisualItem {
 
 const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
   's4hana': {
-    image: '/images/sap_app_s4hana_3d_clean.jpg',
+    image: '/images/module-heroes/enterprise-erp.webp',
     badgeTop: {
       title: 'Universal Journal ACDOCA',
       subtitle: 'Single Source of Financial & Operational Truth',
@@ -1510,7 +1510,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Source Transactions', 'SAP Event Mesh', 'Universal Journal ACDOCA']
   },
   'finance': {
-    image: '/images/sap_app_finance_3d_clean.jpg',
+    image: '/images/module-heroes/finance.webp',
     badgeTop: {
       title: 'Perpetual Financial Close',
       subtitle: 'Continuous Touchless Accounting & Reconciliation',
@@ -1530,7 +1530,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Multi-Entity GL', 'Central Finance SLT', 'Continuous Reporting']
   },
   'supply-chain': {
-    image: '/images/sap_app_supplychain_3d_clean.jpg',
+    image: '/images/module-heroes/warehouse-logistics.webp',
     badgeTop: {
       title: 'IBP Demand Sensing',
       subtitle: 'AI Multi-Echelon Stock Balancing & Forecast Accuracy',
@@ -1550,7 +1550,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['IBP Demand Sensing', 'EWM Warehouse', 'TM Multi-Modal Routing']
   },
   'human-capital': {
-    image: '/images/sap_app_humancapital_3d_clean.jpg',
+    image: '/images/module-heroes/human-resources.webp',
     badgeTop: {
       title: 'Employee Central Global Core',
       subtitle: 'Universal Master Record & Real-Time Org Hierarchy',
@@ -1570,7 +1570,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Employee Central', 'Skills Intelligence', 'Dynamic Workforce']
   },
   'cx': {
-    image: '/images/sap_app_cx_3d_clean.jpg',
+    image: '/images/module-heroes/customer-experience.webp',
     badgeTop: {
       title: 'Verified Customer 360 & CDP',
       subtitle: 'Real-Time Cross-Channel Identity Stitching',
@@ -1592,10 +1592,10 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
 };
 
 const PILLAR_FALLBACK_IMAGES = [
-  '/images/sap_app_s4hana_3d.jpg',
-  '/images/sap_app_finance_3d.jpg',
-  '/images/sap_app_supplychain_3d.jpg',
-  '/images/sap_app_humancapital_3d.jpg'
+  '/images/module-sections/finance-operations.webp',
+  '/images/module-details/financial-review.webp',
+  '/images/module-details/warehouse-distribution.webp',
+  '/images/module-heroes/human-resources.webp'
 ];
 
 const CARD_COLOR_THEMES = [

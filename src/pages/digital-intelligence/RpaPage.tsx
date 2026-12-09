@@ -550,8 +550,8 @@ export const RpaPage: React.FC<RpaPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/rpa/enterprise_robotic_process_automation_hero.png"
-            alt="Enterprise Robotic Process Automation & Intelligent Bot Fleet Management"
+            src="/images/module-heroes/automation.webp"
+            alt="Operations staff reviewing paperwork beside a document scanner"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.10] contrast-[1.06]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -592,8 +592,8 @@ export const RpaPage: React.FC<RpaPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/rpa/enterprise_robotic_process_automation_hero.png"
-                alt="Enterprise Robotic Process Automation & Intelligent Bot Fleet Management - Architecture Blueprint"
+                src="/images/module-heroes/automation.webp"
+                alt="Operations staff reviewing paperwork beside a document scanner"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -707,8 +707,8 @@ export const RpaPage: React.FC<RpaPageProps> = ({
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-[440px] sm:h-[540px] lg:h-[620px] w-full">
                 {/* IMAGE 4 */}
                 <img
-                  src="/images/rpa/architecting_cognitive_robotic_process_automation.jpg"
-                  alt="Architecting Resilient, Cognitive Robotic Process Automation"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent pointer-events-none" />
@@ -1138,8 +1138,8 @@ export const RpaPage: React.FC<RpaPageProps> = ({
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-[400px] sm:h-[480px] lg:h-[520px] w-full">
                 {/* IMAGE 3 */}
                 <img
-                  src="/images/rpa/bot_architecture_mesh.png"
-                  alt="Enterprise Robotic Process Automation Fleet Architecture Topology"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1508,8 +1508,8 @@ export const RpaPage: React.FC<RpaPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/rpa/enterprise_robotic_process_automation_hero.png"
-                alt="Enterprise RPA Bot Fleet Architecture Full View"
+                src="/images/module-heroes/automation.webp"
+                alt="Operations staff reviewing paperwork beside a document scanner"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

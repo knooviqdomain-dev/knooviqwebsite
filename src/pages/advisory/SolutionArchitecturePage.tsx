@@ -219,8 +219,8 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
         {/* Desktop-Only Full-Bleed Background Visual (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/architecture/solution-architecture-hero.jpg"
-            alt="Enterprise SAP Solution Architecture Blueprint Overview"
+            src="/images/module-heroes/enterprise-erp.webp"
+            alt="An implementation team reviewing a workflow in an office"
             className="w-full h-full object-cover object-top lg:object-[82%_top] brightness-105 contrast-105 select-none"
           />
         </div>
@@ -261,8 +261,8 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/architecture/solution-architecture-hero.jpg"
-                  alt="Enterprise SAP Solution Architecture Blueprint Overview"
+                  src="/images/module-heroes/enterprise-erp.webp"
+                  alt="An implementation team reviewing a workflow in an office"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -483,8 +483,8 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
           {/* IMAGE 3: Integration Mesh & Event-Driven Architecture Visual */}
           <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/30 shadow-lg bg-[#08152B]">
             <img
-              src="/images/architecture/solution-integration-mesh.jpg"
-              alt="Enterprise SAP Integration Architecture: Decoupled API Fabric, Event Mesh & Secure Protocol Orchestration"
+              src="/images/module-sections/cloud-networking.webp"
+              alt="Technicians checking fiber connections in a server rack"
               className="w-full h-auto object-contain block mx-auto"
             />
           </div>
@@ -619,8 +619,8 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
           {/* IMAGE 5: Operations & Multi-Cloud Global Command Center Visual */}
           <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
             <img
-              src="/images/architecture/solution-governance-cloud.jpg"
-              alt="Enterprise Architecture Operations Command Center: Global Multi-Cloud Network"
+              src="/images/module-sections/cloud-migration.webp"
+              alt="Engineers working with server hardware during a migration"
               className="w-full h-auto object-cover"
             />
           </div>

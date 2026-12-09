@@ -168,8 +168,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'SAP FSM Dispatch Board',
       role: 'Autonomous AI Dispatcher',
       icon: Compass,
-      image: '/images/fsm_smart_dispatch_map.jpg',
-      imageAlt: 'AI Dispatch Board Territory Map and Technician Route Matrix',
+      image: '/images/module-sections/field-dispatch.webp',
+      imageAlt: 'A dispatch team coordinating work beside a fleet yard',
       summary: 'Evaluate technician certifications, real-time geofence proximity, open shift availability, and truck consignment inventory to pick the best engineer.',
       telemetryLog: 'MATCH: [10:15:10] tech_id=MV_881 cert=TURBINE_L4 dist=2.4km score=0.98 [DISPATCHED]',
       checkpoint: 'Multi-skill matrix prevents assigning unqualified technicians',
@@ -183,8 +183,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'FSM Mobile & Live GPS',
       role: 'Unit GFS-2024 • Marcus Vance',
       icon: Truck,
-      image: '/images/fsm_technician_en_route.png',
-      imageAlt: 'Field Service Engineer reviewing diagnostic telemetry and operations',
+      image: '/images/module-sections/field-dispatch.webp',
+      imageAlt: 'A dispatch team coordinating work beside a fleet yard',
       summary: 'Equip service vans with industrial turn-by-turn routing and provide customers with automated live tracking links and dynamic arrival notifications.',
       telemetryLog: 'ROUTE: [10:16:30] unit=GFS-2024 lat=37.7749 long=-122.4194 speed=48kmh [ETA_14M]',
       checkpoint: 'Customer arrival alert triggered automatically via geofencing',
@@ -198,8 +198,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'SAP FSM Rugged Mobile App',
       role: 'Senior Field Specialist',
       icon: Wrench,
-      image: '/images/fsm_on_site_execution.png',
-      imageAlt: 'Field Specialist executing on-site operations and diagnostics',
+      image: '/images/module-sections/factory-inspection.webp',
+      imageAlt: 'A quality engineer inspecting factory machinery',
       summary: 'Technicians execute precision repairs using rugged tablets: accessing 3D schematics, verifying torque specs, scanning part barcodes, and capturing photo logs.',
       telemetryLog: 'SERVICE: [10:32:00] lock_tag_out=VERIFIED torque=145Nm part_scan=OK [EXECUTING]',
       checkpoint: '100% offline-first sync guarantees zero field disruption',
@@ -305,7 +305,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       reqSkill: 'Heavy Mechanical & Turbines (L4)',
       requiredParts: 'Seal Kit #SR-902 (In Truck)',
       zone: 'North-West Industrial Sector',
-      image: '/images/fsm_smart_dispatch_map.jpg',
+      image: '/images/module-sections/field-dispatch.webp',
       optimalTech: {
         name: 'Marcus Vance',
         callsign: 'UNIT 04-MV',
@@ -563,7 +563,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       badge: 'BIOMETRIC PASS ACTIVE',
       badgeColor: 'text-emerald-400 bg-emerald-500/20 border-emerald-500/40',
       icon: MapPin,
-      image: '/images/fsm_toolkit_site_protocol.jpg',
+      image: '/images/module-details/industrial-safety.webp',
       headline: 'Gate 4 Industrial Clearance & Protocol',
       subline: 'Aero Systems Security Facility • North Gate Entrance',
       primaryStat: { label: 'DOCK ACCESS CODE', val: '#8819 (Active 4h)' },
@@ -617,7 +617,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       badge: '100% BARCODE MATCH',
       badgeColor: 'text-cyan-400 bg-cyan-500/20 border-cyan-500/40',
       icon: QrCode,
-      image: '/images/fsm_toolkit_truck_parts_scan.png',
+      image: '/images/module-heroes/warehouse-dispatch.webp',
       headline: 'Truck Consignment Inventory Verification',
       subline: 'Service Van 04 Bin B3 • SAP MM Material #MAT-009821',
       primaryStat: { label: 'BIN LOCATION', val: 'Van 04 - Bin B3' },
@@ -779,100 +779,62 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                   </span>
                 </div>
 
-                {/* Hero Mission Image with Animated SVG Route */}
-                <div className="relative overflow-hidden bg-slate-950">
-                  <img 
-                    src="/images/fsm_hero_mission.jpg" 
-                    alt="Field Service Mission: Field technician, service vehicle, customer industrial plant, route"
-                    className="w-full aspect-[16/9] sm:aspect-auto sm:h-[400px] object-cover object-center transform group-hover:scale-[1.015] transition-transform duration-700"
-                  />
+                <img
+                  src="/images/module-heroes/warehouse-dispatch.webp"
+                  alt="A field technician reviewing a work order beside a service van"
+                  className="block w-full aspect-[16/9] object-cover"
+                />
 
-                  {/* SVG Animated Route connecting Dispatch -> Travel -> Customer */}
-                  <svg className="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                      <linearGradient id="heroPathGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-                        <stop offset="0%" stopColor="#06B6D4" stopOpacity="0.8" />
-                        <stop offset="50%" stopColor="#3B82F6" stopOpacity="0.9" />
-                        <stop offset="100%" stopColor="#10B981" stopOpacity="0.95" />
-                      </linearGradient>
-                      <filter id="heroPathGlow" x="-20%" y="-20%" width="140%" height="140%">
-                        <feGaussianBlur stdDeviation="3" result="glow" />
-                        <feComposite in="SourceGraphic" in2="glow" operator="over" />
-                      </filter>
-                    </defs>
-
-                    <path
-                      d="M 100 370 Q 230 320 300 270 T 500 220 T 760 190"
-                      fill="none"
-                      stroke="#06B6D4"
-                      strokeWidth="2.5"
-                      strokeDasharray="6 4"
-                      className="opacity-40"
-                    />
-
-                    <path
-                      d="M 100 370 Q 230 320 300 270 T 500 220 T 760 190"
-                      fill="none"
-                      stroke="url(#heroPathGrad)"
-                      strokeWidth="3.5"
-                      strokeLinecap="round"
-                      filter="url(#heroPathGlow)"
-                      className="animate-pulse"
-                    />
-                  </svg>
-
-                  {/* Real-Time Mission Event Log Card */}
-                  <div className="absolute bottom-3 inset-x-3 bg-slate-950/92 backdrop-blur-md p-3 rounded-xl border border-cyan-500/40 text-white shadow-2xl space-y-1.5">
-                    <div className="flex items-center justify-between text-xs font-mono">
-                      <div className="flex items-center gap-2">
-                        <span className={`px-2 py-0.5 rounded border text-[10px] font-bold ${heroMissionStages[heroMissionStep].badgeClass}`}>
-                          {heroMissionStages[heroMissionStep].status}
-                        </span>
-                        <span className="text-slate-400 text-[10px]">
-                          {heroMissionStages[heroMissionStep].time}
-                        </span>
-                      </div>
-                      <span className="text-cyan-400 text-[10px] font-bold">
-                        {heroMissionStages[heroMissionStep].code}
+                {/* Real-Time Mission Event Log */}
+                <div className="p-3 border-t border-slate-800 text-white space-y-1.5">
+                  <div className="flex items-center justify-between text-xs font-mono">
+                    <div className="flex items-center gap-2">
+                      <span className={`px-2 py-0.5 rounded border text-[10px] font-bold ${heroMissionStages[heroMissionStep].badgeClass}`}>
+                        {heroMissionStages[heroMissionStep].status}
+                      </span>
+                      <span className="text-slate-400 text-[10px]">
+                        {heroMissionStages[heroMissionStep].time}
                       </span>
                     </div>
-
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <h4 className="text-xs sm:text-sm font-bold text-white leading-tight">
-                          {heroMissionStages[heroMissionStep].event}
-                        </h4>
-                        <p className="text-[11px] text-slate-300 font-normal leading-tight mt-0.5">
-                          {heroMissionStages[heroMissionStep].action}
-                        </p>
-                      </div>
-
-                      {/* Manual Stepper Controls */}
-                      <div className="flex items-center gap-1 shrink-0 pt-0.5">
-                        <button
-                          onClick={() => {
-                            setIsHeroAutoPlaying(false);
-                            setHeroMissionStep((prev) => (prev === 0 ? 4 : prev - 1));
-                          }}
-                          className="p-1 rounded bg-white/10 hover:bg-white/20 text-white text-[10px] cursor-pointer"
-                          aria-label="Previous step"
-                        >
-                          &larr;
-                        </button>
-                        <button
-                          onClick={() => {
-                            setIsHeroAutoPlaying(false);
-                            setHeroMissionStep((prev) => (prev + 1) % 5);
-                          }}
-                          className="p-1 rounded bg-blue-600 hover:bg-blue-500 text-white text-[10px] font-bold cursor-pointer"
-                          aria-label="Next step"
-                        >
-                          &rarr;
-                        </button>
-                      </div>
-                    </div>
+                    <span className="text-cyan-400 text-[10px] font-bold">
+                      {heroMissionStages[heroMissionStep].code}
+                    </span>
                   </div>
 
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <h4 className="text-xs sm:text-sm font-bold text-white leading-tight">
+                        {heroMissionStages[heroMissionStep].event}
+                      </h4>
+                      <p className="text-[11px] text-slate-300 font-normal leading-tight mt-0.5">
+                        {heroMissionStages[heroMissionStep].action}
+                      </p>
+                    </div>
+
+                    {/* Manual Stepper Controls */}
+                    <div className="flex items-center gap-1 shrink-0 pt-0.5">
+                      <button
+                        onClick={() => {
+                          setIsHeroAutoPlaying(false);
+                          setHeroMissionStep((prev) => (prev === 0 ? 4 : prev - 1));
+                        }}
+                        className="p-1 rounded bg-white/10 hover:bg-white/20 text-white text-[10px] cursor-pointer"
+                        aria-label="Previous step"
+                      >
+                        &larr;
+                      </button>
+                      <button
+                        onClick={() => {
+                          setIsHeroAutoPlaying(false);
+                          setHeroMissionStep((prev) => (prev + 1) % 5);
+                        }}
+                        className="p-1 rounded bg-blue-600 hover:bg-blue-500 text-white text-[10px] font-bold cursor-pointer"
+                        aria-label="Next step"
+                      >
+                        &rarr;
+                      </button>
+                    </div>
+                  </div>
                 </div>
 
                 {/* Sub-strip: Vehicle & Telematics Footprint */}
@@ -1991,8 +1953,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
 
                 <div className="relative overflow-hidden flex-1 flex items-center bg-slate-950">
                   <img 
-                    src="/images/fsm_service_journey.jpg" 
-                    alt="Connected Industrial Equipment"
+                    src="/images/module-sections/field-dispatch.webp"
+                    alt="A dispatch team coordinating work beside a fleet yard"
                     className="w-full h-full object-cover max-h-[380px]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />

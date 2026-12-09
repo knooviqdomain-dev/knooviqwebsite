@@ -196,7 +196,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Unit Floorplan Management',
       tech: 'SAP RE-FX Space Hub',
       desc: 'Managing commercial office suites, retail units, and logistics bays with dynamic demising walls and leasable area calculations.',
-      image: '/images/re_space_allocation_global.png',
+      image: '/images/module-sections/urban-facilities.webp',
       icon: Building2
     },
     {
@@ -205,7 +205,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Clause & Right-of-Use Setup',
       tech: 'SAP Contract Management',
       desc: 'Modeling base rent, escalation schedules, and automated Right-of-Use (RoU) asset and lease liability amortization schedules.',
-      image: '/images/re_ifrs16_lease_valuation.jpg',
+      image: '/images/module-heroes/finance.webp',
       icon: Receipt
     },
     {
@@ -214,7 +214,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Utility Meter Onboarding',
       tech: 'BTP Smart Submetering',
       desc: 'Coordinating architectural fit-out inspections, security deposit collection, and smart electrical/water submeter onboarding.',
-      image: '/images/real-estate/btp_smart_submetering_tenant_fitout.png',
+      image: '/images/module-sections/urban-facilities.webp',
       imagePosition: 'object-[center_top]',
       icon: Key
     },
@@ -224,7 +224,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Common Area Apportionment',
       tech: 'SAP Settlement Engine',
       desc: 'Aggregating security, janitorial, and HVAC costs into expense pools and calculating monthly pro-rata tenant recovery invoices.',
-      image: '/images/re_cam_expense_analytics.png',
+      image: '/images/module-heroes/data-analytics.webp',
       icon: FileSpreadsheet
     },
     {
@@ -233,7 +233,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'POS Sales Certification',
       tech: 'SAP Billing & Revenue (RAR)',
       desc: 'Auditing retail tenant gross sales certificates and computing tiered percentage rent charges exceeding the natural break-even point.',
-      image: '/images/re_retail_turnover_rent.jpg',
+      image: '/images/module-sections/retail-checkout.webp',
       icon: Coins
     },
     {
@@ -242,7 +242,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Portfolio Yield Optimization',
       tech: 'SAP REIT Intelligence Hub',
       desc: 'Simulating rent indexation step-ups, issuing digital renewal offers, and reconciling final security deposits upon space handover.',
-      image: '/images/re_reit_renewal_escalate.jpg',
+      image: '/images/module-heroes/property.webp',
       icon: TrendingUp
     }
   ];
@@ -330,7 +330,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'SAP RE-FX CORE',
       title: 'IFRS 16 / ASC 842 Automated Valuation Engine',
       description: 'Calculates present value, discount rates, Right-of-Use asset amortization schedules, and automated monthly balance sheet postings.',
-      image: '/images/re_ifrs16_lease_valuation.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Receipt,
       highlights: ['Automated RoU asset schedule generator', 'Contract remeasurement workflows', 'Universal Journal posting sync']
     },
@@ -340,7 +340,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'CAM SETTLEMENT',
       title: 'Dynamic CAM Cost Allocation & Pooling',
       description: 'Pools operational expenses (HVAC, security, janitorial) and apportions charges to tenants based on gross leasable area and submeters.',
-      image: '/images/re_cam_expense_analytics.png',
+      image: '/images/module-details/financial-review.webp',
       icon: FileSpreadsheet,
       highlights: ['Automated expense pooling', 'Dynamic GLA pro-rata calculation', 'Tenant audit reconciliation statements']
     },
@@ -350,7 +350,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'TURNOVER RENT',
       title: 'Retail Mall Percentage & Turnover Rent Engine',
       description: 'Integrates digital POS feeds and certified gross sales logs to automatically calculate base-versus-percentage rent billing.',
-      image: '/images/re_retail_turnover_rent.jpg',
+      image: '/images/module-sections/urban-facilities.webp',
       icon: Coins,
       highlights: ['Tiered turnover rent threshold logic', 'Automated sales audit variance alerts', 'Natural break-point calculation']
     },
@@ -370,7 +370,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'REIT INTELLIGENCE',
       title: 'Real-Time REIT NOI & Portfolio Intelligence',
       description: 'Provides fund managers real-time dashboards for Net Operating Income (NOI), Funds From Operations (FFO), and weighted average lease expiry (WALE).',
-      image: '/images/re_reit_noi_portfolio_intel.png',
+      image: '/images/module-details/billing-operations.webp',
       icon: BarChart3,
       highlights: ['Live NOI & FFO calculations', 'Weighted average lease expiry (WALE)', 'Property yield & cap rate tracking']
     },
@@ -489,8 +489,8 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/real-estate/commercial_real_estate_hero.jpg" 
-            alt="Modern Commercial Office Park & Retail Complex Real Estate Portfolio"
+            src="/images/module-heroes/property.webp"
+            alt="A property manager outside a commercial office building"
             className="w-full h-full object-cover object-[center_25%] lg:object-[68%_25%] filter brightness-[1.03] contrast-[1.04]"
           />
         </div>
@@ -533,8 +533,8 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/real-estate/commercial_real_estate_hero.jpg"
-                alt="Intelligent ERP for Real Estate & Property Development - Architecture Blueprint"
+                src="/images/module-heroes/property.webp"
+                alt="A property manager outside a commercial office building"
                 className="w-full h-auto block select-none"
               />
             </div>

@@ -56,7 +56,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Enterprise Cybersecurity & 24/7 SOC',
       badge: '24/7 SOC & MDR',
       subtitle: 'Managed Detection and Response (MDR), SIEM/SOAR automated defense, and MITRE ATT&CK threat hunting.',
-      image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-sections/cyber-monitoring.webp',
       subParts: [
         {
           name: '24/7 Managed SOC & Threat Intelligence',
@@ -114,7 +114,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Cryptographic Data Protection & Compliance',
       badge: 'KMS ENVELOPE ENCRYPTION',
       subtitle: 'Customer-managed encryption keys (CMEK), field-level tokenization, and Data Loss Prevention (DLP).',
-      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-heroes/software-engineering.webp',
       subParts: [
         {
           name: 'Customer-Managed KMS Envelope Encryption',
@@ -322,7 +322,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
         secondaryCtaText="Consult Chief Security Architect"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Security & Resilience Architecture')}
         currentPage="Security & Resilience"
-        heroImage="/images/cloud/cyber_hero_wide.jpg"
+        heroImage="/images/module-heroes/security-operations.webp"
         stats={[
           { label: "Target RTO", value: "<15 Mins", subtext: "Automated Multi-Region DR" },
           { label: "Target RPO", value: "<5 Mins", subtext: "Continuous Data Sync" },

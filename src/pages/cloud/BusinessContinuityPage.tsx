@@ -217,8 +217,8 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
         {/* 100% Full-Bleed Panoramic Background Image — Spans Corner to Corner */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/cloud/business_continuity_hero_wide.jpg"
-            alt="Enterprise Operational Resilience Command Center and Continuity Operations"
+            src="/images/module-heroes/business-planning.webp"
+            alt="Colleagues reviewing demand charts in a planning meeting"
             className="w-full h-full object-cover object-[75%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -256,8 +256,8 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/business_continuity_hero_wide.jpg"
-                alt="Enterprise Operational Resilience Command Center and Continuity Operations - Architecture Blueprint"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -529,8 +529,8 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-100 dark:bg-slate-900 group aspect-[16/10]">
                 <img
-                  src="/images/critical-service-continuity.webp?v=2"
-                  alt="Enterprise technology operations team reviewing connected business services and infrastructure dependencies on a large display"
+                  src="/images/module-sections/incident-response.webp"
+                  alt="An operations team coordinating an incident response"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
                 />

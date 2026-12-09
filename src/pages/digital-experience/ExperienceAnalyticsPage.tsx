@@ -591,8 +591,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
         {/* Background Visual (Static, Lighter Scrim, No Animation) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/enterprise_experience_analytics_journey_telemetry_hero.jpg"
-            alt="Enterprise Experience Analytics and Journey Telemetry Platform"
+            src="/images/module-heroes/data-analytics.webp"
+            alt="Analysts reviewing business data together"
             className="w-full h-full object-cover object-right select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -635,8 +635,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/enterprise_experience_analytics_journey_telemetry_hero.jpg"
-                alt="Enterprise Experience Analytics and Journey Telemetry Platform - Architecture Blueprint"
+                src="/images/module-heroes/data-analytics.webp"
+                alt="Analysts reviewing business data together"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -771,8 +771,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
                 title="Click image to advance to next telemetry step"
               >
                 <img
-                  src="/images/experience_analytics_console.jpg"
-                  alt="Enterprise Journey Telemetry & Experience Analytics Console"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1198,8 +1198,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
                 </div>
                 <div className="p-4 sm:p-6 bg-slate-950 flex items-center justify-center">
                   <img
-                    src="/images/experience_analytics_mesh.jpg"
-                    alt="Full-Stack Experience Analytics Architecture Diagram"
+                    src="/images/module-heroes/data-analytics.webp"
+                    alt="Analysts reviewing business data together"
                     className="w-full max-h-[460px] object-contain rounded-lg select-none"
                   />
                 </div>
@@ -1298,8 +1298,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
               {/* Chamber Visual Footer */}
               <div className="mt-8 pt-6 border-t border-slate-800 rounded-xl overflow-hidden">
                 <img
-                  src="/images/experience_analytics_chamber.jpg"
-                  alt="Telemetry Diagnostic Chamber"
+                  src="/images/module-details/cloud-operations-center.webp"
+                  alt="Engineers reviewing system status at an operations center"
                   className="w-full max-h-56 object-cover rounded-lg"
                 />
               </div>
@@ -1529,8 +1529,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/enterprise_experience_analytics_journey_telemetry_hero.jpg"
-                alt="Enterprise Experience Analytics Architecture Full View"
+                src="/images/module-heroes/data-analytics.webp"
+                alt="Analysts reviewing business data together"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

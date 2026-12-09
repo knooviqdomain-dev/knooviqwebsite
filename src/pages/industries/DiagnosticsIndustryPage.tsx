@@ -56,7 +56,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       description: 'Direct IoT telemetry monitoring test throughput, fluidic pressure, laser optical alignment, and preventative consumable depletion on automated lines.',
       tag: 'ANALYTICAL AUTOMATION',
       icon: Microscope,
-      image: '/images/diagnostics/high_throughput_instrument_telemetry.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Specimen Cold Logistics',
@@ -64,7 +64,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       description: 'End-to-end GPS and thermal logger telemetry tracking diagnostic specimen pickup routes from regional clinics to centralized core reference laboratories.',
       tag: 'POST-ANALYTICAL LOGISTICS',
       icon: ThermometerSnowflake,
-      image: '/images/diagnostics/biospecimen_cold_chain_courier.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     }
   ];
 
@@ -160,7 +160,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       category: 'LOGISTICS',
       categoryLabel: 'Courier Logistics',
       description: 'Integrated GPS courier tracking with connected Bluetooth temperature loggers monitoring specimen transit boxes from outpatient clinics.',
-      image: '/images/diagnostics/specimen_courier_cold_chain_hub.jpg',
+      image: '/images/module-details/clinical-logistics.webp',
       imagePosition: 'object-top',
       highlights: ['Live Specimen Route Telemetry', 'Thermal Excursion Alerts', 'Automated Accessioning Scan'],
       icon: Truck
@@ -289,8 +289,8 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
         {/* Full-Bleed Background Image with Crystal-Clear Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/diagnostics/diagnostics_lab_hero.png" 
-            alt="Clinical Diagnostics and Laboratory Facility" 
+            src="/images/module-heroes/medical-lab.webp"
+            alt="A technician operating diagnostic equipment in a laboratory"
             className="w-full h-full object-cover object-[center_top] lg:object-[68%_top] filter brightness-[1.03] contrast-[1.04]"
           />
           {/* Balanced cinematic scrim: guarantees high contrast on left for typography while keeping center and right clinical lab crystal-clear */}
@@ -332,8 +332,8 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/diagnostics/diagnostics_lab_hero.png"
-                alt="Intelligent ERP for Diagnostics & Clinical Pathology - Architecture Blueprint"
+                src="/images/module-heroes/medical-lab.webp"
+                alt="A technician operating diagnostic equipment in a laboratory"
                 className="w-full h-auto block select-none"
               />
             </div>

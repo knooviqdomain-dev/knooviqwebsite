@@ -69,7 +69,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'BOMA 2017 & RICS Area Measurement Standard',
     erpTrigger: 'SAP RE-FX Architectural Object & Usage Object Master Generation',
     badge: 'BOMA & RICS Certified',
-    image: '/images/real_estate_smart_twin.jpg',
+    image: '/images/module-sections/urban-facilities.webp',
     metrics: [
       { label: 'Spatial Model', value: 'BIM / CAD Integrated', note: 'Multi-layer spatial mapping' },
       { label: 'Setup Velocity', value: 'Near Instantaneous', note: 'Automated floorplate zoning' },
@@ -87,7 +87,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'IFRS 16 & US GAAP ASC 842 Lease Accounting Protocol',
     erpTrigger: 'Automated Lease Posting & Right-of-Use Asset Recognition',
     badge: 'IFRS 16 Compliant',
-    image: '/images/real_estate_lease_ops.jpg',
+    image: '/images/module-heroes/business-advisory.webp',
     metrics: [
       { label: 'Compliance', value: 'IFRS 16 / ASC 842', note: 'Automated ROU schedules' },
       { label: 'Renewal Horizon', value: 'Six-Month Horizon', note: 'Proactive expiry alerts' },
@@ -105,7 +105,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'Smart IoT Modbus / BACnet Sub-Meter Telemetry Stream',
     erpTrigger: 'SAP Settlement Unit Service Charge Settlement Run',
     badge: 'Zero Recovery Leakage',
-    image: '/images/real_estate_cam_recovery.png',
+    image: '/images/module-sections/urban-facilities.webp',
     metrics: [
       { label: 'Recovery Precision', value: 'Exact Pro-Rata', note: 'Formulaic tenant distribution' },
       { label: 'Dispute Frequency', value: 'Virtually Eliminated', note: 'Transparent itemized audits' },
@@ -123,7 +123,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'Peppol & National E-Invoicing Real-Time Clearance API',
     erpTrigger: 'Periodic Contract Execution & Customer Account Clearing',
     badge: 'Touchless Fiscal Close',
-    image: '/images/real_estate_rent_invoicing.jpg',
+    image: '/images/module-heroes/finance.webp',
     metrics: [
       { label: 'Posting Mode', value: 'Fully Autonomous', note: 'Nightly batch settlement' },
       { label: 'Tax Compliance', value: 'Government Pre-Cleared', note: 'Instant QR code generation' },
@@ -141,7 +141,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'FIDO2 Biometric & Mobile BLE Credential Integration',
     erpTrigger: 'Automated Plant Maintenance & Service Notification Routing',
     badge: 'Rapid SLA Resolution',
-    image: '/images/real_estate_tenant_portal.png',
+    image: '/images/module-heroes/customer-experience.webp',
     metrics: [
       { label: 'Ticket Routing', value: 'Immediate Triage', note: 'Direct technician mobile dispatch' },
       { label: 'Tenant Satisfaction', value: 'Top Tier Rating', note: 'Real-time feedback loop' },
@@ -159,7 +159,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'GRESB & LEED Green Building Sustainability Governance',
     erpTrigger: 'SAP S/4HANA Asset Accounting Capex Capitalization',
     badge: 'Institutional Grade',
-    image: '/images/real_estate_portfolio_capex.png',
+    image: '/images/module-sections/urban-facilities.webp',
     metrics: [
       { label: 'NOI Visibility', value: 'Continuous Real-Time', note: 'Instant yield benchmarking' },
       { label: 'Capex Planning', value: 'Multi-Year Horizon', note: 'Predictive lifecycle reserves' },
@@ -421,8 +421,8 @@ export const RealEstateManagementPage: React.FC<RealEstateManagementPageProps> =
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-100 group">
                 <img
-                  src="/images/real_estate_smart_city_hero.jpg"
-                  alt="Enterprise Real Estate Architecture & Commercial Smart City Portfolio"
+                  src="/images/module-heroes/property.webp"
+                  alt="A property manager outside a commercial office building"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>

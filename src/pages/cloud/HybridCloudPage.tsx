@@ -196,8 +196,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/cloud/hybrid_cloud_hero.png"
-            alt="Enterprise Hybrid Cloud & Orchestration"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -228,8 +228,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/hybrid_cloud_hero.png"
-                alt="Enterprise Hybrid Cloud & Orchestration - Hybrid Cloud Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -634,8 +634,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-cyan-500/30 bg-slate-950 aspect-[4/3] group shadow-2xl">
                 <img
-                  src="/images/cloud/hybrid_secure_connectivity.png"
-                  alt="Secure Connectivity Across Environments - Edge routers, cellular towers, and industrial telemetry connecting to cloud"
+                  src="/images/module-sections/cloud-architecture.webp"
+                  alt="Cloud architects reviewing plans next to server equipment"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent" />
@@ -833,8 +833,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/hybrid_workload_discovery.png"
-                    alt="Discover: Automated Topology & Workload Discovery - Cognitive workload discovery and system dependency analysis"
+                    src="/images/module-sections/cloud-networking.webp"
+                    alt="Technicians checking fiber connections in a server rack"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -876,8 +876,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700/80 aspect-[4/3] bg-slate-950 group shadow-xl">
                 <img
-                  src="/images/cloud/hybrid_data_continuity.jpg"
-                  alt="Data Flow, Continuity & Resilience - Central database and datacenter interconnecting storage, cloud, analytics, and business continuity"
+                  src="/images/module-sections/cloud-architecture.webp"
+                  alt="Cloud architects reviewing plans next to server equipment"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
@@ -980,8 +980,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/hybrid_unified_governance.png"
-                    alt="Unified Operations & Governance - AI-assisted telemetry, multi-cloud governance, and automated operational control plane"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />

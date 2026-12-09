@@ -482,8 +482,8 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/food_beverage_hero.png" 
-            alt="Food & Beverage Enterprise Logistics & Automation"
+            src="/images/module-heroes/food-production.webp"
+            alt="Staff at a food processing facility"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -525,8 +525,8 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/food_beverage_hero.png"
-                alt="Intelligent ERP for Food & Beverage - Architecture Blueprint"
+                src="/images/module-heroes/food-production.webp"
+                alt="Staff at a food processing facility"
                 className="w-full h-auto block select-none"
               />
             </div>

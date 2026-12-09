@@ -187,7 +187,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Student Onboarding',
       desc: 'Seamless digital application ingestion, transcript verification, and automated registration fee clearing in SAP SLcM.',
       tech: 'SAP SLcM Admissions',
-      image: '/images/education/admissions_enrollment.png',
+      image: '/images/module-sections/workplace-collaboration.webp',
       icon: GraduationCap
     },
     {
@@ -214,7 +214,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Post-Award Compliance',
       desc: 'Rigorous cost-matching for federal and corporate research grants, labor distribution schedules, and automated overhead recovery.',
       tech: 'SAP Grants Management (GM)',
-      image: '/images/education/sponsored_research_grants.png',
+      image: '/images/module-heroes/business-advisory.webp',
       icon: Landmark
     },
     {
@@ -232,7 +232,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Restricted Funds',
       desc: 'Perpetual endowment fund accounting, donor restriction compliance, and scholarship payout disbursements on SAP S/4HANA Finance.',
       tech: 'S/4HANA Fund Accounting',
-      image: '/images/education/endowment_governance_handshake.jpg',
+      image: '/images/module-heroes/property.webp',
       icon: Award
     }
   ];
@@ -267,7 +267,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'STUDENT',
       categoryLabel: 'Student Lifecycle',
       description: 'Streamline the applicant lifecycle from prospect inquiry and transcript evaluation through class enrollment and alumni transition.',
-      image: '/images/education/admissions_enrollment.png',
+      image: '/images/module-details/training-workshop.webp',
       highlights: ['Applicant Portal', 'Transcript Verification', 'Automated Registration'],
       icon: GraduationCap
     },
@@ -287,7 +287,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'STUDENT',
       categoryLabel: 'Student Lifecycle',
       description: 'AI-assisted degree audit pathfinding alerting academic advisors to prerequisite bottlenecks and student credit milestones.',
-      image: '/images/education/cognitive_degree_audit.jpg',
+      image: '/images/module-heroes/education.webp',
       highlights: ['Prerequisite Engine', 'Graduation Pathing', 'Advisor Cockpit'],
       icon: Award
     },
@@ -297,7 +297,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'RESEARCH',
       categoryLabel: 'Research & Grants',
       description: 'Complete lifecycle accounting for federal, state, and foundation awards with real-time budget burn rate validation.',
-      image: '/images/education/sponsored_grant_accounting_boardroom.png',
+      image: '/images/module-heroes/human-resources.webp',
       highlights: ['Uniform Guidance Audit', 'Post-Award Budget', 'Sub-Award Tracking'],
       icon: Landmark
     },
@@ -347,7 +347,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'CAMPUS',
       categoryLabel: 'Campus Operations',
       description: 'Multi-tiered fund accounting tracking donor gift covenants, unitized endowment investment pools, and scholarship disbursements.',
-      image: '/images/education/university_endowment_restricted_funds.jpg',
+      image: '/images/module-sections/workplace-collaboration.webp',
       highlights: ['Donor Covenants', 'Unitized Pool GL', 'Scholarship Payouts'],
       icon: Building2
     }
@@ -482,8 +482,8 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
         {/* Full-Bleed Enterprise Education Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0 bg-slate-950 overflow-hidden">
           <img 
-            src="/images/education/education_hero.jpg" 
-            alt="Intelligent ERP for Higher Education - Campus & Student Lifecycle" 
+            src="/images/module-heroes/education.webp"
+            alt="Students and an instructor working in a classroom"
             className="w-full h-full object-cover object-center lg:object-right"
           />
         </div>
@@ -526,8 +526,8 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/education/education_hero_mobile.jpg"
-                alt="Intelligent ERP for Higher Education - Campus & Student Lifecycle"
+                src="/images/module-heroes/education.webp"
+                alt="Students and an instructor working in a classroom"
                 className="w-full h-auto block select-none"
               />
             </div>

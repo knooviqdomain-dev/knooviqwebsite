@@ -1090,10 +1090,10 @@ const PRACTICE_IMAGES: Record<string, string> = {
   'business-transformation': 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
   'business-applications': 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
   'sap-technology': 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
-  'data-analytics-ai': 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80',
+  'data-analytics-ai': '/images/module-sections/enterprise-machine-learning.webp',
   'cloud-transformation': 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80',
   'migration-modernization': 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
-  'integration-ecosystem': 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80',
+  'integration-ecosystem': '/images/module-heroes/software-engineering.webp',
   'advisory-consulting': 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
   'managed-services': 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
   'compliance-localization': 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80'
@@ -1252,8 +1252,8 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/sap_s4hana_transformation_hero.png"
-            alt="Enterprise SAP Transformation Practices"
+            src="/images/module-heroes/enterprise-erp.webp"
+            alt="An implementation team reviewing a workflow in an office"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -1317,8 +1317,8 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/sap_s4hana_transformation_hero.png"
-                  alt="Enterprise SAP Transformation Practices"
+                  src="/images/module-heroes/enterprise-erp.webp"
+                  alt="An implementation team reviewing a workflow in an office"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />

@@ -138,7 +138,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Ingest & Invite',
       label: 'DIGITAL INTAKE DISPATCH',
       summary: 'Initiate encrypted supplier invitations mapped directly to plant categories and SAP Purchasing Organizations.',
-      image: '/images/vendor_ingest_invite.png',
+      image: '/images/module-sections/document-review.webp',
       tcode: 'SAP BP Initiation • RFQ / Sourcing Event',
       technicalDesc: 'Event-driven background dispatchers generate unique, 72-hour SHA-256 encrypted portal tokens. Pre-configures corporate terms, NDA covenants, and material groups directly tied to SAP Purchasing Organizations (EKORG) without unsecured email exchanges.',
       checkpoints: [
@@ -152,7 +152,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Register',
       label: 'SELF-SERVICE REGISTRATION',
       summary: 'Guided digital supplier portal with automated GSTIN, MCA, and penny-drop banking master data capture.',
-      image: '/images/vendor_register.png',
+      image: '/images/module-heroes/business-advisory.webp',
       tcode: 'Supplier Self-Service • MCA / GSTN Registry',
       technicalDesc: 'Vendors enter their credentials into a self-service portal. Real-time API listeners call government GSTN and MCA databases to automatically pre-fill legal name, registered address, and director details, while penny-drop automated testing verifies bank account ownership.',
       checkpoints: [
@@ -166,7 +166,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Verify & Validate',
       label: 'STATUTORY RISK SCREENING',
       summary: 'AI-driven OCR certificate validation, sanctions list screening, and real-time GST tax compliance checks.',
-      image: '/images/vendor_verify_validate.png',
+      image: '/images/module-sections/data-controls.webp',
       tcode: 'Compliance Guard • OFAC / PEP / GSTN Checks',
       technicalDesc: 'Deep OCR extracts dates, certificate numbers, and entity names from ISO certificates, cancelled cheques, and tax clearances. Real-time background queries cross-screen directors and corporate entities against international OFAC, PEP, and domestic tax defaulter registries.',
       checkpoints: [
@@ -180,7 +180,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Authorize',
       label: 'MULTI-TIER GOVERNANCE',
       summary: 'Configurable approval routing across Procurement, Legal, Tax, and Finance with automatic SAP BP creation.',
-      image: '/images/vendor_authorize.png',
+      image: '/images/module-sections/cyber-governance.webp',
       tcode: 'SAP BP / XK01 • Business Partner Creation',
       technicalDesc: 'Dynamic approval matrices route supplier packets across cross-functional departments based on spend threshold and category risk. Upon final CFO authorization, the system programmatically generates the SAP Business Partner (BP) and populates LFA1/LFB1 master records.',
       checkpoints: [
@@ -194,7 +194,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Transact',
       label: 'PROCUREMENT COLLABORATION',
       summary: 'Real-time SAP Purchase Order delivery, Advance Shipping Notices (ASN), and automated 3-way invoice matching.',
-      image: '/images/vendor_transact.png',
+      image: '/images/module-sections/finance-operations.webp',
       tcode: 'SAP MM-PUR • ME21N / MIGO / MIRO',
       technicalDesc: 'Suppliers receive Purchase Orders (ME21N) directly in their portal, submit digital order acknowledgments, and generate Advance Shipping Notices (ASN) synchronized with E-Way Bill portals. Facilitates automated 3-way matching between PO, GRN (MIGO), and invoice line items.',
       checkpoints: [
@@ -208,7 +208,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Evaluate & Settle',
       label: 'OTIF SCORING & SETTLEMENT',
       summary: 'Data-driven supplier scorecards, automated OTIF rating, payment advice dispatch, and SAP financial settlement.',
-      image: '/images/vendor_evaluate_settle.png',
+      image: '/images/module-details/billing-operations.webp',
       tcode: 'SAP FI-AP • FBL1N / ACDOCA Universal Journal',
       technicalDesc: 'Computes objective supplier performance indices from actual Goods Receipt timestamps and quality inspection lots (SAP QM). Automatically dispatches electronic payment advices upon invoice clearance and posts final tax and payment settlements into the SAP Universal Journal.',
       checkpoints: [
@@ -462,11 +462,11 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
               {/* Backdrop Glow */}
               <div className="absolute -inset-2 bg-gradient-to-r from-blue-600/20 via-cyan-500/20 to-indigo-600/20 rounded-3xl blur-2xl opacity-50 pointer-events-none" />
 
-              <div className="relative w-full max-w-[620px] aspect-[16/9] sm:aspect-auto sm:h-[480px] lg:h-[530px] rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-200/80 dark:border-cyan-500/40 bg-white flex items-center justify-center p-3 sm:p-10 group">
+              <div className="relative w-full max-w-[620px] aspect-[16/9] rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-200/80 dark:border-cyan-500/40">
                 <img
-                  src="/images/vendor_lifecycle_diagram.png"
-                  alt="Vendor Lifecycle Management Diagram"
-                  className="w-full h-full object-contain object-center rounded-2xl group-hover:scale-105 transition-transform duration-700 select-none"
+                  src="/images/module-heroes/data-governance.webp"
+                  alt="A team reviewing audit records at a meeting table"
+                  className="w-full h-full object-cover select-none"
                 />
               </div>
             </motion.div>

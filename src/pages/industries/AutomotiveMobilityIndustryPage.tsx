@@ -118,7 +118,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-01',
       title: 'Tier-1 JIT / JIS Broadcast Sequencing',
       description: 'End-to-end EDI 862 processing with automated line-side broadcast sequencing for zero-stop delivery to automotive OEM assembly plants.',
-      image: '/images/automotive_jit_jis_sequencing.png',
+      image: '/images/module-heroes/business-planning.webp',
       highlights: ['JIT / JIS Broadcast Sync', 'EDI 850/862 Automation', 'Line-Side Sequencing']
     },
     {
@@ -128,7 +128,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-02',
       title: 'Connected EV Battery Pack Assembly & Passports',
       description: 'High-voltage safety testing, cell-level traceability, thermal paste dispensing inspection, and automated EU Battery Passport logging.',
-      image: '/images/automotive_ev_battery_assembly.png',
+      image: '/images/module-heroes/automotive.webp',
       highlights: ['Cell-Level Serialization', 'Battery Passport Compliance', 'Thermal Testing Logs']
     },
     {
@@ -138,7 +138,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-03',
       title: 'Smart Chassis & Powertrain MES Cockpit',
       description: 'Touchscreen operator terminals with interactive 3D assembly models, automated tool calibration, and inline machine vision QA checks.',
-      image: '/images/automotive_smart_chassis_mes.jpg',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['Digital Work Instructions', 'Torque Gun Telemetry', 'Inline Vision Inspection']
     },
     {
@@ -148,7 +148,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-04',
       title: 'Automotive Multi-Tier Supplier EDI Hub',
       description: 'Consolidating Tier-2 supplier release schedules, kanban triggers, and electronic advanced shipping notices (ASN 856).',
-      image: '/images/automotive_multi_tier_edi_hub.jpg',
+      image: '/images/module-details/industrial-safety.webp',
       highlights: ['ASN 856 Ingestion', 'Dynamic Supplier Kanban', 'Shortage Early-Warning']
     },
     {
@@ -158,7 +158,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-05',
       title: 'Zero-Defect Quality & IATF 16949 Audit Suite',
       description: 'Automated Failure Mode and Effects Analysis (FMEA), Production Part Approval Process (PPAP), and statistical process control (SPC).',
-      image: '/images/automotive_iatf_audit_suite.jpg',
+      image: '/images/module-details/electronics-testing.webp',
       highlights: ['IATF 16949 Audit Ready', 'Automated PPAP Submissions', 'Live SPC Trend Alerts']
     },
     {
@@ -276,8 +276,8 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/automotive_mobility_hero.jpg" 
-            alt="Intelligent ERP for Automotive & Connected Mobility" 
+            src="/images/module-heroes/automotive.webp"
+            alt="Technicians and vehicles on an automotive assembly line"
             className="w-full h-full object-cover object-center"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase vibrant facility on right */}
@@ -319,8 +319,8 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/automotive_mobility_hero.jpg"
-                alt="Intelligent ERP for Automotive & Connected Mobility - Architecture Blueprint"
+                src="/images/module-heroes/automotive.webp"
+                alt="Technicians and vehicles on an automotive assembly line"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -416,8 +416,8 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
 
             <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900 min-h-[320px]">
               <img 
-                src="/images/automotive_supply_chain_sync.jpg" 
-                alt="Synchronizing High-Speed Automotive Supply Chains" 
+                src="/images/module-sections/warehouse-controls.webp"
+                alt="Warehouse staff using a handheld scanner to check a shipment"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-6" />

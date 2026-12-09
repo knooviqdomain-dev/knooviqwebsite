@@ -120,7 +120,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'CODE-LEVEL TELEMETRY',
       subtitle:
         'Continuous bytecode diagnostics, call stack execution analysis, and end-to-end transaction latency tracking across all major application runtimes.',
-      image: '/images/cloud/apm_code_telemetry.jpg?v=2',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       features: [
         'In-depth method-level execution profiling for Java, .NET, Node.js, Python, and Go runtimes',
         'Automated database query analysis and slow SQL execution plan detection',
@@ -135,7 +135,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'OPENTELEMETRY NATIVE',
       subtitle:
         'Unified transaction propagation that follows every API request across microservices, asynchronous message queues, and cloud boundaries.',
-      image: '/images/cloud/distributed_tracing_wide.jpg?v=2',
+      image: '/images/module-sections/data-workflow.webp',
       features: [
         'OpenTelemetry (OTel) standard context propagation across HTTP, gRPC, and messaging brokers',
         'Live topology maps revealing synchronous and asynchronous inter-service dependencies',
@@ -150,7 +150,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'STRUCTURED LOG PIPELINES',
       subtitle:
         'High-throughput ingestion, structured JSON parsing, real-time error clustering, and bidirectional linking between logs and distributed traces.',
-      image: '/images/cloud/log_analytics_wide.jpg?v=2',
+      image: '/images/module-sections/data-controls.webp',
       features: [
         'Petabyte-scale log ingestion from Kubernetes pods, cloud services, and bare-metal nodes',
         'Automated log pattern recognition and anomaly clustering to detect novel failure modes',
@@ -165,7 +165,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'ACTIONABLE SRE INTELLIGENCE',
       subtitle:
         'Machine-learning-driven alert deduplication, dynamic anomaly baselining, and automated fault isolation that accelerates incident remediation.',
-      image: '/images/cloud/aiops_root_cause_analysis_wide.jpg?v=2',
+      image: '/images/module-sections/cyber-monitoring.webp',
       features: [
         'Dynamic thresholding that adapts automatically to seasonal, weekday, and diurnal traffic curves',
         'Intelligent alert storm suppression grouping related downstream alerts into a single incident',
@@ -267,8 +267,8 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/monitoring_observability_hero.png"
-            alt="Monitoring &amp; Observability Full Screen Architecture"
+            src="/images/module-heroes/it-operations.webp"
+            alt="IT staff monitoring systems at an operations desk"
             className="w-full h-full object-cover object-top lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -307,8 +307,8 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/monitoring_observability_hero.png"
-                alt="Monitoring & Observability - Full Visibility and Insights Architecture Blueprint"
+                src="/images/module-heroes/it-operations.webp"
+                alt="IT staff monitoring systems at an operations desk"
                 className="w-full h-auto object-contain block"
               />
             </div>

@@ -78,7 +78,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: Workflow,
       metric: '99.8% Pick Accuracy Rate',
       tech: 'SAP EWM Voice Picking Mesh',
-      image: '/images/distribution_voice_rf_wave_picking.png',
+      image: '/images/module-sections/data-workflow.webp',
       imagePosition: 'center center'
     },
     {
@@ -88,7 +88,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: Truck,
       metric: '22% Lower Fleet Fuel Consumption',
       tech: 'SAP Transportation Management (TM)',
-      image: '/images/distribution_dynamic_route_sequencing.jpg',
+      image: '/images/module-heroes/transport.webp',
       imagePosition: 'center 55%'
     },
     {
@@ -107,7 +107,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: TrendingUp,
       metric: 'Zero Freight Accessorial Disputes',
       tech: 'Automated Tariff Billing Engine',
-      image: '/images/distribution_3pl_rate_settlement.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       imagePosition: 'center 45%'
     }
   ];
@@ -337,7 +337,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'Multi-tenant warehouse management with client-specific rate tariffs, space billing, and segregated stock pools.',
-      image: '/images/distribution_3pl_warehouse_hub.jpg',
+      image: '/images/module-details/warehouse-distribution.webp',
       imagePosition: 'center 45%',
       highlights: ['Client Billing Tariffs', 'Segregated Tenant Ledgers', 'Automated Handling Fees'],
       icon: Building2
@@ -348,7 +348,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'AI load sequencing balancing cube volume, vehicle weight limits, delivery time-windows, and driver shifts.',
-      image: '/images/distribution_dynamic_route_planning.png',
+      image: '/images/module-heroes/transport.webp',
       imagePosition: 'center center',
       highlights: ['Cube Maximization', 'Multi-Stop Delivery Sequencing', 'Live Fleet GPS Telemetry'],
       icon: Truck
@@ -359,7 +359,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'Direct inbound-to-outbound pallet transfer workflows eliminating intermediate storage steps.',
-      image: '/images/distribution_automated_cross_dock.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       imagePosition: 'center center',
       highlights: ['Dock Door Scheduling', 'Zero-Putaway Flow', 'Transit Milestone Tracking'],
       icon: PackageCheck
@@ -370,7 +370,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Fleet & Freight',
       description: 'Automated freight accruals, accessorial charge verification, and carrier dispute mitigation on ERP.',
-      image: '/images/distribution_freight_cost_settlement.png',
+      image: '/images/module-details/financial-review.webp',
       imagePosition: 'center center',
       highlights: ['Automated Rate Matrices', 'Accessorial Charge Audit', 'Self-Billing Invoicing'],
       icon: FileCheck
@@ -381,7 +381,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Fleet & Freight',
       description: 'Driver mobile app with navigation guidance, digital checklists, electronic proof of delivery, and delay reporting.',
-      image: '/images/distribution_fleet_telemetry_dispatch.png',
+      image: '/images/module-sections/field-dispatch.webp',
       imagePosition: 'center 40%',
       highlights: ['Glass Signature Capture', 'Driver Pre-Trip Check', 'Real-Time ETA Updates'],
       icon: MapPin
@@ -558,8 +558,8 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
         {/* Full-Bleed Enterprise Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/distribution_hero.jpg" 
-            alt="Modern Automated Wholesale Distribution and Logistics Fulfillment Center" 
+            src="/images/module-heroes/warehouse-logistics.webp"
+            alt="A worker checking a shipment at a warehouse"
             className="w-full h-full object-cover object-center"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase facility on right */}
@@ -599,8 +599,8 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/distribution_hero.jpg"
-                alt="Intelligent ERP for Wholesale Distribution - Architecture Blueprint"
+                src="/images/module-heroes/warehouse-logistics.webp"
+                alt="A worker checking a shipment at a warehouse"
                 className="w-full h-auto block select-none"
               />
             </div>

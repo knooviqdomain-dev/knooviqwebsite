@@ -489,8 +489,8 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/cloud/cloud_readiness_hero.jpg" 
-            alt="Assess. Plan. Prepare. Accelerate." 
+            src="/images/module-heroes/data-governance.webp"
+            alt="A team reviewing audit records at a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -519,8 +519,8 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img 
-                src="/images/cloud/cloud_readiness_hero.jpg" 
-                alt="Assess. Plan. Prepare. Accelerate. - Cloud Readiness Architecture Blueprint" 
+                src="/images/module-heroes/data-governance.webp"
+                alt="A team reviewing audit records at a meeting table"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -562,8 +562,8 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
             onClick={(e) => e.stopPropagation()}
           >
             <img 
-              src="/images/cloud/cloud_readiness_hero.jpg" 
-              alt="Knooviq Cloud Readiness Consulting and Architecture Assessment"
+              src="/images/module-heroes/data-governance.webp"
+              alt="A team reviewing audit records at a meeting table"
               className="max-w-full max-h-[90vh] object-contain rounded-2xl border border-white/20 shadow-2xl"
             />
             <div className="absolute bottom-4 left-4 right-4 text-center">

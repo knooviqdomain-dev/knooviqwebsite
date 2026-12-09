@@ -187,7 +187,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Contract Ingestion',
       desc: 'Digital capture of complex rights matrices defining territory, language, platform exclusivity, and holdback restrictions in S/4HANA Rights.',
       tech: 'S/4HANA Rights & Royalty',
-      image: '/images/entertainment/ip_rights_windowing_setup.jpg',
+      image: '/images/module-sections/data-controls.webp',
       icon: Film
     },
     {
@@ -205,7 +205,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'High-Volume Rating',
       desc: 'Scalable cloud ingestion of billions of pay-per-view, SVOD play events, and ad impressions into high-speed SAP BRIM rating queues.',
       tech: 'SAP BRIM Convergent Mediation',
-      image: '/images/entertainment/streaming_usage_ingestion.png',
+      image: '/images/module-sections/data-workflow.webp',
       icon: Tv
     },
     {
@@ -214,7 +214,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Algorithmic Precision',
       desc: 'Automated tiered participant payout calculations complying with SAG-AFTRA, WGA, and international rights collection societies.',
       tech: 'SAP BRIM Convergent Invoicing',
-      image: '/images/entertainment/guild_residuals_calculation.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Receipt
     },
     {
@@ -223,7 +223,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'IFRS 15 Recognition',
       desc: 'Programmatic ad impression matching against advertiser insertion orders with automated revenue recognition and agency rebates.',
       tech: 'S/4HANA Revenue Accounting',
-      image: '/images/entertainment/multichannel_ad_billing.jpg',
+      image: '/images/module-heroes/business-planning.webp',
       icon: DollarSign
     },
     {
@@ -232,7 +232,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Transparent Reporting',
       desc: 'Automated self-service digital portal delivery of transparent net profit statements to creators, actors, and financial co-producers.',
       tech: 'SAP BTP Portal Services',
-      image: '/images/entertainment/participant_statement_portal.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: FileText
     }
   ];
@@ -267,7 +267,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Model complex territorial rights, platform exclusivity, language holdbacks, and distribution windows with automated availability checks.',
-      image: '/images/entertainment/global_ip_rights_content_windowing.png',
+      image: '/images/module-sections/cyber-governance.webp',
       highlights: ['Territory Matrix', 'Exclusivity Windows', 'Holdback Logic'],
       icon: Film
     },
@@ -277,7 +277,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Real-time catalog exploitation queries allowing international sales agents to instantly identify and license unexploited content titles.',
-      image: '/images/entertainment/dynamic_rights_availability_avails_matrix.jpg',
+      image: '/images/module-heroes/media.webp',
       highlights: ['Instant Avails Query', 'Unexploited Windows', 'Contract Modeling'],
       icon: Video
     },
@@ -287,7 +287,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Secure, audit-proof digital statement distribution for talent, directors, and financial investors with detailed accounting breakdown.',
-      image: '/images/entertainment/self_service_participant_royalty_portal.jpg',
+      image: '/images/module-sections/workplace-collaboration.webp',
       highlights: ['Net Profit Statements', 'Audit Transparency', 'Talent Self-Service'],
       icon: FileText
     },
@@ -307,7 +307,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'PRODUCTION',
       categoryLabel: 'Production & Studios',
       description: 'Manage crew timesheets, location catering purchase orders, equipment rentals, and state tax credit expenditure tracking.',
-      image: '/images/entertainment/location_payroll_production_spend.jpg',
+      image: '/images/module-heroes/media.webp',
       highlights: ['Location Spend', 'State Tax Credits', 'Crew Timecards'],
       icon: Building2
     },
@@ -317,7 +317,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'PRODUCTION',
       categoryLabel: 'Production & Studios',
       description: 'Harmonize digital master video files, localized subtitles, and promotional artwork directly with enterprise rights availability windows.',
-      image: '/images/entertainment/content_supply_chain_asset_metadata_sync.jpg',
+      image: '/images/module-heroes/media.webp',
       highlights: ['DAM Integration', 'Metadata Catalog', 'Delivery Tracking'],
       icon: PackageCheck
     },
@@ -327,7 +327,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Ingest and rate billions of subscriber play sessions, SVOD recurring cycles, and transaction-based video on demand (TVOD) events.',
-      image: '/images/entertainment/streaming_usage_ingestion.png',
+      image: '/images/module-sections/data-workflow.webp',
       highlights: ['BRIM Rating Engine', 'SVOD Subscriptions', 'Billion-Event Scale'],
       icon: Tv
     },
@@ -337,7 +337,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Complex calculation rules for SAG-AFTRA, DGA, WGA, and international guild residuals with automated electronic payment dispatch.',
-      image: '/images/entertainment/guild_residuals_calculation.png',
+      image: '/images/module-details/billing-operations.webp',
       highlights: ['SAG/WGA Rule Engine', 'Residual Waterfall', 'Audit Defense'],
       icon: Receipt
     },
@@ -347,7 +347,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Reconcile broadcast logs and programmatic ad impressions with advertiser contracts, managing make-goods and multi-currency billing.',
-      image: '/images/entertainment/multichannel_ad_billing.jpg',
+      image: '/images/module-heroes/media.webp',
       highlights: ['Ad Impression Match', 'Agency Rebates', 'IFRS 15 Compliance'],
       icon: DollarSign
     }
@@ -482,8 +482,8 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
         {/* Full-Bleed Enterprise Entertainment Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=80" 
-            alt="Film Studio Production and Media Enterprise Set" 
+            src="/images/module-heroes/media.webp"
+            alt="A production team preparing a broadcast studio"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -525,8 +525,8 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=2000&q=80"
-                alt="Film Studio Production and Media Enterprise Set"
+                src="/images/module-heroes/media.webp"
+                alt="A production team preparing a broadcast studio"
                 className="w-full h-auto block select-none"
               />
             </div>

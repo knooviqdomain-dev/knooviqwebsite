@@ -63,7 +63,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Enterprise OPC-UA & MQTT Telemetry Framework',
     sapTrigger: 'SAP S/4HANA Equipment & Functional Location Master Sync',
     badge: 'Full Asset Traceability',
-    image: '/images/asset_digital_twin_vault.jpg',
+    image: '/images/module-sections/factory-inspection.webp',
     metrics: [
       { label: 'Asset Taxonomy', value: 'ISO 14224', note: 'Standardized hierarchy' },
       { label: 'Onboarding Speed', value: '<5 Mins', note: 'Automated CAD ingestion' },
@@ -99,7 +99,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Embedded Edge AI Spectral Frequency Analysis',
     sapTrigger: 'Automated Predictive Anomaly & Degradation Event Dispatch',
     badge: 'Predictive Fault Isolation',
-    image: '/images/asset_edge_ai_spectral_ecu.png',
+    image: '/images/module-sections/factory-inspection.webp',
     metrics: [
       { label: 'Lead Time Horizon', value: '28 Days', note: 'Pre-failure warning window' },
       { label: 'Signal Stability', value: 'Calibrated', note: 'Self-tuning baseline' },
@@ -117,7 +117,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Real-Time OData Event-Driven Integration',
     sapTrigger: 'Automated SAP PM Work Order & Notification Dispatch',
     badge: 'Automated Work Dispatch',
-    image: '/images/asset_autonomous_work_dispatch.png',
+    image: '/images/module-heroes/process-improvement.webp',
     metrics: [
       { label: 'Order Creation', value: 'Immediate', note: 'Automated ERP generation' },
       { label: 'Dispatch Lag', value: 'Zero Latency', note: 'Direct to millwright tablet' },
@@ -135,7 +135,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Real-Time ERP Inventory & Reservation Connectivity',
     sapTrigger: 'Automated Material Reservation & Consignment Draw',
     badge: 'First-Time Fix Ready',
-    image: '/images/asset_mro_bom_auto_reservation.jpg',
+    image: '/images/module-heroes/warehouse-logistics.webp',
     metrics: [
       { label: 'Parts Availability', value: 'Pre-Kitted', note: 'Staged at warehouse dock' },
       { label: 'Wrench Time Gain', value: 'Optimized', note: 'Zero waiting at parts crib' },
@@ -153,7 +153,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Post-Overhaul Diagnostic Baseline Calibration',
     sapTrigger: 'Automated Technical Completion & Maintenance Ledger Closeout',
     badge: 'Reliability Restored',
-    image: '/images/asset_loto_safety_overhaul.png',
+    image: '/images/module-sections/factory-inspection.webp',
     metrics: [
       { label: 'Asset Life Cycle', value: 'Extended', note: 'Precision laser alignment' },
       { label: 'Safety Compliance', value: 'Full Audit', note: 'Multi-signature LOTO verification' },
@@ -336,8 +336,8 @@ export const AssetManagementPage: React.FC<AssetManagementPageProps> = ({ onOpen
             <div className="lg:col-span-5 relative flex items-center justify-center">
               <div className="relative w-full aspect-[3/2] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/asset_management_hero.png"
-                  alt="Enterprise Asset Management Intelligent Operations and Predictive Telemetry"
+                  src="/images/module-heroes/industrial-manufacturing.webp"
+                  alt="Engineers inspecting a factory assembly line"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>

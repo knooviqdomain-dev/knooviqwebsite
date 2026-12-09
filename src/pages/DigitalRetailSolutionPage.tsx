@@ -217,8 +217,8 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/retail_hero_future.jpg"
-                  alt="Futuristic luxury retail flagship with customer smartphone shopping and ambient digital connectivity"
+                  src="/images/module-heroes/retail.webp"
+                  alt="A store employee checking shelf inventory"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
@@ -375,8 +375,8 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
             <div className="lg:col-span-7">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-950 group">
                 <img
-                  src="/images/retail_omnichannel.jpg"
-                  alt="Unified digital customer experience and omnichannel retail connection"
+                  src="/images/module-sections/workplace-collaboration.webp"
+                  alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-auto object-cover object-center select-none group-hover:scale-102 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
@@ -956,20 +956,8 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
 
           </div>
 
-          {/* Cinematic Final CTA Card with 5th Visual */}
-          <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-2xl relative bg-slate-950 text-white">
-            
-            {/* Background Image: Future Retail Store */}
-            <div className="absolute inset-0 z-0">
-              <img
-                src="/images/retail_future_cta.jpg"
-                alt="Cinematic futuristic smart retail emporium at night with interactive OLED displays and digital shopping concierge"
-                className="w-full h-full object-cover object-center opacity-30 select-none"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-950/70" />
-            </div>
-
-            <div className="relative z-10 p-8 sm:p-14 lg:p-16 max-w-3xl space-y-6">
+          <div className="grid lg:grid-cols-[3fr_2fr] rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-950 text-white">
+            <div className="p-8 sm:p-12 xl:p-14 space-y-6">
               <span className="px-3.5 py-1.5 rounded-full bg-cyan-950/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold tracking-wide shadow-lg inline-block">
                 Digital Retail Transformation
               </span>
@@ -1001,6 +989,14 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
               </div>
             </div>
 
+            <div className="relative aspect-[16/9] lg:aspect-auto">
+              <img
+                src="/images/module-details/store-inventory.webp"
+                alt="A store employee checking stock with a barcode scanner"
+                className="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
           </div>
 
         </div>

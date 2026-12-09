@@ -179,7 +179,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Skills & Availability Matching',
       desc: 'Identify available practitioners, evaluate seniority tiers, and reserve capacity before proposals are signed.',
       tech: 'SAP Resource Management & S/4HANA',
-      image: '/images/professional-services/stage1_engagement_staffing.png',
+      image: '/images/module-sections/workplace-collaboration.webp',
       icon: Users
     },
     {
@@ -197,7 +197,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Automated Invoice Generation',
       desc: 'Consolidate approved timesheets, reimbursable expenses, and deliverable signoffs into verified client invoices.',
       tech: 'SAP Project Billing Engine',
-      image: '/images/professional-services/stage3_billing_invoicing.png',
+      image: '/images/module-sections/document-review.webp',
       icon: DollarSign
     },
     {
@@ -206,7 +206,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'IFRS 15 / ASC 606 Standards',
       desc: 'Post automated contractual revenue recognitions based on completion milestones and work-in-progress (WIP) valuations.',
       tech: 'SAP Event-Based Revenue Recognition',
-      image: '/images/professional-services/stage4_revenue_recognition.png?v=2',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Scale
     },
     {
@@ -215,7 +215,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Real-Time Engagement Profitability',
       desc: 'Track realization rates, direct consultant compensation, and overhead loadings against contract caps in real time.',
       tech: 'SAP Profitability Analysis (CO-PA)',
-      image: '/images/professional-services/stage5_margin_intelligence.png',
+      image: '/images/module-heroes/data-analytics.webp',
       icon: PieChart
     },
     {
@@ -224,7 +224,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Executive Practice Leadership',
       desc: 'Review practice utilization, bench ratios, and pipeline demand forecasts to make informed hiring and partner promotion decisions.',
       tech: 'SAP S/4HANA Cloud Professional Services',
-      image: '/images/professional-services/stage6_practice_performance.png',
+      image: '/images/module-heroes/business-planning.webp',
       icon: BarChart3
     }
   ];
@@ -335,7 +335,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'PROJECT INVOICING',
       title: 'Flexible Milestone & Retainer Billing',
       description: 'Automated client billing engine supporting fixed fees, capped T&M, recurring retainers, and performance bonuses.',
-      image: '/images/professional-services/solution_milestone_retainer_billing.png',
+      image: '/images/module-details/billing-operations.webp',
       icon: DollarSign,
       highlights: ['Multi-Rate Card Flexibility', 'Automated Milestone Releases', 'Custom Client Billing Formats']
     },
@@ -345,7 +345,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'IFRS 15 / ASC 606',
       title: 'SAP Event-Based Revenue Recognition',
       description: 'Continuous revenue recognition recognizing earnings upon milestone signoffs without month-end batch calculations.',
-      image: '/images/professional-services/solution_event_based_revenue_recognition.png?v=2',
+      image: '/images/module-details/financial-review.webp',
       icon: Scale,
       highlights: ['Percentage of Completion (PoC)', 'Real-Time WIP Asset Postings', 'Contract Asset & Liability Ledger']
     },
@@ -365,7 +365,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'MARGIN INTELLIGENCE',
       title: 'Real-Time Engagement Profitability (CO-PA)',
       description: 'Continuous tracking of realization rates, practitioner direct costs, and overhead loadings against fixed contract price caps.',
-      image: '/images/professional-services/solution_realtime_engagement_profitability_copa.png',
+      image: '/images/module-heroes/data-analytics.webp',
       icon: PieChart,
       highlights: ['Real-Time Contribution Margin', 'Billable Realization Analytics', 'Over-Budget Early Warning']
     },
@@ -385,7 +385,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'GOVERNANCE',
       title: 'Engagement Change Order & Governance Hub',
       description: 'Formal digital scope amendment workflows ensuring out-of-scope requests are authorized and billed before delivery.',
-      image: '/images/professional-services/solution_engagement_change_order_governance.png',
+      image: '/images/module-heroes/business-advisory.webp',
       icon: ShieldCheck,
       highlights: ['Digital Change Order Signoffs', 'Audit-Proof SOW Amendments', 'Zero Unbilled Scope Creep']
     }
@@ -466,8 +466,8 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/professional-services/professional_services_hero_widescreen.jpg"
-            alt="SAP Professional Services Architecture"
+            src="/images/module-heroes/business-advisory.webp"
+            alt="Advisors working with a client around a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -515,8 +515,8 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/professional-services/professional_services_hero_mobile.jpg"
-                alt="SAP Professional Services Architecture"
+                src="/images/module-heroes/business-advisory.webp"
+                alt="Advisors working with a client around a meeting table"
                 className="w-full h-auto block select-none"
               />
             </div>

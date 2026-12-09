@@ -41,7 +41,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       description: 'Bi-directional CAD/PLM integration synchronizes design changes, risk management files (ISO 14971), and Device Master Records (DMR) directly with SAP production BOMs.',
       tag: 'DESIGN CONTROLS',
       icon: Layers,
-      image: '/images/medical-devices/dhf_plm_sync_architecture.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Shop Floor & DHR',
@@ -57,7 +57,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       description: 'Automated Device Identifier (DI) and Production Identifier (PI) assignment publishes validated attributes directly to FDA GUDID and European EUDAMED databases.',
       tag: 'REGULATORY LABELING',
       icon: QrCode,
-      image: '/images/medical-devices/fda_udi_eu_mdr_labeling.png'
+      image: '/images/module-sections/cyber-governance.webp'
     },
     {
       label: 'Field Service & Post-Market',
@@ -65,7 +65,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       description: 'IoT telemetry from deployed scanners, surgical robots, and diagnostic analyzers triggers automated preventive maintenance, corrective recalls, and eMDR reporting.',
       tag: 'AFTERMARKET GOVERNANCE',
       icon: Wrench,
-      image: '/images/medical-devices/field_service_post_market_surveillance.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     }
   ];
 
@@ -179,7 +179,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       category: 'COMPLIANCE',
       categoryLabel: 'Regulatory Compliance',
       description: 'Automated adverse event categorization, electronic Medical Device Reporting (eMDR), and rapid targeted lot recall execution.',
-      image: '/images/medical-devices/post_market_surveillance_emdr_wall.jpg',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['FDA eMDR XML Generation', 'Sub-Component Recall Blast Radius', 'Customer Notification Audit'],
       icon: ShieldCheck
     },
@@ -284,8 +284,8 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
         {/* Full-Bleed Background Image with Crystal-Clear Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/medical-devices/medical_devices_hero.jpg" 
-            alt="Medical Devices Precision Engineering & Diagnostics" 
+            src="/images/module-heroes/technology-hardware.webp"
+            alt="A technician examining a circuit board at a workbench"
             className="w-full h-full object-cover object-[center_top] lg:object-[68%_top] filter brightness-[1.03] contrast-[1.04]"
           />
           {/* Balanced cinematic scrim: guarantees high contrast on left for typography while keeping center and right clinical imaging suite crystal-clear */}
@@ -327,8 +327,8 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/medical-devices/medical_devices_hero.jpg"
-                alt="Intelligent ERP for Medical Devices - Architecture Blueprint"
+                src="/images/module-heroes/technology-hardware.webp"
+                alt="A technician examining a circuit board at a workbench"
                 className="w-full h-auto block select-none"
               />
             </div>

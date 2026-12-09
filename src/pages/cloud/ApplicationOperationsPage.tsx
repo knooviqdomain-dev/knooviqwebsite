@@ -269,8 +269,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/app_ops_hero.png"
-            alt="Enterprise Application Operations Full Screen Architecture"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -309,8 +309,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/app_ops_hero.png"
-                alt="Keep Enterprise Applications Reliable, Responsive, and Ready for Business. - Application Operations Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -504,8 +504,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-square group">
                   <img
-                    src="/images/cloud/app_ops_mgmt.jpg?v=2"
-                    alt="Application operations management architectural visual showing runtime systems, health review coordination, and release stability pipelines"
+                    src="/images/module-sections/service-desk.webp"
+                    alt="IT support staff working at a service desk"
                     className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -532,8 +532,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               <div className="lg:col-span-5 order-2 lg:order-1 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] sm:aspect-video lg:aspect-[4/3] group">
                   <img
-                    src="/images/cloud/app_ops_observability.png"
-                    alt="Monitoring and observability visual showing distributed telemetry, traces, metrics, and service dependencies"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -623,8 +623,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] sm:aspect-video lg:aspect-[4/3] group">
                   <img
-                    src="/images/cloud/app_ops_performance.jpg"
-                    alt="Application performance management visual displaying enterprise server blade architecture and compute resource optimization"
+                    src="/images/module-sections/cloud-capacity.webp"
+                    alt="A technician checking equipment inside a data center"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -757,8 +757,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-square group">
                   <img
-                    src="/images/cloud/app_ops_reliability.jpg"
-                    alt="Service availability and reliability visual showing multi-zone redundancy, failover routing, and mirrored database clusters"
+                    src="/images/module-sections/cloud-capacity.webp"
+                    alt="A technician checking equipment inside a data center"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -954,8 +954,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
           {/* Refined Architectural Illustration Showcase */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[16/9] group">
             <img
-              src="/images/cloud/app_ops_environments.jpg"
-              alt="Refined enterprise architectural illustration showing business applications, cloud-native services, API integration bus, and hybrid cloud infrastructure unified by operations and monitoring"
+              src="/images/module-sections/cloud-architecture.webp"
+              alt="Cloud architects reviewing plans next to server equipment"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-102"
               loading="lazy"
             />
@@ -1147,8 +1147,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/cloud/app_ops_hero.png"
-                alt="Application Operations"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

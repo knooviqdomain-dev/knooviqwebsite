@@ -187,7 +187,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'Dynamic AI Slotting',
       desc: 'Continuously re-evaluate storage bin assignments based on seasonal velocity profiles, physical dimensions, and forklift deadhead travel reduction.',
       tech: 'SAP Warehouse Insights',
-      image: '/images/warehouse_directed_putaway.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       icon: Boxes
     },
     {
@@ -196,7 +196,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'Workload Balancing',
       desc: 'Group open customer sales orders into balanced picking waves factoring in carrier pickup cutoff times, available staffing, and conveyor capacity.',
       tech: 'SAP EWM Wave Engine',
-      image: '/images/warehouse_wave_planning.png',
+      image: '/images/module-heroes/business-planning.webp',
       icon: Layers
     },
     {
@@ -214,7 +214,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'PLC Telegram Interlock',
       desc: 'Orchestrate automated storage cranes (AS/RS), autonomous mobile robots (AMRs), and conveyor networks with sub-second direct PLC telegrams.',
       tech: 'SAP EWM-MFS Native',
-      image: '/images/warehouse_robotics_mfs.png',
+      image: '/images/module-heroes/industrial-manufacturing.webp',
       icon: Cpu
     },
     {
@@ -315,7 +315,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Boxes,
       title: 'Dynamic Velocity Slotting',
       description: 'Continuously reorganize storage bin assignments based on dynamic SKU turn velocity, product dimensions, and operator ergonomics.',
-      image: '/images/warehouse_dynamic_velocity_slotting.png',
+      image: '/images/module-sections/data-workflow.webp',
       highlights: ['ABC Velocity Profiling', 'Deadhead Travel Reduction', 'Volumetric Bin Sizing', 'Automated Replenishment']
     },
     {
@@ -335,7 +335,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Layers,
       title: 'Multi-Modal Wave Planning',
       description: 'Batch customer sales orders into high-efficiency picking waves synchronized with carrier dispatch cutoff schedules and zone capacity.',
-      image: '/images/warehouse_multimodal_wave_planning.png',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['Algorithmic Wave Sizing', 'Cluster Multi-Order Carts', 'Zone Workload Balance', 'Priority Override Logic']
     },
     {
@@ -365,7 +365,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: ScanLine,
       title: 'Voice-Directed Picking & RF Verification',
       description: 'Empower warehouse personnel with hands-free voice guidance and ergonomic wearable scanners, ensuring 99.98% pick accuracy.',
-      image: '/images/warehouse_rfid_voice_picking.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       highlights: ['Voice-Directed Paths', 'Checksum Bin Validation', 'Serial Number Capture', 'Multi-Language Voice']
     },
     {
@@ -465,8 +465,8 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
         {/* Full-Bleed Enterprise Warehouse Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/warehouse_intelligent_erp_hero.png" 
-            alt="Intelligent ERP for Warehouse & Warehousing" 
+            src="/images/module-heroes/warehouse-logistics.webp"
+            alt="A worker checking a shipment at a warehouse"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -508,8 +508,8 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/warehouse_intelligent_erp_hero.png"
-                alt="Intelligent ERP for Warehouse & Warehousing"
+                src="/images/module-heroes/warehouse-logistics.webp"
+                alt="A worker checking a shipment at a warehouse"
                 className="w-full h-auto block select-none"
               />
             </div>

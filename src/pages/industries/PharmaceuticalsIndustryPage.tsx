@@ -40,7 +40,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Barcode-guided cleanroom dispensary verifies raw API drum lots, potency variance calculations, and dual-signoff tare weights directly in SAP.',
       tag: 'DISPENSARY CONTROL',
       icon: FlaskConical,
-      image: '/images/pharmaceuticals/api_dispensing_traceability.png'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Batch Execution (EBR)',
@@ -48,7 +48,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Paperless ISA-88 workflow orchestration enforces critical process parameters (CPPs), electronic signatures, and automated deviation flagging.',
       tag: 'MANUFACTURING EXECUTION',
       icon: ClipboardCheck,
-      image: '/images/pharmaceuticals/electronic_batch_records_control.png'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Serialization & Pack',
@@ -64,7 +64,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Continuous real-time IoT temperature and humidity monitoring tracks in-transit biologics and vaccines with automated excursion quarantine logic.',
       tag: 'DISTRIBUTION INTEGRITY',
       icon: ThermometerSnowflake,
-      image: '/images/pharmaceuticals/cold_chain_environmental_telemetry.png'
+      image: '/images/module-sections/clinical-workflow.webp'
     }
   ];
 
@@ -138,7 +138,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'MANUFACTURING',
       categoryLabel: 'Batch Manufacturing',
       description: '21 CFR Part 11 compliant digital recipe execution with automated in-process limits, step-by-step instructions, and e-signatures.',
-      image: '/images/pharmaceuticals/paperless_ebr_records.png',
+      image: '/images/module-details/billing-operations.webp',
       highlights: ['21 CFR Part 11 Signatures', 'In-Process Limits Enforcement', 'Exception-Based Review'],
       icon: ClipboardCheck
     },
@@ -148,7 +148,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'SERIALIZATION',
       categoryLabel: 'Serialization & Packaging',
       description: 'Enterprise serialization repository managing GS1 serial number pools, multi-level aggregation, and regulatory reporting.',
-      image: '/images/pharmaceuticals/global_track_trace_attp.png',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['Unit-to-Pallet Aggregation', 'GS1 EPCIS 1.2 Data Exchange', 'FDA DSCSA Direct Reporting'],
       icon: QrCode
     },
@@ -168,7 +168,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'QUALITY',
       categoryLabel: 'Quality & Regulatory',
       description: 'Integrated Corrective and Preventive Action (CAPA) tracking with root cause analysis, change controls, and out-of-specification audits.',
-      image: '/images/pharmaceuticals/automated_capa_deviations.png',
+      image: '/images/module-sections/clinical-workflow.webp',
       highlights: ['Out-of-Specification (OOS) Flow', 'Root Cause Investigation', 'Automated Change Control'],
       icon: ShieldCheck
     },
@@ -178,7 +178,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'SERIALIZATION',
       categoryLabel: 'Serialization & Packaging',
       description: 'IoT temperature loggers embedded into reefer containers and packaging with real-time excursion alert quarantine rules in SAP.',
-      image: '/images/pharmaceuticals/coldchain_environmental_monitoring.png',
+      image: '/images/module-details/clinical-logistics.webp',
       highlights: ['Real-Time Excursion Alerts', 'Automated Lot Quarantine', 'Audit-Ready Thermal Log'],
       icon: ThermometerSnowflake
     },
@@ -188,7 +188,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'QUALITY',
       categoryLabel: 'Quality & Regulatory',
       description: 'Seamless bi-directional integration between external LIMS instruments, stability testing chambers, and SAP batch release status.',
-      image: '/images/pharmaceuticals/stability_qc_lims_integration.png',
+      image: '/images/module-heroes/medical-lab.webp',
       highlights: ['LIMS Bi-Directional Bridge', 'Stability Study Protocols', 'Automated Certificate of Analysis'],
       icon: Microscope
     }
@@ -283,8 +283,8 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
         {/* Full-Bleed Background Image with Crystal-Clear Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/pharmaceuticals/pharma_cleanroom_hero.jpg" 
-            alt="Pharmaceutical & Life Sciences Cleanroom Facility" 
+            src="/images/module-heroes/pharmaceuticals.webp"
+            alt="A technician working on a pharmaceutical packaging line"
             className="w-full h-full object-cover object-center lg:object-[72%_center] filter brightness-[1.03] contrast-[1.04]"
           />
           {/* Balanced cinematic scrim: guarantees high contrast on left for typography while keeping center and right cleanroom digital HUD graphics crystal-clear */}
@@ -326,8 +326,8 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/pharmaceuticals/pharma_cleanroom_hero.jpg"
-                alt="Intelligent ERP for Pharmaceuticals & Life Sciences - Architecture Blueprint"
+                src="/images/module-heroes/pharmaceuticals.webp"
+                alt="A technician working on a pharmaceutical packaging line"
                 className="w-full h-auto block select-none"
               />
             </div>

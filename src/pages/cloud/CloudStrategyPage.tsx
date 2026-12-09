@@ -357,8 +357,8 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/cloud/strategy_hero.png"
-            alt="Plan Smarter. Build Stronger. Scale Faster."
+            src="/images/module-heroes/business-advisory.webp"
+            alt="Advisors working with a client around a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -387,8 +387,8 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/strategy_hero.png"
-                alt="Plan Smarter. Build Stronger. Scale Faster. - Cloud Strategy Architecture Blueprint"
+                src="/images/module-heroes/business-advisory.webp"
+                alt="Advisors working with a client around a meeting table"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -602,8 +602,8 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-[#0B1528] shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/strategy_pillars.jpg"
-                    alt="Enterprise Architects Reviewing Cloud Transformation Roadmap Model and Data Center Server Enclosures"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -941,8 +941,8 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-[#0B1528] shadow-xl group">
                 <div className="relative h-80 sm:h-[440px] w-full overflow-hidden">
                   <img
-                    src="/images/cloud/strategy_focus_areas.jpg"
-                    alt="Professional Enterprise Architecture Environment Featuring Modern Cloud Infrastructure, Interconnected Systems and Technology Workspace"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />

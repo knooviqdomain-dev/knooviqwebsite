@@ -261,8 +261,8 @@ export const SapSupplyChainSolutionView: React.FC<SapSupplyChainSolutionViewProp
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img 
-            src="/images/sap_app_supplychain_3d_clean.jpg" 
-            alt="SAP Autonomous Digital Supply Chain Control Tower" 
+            src="/images/module-heroes/warehouse-logistics.webp"
+            alt="A worker checking a shipment at a warehouse"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
@@ -322,8 +322,8 @@ export const SapSupplyChainSolutionView: React.FC<SapSupplyChainSolutionViewProp
                 title="Click to view full screen"
               >
                 <img 
-                  src="/images/sap_app_supplychain_3d_clean.jpg" 
-                  alt="SAP Autonomous Digital Supply Chain Control Tower" 
+                  src="/images/module-heroes/warehouse-logistics.webp"
+                  alt="A worker checking a shipment at a warehouse"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -352,8 +352,8 @@ export const SapSupplyChainSolutionView: React.FC<SapSupplyChainSolutionViewProp
             onClick={(e) => e.stopPropagation()}
           >
             <img 
-              src="/images/sap_app_supplychain_3d_clean.jpg" 
-              alt="SAP Autonomous Digital Supply Chain Control Tower" 
+              src="/images/module-heroes/warehouse-logistics.webp"
+              alt="A worker checking a shipment at a warehouse"
               className="max-w-full max-h-[90vh] object-contain rounded-2xl border border-white/20 shadow-2xl"
             />
             <div className="absolute bottom-4 left-4 right-4 text-center">
@@ -511,8 +511,8 @@ export const SapSupplyChainSolutionView: React.FC<SapSupplyChainSolutionViewProp
           {/* Autonomous Logistics Mesh Visual Banner */}
           <div className="rounded-2xl overflow-hidden relative border border-cyan-500/30 shadow-xl group h-auto aspect-[16/9] sm:aspect-auto sm:h-72 lg:h-80 bg-slate-950">
             <img
-              src="/images/autonomous_cross_dock_logistics_swarm.png"
-              alt="Autonomous Cross-Dock Logistics Swarm & Disruption Mitigation"
+              src="/images/module-sections/warehouse-controls.webp"
+              alt="Warehouse staff using a handheld scanner to check a shipment"
               className="w-full h-full object-contain sm:object-cover object-center filter brightness-105 contrast-105 group-hover:scale-102 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#061224]/90 via-transparent to-transparent pointer-events-none" />

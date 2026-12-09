@@ -178,7 +178,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       sublabel: 'Global Chart of Accounts',
       desc: 'Standardize enterprise operational charts of accounts across global holding companies and offshore subsidiaries on Universal Journal.',
       tech: 'SAP S/4HANA Finance',
-      image: '/images/financial-services/stage1_multi_entity_ledger.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Building2
     },
     {
@@ -187,7 +187,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       sublabel: 'Mark-to-Market Pricing',
       desc: 'Capture real-time market data feeds, calculate mark-to-market positions, and post automated unrealized gain/loss accounting entries.',
       tech: 'SAP Treasury & Asset Accounting',
-      image: '/images/financial-services/stage2_asset_valuation.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Briefcase
     },
     {
@@ -196,7 +196,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       sublabel: 'Continuous Balance Reconciliation',
       desc: 'Reconcile bilateral intercompany loan agreements, management fee charges, and shared service allocations with automated dispute flags.',
       tech: 'SAP Intercompany Matching & Reconciliation (ICMR)',
-      image: '/images/financial-services/stage3_intercompany_matching.jpg',
+      image: '/images/module-heroes/enterprise-erp.webp',
       icon: RefreshCw
     },
     {
@@ -205,7 +205,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       sublabel: 'Sub-Second Consolidation',
       desc: 'Execute real-time statutory consolidation, minority interest eliminations, and foreign currency revaluations on live ledger data.',
       tech: 'SAP S/4HANA Group Reporting',
-      image: '/images/financial-services/stage4_group_reporting.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Layers
     },
     {
@@ -214,7 +214,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       sublabel: 'BEPS Pillar Two & Transfer Pricing',
       desc: 'Compute effective tax rates across low-tax jurisdictions, automate top-up tax provisions, and generate country-by-country reports.',
       tech: 'SAP Tax Compliance & Analytics',
-      image: '/images/financial-services/global_tax_governance.png',
+      image: '/images/module-heroes/data-governance.webp',
       icon: FileText
     },
     {
@@ -314,7 +314,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'GROUP REPORTING',
       title: 'SAP S/4HANA Group Reporting Suite',
       description: 'Live corporate financial consolidation running directly on operational accounting data without batch data replication delays.',
-      image: '/images/financial-services/sol_group_reporting.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Layers,
       highlights: ['Continuous Accounting Close', 'Automated Bilateral Elimination', 'Multi-Currency Translations']
     },
@@ -324,7 +324,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'TAX COMPLIANCE',
       title: 'BEPS Pillar Two & Global Tax Engine',
       description: 'Automated global minimum tax provisioning, qualified domestic minimum top-up tax calculations, and country-by-country tax reporting.',
-      image: '/images/financial-services/global_tax_governance.png',
+      image: '/images/module-details/financial-review.webp',
       icon: FileText,
       highlights: ['OECD Pillar Two Rules Engine', 'Effective Tax Rate (ETR) Modeling', 'Safe Harbor Qualification Tests']
     },
@@ -344,7 +344,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'FUND ADMINISTRATION',
       title: 'Private Equity & VC Waterfall Engine',
       description: 'Automated investor ledger tracking LP commitments, capital call notices, multi-tiered hurdle rates, and carried interest distributions.',
-      image: '/images/financial-services/sol_pe_waterfall.png',
+      image: '/images/module-heroes/finance.webp',
       icon: Coins,
       highlights: ['Complex Waterfall Allocations', 'Automated Capital Call Notices', 'LP Investor Self-Service Portal']
     },
@@ -364,7 +364,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'IN-HOUSE BANKING',
       title: 'SAP In-House Banking & Liquidity Pools',
       description: 'Centralized virtual account management, automated cash concentration sweeps, and multilateral intercompany netting.',
-      image: '/images/financial-services/sol_inhouse_banking.png',
+      image: '/images/module-details/billing-operations.webp',
       icon: Landmark,
       highlights: ['Virtual Account Pooling', 'Multilateral Netting Rails', 'Zero External Wire Fees']
     },
@@ -384,7 +384,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'CONTINUOUS AUDIT',
       title: 'Automated Audit Management & Lineage Hub',
       description: 'Machine learning internal audit system scanning all journal entries for anomalies, unauthorized postings, and segregation of duties.',
-      image: '/images/financial-services/sol_audit_management.png',
+      image: '/images/module-sections/cyber-governance.webp',
       icon: ShieldCheck,
       highlights: ['Continuous Journal Anomaly Scan', 'Instant Drill-Down Lineage', 'Automated SOX Audit Workflows']
     }
@@ -465,8 +465,8 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/financial-services/financial_services_hero_widescreen.jpg"
-            alt="Financial Services & AI Ledger Architecture"
+            src="/images/module-heroes/finance.webp"
+            alt="Finance staff reviewing invoices and spreadsheets"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -514,8 +514,8 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/financial-services/financial_services_hero_widescreen.jpg"
-                alt="Financial Services & AI Ledger Architecture"
+                src="/images/module-heroes/finance.webp"
+                alt="Finance staff reviewing invoices and spreadsheets"
                 className="w-full h-auto block select-none"
               />
             </div>

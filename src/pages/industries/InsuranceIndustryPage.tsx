@@ -196,7 +196,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       sublabel: 'Automated Adjudication',
       desc: 'Process digital FNOL submissions, assign loss adjusters, detect fraudulent billing anomalies, and trigger instant claims payouts.',
       tech: 'SAP Claims Management FS-CM',
-      image: '/images/insurance/stage3_claims_settlement.png',
+      image: '/images/module-heroes/bank-branch.webp',
       icon: HeartHandshake
     },
     {
@@ -214,7 +214,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       sublabel: 'Sub-Ledger Payment Rails',
       desc: 'Automate premium payment reconciliation, dunning processes, broker commission disbursements, and co-insurer settlements.',
       tech: 'SAP Collections & Disbursements FS-CD',
-      image: '/images/insurance/stage5_collections_billing.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: CreditCard
     },
     {
@@ -223,7 +223,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       sublabel: 'Actuarial Contractual Margin',
       desc: 'Calculate Contractual Service Margin (CSM) amortization and loss recovery components compliant with IFRS 17 and local solvency audits.',
       tech: 'SAP S/4HANA Financial Products Subledger (FPSL)',
-      image: '/images/insurance/stage6_ifrs17_financial_close.png',
+      image: '/images/module-sections/data-controls.webp',
       icon: Scale
     }
   ];
@@ -324,7 +324,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'PREMIUM BILLING',
       title: 'Collections & Disbursements Suite (FS-CD)',
       description: 'High-volume sub-ledger managing policyholder premium invoicing, direct debit mandates, broker payouts, and co-insurance clearings.',
-      image: '/images/insurance/solution_fscd_collections_billing.jpg',
+      image: '/images/module-details/billing-operations.webp',
       icon: CreditCard,
       highlights: ['Automated Direct Debits', 'Broker Commission Engine', 'Real-Time Clearing Reconciliation']
     },
@@ -334,7 +334,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'IFRS 17 ENGINE',
       title: 'SAP S/4HANA Financial Products Subledger (FPSL)',
       description: 'Dedicated financial sub-ledger connecting actuarial cash flow engines with accounting ledgers for complete IFRS 17 and LDTI compliance.',
-      image: '/images/insurance/solution_fpsl_ifrs17_subledger.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Scale,
       highlights: ['CSM Calculation & Amortization', 'Building Block Approach (BBA)', 'Multi-GAAP Parallel Posting']
     },
@@ -344,7 +344,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'REINSURANCE HUB',
       title: 'SAP Reinsurance Management Suite (FS-RI)',
       description: 'Comprehensive reinsurance contract administration automating treaty calculations, facultative placements, and reinsurer claims recoveries.',
-      image: '/images/insurance/solution_fsri_reinsurance_suite.jpg',
+      image: '/images/module-heroes/finance.webp',
       icon: ShieldCheck,
       highlights: ['Proportional & Non-Proportional', 'Automated Retrocession Cessions', 'Loss Recovery Claims Tracking']
     },
@@ -354,7 +354,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'SOLVENCY II',
       title: 'Solvency & Capital Adequacy Compliance Suite',
       description: 'Enterprise regulatory modeling evaluating Best Estimate Liabilities (BEL), Risk Margin, and Solvency Capital Requirements (SCR).',
-      image: '/images/insurance/solution_solvency_capital_adequacy.jpg',
+      image: '/images/module-sections/document-review.webp',
       icon: BarChart3,
       highlights: ['SCR / MCR Dynamic Modeling', 'Pillar 3 Regulatory Reporting', 'Stress & Scenario Simulation']
     },
@@ -364,7 +364,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'AI UNDERWRITING',
       title: 'Algorithmic Risk Underwriting & Rating Engine',
       description: 'Machine learning rating engine scoring applicant risk profiles in seconds with automated integration to telematics and bureau feeds.',
-      image: '/images/insurance/solution_risk_underwriting_engine.jpg',
+      image: '/images/module-heroes/bank-branch.webp',
       icon: Activity,
       highlights: ['Telematics IoT Ingestion', 'Instant Decision Scorecards', 'Dynamic Premium Rating']
     },
@@ -384,7 +384,7 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
       tag: 'FRAUD INTERCEPTION',
       title: 'AI Claims Anomaly & Fraud Interception Suite',
       description: 'Real-time claims screening identifying identity fraud, inflated billing patterns, and organized claims staging before payout approval.',
-      image: '/images/insurance/solution_ai_claims_fraud_interception.png',
+      image: '/images/module-details/financial-review.webp',
       icon: Lock,
       highlights: ['Social Network Fraud Analysis', 'Medical Bill Padding Detection', 'Automated Special Investigations (SIU)']
     }
@@ -465,8 +465,8 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/insurance/insurance_hero_widescreen.jpg"
-            alt="Quantum Insure Intelligent Insurance & Actuarial Transformation"
+            src="/images/module-heroes/data-governance.webp"
+            alt="A team reviewing audit records at a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -514,8 +514,8 @@ export const InsuranceIndustryPage: React.FC<InsuranceIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/insurance/insurance_hero_widescreen.jpg"
-                alt="Quantum Insure Intelligent Insurance & Actuarial Transformation"
+                src="/images/module-heroes/data-governance.webp"
+                alt="A team reviewing audit records at a meeting table"
                 className="w-full h-auto block select-none"
               />
             </div>

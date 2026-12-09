@@ -128,9 +128,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Dynamic resource allocation and reservation policies',
         'Co-location and enterprise datacenter capacity planning'
       ],
-      image: '/images/cloud/private_cloud_dedicated_infra.jpg',
+      image: '/images/module-sections/cloud-provisioning.webp',
       imageAlt:
-        'Dedicated Infrastructure & Resource Control - Isolated Bare-Metal Compute, Storage Arrays, and Private Switching Matrix with Central Shielded Security Core',
+        'A technician moving server hardware into position',
       badge: 'DEDICATED HARDWARE FABRIC',
       imageLeft: true
     },
@@ -180,9 +180,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Non-disruptive disaster recovery testing and validation',
         'Data lifecycle management and retention compliance'
       ],
-      image: '/images/cloud/private_cloud_data_protection.jpg',
+      image: '/images/module-sections/cloud-capacity.webp',
       imageAlt:
-        'Data Protection & Disaster Recovery - Cloud Backup & Storage Clusters, Shielded Resilience, and Continuous Replication Topology across Endpoints',
+        'A technician checking equipment inside a data center',
       badge: 'CONTINUOUS REPLICATION & DR',
       imageLeft: true
     },
@@ -206,9 +206,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Live workload migration and host maintenance without downtime',
         'Automated catalog provisioning and multi-tenant self-service'
       ],
-      image: '/images/cloud/private_cloud_virtualization.jpg',
+      image: '/images/module-sections/cloud-migration.webp',
       imageAlt:
-        'Virtualization & Workload Management - Cloud server compute cluster distributing virtualized workloads with security shield to enterprise endpoints',
+        'Engineers working with server hardware during a migration',
       badge: 'VIRTUALIZATION & ORCHESTRATION',
       imageLeft: false
     },
@@ -232,9 +232,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Declarative GitOps and Terraform configuration synchronization',
         'Workload portability assessment and burst capacity governance'
       ],
-      image: '/images/cloud/private_cloud_hybrid_integration.jpg',
+      image: '/images/module-sections/cloud-architecture.webp',
       imageAlt:
-        'Hybrid Cloud Integration - Hybrid AI architecture interconnecting Public Cloud with On-Premises enterprise datacenter server racks',
+        'Cloud architects reviewing plans next to server equipment',
       badge: 'HYBRID CLOUD ORCHESTRATION',
       imageLeft: true
     },
@@ -258,9 +258,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Capacity trend forecasting and hardware refresh planning',
         'Platform modernization and hyperconverged infrastructure migration'
       ],
-      image: '/images/cloud/private_cloud_operations.jpg',
+      image: '/images/module-sections/cloud-capacity.webp',
       imageAlt:
-        'Private Cloud Operations & Modernization - Enterprise SRE operations team monitoring server infrastructure and cloud architecture',
+        'A technician checking equipment inside a data center',
       badge: 'DAY-2 SRE OPERATIONS',
       imageLeft: false
     }
@@ -442,8 +442,8 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         {/* Full-Bleed Enterprise Background Image */}
         <div className="absolute inset-0 z-0 group/hero pointer-events-none">
           <img 
-            src="/images/cloud/private_cloud_hero.jpg" 
-            alt="Private Cloud Solutions for Enterprise Control and Security - Dedicated glass-enclosed datacenter server racks with 3D secure cloud" 
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-center md:object-[82%_center] transition-transform duration-1000 ease-out group-hover/hero:scale-102 filter brightness-[0.9] contrast-105"
             loading="eager"
           />
@@ -477,8 +477,8 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img 
-                src="/images/cloud/private_cloud_hero.jpg" 
-                alt="Private Cloud Solutions for Enterprise Control and Security - Private Cloud Architecture Blueprint" 
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-auto object-contain block"
               />
             </div>

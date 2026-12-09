@@ -62,7 +62,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Accelerate digital employee experiences and partner portals without writing complex frontend code. Integrates natively with SAP S/4HANA role-based access catalogs.',
       costModel: 'User Subscription & Capacity Units',
       useCase: 'Field inspection mobile apps, supplier onboarding portals, employee self-service hubs.',
-      image: '/images/sap_build_apps_work_zone.png',
+      image: '/images/module-sections/data-workflow.webp',
       cleanCoreRating: 'Tier 1 Clean Core Standard'
     },
     {
@@ -73,7 +73,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Run mission-critical custom business logic in an isolated containerized environment using Cloud Application Programming (CAP) model and modern ABAP Cloud.',
       costModel: 'Memory (GB) & Application Compute Hours',
       useCase: 'Complex algorithmic pricing engines, B2B partner collaboration microservices, billing calculators.',
-      image: '/images/sap_btp_abap_cloud_foundry.png',
+      image: '/images/module-heroes/software-engineering.webp',
       cleanCoreRating: 'Zero ERP Modification Impact'
     },
     {
@@ -84,7 +84,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Seamlessly bridge cloud and on-premise landscapes. Connect SAP to Salesforce, Workday, ServiceNow, and banking gateways with guaranteed persistent message delivery.',
       costModel: 'Tenant Base + Monthly Message Volume Tiers',
       useCase: 'Quote-to-Cash automation, B2B EDI Peppol compliance, event-driven inventory synchronization.',
-      image: '/images/sap_integration_suite_hub.png?v=3',
+      image: '/images/module-details/cloud-operations-center.webp',
       cleanCoreRating: 'Decoupled API-Only Interfaces'
     },
     {
@@ -95,7 +95,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Unify distributed enterprise data without extraction bottlenecks. Harmonize SAP and third-party data lakes into a live semantic layer with predictive modeling.',
       costModel: 'Capacity Units & User Business Intelligence Licenses',
       useCase: 'Real-time financial consolidation, multi-echelon supply chain visibility, ESG regulatory reporting.',
-      image: '/images/sap_datasphere_analytics_cloud.png',
+      image: '/images/module-sections/cloud-architecture.webp',
       cleanCoreRating: 'Zero-Copy Virtualization'
     },
     {
@@ -106,7 +106,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
       description: 'Access leading foundational LLMs (GPT-4o, Claude 3.5, Mistral Large) inside the enterprise security perimeter with grounded SAP business semantics and data isolation.',
       costModel: 'Token Consumption & AI Inference Units',
       useCase: 'Automated invoice dispute resolution, Joule copilot extensions, document summarization.',
-      image: '/images/sap_generative_ai_hub_vector_search.png',
+      image: '/images/module-sections/data-controls.webp',
       cleanCoreRating: 'Secure Enterprise AI Boundary'
     }
   ];
@@ -123,8 +123,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/sap_btp_hero_team_handshake.png"
-            alt="Enterprise Agility via SAP Business Technology Platform"
+            src="/images/module-heroes/enterprise-erp.webp"
+            alt="An implementation team reviewing a workflow in an office"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -182,8 +182,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/sap_btp_hero_team_handshake.png"
-                  alt="Enterprise Agility via SAP Business Technology Platform"
+                  src="/images/module-heroes/enterprise-erp.webp"
+                  alt="An implementation team reviewing a workflow in an office"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -505,8 +505,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_btp_async_event_ingestion_buffer.png"
-                    alt="Asynchronous High-Throughput Event Ingestion Buffer"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">
@@ -544,8 +544,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_btp_supplier_collaboration_portal.jpg"
-                    alt="Multi-Tenant Supplier Collaboration Portal"
+                    src="/images/module-heroes/business-advisory.webp"
+                    alt="Advisors working with a client around a meeting table"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">
@@ -583,8 +583,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_btp_enterprise_rag_generative_ai.png"
-                    alt="Enterprise RAG & Grounded Generative AI"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">

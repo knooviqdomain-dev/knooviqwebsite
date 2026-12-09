@@ -412,8 +412,8 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Data Engineering & Streaming Pipelines */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/data-engineering/data_engineering_ai_hero.jpg"
-            alt="Enterprise Data Engineering AI Control Center"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -450,8 +450,8 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/data-engineering/data_engineering_ai_hero.jpg"
-                alt="Enterprise Data Engineering & High-Throughput Pipelines - Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -556,8 +556,8 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
                 title="Click image to advance to next architecture step"
               >
                 <img
-                  src="/images/data-engineering/stream_processing.jpg"
-                  alt="Enterprise Data Engineering Real-Time Stream Processing and Pipeline Operations"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent pointer-events-none" />
@@ -805,8 +805,8 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
               <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-slate-950 group">
                 <div className="h-72 sm:h-84 lg:h-[410px] w-full overflow-hidden">
                   <img
-                    src="/images/data-engineering/orchestration_fabric.jpg"
-                    alt="Enterprise Data Engineering Declarative Orchestration DAG Fabric"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>

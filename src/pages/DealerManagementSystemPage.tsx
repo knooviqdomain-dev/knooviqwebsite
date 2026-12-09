@@ -66,7 +66,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dealer Principal submits verified financial statements, digital tax licenses, and security deposits in one unified portal.',
     sapIntegration: 'SAP S/4HANA Credit Management & Dynamic Limit Underwriting',
     badge: 'Zero-Risk Credit Underwriting',
-    image: '/images/dms_franchise_credit_scoring.png',
+    image: '/images/module-sections/finance-operations.webp',
     metrics: [
       { label: 'Onboarding Cycle', value: '48 Hrs', trend: 'Digital Verification' },
       { label: 'Credit Risk', value: 'Minimal Risk', trend: 'Dynamic Risk Limits' },
@@ -85,7 +85,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dealership Inventory Manager reviews predictive reorder recommendations and approves indents with one click.',
     sapIntegration: 'SAP Integrated Business Planning & Sales Order Allocation',
     badge: 'Zero-Stockout Forecasting',
-    image: '/images/dms_smart_indent_allocation.jpg',
+    image: '/images/module-heroes/enterprise-erp.webp',
     metrics: [
       { label: 'Forecast Accuracy', value: 'High Confidence', trend: 'Statistical Demand Sensing' },
       { label: 'Stockout Prevention', value: 'Guaranteed Buffer', trend: 'Dynamic Reorder Points' },
@@ -123,7 +123,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dock Inspector scans serial barcodes via rugged mobile app to verify and sign digital goods receipts.',
     sapIntegration: 'SAP Materials Management (MM) Real-Time Ledger Posting',
     badge: 'Touchless Goods Receipt',
-    image: '/images/dms_indent_booking_allocation.jpg',
+    image: '/images/module-sections/warehouse-controls.webp',
     metrics: [
       { label: 'Dock Verification', value: '12 Mins', trend: 'Sub-Hour Turnaround' },
       { label: 'Dispute Resolution', value: 'Sub-Day', trend: 'Direct Claim Ticket' },
@@ -373,8 +373,8 @@ export const DealerManagementSystemPage: React.FC<DealerManagementSystemPageProp
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-100 group">
                 <img
-                  src="/images/dms_automotive_manufacturing_hero.png"
-                  alt="Automotive Manufacturing, Robotics Assembly and Dealer Supply Chain Operations"
+                  src="/images/module-heroes/automotive.webp"
+                  alt="Technicians and vehicles on an automotive assembly line"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>

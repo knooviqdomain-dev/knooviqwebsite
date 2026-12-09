@@ -49,7 +49,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       description: 'End-to-end 2D barcode identification on surgical instrument trays ensures validated autoclave sterilization cycles, lot matching, and perioperative kit readiness.',
       tag: 'PERIOPERATIVE',
       icon: Syringe,
-      image: '/images/healthcare/cssd_barcode_tracking.png'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Dock-to-Bedside Replenishment',
@@ -57,7 +57,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       description: 'Automated warehouse putaway, automated guided vehicle (AGV) internal delivery routing, and RFID two-bin Kanban replenish surgical suites without clinical downtime.',
       tag: 'AUTOMATED INTRALOGISTICS',
       icon: Truck,
-      image: '/images/healthcare/hospital_kanban_surgical_suite.jpg'
+      image: '/images/module-sections/clinical-workflow.webp'
     },
     {
       label: 'Biomedical Asset Governance',
@@ -149,7 +149,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'GOVERNANCE',
       categoryLabel: 'Enterprise Governance',
       description: 'Bi-directional interoperability connecting Epic and Cerner EHR records directly with SAP S/4HANA material ledger and billing.',
-      image: '/images/healthcare/ehr_to_sap_hl7_fhir_bridge.png',
+      image: '/images/module-details/clinical-logistics.webp',
       highlights: ['HL7 / FHIR Native Connectors', 'Real-Time Charge Capture', 'Patient Billing Automation'],
       icon: Activity
     },
@@ -159,7 +159,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'CLINICAL',
       categoryLabel: 'Clinical Workflows',
       description: 'Direct serialization and autoclave cycle logging for multi-piece surgical trays with perioperative schedule synchronization.',
-      image: '/images/healthcare/cssd_surgical_tray_instruments.jpg',
+      image: '/images/module-sections/clinical-workflow.webp',
       highlights: ['Autoclave Cycle Telemetry', 'Tray Level Serialization', 'OR Schedule Alignment'],
       icon: Syringe
     },
@@ -169,7 +169,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'LOGISTICS',
       categoryLabel: 'Supply & Logistics',
       description: 'High-density central hospital warehouse management with automated picking, chilled medication storage, and AGV integration.',
-      image: '/images/healthcare/hospital_warehouse_intralogistics.jpg',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['Chilled Drug Management', 'Internal AGV Routing', 'Dock-to-Bedside Flow'],
       icon: Truck
     },
@@ -189,7 +189,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'LOGISTICS',
       categoryLabel: 'Supply & Logistics',
       description: 'Continuous IoT temperature sensors and electronic lot verification protecting vaccines, biologics, and blood products.',
-      image: '/images/healthcare/pharmacy_coldchain_logistics.jpg',
+      image: '/images/module-heroes/medical-lab.webp',
       highlights: ['IoT Temperature Logging', 'Expiry Quarantine Logic', 'Chain of Custody Proof'],
       icon: ShieldCheck
     }
@@ -284,8 +284,8 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
         {/* Full-Bleed Background Image with Crystal-Clear Visual Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/healthcare/hospitals_healthcare_hero.png" 
-            alt="Modern Hospital and Healthcare Facility Ward" 
+            src="/images/module-heroes/healthcare.webp"
+            alt="A hospital employee working at a computer"
             className="w-full h-full object-cover object-center filter brightness-[0.98] contrast-[1.02]"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/50 sm:via-slate-950/30 to-transparent pointer-events-none" />
@@ -326,8 +326,8 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/healthcare/hospitals_healthcare_hero.png"
-                alt="Intelligent ERP for Hospitals & Healthcare - Architecture Blueprint"
+                src="/images/module-heroes/healthcare.webp"
+                alt="A hospital employee working at a computer"
                 className="w-full h-auto block select-none"
               />
             </div>

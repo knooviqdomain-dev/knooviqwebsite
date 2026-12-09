@@ -425,8 +425,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
         {/* Full-Bleed Panoramic Background Image — 16:9 Widescreen with complete AI character and global data telemetry */}
         <div className="absolute inset-0 z-0 overflow-hidden bg-[#050B17]">
           <img
-            src="/images/cloud/gcp/gcp_hero_panoramic.jpg"
-            alt="Google Cloud Platform Enterprise Practice - AI Cognitive Intelligence and Global Data Network"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-[right_top] sm:object-[center_top] lg:object-center filter brightness-110 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -477,8 +477,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/gcp/gcp_hero_panoramic.jpg"
-                alt="Turn Data into Intelligence with Google Cloud - GCP Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -667,8 +667,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
               className="w-full h-[340px] sm:h-[440px] lg:h-[500px] relative bg-slate-950 overflow-hidden"
             >
               <img
-                src="/images/cloud/gcp/gcp_architecture_diagram.jpg"
-                alt="Resource Hierarchy, Shared VPC & Global Anycast Architecture - Central global earth network connecting bank headquarters, trading floors, and datacenter server clusters"
+                src="/images/module-sections/cloud-architecture.webp"
+                alt="Cloud architects reviewing plans next to server equipment"
                 className="w-full h-full object-cover object-center filter brightness-105 contrast-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
@@ -781,8 +781,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_bigquery_pipeline.jpg"
-                    alt="Dataplex Universal Catalog & Governed Self-Service - Digital library archives with holographic data ledger and metadata governance indicators"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -852,8 +852,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center p-2 sm:p-3"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_vertex_gemini_ai.jpg"
-                    alt="Build Intelligent Applications with Google Cloud AI - 3D AI assistant with Google search AI Overview, Gemini reasoning core, and smart enterprise results"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-full object-contain filter brightness-105 contrast-105 rounded-xl"
                   />
                 </div>
@@ -1009,8 +1009,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_cloud_native.jpg"
-                    alt="Build and Deploy Applications for the Cloud - DevOps continuous delivery loop with laptop coding workstation, cloud server racks, Docker, and Kubernetes"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1061,8 +1061,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[4/3] sm:aspect-[16/10] lg:aspect-square bg-slate-950 flex items-center justify-center"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_migration_modernize.jpg"
-                    alt="Modernize Your Infrastructure with a Clear Roadmap - Architect standing on multi-tier illuminated digital platform overseeing city skyline with cloud milestones"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1249,8 +1249,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[4/3] sm:aspect-[16/10] lg:aspect-square bg-slate-950 flex items-center justify-center"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_security_governance.jpg"
-                    alt="Protect Workloads and Strengthen Cloud Governance - Cybernetic AI entity writing in open compliance ledger with structured autonomous knowledge registers"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1347,8 +1347,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 className="w-full h-[240px] sm:h-[300px] relative bg-slate-950"
               >
                 <img
-                  src="/images/cloud/gcp/gcp_global_anycast_mesh.jpg"
-                  alt="Zero-RPO Cross-Region Availability - Glowing cloud server datacenter core connected via luminous conduits to enterprise devices and storage arrays"
+                  src="/images/module-sections/cloud-networking.webp"
+                  alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/60 to-transparent flex items-center pointer-events-none">
@@ -1399,8 +1399,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
                   <img
-                    src="/images/cloud/gcp/gcp_sre_operations.jpg"
-                    alt="Operate Google Cloud with Confidence - Google Cloud SRE command center, real-time observability telemetry, GKE cluster metrics, and FinOps analytics"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>

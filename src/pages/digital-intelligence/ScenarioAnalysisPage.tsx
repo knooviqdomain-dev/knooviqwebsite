@@ -218,8 +218,8 @@ export const ScenarioAnalysisPage: React.FC<ScenarioAnalysisPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/digital-intelligence/scenario_analysis_digital_twin_simulation.png"
-            alt="Enterprise Scenario Analysis Digital Twin Simulation & Stress Testing"
+            src="/images/module-heroes/business-planning.webp"
+            alt="Colleagues reviewing demand charts in a planning meeting"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.08] contrast-[1.04]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -261,8 +261,8 @@ export const ScenarioAnalysisPage: React.FC<ScenarioAnalysisPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/digital-intelligence/scenario_analysis_digital_twin_simulation.png"
-                alt="Enterprise Scenario Analysis Digital Twin Simulation & Stress Testing - Architecture Blueprint"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -395,8 +395,8 @@ export const ScenarioAnalysisPage: React.FC<ScenarioAnalysisPageProps> = ({
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
                 <img
-                  src="/images/digital-intelligence/discover_fragilities_crises_strike.jpg"
-                  alt="Discover Fragilities Before Real-World Crises Strike"
+                  src="/images/module-sections/incident-response.webp"
+                  alt="An operations team coordinating an incident response"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
@@ -617,8 +617,8 @@ export const ScenarioAnalysisPage: React.FC<ScenarioAnalysisPageProps> = ({
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
                 <img
-                  src="/images/sap_btp_architecture_3d.jpg"
-                  alt="KNOOVIQ Full-Stack Scenario Analysis Architecture"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"
                 />
               </div>
@@ -763,8 +763,8 @@ export const ScenarioAnalysisPage: React.FC<ScenarioAnalysisPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/digital-intelligence/scenario_analysis_digital_twin_simulation.png"
-                alt="Enterprise Scenario Analysis Architecture Full View"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

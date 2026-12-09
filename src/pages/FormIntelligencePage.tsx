@@ -263,8 +263,8 @@ export const FormIntelligencePage: React.FC<FormIntelligencePageProps> = ({ onOp
                 {/* Long Image Container with Dedicated Height */}
                 <div className="relative rounded-[14px] bg-[#070E1C] border-2 border-slate-300/40 dark:border-white/15 overflow-hidden shadow-2xl h-[380px] sm:h-[460px] lg:h-[500px] xl:h-[540px]">
                   <img 
-                    src="/images/form_intelligence_hero.jpg" 
-                    alt="Form Intelligence - Autonomous Form Recognition & Field Extraction" 
+                    src="/images/module-heroes/automation.webp"
+                    alt="Operations staff reviewing paperwork beside a document scanner"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                   />
                   

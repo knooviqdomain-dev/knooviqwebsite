@@ -232,7 +232,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       sublabel: 'Franchise Settlements',
       desc: 'Global loyalty point accruals, tier upgrades, and automated inter-property commission splits across multinational franchise chains.',
       tech: 'S/4HANA Universal Journal',
-      image: '/images/hospitality/multi_entity_ledger.jpg',
+      image: '/images/module-heroes/enterprise-erp.webp',
       icon: HeartHandshake
     }
   ];
@@ -347,7 +347,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       category: 'FINANCE',
       categoryLabel: 'Finance & Governance',
       description: 'Automate city bed taxes, state occupancy levies, and foreign guest passport registration with sovereign government compliance.',
-      image: '/images/hospitality/automated_tourism_tax_fiscal_auditing.jpg',
+      image: '/images/module-heroes/hospitality.webp',
       highlights: ['City Tax Engine', 'Passport Registry', 'Audit Defense'],
       icon: ShieldCheck
     }
@@ -482,8 +482,8 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
         {/* Full-Bleed Enterprise Hospitality Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0 overflow-hidden bg-slate-950">
           <img 
-            src="/images/hospitality_resorts_hero.jpg" 
-            alt="Intelligent ERP for Hospitality, Hotels & Resorts" 
+            src="/images/module-heroes/hospitality.webp"
+            alt="A hotel receptionist helping an arriving guest"
             className="w-full h-full object-cover object-top"
           />
         </div>
@@ -526,8 +526,8 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/hospitality_resorts_hero.jpg"
-                alt="Intelligent ERP for Hospitality, Hotels & Resorts"
+                src="/images/module-heroes/hospitality.webp"
+                alt="A hotel receptionist helping an arriving guest"
                 className="w-full h-auto block select-none"
               />
             </div>

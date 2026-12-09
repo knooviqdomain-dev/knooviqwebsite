@@ -204,7 +204,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Work Award & Scope',
       tech: 'SAP Sourcing & Contracts',
       desc: 'Tendering and awarding specialized trade work packages with automated bill-of-quantities (BOQ) limits and retention withholding terms.',
-      image: '/images/epc_subcontract_package.png',
+      image: '/images/module-heroes/business-advisory.webp',
       icon: Workflow
     },
     {
@@ -213,7 +213,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Progress & Labor Muster',
       tech: 'BTP Mobile Field App',
       desc: 'Superintendents log daily work progress, concrete pour quantities, subcontractor manpower headcount, and plant hours from mobile devices.',
-      image: '/images/epc_daily_site_telemetry.png',
+      image: '/images/module-sections/field-dispatch.webp',
       icon: HardHat
     },
     {
@@ -231,7 +231,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Client Progress Claim',
       tech: 'SAP Billing & Revenue (RAR)',
       desc: 'Generating certified AIA G702 / G703 contractor applications with automated retention deductions and percentage-of-completion ledger entries.',
-      image: '/images/epc_milestone_aia_billing.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: BarChart3
     },
     {
@@ -240,7 +240,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Defect Liability Release',
       tech: 'SAP Financials Escrow',
       desc: 'Punchlist clearing, as-built drawing verification, and automated staged release of retention monies across the defect liability period.',
-      image: '/images/epc_closeout_retention.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Scale
     }
   ];
@@ -328,7 +328,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'SAP PS & RAR',
       title: 'Progressive AIA G702 / G703 Billing Suite',
       description: 'Automates customer progress applications, schedule of values (SOV) tracking, retention withholding, and IFRS 15 revenue recognition.',
-      image: '/images/epc_milestone_aia_billing.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: FileCheck,
       highlights: ['Automated Schedule of Values (SOV)', 'Retention deduction calculation', 'IFRS 15 percentage-of-completion']
     },
@@ -348,7 +348,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'SAP SOURCING',
       title: 'Subcontractor Package & JMS Platform',
       description: 'End-to-end subcontract management from RFQ tender to Joint Measurement Sheet (JMS) sign-off, change orders, and back-to-back claims.',
-      image: '/images/epc_subcontract_package.png',
+      image: '/images/module-details/construction-planning.webp',
       icon: Workflow,
       highlights: ['Digital Joint Measurement sign-offs', 'Pay-when-paid retention rules', 'Subcontract variation limits']
     },
@@ -368,7 +368,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'PLANT HIRE',
       title: 'Heavy Equipment Telematics & Chargeouts',
       description: 'Streams live operating hours, idle time, and fuel telematics directly from excavators and cranes to calculate internal project plant charges.',
-      image: '/images/epc_telematics_chargeout.jpg',
+      image: '/images/module-details/industrial-safety.webp',
       icon: Truck,
       highlights: ['Automated equipment rate chargeout', 'Predictive maintenance dispatch', 'Fleet idle time minimization']
     },
@@ -487,8 +487,8 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/construction_epc_hero.jpg" 
-            alt="Intelligent ERP for Construction & Mega-EPC Site Telemetry"
+            src="/images/module-heroes/construction.webp"
+            alt="Civil engineers reviewing plans at a construction site"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -530,8 +530,8 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/construction_epc_hero.jpg"
-                alt="Intelligent ERP for Construction & Mega-EPC Site Telemetry - Architecture Blueprint"
+                src="/images/module-heroes/construction.webp"
+                alt="Civil engineers reviewing plans at a construction site"
                 className="w-full h-auto block select-none"
               />
             </div>

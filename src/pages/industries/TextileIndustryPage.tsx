@@ -406,7 +406,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Export',
       description: 'Automated generation of certified packing lists, country of origin documents, and bill of lading reconciliation.',
-      image: '/images/textile_export_documentation_compliance.jpg',
+      image: '/images/module-details/billing-operations.webp',
       imagePosition: 'center 40%',
       highlights: ['Electronic Phytosanitary Logs', 'Automated Commercial Invoices', 'Letter of Credit Matching'],
       icon: Globe2
@@ -428,7 +428,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Export',
       description: 'IoT telemetry measuring steam, power, and water consumption per fabric yard for sustainability reporting.',
-      image: '/images/textile_mill_energy_sustainability.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       imagePosition: 'center 45%',
       highlights: ['Water & Steam Consumption', 'Carbon Footprint per Yard', 'Effluent Plant Monitoring'],
       icon: Sparkles
@@ -563,8 +563,8 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
         {/* Full-Bleed Enterprise Background Image with Seamless Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=2000&q=80" 
-            alt="Textile Industrial Precision Manufacturing Facility" 
+            src="/images/module-heroes/textile.webp"
+            alt="A technician inspecting fabric at a textile mill"
             className="w-full h-full object-cover object-center"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase facility on right */}
@@ -604,8 +604,8 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=2000&q=80"
-                alt="Intelligent ERP for Textile Industry - Architecture Blueprint"
+                src="/images/module-heroes/textile.webp"
+                alt="A technician inspecting fabric at a textile mill"
                 className="w-full h-auto block select-none"
               />
             </div>

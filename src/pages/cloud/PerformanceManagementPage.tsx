@@ -125,7 +125,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'In-depth transaction analysis and runtime behavior investigation.',
       description:
         'We examine application execution threads, call stacks, and transaction workflows under operational conditions. Our assessment identifies inefficient processing loops, memory allocation churn, and excessive lock times before they impact users.',
-      image: '/images/cloud/perf_assessment_profiling_wide.jpg?v=2',
+      image: '/images/module-sections/cloud-networking.webp',
       points: [
         'Method-level execution timing across core business transaction paths',
         'Call-stack inspection to detect thread blocking, lock contention, and wait states',
@@ -140,7 +140,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Balancing compute, memory, and database consumption for maximum efficiency.',
       description:
         'Our capacity optimization evaluates how physical, virtual, and cloud resources are allocated to workloads. We help teams align resource sizing with true consumption patterns, eliminating wasteful headroom while preserving stability.',
-      image: '/images/cloud/perf_resource_optimization.png',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       points: [
         'Compute and memory utilization profiling across virtual machines and container fleets',
         'Database memory buffer, cache sizing, and connection pool right-sizing',
@@ -155,7 +155,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Isolating hidden constraints across databases, APIs, and network tiers.',
       description:
         'Performance issues rarely reside in a single tier. We trace end-to-end request flows across application services, message queues, relational databases, and third-party integrations to isolate exact latency hotspots.',
-      image: '/images/cloud/perf_bottleneck_analysis.png',
+      image: '/images/module-sections/data-workflow.webp',
       points: [
         'Database query execution plan review to identify missing indexes, full table scans, and lock escalations',
         'Downstream API and synchronous microservice latency impact mapping',
@@ -170,7 +170,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Refining configurations, query efficiency, and elastic scaling architecture.',
       description:
         'We design and apply targeted technical optimizations across application runtimes, database parameters, caching tiers, and scaling policies to prepare systems for sustainable growth and workload variability.',
-      image: '/images/cloud/perf_tuning_scalability.png',
+      image: '/images/module-sections/cloud-provisioning.webp',
       points: [
         'Runtime configuration tuning for JVM, .NET, Node.js, and containerized runtimes',
         'Strategic caching architecture implementation (Redis, in-memory buffers) for high-frequency queries',
@@ -327,8 +327,8 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/perf_mgmt_hero.png"
-            alt="Application Performance Management Platform"
+            src="/images/module-heroes/data-analytics.webp"
+            alt="Analysts reviewing business data together"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -367,8 +367,8 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/perf_mgmt_hero.png"
-                alt="Performance Management - Application Performance Management Architecture Blueprint"
+                src="/images/module-heroes/data-analytics.webp"
+                alt="Analysts reviewing business data together"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -721,8 +721,8 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
           >
             <div className="relative w-full aspect-[16/9] overflow-hidden">
               <img
-                src="/images/cloud/perf_enterprise_architecture_wide.jpg?v=2"
-                alt="Performance Across Connected Enterprise Application Environments"
+                src="/images/module-sections/incident-response.webp"
+                alt="An operations team coordinating an incident response"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -825,8 +825,8 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
         {/* Subtle background technical graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
           <img
-            src="/images/cloud/perf_closing_banner.jpg"
-            alt="Enterprise Technology Visual"
+            src="/images/module-sections/cyber-monitoring.webp"
+            alt="Security analysts working at an operations center"
             className="w-full h-full object-cover"
           />
         </div>

@@ -291,8 +291,8 @@ export const AutomationEvolvePage: React.FC<AutomationEvolvePageProps> = ({ onOp
                   
                   {/* User-Provided SAP Dynamic Forms & AI Workflow Image */}
                   <img
-                    src="/images/automation_evolve_workflow.png"
-                    alt="Digitize Complex SAP Workflows with Dynamic Forms & Governance"
+                    src="/images/module-heroes/automation.webp"
+                    alt="Operations staff reviewing paperwork beside a document scanner"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />
 

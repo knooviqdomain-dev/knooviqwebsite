@@ -119,7 +119,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-01',
       title: 'Automated Safety Data Sheet (SDS) Engine',
       description: 'Generates multi-jurisdiction, 16-section Safety Data Sheets and GHS shipping labels dynamically from formulation recipes in 35+ languages.',
-      image: '/images/chemicals_automated_sds_engine.jpg',
+      image: '/images/module-details/industrial-safety.webp',
       highlights: ['Automated 16-Section SDS', '35+ Languages Supported', 'GHS Hazard Pictograms']
     },
     {
@@ -129,7 +129,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-02',
       title: 'REACH, TSCA & Substance Volume Tracking',
       description: 'Automated tracking of chemical substance volumes across procurement, production, and distribution against statutory import quotas.',
-      image: '/images/chemicals_reach_tsca_tracking.png',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['Statutory Quota Alerts', 'REACH SVHC Screening', 'Pre-Shipment Compliance Block']
     },
     {
@@ -139,7 +139,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-03',
       title: 'Dangerous Goods Transport & Segregation Suite',
       description: 'Enforces ADR, IMDG, and DOT dangerous goods rules, verifying vehicle placards, mixed loading segregations, and driver certifications.',
-      image: '/images/chemicals_dangerous_goods_transport.jpg',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['Dangerous Goods Shipping Papers', 'Tanker Co-Loading Validation', 'Automated Port Placards']
     },
     {
@@ -159,7 +159,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-05',
       title: 'Permit to Work & Process Safety Management (PSM)',
       description: 'Digital lock-out/tag-out (LOTO), hot work permit issuance, and automated incident root-cause investigations compliant with OSHA PSM.',
-      image: '/images/chemicals_permit_to_work_psm.png',
+      image: '/images/module-heroes/process-improvement.webp',
       highlights: ['Digital LOTO Workflows', 'OSHA 300 Recordkeeping', 'Risk Matrix Assessment']
     },
     {
@@ -169,7 +169,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-06',
       title: 'Product Carbon Footprint (PCF) & Circularity',
       description: 'Calculates cradle-to-gate Scope 1, 2, and 3 emissions per ton of polymer or chemical blend for corporate ESG reporting.',
-      image: '/images/chemicals_product_carbon_footprint.jpg',
+      image: '/images/module-heroes/chemicals.webp',
       highlights: ['Cradle-to-Gate Emission Log', 'Recycled Feedstock Accounting', 'CBAM Export Ready']
     }
   ];
@@ -277,8 +277,8 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/chemicals_materials_hero.png" 
-            alt="Chemicals & Advanced Materials Research & Plant Operations" 
+            src="/images/module-heroes/chemicals.webp"
+            alt="A process engineer working at a chemical processing facility"
             className="w-full h-full object-cover object-center brightness-[1.04] contrast-[1.02]"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase vibrant facility on right */}
@@ -320,8 +320,8 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/chemicals_materials_hero.png"
-                alt="Intelligent ERP for Chemicals & Advanced Materials - Architecture Blueprint"
+                src="/images/module-heroes/chemicals.webp"
+                alt="A process engineer working at a chemical processing facility"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -417,8 +417,8 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
 
             <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900 min-h-[340px]">
               <img 
-                src="/images/chemicals_secure_plant_operations.png" 
-                alt="Operating Secure Chemical Plants in an Unforgiving Global Regulatory Landscape" 
+                src="/images/module-sections/factory-inspection.webp"
+                alt="A quality engineer inspecting factory machinery"
                 className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent flex flex-col justify-end p-6" />

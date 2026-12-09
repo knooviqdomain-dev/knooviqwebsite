@@ -260,8 +260,8 @@ export const AccountsPayableIntelligencePage: React.FC<AccountsPayableIntelligen
                 {/* Long Image Container with Dedicated Height and Darker Border */}
                 <div className="relative rounded-[14px] bg-[#070E1C] border-2 border-slate-300/40 dark:border-slate-700/80 overflow-hidden shadow-2xl h-[380px] sm:h-[460px] lg:h-[500px] xl:h-[540px]">
                   <img 
-                    src="/images/accounts_payable_intelligence_hero.jpg" 
-                    alt="Accounts Payable Intelligence - Autonomous 3-Way Invoice Matching" 
+                    src="/images/module-heroes/finance.webp"
+                    alt="Finance staff reviewing invoices and spreadsheets"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                   />
                   

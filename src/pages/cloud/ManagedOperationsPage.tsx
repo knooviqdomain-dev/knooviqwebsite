@@ -171,7 +171,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Change Advisory Board (CAB) & Change Management',
       badge: 'CHANGE RISK CONTROL',
       subtitle: 'Minimizing change-related incidents with risk scoring, impact simulation, and automated standard change approvals.',
-      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-heroes/software-engineering.webp',
       subParts: [
         {
           name: 'Automated Change Risk Scoring & Simulation',
@@ -321,7 +321,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
         secondaryCtaText="Consult Operations Lead"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Managed Operations & ITSM')}
         currentPage="IT Operations & Managed Operations"
-        heroImage="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+        heroImage="/images/module-heroes/it-operations.webp"
         stats={[
           { label: "NOC Coverage", value: "24x7x365", subtext: "Follow-The-Sun Ops" },
           { label: "Target MTTR", value: "<15 Mins", subtext: "P1 Incident Resolution" },

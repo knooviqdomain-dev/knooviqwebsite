@@ -195,7 +195,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Parametric Geometry',
       tech: 'Revit & Tekla Gateway',
       desc: 'Parametric BIM and mechanical assemblies synchronized through SAP Engineering Control Center (ECTR) into master PLM records.',
-      image: '/images/engineering_cad_bim_modeling.png',
+      image: '/images/module-sections/factory-inspection.webp',
       icon: Compass
     },
     {
@@ -240,7 +240,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Digital Twin Delivery',
       tech: 'SAP Asset Central Hub',
       desc: 'Consolidating operational manuals, certified inspection certificates, and asset tag hierarchies for smooth customer handover.',
-      image: '/images/engineering_asset_central_commissioning.jpg?v=2',
+      image: '/images/module-heroes/construction.webp',
       icon: ShieldCheck
     }
   ];
@@ -328,7 +328,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'SAP ECTR SUITE',
       title: 'SAP Engineering Control Center (ECTR)',
       description: 'Integrates SolidWorks, AutoCAD, Revit, and Tekla into SAP PLM, ensuring version-controlled CAD structures and direct metadata authoring.',
-      image: '/images/knooviq_ectr_suite.png',
+      image: '/images/module-heroes/process-improvement.webp',
       icon: Compass,
       highlights: ['Direct CAD session metadata sync', 'Automated neutral document generation', 'Bi-directional part attribute mapping']
     },
@@ -358,7 +358,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'BOM RECONCILIATION',
       title: 'Automated EBOM-to-MBOM Synchronizer',
       description: 'Translates functional engineering structures into operational routing and assembly BOMs without manual re-entry or transcription discrepancies.',
-      image: '/images/knooviq_ebom_mbom_sync.png',
+      image: '/images/module-sections/factory-inspection.webp',
       icon: Split,
       highlights: ['Visual redline diff comparison', 'Make-or-buy attribute preservation', 'Automated phantom assembly resolution']
     },
@@ -368,7 +368,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'LONG-LEAD SUPPLY',
       title: 'Early Stage Project Procurement Engine',
       description: 'Empowers project engineers to release advance material reservations for forging, castings, and critical valves before final design approval.',
-      image: '/images/engineering/early_stage_project_procurement_engine.png',
+      image: '/images/module-details/construction-planning.webp',
       imagePosition: 'object-[center_top]',
       icon: Boxes,
       highlights: ['Pre-engineering purchase orders', 'Critical path supply chain alerts', 'Vendor document requirement tracking']
@@ -379,7 +379,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'DIGITAL TWIN',
       title: 'As-Built Commissioning & Handover Hub',
       description: 'Compiles technical dossiers, inspection certs, asset tag hierarchies, and warranty documentation into a compliant digital twin for client operations.',
-      image: '/images/knooviq_asbuilt_handover_hub.jpg?v=2',
+      image: '/images/module-details/industrial-safety.webp',
       icon: ShieldCheck,
       highlights: ['Automated tag-to-equipment mapping', 'Digital vendor sign-off punch lists', 'Accelerated contract closeout cycles']
     }
@@ -488,8 +488,8 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2000&q=80" 
-            alt="Engineering & Industrial Design Enterprise Workspace"
+            src="/images/module-heroes/process-improvement.webp"
+            alt="An operations manager and technician checking a factory process"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -531,8 +531,8 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=2000&q=80"
-                alt="Intelligent ERP for Engineering & Industrial Design - Architecture Blueprint"
+                src="/images/module-heroes/process-improvement.webp"
+                alt="An operations manager and technician checking a factory process"
                 className="w-full h-auto block select-none"
               />
             </div>

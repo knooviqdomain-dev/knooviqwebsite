@@ -294,8 +294,8 @@ export const AutomationManagerPage: React.FC<AutomationManagerPageProps> = ({ on
                   
                   {/* High-Resolution Dedicated Hero Visual */}
                   <img
-                    src="/images/automation_manager_governance.png"
-                    alt="Knooviq Automation Manager - Centralized Enterprise Script Repository & Governance Engine"
+                    src="/images/module-heroes/it-operations.webp"
+                    alt="IT staff monitoring systems at an operations desk"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />
 

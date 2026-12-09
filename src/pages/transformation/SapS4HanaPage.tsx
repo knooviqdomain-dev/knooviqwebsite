@@ -140,7 +140,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'BUSINESS TRANSFORMATION',
     heroTitle: 'SAP S/4HANA Enterprise Transformation',
     heroSubtitle: 'Transform your business with intelligent, scalable and future-ready SAP solutions.',
-    heroImage: '/images/sap_s4hana_transformation_hero.png',
+    heroImage: '/images/module-heroes/enterprise-erp.webp',
     ctaText: 'Talk to an Expert',
 
     overviewHeading: 'Transform Your Enterprise',
@@ -258,7 +258,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'SAP PLATINUM PARTNER ECOSYSTEM • RISE & GROW METHODOLOGY',
     heroTitle: 'Next-Generation ERP Transformation',
     heroSubtitle: 'Modernize to an agile, clean-core digital backbone across modern deployment editions with pre-built industry accelerators, zero core modifications, and One Piece Flow delivery.',
-    heroImage: '/images/erp_transformation_hero.png',
+    heroImage: '/images/module-heroes/enterprise-erp.webp',
     ctaText: 'Talk to an SAP Expert',
 
     overviewHeading: 'Modernize to an Autonomous, Clean-Core ERP Architecture',
@@ -463,7 +463,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'ENTERPRISE DIGITAL TRANSFORMATION • BTP & AUTONOMOUS AI ECOSYSTEM',
     heroTitle: 'Enterprise Digital Transformation',
     heroSubtitle: 'Reimagine enterprise operations with autonomous AI agents, cloud-native SAP BTP architectures, and connected edge portals, transforming fragmented workflows into an agile, predictive digital enterprise.',
-    heroImage: '/images/digital_transformation_connect_clean.jpg',
+    heroImage: '/images/module-heroes/business-planning.webp',
     ctaText: 'Talk to a Digital Expert',
 
     overviewHeading: 'Power the Intelligent Enterprise',
@@ -581,7 +581,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'SAP PLATINUM PARTNER ECOSYSTEM • BUSINESS TRANSFORMATION AS A SERVICE',
     heroTitle: 'RISE with SAP Transformation',
     heroSubtitle: 'A comprehensive, single-contract journey to the intelligent cloud, combining SAP S/4HANA Cloud, enterprise hyperscaler infrastructure, business process intelligence, and 24/7 managed services under one unified SLA.',
-    heroImage: '/images/rise_with_sap_hero_clean.jpg',
+    heroImage: '/images/module-heroes/cloud-infrastructure.webp',
     ctaText: 'Talk to a RISE Expert',
 
     overviewHeading: 'Accelerate Cloud Agility with RISE',
@@ -837,7 +837,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src={currentData.heroImage || '/images/sap_s4hana_transformation_hero.png'}
+            src={currentData.heroImage || '/images/module-heroes/enterprise-erp.webp'}
             alt={currentData.heroTitle}
             className={`w-full h-full object-cover select-none brightness-105 contrast-[1.02] ${
               activeDomain === 'rise' 
@@ -899,7 +899,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src={currentData.heroImage || '/images/sap_s4hana_transformation_hero.png'}
+                  src={currentData.heroImage || '/images/module-heroes/enterprise-erp.webp'}
                   alt={currentData.heroTitle}
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"

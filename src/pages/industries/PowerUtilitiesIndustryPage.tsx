@@ -178,7 +178,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Power Plants',
       desc: 'Predictive thermal stress monitoring, turbine vibration telemetry, and automated maintenance scheduling across hydro, thermal, and nuclear generation facilities.',
       tech: 'SAP APM & Asset Central',
-      image: '/images/power-utilities/integrated_plant_apm_asset_central.png',
+      image: '/images/module-heroes/industrial-manufacturing.webp',
       icon: Factory
     },
     {
@@ -205,7 +205,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'AMI Infrastructure',
       desc: 'Sub-second validation of interval power consumption, automated outage ping detection, and seamless bridge to SAP Billing without database deadlocks.',
       tech: 'SAP AMI / MDUS Clean Core',
-      image: '/images/power-utilities/sap_ami_mdus_advanced_meter_infrastructure.jpg',
+      image: '/images/module-sections/urban-facilities.webp',
       icon: Activity
     },
     {
@@ -223,7 +223,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Commercial Ledgers',
       desc: 'Dynamic time-of-use tariff calculations, solar net metering reconciliations, and automated bill generation delivering transparent customer experiences.',
       tech: 'SAP IS-U & C4C Utilities',
-      image: '/images/power-utilities/customer_care_billing_center.png',
+      image: '/images/module-heroes/customer-experience.webp',
       icon: RefreshCw
     }
   ];
@@ -305,7 +305,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-01',
       title: 'SAP AMI / MDUS Advanced Meter Infrastructure',
       description: 'End-to-end integration between head-end meter networks and SAP S/4HANA for high-frequency consumption validation, estimation, and editing (VEE).',
-      image: '/images/power-utilities/sap_ami_mdus_advanced_meter_infrastructure.jpg',
+      image: '/images/module-details/construction-planning.webp',
       highlights: ['Automated VEE Validation Logic', 'Instant Outage & Tamper Detection', 'Sub-Second Billing Event Sync']
     },
     {
@@ -315,7 +315,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-02',
       title: 'Predictive Substation & Transformer APM',
       description: 'Online dissolved gas analysis (DGA), thermal imaging, and vibration telemetry anticipating catastrophic transformer faults before grid disruption.',
-      image: '/images/power-utilities/predictive_substation_transformer_apm.jpg',
+      image: '/images/module-heroes/energy.webp',
       highlights: ['Dissolved Gas Analysis (DGA)', 'Remaining Useful Life (RUL) Modeling', 'Condition-Based Work Orders']
     },
     {
@@ -335,7 +335,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-04',
       title: 'Storm Restoration & Mobile Workforce Cockpit',
       description: 'Intelligent dispatch algorithm routing high-voltage line crews based on skills, truck inventory, and live traffic during major weather events.',
-      image: '/images/power-utilities/storm_restoration_cockpit.jpg',
+      image: '/images/module-sections/field-dispatch.webp',
       highlights: ['Automated Storm Dispatching', 'Truck Spares Inventory Sync', 'Mobile Offline Work Execution']
     },
     {
@@ -345,7 +345,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-05',
       title: 'Dynamic Time-of-Use & Net Metering Billing',
       description: 'Flexible tariff configuration engine handling multi-register smart meters, distributed generation buybacks, and omni-channel customer invoicing.',
-      image: '/images/power-utilities/dynamic_tou_net_metering_billing.png',
+      image: '/images/module-details/billing-operations.webp',
       highlights: ['Time-of-Use Dynamic Tariffs', 'BTM Solar Net Metering', 'Omni-Channel Customer Statements']
     },
     {
@@ -355,7 +355,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-06',
       title: 'NERC-CIP & Critical Infrastructure Governance',
       description: 'Centralized access governance, electronic security perimeter monitoring, and automated evidence harvesting for federal NERC-CIP reliability audits.',
-      image: '/images/power-utilities/nerc_cip_infrastructure_governance.jpg',
+      image: '/images/module-sections/cyber-governance.webp',
       highlights: ['Automated NERC-CIP Audit Logs', 'Substation Perimeter Security', 'Patch Management Tracking']
     }
   ];
@@ -504,8 +504,8 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/power-utilities/power_utilities_hero_widescreen.jpg"
-            alt="Intelligent ERP for Power & Utilities"
+            src="/images/module-heroes/energy.webp"
+            alt="Utility workers inspecting electrical substation equipment"
             className="w-full h-full object-cover object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -552,8 +552,8 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/power-utilities/power_utilities_hero_mobile.jpg"
-                alt="Intelligent ERP for Power & Utilities"
+                src="/images/module-heroes/energy.webp"
+                alt="Utility workers inspecting electrical substation equipment"
                 className="w-full h-auto block select-none"
               />
             </div>

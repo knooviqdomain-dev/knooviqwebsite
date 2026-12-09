@@ -70,7 +70,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Pre-mapped EDI 850 (Purchase Order), 855 (PO Ack), 856 (ASN Ship Notice), and 810 (Invoice) with AS2 cryptographic signing.',
       protocol: 'AS2 / SFTP / EDIFACT',
       certified: 'GS1 Compliant',
-      image: '/images/sap_integration_suite_supply_chain_edifact.png'
+      image: '/images/module-details/warehouse-distribution.webp'
     },
     {
       id: 'acc-4',
@@ -79,7 +79,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Legally compliant electronic tax invoice signing, clearance integration with government tax revenue authorities.',
       protocol: 'AS4 / Peppol BIS 3.0',
       certified: 'Government Approved',
-      image: '/images/sap_integration_suite_peppol_einvoicing.png'
+      image: '/images/module-details/billing-operations.webp'
     },
     {
       id: 'acc-5',
@@ -88,7 +88,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Auto-sync equipment breakdown tickets, maintenance work orders, and spare parts inventory requisition status.',
       protocol: 'REST / OData v2',
       certified: 'SAP Certified Package',
-      image: '/images/sap_integration_suite_servicenow_itsm_sap.jpg'
+      image: '/images/module-heroes/automation.webp'
     },
     {
       id: 'acc-6',
@@ -113,8 +113,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/sap_integration_suite_ipaas_event_mesh.png"
-            alt="SAP Integration Suite Global Interconnected Enterprise iPaaS & Event Mesh"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -170,8 +170,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/sap_integration_suite_ipaas_event_mesh.png"
-                  alt="SAP Integration Suite Global Interconnected Enterprise iPaaS & Event Mesh"
+                  src="/images/module-heroes/software-engineering.webp"
+                  alt="Software engineers collaborating at their workstations"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -586,8 +586,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
                 <img
-                  src="/images/sap_integration_suite_pipo_migration_framework.png?v=3"
-                  alt="SAP PI/PO 7.5 to Integration Suite Migration Framework"
+                  src="/images/module-sections/cloud-networking.webp"
+                  alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-transparent to-transparent flex items-end p-5">

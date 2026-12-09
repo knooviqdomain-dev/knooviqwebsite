@@ -238,8 +238,8 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-300/80 dark:border-cyan-500/40 bg-slate-950 group">
                 <img
-                  src="/images/ai_consultant_hero.jpg"
-                  alt="3D abstract intelligence core sculpture with crystalline glass facets and luminous orbital rings"
+                  src="/images/module-heroes/business-advisory.webp"
+                  alt="Advisors working with a client around a meeting table"
                   className="w-full aspect-[16/9] sm:aspect-auto sm:h-[510px] object-cover object-center select-none group-hover:scale-103 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent pointer-events-none" />

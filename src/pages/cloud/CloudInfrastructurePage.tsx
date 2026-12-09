@@ -51,7 +51,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
       title: 'Public Cloud Platforms',
       badge: 'HYPERSCALER INFRASTRUCTURE',
       subtitle: 'Multi-AZ high availability, elastic compute scaling, and globally distributed VPC topologies.',
-      image: '/images/cloud/public_cloud_hero.jpg',
+      image: '/images/module-sections/cloud-provisioning.webp',
       subParts: [
         {
           name: 'Elastic Compute Clustering',
@@ -109,7 +109,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
       title: 'Hybrid Cloud Mesh & Interconnects',
       badge: 'ENTERPRISE CONNECTIVITY',
       subtitle: 'Dedicated Direct Connect and ExpressRoute fiber pipelines bridging on-prem data centers with hyperscalers.',
-      image: '/images/cloud/hybrid_cloud_hero.jpg',
+      image: '/images/module-sections/cloud-migration.webp',
       subParts: [
         {
           name: 'Dedicated Cloud Interconnects (DX/ExpressRoute)',
@@ -288,7 +288,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
         secondaryCtaText="Consult Infrastructure Lead"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Cloud Infrastructure Architecture')}
         currentPage="Cloud Infrastructure & Platforms"
-        heroImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80"
+        heroImage="/images/module-heroes/cloud-infrastructure.webp"
         stats={[
           { label: "Uptime SLA", value: "99.99%", subtext: "Multi-AZ Resilience" },
           { label: "Interconnect Latency", value: "<5ms", subtext: "Dedicated Cloud Mesh" },

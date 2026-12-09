@@ -40,8 +40,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
         {/* Desktop-Only Full-Bleed Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/cloud_modernization_sovereign_hyperscalers_hero_clean.jpg"
-            alt="Navigate Enterprise Cloud with Sovereign Hyperscalers & RISE with SAP"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-center select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -111,8 +111,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/cloud_modernization_sovereign_hyperscalers_hero_clean.jpg"
-                  alt="Navigate Enterprise Cloud with Sovereign Hyperscalers & RISE with SAP"
+                  src="/images/module-heroes/cloud-infrastructure.webp"
+                  alt="A technician inspecting server racks in a data center"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -147,8 +147,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-auto aspect-[16/10] sm:aspect-auto sm:h-72 bg-slate-950 group">
                 <img
-                  src="/images/sap_cloud_rise_vs_grow_vs_iaas.png"
-                  alt="RISE with SAP vs. GROW with SAP vs. Customer-Managed IaaS Governance"
+                  src="/images/module-sections/cloud-migration.webp"
+                  alt="Engineers working with server hardware during a migration"
                   className="w-full h-full object-contain sm:object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-transparent to-transparent flex items-end p-5">
@@ -388,8 +388,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_cloud_azure_s4hana_multizone.jpg"
-                    alt="Microsoft Azure S/4HANA Multi-Zone Cloud Architecture"
+                    src="/images/module-sections/cloud-capacity.webp"
+                    alt="A technician checking equipment inside a data center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-950/80 via-transparent to-transparent" />
@@ -420,8 +420,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_cloud_aws_highmemory_multiaz.png"
-                    alt="Amazon Web Services High-Memory Multi-AZ Architecture"
+                    src="/images/module-sections/cloud-architecture.webp"
+                    alt="Cloud architects reviewing plans next to server equipment"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-950/80 via-transparent to-transparent" />
@@ -452,8 +452,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_cloud_gcp_megamemory_cortex.png"
-                    alt="Google Cloud Platform Megamemory & Cortex Architecture"
+                    src="/images/module-sections/cloud-networking.webp"
+                    alt="Technicians checking fiber connections in a server rack"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-950/80 via-transparent to-transparent" />
@@ -508,8 +508,8 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-auto aspect-[16/10] sm:aspect-auto sm:h-72 bg-slate-950 group">
                 <img
-                  src="/images/sap_cloud_cutover_downtime_benchmarks.png"
-                  alt="Enterprise Cutover Downtime Benchmark Matrix & Datacenter Execution"
+                  src="/images/module-sections/cloud-migration.webp"
+                  alt="Engineers working with server hardware during a migration"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/70 via-transparent to-transparent flex items-end p-5 pointer-events-none">

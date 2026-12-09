@@ -575,8 +575,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
         {/* Crisp Static Background Image */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/enterprise_employee_experience_modern_workplace_hero.jpg"
-            alt="Enterprise Employee Experience & Modern Digital Workplace"
+            src="/images/module-heroes/human-resources.webp"
+            alt="An HR professional meeting with a colleague"
             className="w-full h-full object-cover object-center lg:object-right brightness-[1.02] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -611,8 +611,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/enterprise_employee_experience_modern_workplace_hero.jpg"
-                alt="Enterprise Employee Experience & Modern Digital Workplace - Architecture Blueprint"
+                src="/images/module-heroes/human-resources.webp"
+                alt="An HR professional meeting with a colleague"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -731,8 +731,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
                 title="Click image to advance to next workplace step"
               >
                 <img
-                  src="/images/employee_experience_console.jpg"
-                  alt="Enterprise Employee Experience Management Cockpit"
+                  src="/images/module-sections/workplace-collaboration.webp"
+                  alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1160,8 +1160,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
                 {/* Blueprint Image */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/enterprise_employee_experience_architecture.jpg"
-                    alt="Enterprise Employee Experience Architecture Blueprint"
+                    src="/images/module-heroes/human-resources.webp"
+                    alt="An HR professional meeting with a colleague"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1263,8 +1263,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
                 <div className="lg:col-span-5 space-y-4">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-700 bg-slate-900 p-2 group">
                     <img
-                      src="/images/interactive_employee_journey_telemetry.jpg"
-                      alt="Interactive Employee Journey Telemetry"
+                      src="/images/module-heroes/human-resources.webp"
+                      alt="An HR professional meeting with a colleague"
                       className="w-full h-auto max-h-[340px] object-contain rounded-xl transform group-hover:scale-[1.01] transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-xs font-mono font-bold text-cyan-300 flex items-center gap-1.5 shadow-md">
@@ -1550,8 +1550,8 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
             {/* Modal Image Container */}
             <div className="p-3 sm:p-6 w-full flex items-center justify-center overflow-auto max-h-[calc(92vh-120px)] bg-slate-950">
               <img
-                src="/images/enterprise_employee_experience_modern_workplace_hero.jpg"
-                alt="Enterprise Employee Experience & Modern Digital Workplace"
+                src="/images/module-heroes/human-resources.webp"
+                alt="An HR professional meeting with a colleague"
                 className="max-w-full max-h-[76vh] object-contain rounded-xl shadow-2xl border border-white/10"
               />
             </div>

@@ -300,8 +300,8 @@ export const BankStatementIntelligencePage: React.FC<BankStatementIntelligencePa
                 {/* Long Image Container with Dedicated Height and Darker Border */}
                 <div className="relative rounded-[14px] bg-[#070E1C] border-2 border-slate-300/40 dark:border-slate-700/80 overflow-hidden shadow-2xl h-[380px] sm:h-[460px] lg:h-[500px] xl:h-[540px]">
                   <img 
-                    src="/images/bank_statement_intelligence_hero.jpg" 
-                    alt="Bank Statement Intelligence - Autonomous AI Extraction Command Center" 
+                    src="/images/module-heroes/bank-branch.webp"
+                    alt="A bank advisor meeting with a customer at a branch"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                   />
                   

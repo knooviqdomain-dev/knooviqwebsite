@@ -534,8 +534,8 @@ export const ContinuousImprovementPage: React.FC<ContinuousImprovementPageProps>
       <section className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[660px] flex items-center pt-28 sm:pt-32 lg:pt-36 pb-16 sm:pb-20 overflow-hidden bg-slate-950 text-white">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/continuous_improvement_kaizen_pdca_hero.jpg"
-            alt="Enterprise Continuous Improvement & Sustainable Operational Excellence"
+            src="/images/module-heroes/process-improvement.webp"
+            alt="An operations manager and technician checking a factory process"
             className="w-full h-full object-cover object-top select-none contrast-[1.02]"
           />
         </div>
@@ -564,8 +564,8 @@ export const ContinuousImprovementPage: React.FC<ContinuousImprovementPageProps>
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/continuous_improvement_kaizen_pdca_hero.jpg"
-                alt="Enterprise Continuous Improvement & Sustainable Operational Excellence - Architecture Blueprint"
+                src="/images/module-heroes/process-improvement.webp"
+                alt="An operations manager and technician checking a factory process"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -1296,8 +1296,8 @@ export const ContinuousImprovementPage: React.FC<ContinuousImprovementPageProps>
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-xl overflow-hidden border border-slate-700 bg-slate-950 group">
                   <img
-                    src="/images/continuous_improvement_chamber.jpg"
-                    alt="Process Diagnostic Telemetry Chamber"
+                    src="/images/module-sections/factory-inspection.webp"
+                    alt="A quality engineer inspecting factory machinery"
                     className="w-full h-[240px] sm:h-[280px] object-cover object-center transform group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />

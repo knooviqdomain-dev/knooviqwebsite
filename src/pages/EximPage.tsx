@@ -147,7 +147,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
     ocean: {
       title: 'Ocean Freight & Container Shipping',
       tag: 'FCL & LCL MARITIME CORRIDORS',
-      image: '/images/ocean-freight.jpg',
+      image: '/images/module-heroes/sea-freight.webp',
       route: 'JNPT / Nhava Sheva ➔ Jebel Ali ➔ Rotterdam',
       manifest: 'Bill of Lading #BL-992014 • Vessel En Route',
       customs: 'ICEGATE Shipping Bill #849201 Verified'
@@ -155,7 +155,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
     air: {
       title: 'International Air Cargo Express',
       tag: 'TIME-CRITICAL AIR FREIGHT',
-      image: 'https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?q=80&w=1200&auto=format&fit=crop',
+      image: '/images/module-heroes/air-freight.webp',
       route: 'Mumbai Cargo Terminal (BOM) ➔ Frankfurt (FRA)',
       manifest: 'Air Waybill #AWB-774102 • Cleared for Flight',
       customs: 'Priority Green Channel Clearance Granted'
@@ -163,7 +163,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
     inland: {
       title: 'Inland Container Depots (ICD) & Rail',
       tag: 'MULTI-MODAL BONDED LOGISTICS',
-      image: '/images/inland-icd.jpg',
+      image: '/images/module-heroes/transport.webp',
       route: 'ICD Tughlakabad ➔ Mundra Port Corridor',
       manifest: 'Train Manifest #TR-55301 • Bonded Transit',
       customs: 'Bond Register Quota Debited & Verified'
@@ -1354,8 +1354,8 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
                     <div className="relative bg-white rounded-2xl p-3 sm:p-4 flex items-center justify-center overflow-hidden border border-slate-300/90 dark:border-slate-700/80 shadow-[0_8px_30px_rgb(0,0,0,0.12)]">
 
                       <img
-                        src="/images/exim-simplify-operations.jpg"
-                        alt="Intelligent Connected EXIM Global Trade, Logistics & Supply Chain Ecosystem"
+                        src="/images/module-heroes/sea-freight.webp"
+                        alt="A container ship and cranes at a cargo terminal"
                         className="w-full h-auto max-h-[290px] sm:max-h-[320px] object-contain hover:scale-[1.02] transition-transform duration-500"
                       />
 

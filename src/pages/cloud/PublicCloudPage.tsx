@@ -152,9 +152,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Compute sizing and capacity planning',
         'Workload deployment architecture'
       ],
-      image: '/images/cloud/public_cloud_compute_hosting.jpg',
+      image: '/images/module-sections/cloud-capacity.webp',
       imageAlt:
-        'Compute and Application Hosting - Modern enterprise datacenter with server racks, cloud infrastructure, and engineering team collaborating on workloads',
+        'A technician checking equipment inside a data center',
       badge: 'ELASTIC COMPUTE & KUBERNETES FABRIC',
       imageLeft: true
     },
@@ -172,9 +172,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Load balancing and traffic distribution',
         'DNS and connectivity architecture'
       ],
-      image: '/images/cloud/public_cloud_networking.jpg',
+      image: '/images/module-sections/cloud-architecture.webp',
       imageAlt:
-        'Cloud Networking and Connectivity - 3D isometric cloud networking platform showing central cloud core and interconnected endpoints',
+        'Cloud architects reviewing plans next to server equipment',
       badge: 'TRANSIT GATEWAY & CARRIER-GRADE VPCS',
       imageLeft: false
     },
@@ -192,9 +192,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Backup and recovery integration',
         'Storage governance and protection'
       ],
-      image: '/images/cloud/public_cloud_storage_db.jpg',
+      image: '/images/module-sections/cloud-capacity.webp',
       imageAlt:
-        'Cloud Storage and Database Services - 3D architecture showing central tiered database cylinder receiving cloud data streams and storage endpoints',
+        'A technician checking equipment inside a data center',
       badge: 'HIGH-IOPS STORAGE & DISTRIBUTED DBS',
       imageLeft: true
     },
@@ -212,9 +212,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Security posture and configuration reviews',
         'Data protection and audit readiness'
       ],
-      image: '/images/cloud/public_cloud_security_iam.jpg',
+      image: '/images/module-sections/cyber-governance.webp',
       imageAlt:
-        'Cloud Security and Identity - Cloud security assessment showing shield-protected cloud, posture monitoring dashboard, and compliance audit checklist',
+        'Colleagues reviewing security and access controls',
       badge: 'ZERO-TRUST IAM & KMS KEY HIERARCHY',
       imageLeft: false
     },
@@ -252,9 +252,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Disaster recovery architecture',
         'Capacity and resilience assessment'
       ],
-      image: '/images/cloud/public_cloud_resilience.jpg',
+      image: '/images/module-sections/cloud-capacity.webp',
       imageAlt:
-        'Cloud Resilience and Scalability - High-availability cloud architecture with automated failover, elastic scaling, enterprise server clusters, and continuous data protection',
+        'A technician checking equipment inside a data center',
       badge: 'HIGH-AVAILABILITY & RESILIENCE CLUSTERS',
       imageLeft: false
     }
@@ -341,8 +341,8 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/cloud/public_cloud_hero.png"
-            alt="Build and Run Your Business on Public Cloud"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -369,8 +369,8 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/public_cloud_hero.png"
-                alt="Build and Run Your Business on Public Cloud - Public Cloud Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-auto object-contain block"
               />
             </div>

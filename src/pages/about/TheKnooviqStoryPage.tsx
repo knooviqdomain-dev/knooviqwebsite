@@ -371,7 +371,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               </div>
             </div>
 
-            {/* Right Column: Why Choose Us Content & Capability Progress Bars */}
+            {/* Right Column: Why Choose Us Content */}
             <div className="lg:col-span-7 space-y-6">
               <h3 className="font-sora text-[18px] font-bold text-slate-900 dark:text-white tracking-tight">
                 Why Choose Us?
@@ -380,32 +380,6 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               <p className="text-[15.5px] sm:text-[14px] text-[#102A43] sm:text-slate-600 dark:text-slate-200 leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
                 Knooviq Industries is a Business Consulting & Outsourcing company, promoted by a team of dedicated, highly experienced professionals with the aim of providing cost effective and high quality technical & professional solutions to its customers. As your single stop for comprehensive Solutions, Software Support and Consulting, Knooviq offers you high quality, objective oriented services to suit your IT budget and needs.
               </p>
-
-              {/* Capability Performance Bars */}
-              <div className="space-y-4 pt-2">
-                {[
-                  { label: 'Consulting Discipline', percentage: 85 },
-                  { label: 'Implementation Precision', percentage: 92 },
-                  { label: 'Clean Core Integration', percentage: 88 },
-                  { label: 'Staffing & Support Excellence', percentage: 95 }
-                ].map((bar, idx) => (
-                  <div key={idx} className="space-y-1.5">
-                    <div className="flex justify-between items-center text-[14px] font-bold text-slate-800 font-display">
-                      <span>{bar.label}</span>
-                      <span className="text-[#0A2540] font-mono font-bold text-[14px]">{bar.percentage}%</span>
-                    </div>
-                    <div className="h-2 w-full bg-slate-200 rounded-full overflow-hidden p-[1px]">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${bar.percentage}%` }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 1, delay: idx * 0.15, ease: 'easeOut' }}
-                        className="h-full bg-gradient-to-r from-[#0A2540] via-[#0052CC] to-[#1D4ED8] rounded-full"
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
 
               <div className="pt-2 flex flex-wrap gap-2">
                 {['Turnkey Solutions', '24/7 SLA Guarantee', 'Cost-Effective Delivery', 'Established 2006'].map((pill, i) => (

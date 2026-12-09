@@ -323,7 +323,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
         secondaryCtaText="Schedule Architecture Workshop"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Cloud & Operations Consulting')}
         currentPage="Cloud & Operations"
-        heroImage="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80"
+        heroImage="/images/module-heroes/it-operations.webp"
         stats={[
           { label: "Target Availability", value: "99.99%", subtext: "Multi-Zone Resilience" },
           { label: "Interconnect Latency", value: "< 3ms", subtext: "Dedicated 10Gbps Circuits" },
@@ -542,8 +542,8 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
               {/* Reference Blueprint Image */}
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 h-44 group">
                 <img
-                  src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80"
-                  alt="Enterprise Architecture Blueprint"
+                  src="/images/module-sections/cloud-architecture.webp"
+                  alt="Cloud architects reviewing plans next to server equipment"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent flex items-end p-4">

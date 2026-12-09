@@ -434,8 +434,8 @@ export const DataStrategyPage: React.FC<DataStrategyPageProps> = ({
         {/* Dynamic Background Image with subtle Ken Burns breathing animation (IMAGE 1 OF 3) */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <motion.img
-            src="/images/data-strategy/transforming_enterprise_data_hero.png"
-            alt="Enterprise Data Strategy & Semantic Fabric"
+            src="/images/module-heroes/business-advisory.webp"
+            alt="Advisors working with a client around a meeting table"
             className="w-full h-full object-cover object-bottom select-none contrast-[1.02]"
             style={{ transformOrigin: 'bottom center', imageRendering: '-webkit-optimize-contrast' }}
             initial={{ scale: 1 }}
@@ -481,8 +481,8 @@ export const DataStrategyPage: React.FC<DataStrategyPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/data-strategy/transforming_enterprise_data_hero.png"
-                alt="Enterprise Data Strategy & Semantic Fabric - Architecture Blueprint"
+                src="/images/module-heroes/business-advisory.webp"
+                alt="Advisors working with a client around a meeting table"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -1045,8 +1045,8 @@ export const DataStrategyPage: React.FC<DataStrategyPageProps> = ({
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/data-strategy/solutions_mesh.jpg"
-                    alt="Enterprise Zero-Copy Lakehouse and Semantic Virtualization Mesh Blueprint"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

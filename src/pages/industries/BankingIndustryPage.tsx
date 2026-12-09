@@ -178,7 +178,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Automated Due Diligence',
       desc: 'Verify customer identities, beneficial ownership, and risk scoring in seconds through automated digital identity APIs and sanction screening.',
       tech: 'SAP Customer Experience & AI Risk',
-      image: '/images/banking/stage1_kyc_origination.png',
+      image: '/images/module-sections/access-management.webp',
       icon: Users
     },
     {
@@ -187,7 +187,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'High-Volume Settlement',
       desc: 'Execute real-time deposits, withdrawals, and merchant settlements on in-memory Universal Ledger with zero transaction reconciliation lag.',
       tech: 'SAP S/4HANA Universal Journal',
-      image: '/images/banking/stage2_transaction_processing.jpg',
+      image: '/images/module-heroes/finance.webp',
       icon: CreditCard
     },
     {
@@ -196,7 +196,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Global Cash Optimization',
       desc: 'Aggregate global Nostro accounts and central bank reserves continuously to eliminate intraday liquidity shortfall penalties.',
       tech: 'SAP Cash Management & Treasury',
-      image: '/images/banking/stage3_intraday_liquidity.png?v=2',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Coins
     },
     {
@@ -205,7 +205,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Automated Loan Underwriting',
       desc: 'Evaluate commercial and retail loan portfolios with predictive behavioral scoring models and automated covenant compliance tracking.',
       tech: 'SAP Banking Loans Management',
-      image: '/images/banking/stage4_credit_decisioning.png',
+      image: '/images/module-sections/data-controls.webp',
       icon: Scale
     },
     {
@@ -214,7 +214,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Basel IV & AML Governance',
       desc: 'Streamline continuous compliance monitoring across regulatory bodies with automated Capital Adequacy and Suspicious Activity reports.',
       tech: 'SAP Financial Risk Management',
-      image: '/images/banking/stage5_risk_compliance.png',
+      image: '/images/module-sections/cyber-governance.webp',
       icon: ShieldCheck
     },
     {
@@ -223,7 +223,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Multi-GAAP Financial Close',
       desc: 'Perform statutory financial consolidation across IFRS 9, US GAAP, and local banking regulators without month-end batch stalls.',
       tech: 'SAP S/4HANA Group Reporting',
-      image: '/images/banking/stage6_continuous_close.png',
+      image: '/images/module-details/cloud-operations-center.webp',
       icon: FileText
     }
   ];
@@ -304,7 +304,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'FINANCIAL SUB-LEDGER',
       title: 'SAP S/4HANA Universal Banking Ledger',
       description: 'Single source of financial truth unifying retail deposits, commercial loans, and interbank transactions with continuous sub-second GL postings.',
-      image: '/images/banking/solution_universal_banking_ledger.jpg',
+      image: '/images/module-heroes/bank-branch.webp',
       icon: Landmark,
       highlights: ['In-Memory Universal Journal', 'Multi-Currency Subledger', 'Real-Time GL Balance']
     },
@@ -314,7 +314,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'TREASURY OPTIMIZATION',
       title: 'Intraday Cash & Liquidity Suite',
       description: 'Centralized liquidity management monitoring multi-bank balances, automatic sweep arrangements, and central bank reserve allocations in real time.',
-      image: '/images/banking/solution_intraday_cash_liquidity.png',
+      image: '/images/module-details/billing-operations.webp',
       icon: Coins,
       highlights: ['Real-Time Cash Positioning', 'Automated Target Balancing', 'Nostro/Vostro Reconciliation']
     },
@@ -334,7 +334,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'COMMERCIAL CREDIT',
       title: 'Syndicated Loan Management Hub',
       description: 'End-to-end agency administration for complex syndicated credit lines, automated interest resets, and live collateral monitoring.',
-      image: '/images/banking/solution_syndicated_loan_hub.jpg',
+      image: '/images/module-heroes/finance.webp',
       icon: Building2,
       highlights: ['Multi-Participant Tranches', 'Automated Margin Calculations', 'Covenant Early Warning']
     },
@@ -344,7 +344,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'RETAIL ORIGINATION',
       title: 'Digital Mortgages & Retail Underwriting',
       description: 'Instant credit decisioning engine evaluating credit bureau scores, verified income streams, and property collateral appraisals in minutes.',
-      image: '/images/banking/solution_digital_mortgages_underwriting.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: Scale,
       highlights: ['Automated Bureau Ingestion', 'Algorithmic Credit Scoring', 'Digital Contract Signing']
     },
@@ -354,7 +354,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'IFRS 9 COMPLIANCE',
       title: 'Credit Loss & Impairment Calculation Engine',
       description: 'Dynamic staging calculation for Stage 1, 2, and 3 loans calculating forward-looking macroeconomic loss provisions automatically.',
-      image: '/images/banking/solution_credit_loss_impairment_engine.jpg',
+      image: '/images/module-details/financial-review.webp',
       icon: BarChart3,
       highlights: ['3-Stage Impairment Model', 'Macroeconomic Scenario Weighting', 'Automated GL Provision Postings']
     },
@@ -374,7 +374,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'CRIME DETECTION',
       title: 'AI Anti-Money Laundering & Sanctions Engine',
       description: 'Autonomous financial transaction monitoring identifying structuring, layered transfers, and high-risk sanctions violations in real time.',
-      image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/document-review.webp',
       icon: ShieldCheck,
       highlights: ['Real-Time Sanction Watchlists', 'Behavioral Anomaly AI', 'Automated SAR Generation']
     },
@@ -384,7 +384,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'CAPITAL ADEQUACY',
       title: 'Basel IV Capital & Stress Simulation Suite',
       description: 'Enterprise regulatory modeling computing standardized and internal ratings-based risk-weighted assets across market and operational risks.',
-      image: '/images/banking/solution_basel_iv_capital_simulation.jpg',
+      image: '/images/module-heroes/business-planning.webp',
       icon: Activity,
       highlights: ['Output Floor Calculations', 'Capital Buffer Tracking', 'Dynamic Stress Test Scenarios']
     }
@@ -465,8 +465,8 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/banking/banking_hero_widescreen.jpg"
-            alt="Next-Generation Banking & Financial Institutions"
+            src="/images/module-heroes/bank-branch.webp"
+            alt="A bank advisor meeting with a customer at a branch"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -514,8 +514,8 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/banking/banking_hero_widescreen.jpg"
-                alt="Next-Generation Banking & Financial Institutions"
+                src="/images/module-heroes/bank-branch.webp"
+                alt="A bank advisor meeting with a customer at a branch"
                 className="w-full h-auto block select-none"
               />
             </div>

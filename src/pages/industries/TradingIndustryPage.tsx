@@ -112,7 +112,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       icon: CreditCard,
       metric: 'Instant Trade-Level Net Margin',
       tech: 'SAP S/4HANA Parallel Currency Ledger',
-      image: '/images/trading_multi_currency_settlement.png',
+      image: '/images/module-heroes/transport.webp',
       imagePosition: 'center center'
     }
   ];
@@ -393,7 +393,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Global Logistics',
       description: 'Automated laytime calculation sheets, demurrage claim validation, and carrier freight invoice audit.',
-      image: '/images/trading_demurrage_freight_settlement.jpg',
+      image: '/images/module-heroes/sea-freight.webp',
       imagePosition: 'center 40%',
       highlights: ['Laytime Statement Engine', 'Demurrage Dispute Mitigation', 'Carrier Freight Matching'],
       icon: Anchor
@@ -414,7 +414,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Finance & Analytics',
       description: 'Dynamic credit scoring, open order exposure tracking, and collateral guarantee management.',
-      image: '/images/trading_counterparty_credit_exposure.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       imagePosition: 'center 40%',
       highlights: ['Dynamic Exposure Ceiling', 'Collateral Margin Tracking', 'Default Risk Alert Engine'],
       icon: Zap
@@ -559,8 +559,8 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
         {/* Full-Bleed Enterprise Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/trading_hero.png" 
-            alt="International Multimodal Trade, Aviation, Maritime and Freight Terminal" 
+            src="/images/module-heroes/sea-freight.webp"
+            alt="A container ship and cranes at a cargo terminal"
             className="w-full h-full object-cover object-center"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase facility on right */}
@@ -600,8 +600,8 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/trading_hero.png"
-                alt="Intelligent ERP for Trading & Distribution - Architecture Blueprint"
+                src="/images/module-heroes/sea-freight.webp"
+                alt="A container ship and cranes at a cargo terminal"
                 className="w-full h-auto block select-none"
               />
             </div>

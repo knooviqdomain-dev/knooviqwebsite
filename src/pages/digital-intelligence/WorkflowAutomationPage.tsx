@@ -543,8 +543,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/workflow-automation/enterprise_intelligent_workflow_automation_hero.png"
-            alt="Enterprise Intelligent Workflow Automation & Process Orchestration"
+            src="/images/module-heroes/automation.webp"
+            alt="Operations staff reviewing paperwork beside a document scanner"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.08] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -585,8 +585,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/workflow-automation/enterprise_intelligent_workflow_automation_hero.png"
-                alt="Enterprise Intelligent Workflow Automation & Process Orchestration - Architecture Blueprint"
+                src="/images/module-heroes/automation.webp"
+                alt="Operations staff reviewing paperwork beside a document scanner"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -700,8 +700,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-[440px] sm:h-[540px] lg:h-[620px] w-full">
                 {/* IMAGE 2 */}
                 <img
-                  src="/images/workflow-automation/architecting_workflow_hyperautomation.png"
-                  alt="Architecting Autonomous, Scalable Workflow Hyperautomation"
+                  src="/images/module-sections/workplace-collaboration.webp"
+                  alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent pointer-events-none" />
@@ -1500,8 +1500,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/workflow-automation/enterprise_intelligent_workflow_automation_hero.png"
-                alt="Enterprise Workflow Automation Architecture Full View"
+                src="/images/module-heroes/automation.webp"
+                alt="Operations staff reviewing paperwork beside a document scanner"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

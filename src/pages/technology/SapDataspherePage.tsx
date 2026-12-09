@@ -120,8 +120,8 @@ export const SapDataspherePage: React.FC<TechnologyPageProps> = ({ onOpenContact
         {/* Desktop-Only Full-Bleed 16:9 Panoramic Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/sap_datasphere_boardroom_analytics.png"
-            alt="SAP Datasphere - Unify Enterprise Data Without Moving A Single Physical Byte"
+            src="/images/module-heroes/data-governance.webp"
+            alt="A team reviewing audit records at a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -175,8 +175,8 @@ export const SapDataspherePage: React.FC<TechnologyPageProps> = ({ onOpenContact
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/sap_datasphere_boardroom_analytics.png"
-                  alt="SAP Datasphere - Unify Enterprise Data Without Moving A Single Physical Byte"
+                  src="/images/module-heroes/data-governance.webp"
+                  alt="A team reviewing audit records at a meeting table"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />

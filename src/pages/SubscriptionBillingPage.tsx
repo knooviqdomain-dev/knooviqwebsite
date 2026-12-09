@@ -151,7 +151,7 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
       title: 'Contract & Activation',
       label: 'TENANT & PLAN PROVISIONING',
       summary: 'Initiate commercial subscription contracts with localized pricing matrices, trial periods, and SAP SOM integration.',
-      image: '/images/billing_contract_activation.jpg',
+      image: '/images/module-details/billing-operations.webp',
       aspectClass: 'aspect-[1376/768] sm:aspect-auto sm:h-[280px]',
       imagePosition: 'object-[center_20%]',
       tcode: 'SAP SOM • Subscription Order Management / BP',
@@ -208,7 +208,7 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
       title: 'Usage Rating & Mediation',
       label: 'REAL-TIME TELEMETRY RATING',
       summary: 'High-speed ingestion bus rating millions of daily consumption records, API calls, and compute hours with zero clock drift.',
-      image: '/images/billing_usage_rating_telemetry.jpg',
+      image: '/images/module-heroes/data-analytics.webp',
       aspectClass: 'aspect-[1376/768] sm:aspect-auto sm:h-[280px]',
       imagePosition: 'object-top',
       tcode: 'SAP CC • Convergent Charging / BTP Event Mesh',
@@ -438,7 +438,7 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
       title: 'Renewal & Continuity',
       label: 'LIFECYCLE EXPANSION & RETENTION',
       summary: 'Automate contract rollovers, co-terming additions, price indexation adjustments, and involuntary churn mitigation.',
-      image: '/images/billing_closing_ecosystem.jpg',
+      image: '/images/module-sections/workplace-collaboration.webp',
       aspectClass: 'aspect-[1376/768] sm:aspect-auto sm:h-[280px]',
       imagePosition: 'object-top',
       tcode: 'Subscription Lifecycle • Evergreen Rollover & Retention',
@@ -678,8 +678,8 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
         <div className="hidden lg:block absolute inset-0 z-[2] pointer-events-none overflow-hidden">
           <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[54%] 2xl:w-[50%] h-full flex items-center justify-end">
             <img
-              src="/images/billing_hero_visual_hd.jpg"
-              alt="Enterprise Subscription Billing and Automated Revenue Analytics"
+              src="/images/module-heroes/finance.webp"
+              alt="Finance staff reviewing invoices and spreadsheets"
               className="w-full h-full object-contain object-right select-none"
             />
             {/* Seamless Left Edge Blend Gradient into White/Light Surface */}
@@ -755,8 +755,8 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
             >
               <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-white/10 bg-white dark:bg-slate-900 group aspect-[16/9]">
                 <img
-                  src="/images/billing_hero_visual.jpg"
-                  alt="Enterprise Subscription Billing and Automated Revenue Analytics"
+                  src="/images/module-heroes/finance.webp"
+                  alt="Finance staff reviewing invoices and spreadsheets"
                   className="w-full h-full object-cover object-center transform group-hover:scale-[1.02] transition-transform duration-700 select-none"
                 />
               </div>
@@ -1715,8 +1715,8 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
             <div className="lg:col-span-7">
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-[#060D1B] group flex items-center justify-center">
                 <img
-                  src="/images/billing_chaos_to_clarity.jpg"
-                  alt="Subscription Billing Value - Chaos to Clarity"
+                  src="/images/module-sections/finance-operations.webp"
+                  alt="Finance staff reconciling invoices and records"
                   className="w-full h-auto object-contain block mx-auto transform group-hover:scale-[1.01] transition-transform duration-500"
                 />
               </div>
@@ -2144,8 +2144,8 @@ export const SubscriptionBillingPage: React.FC<SubscriptionBillingPageProps> = (
               <div className="lg:col-span-5 relative">
                 <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-white dark:bg-[#070E1E] group">
                   <img
-                    src="/images/billing_closing_ecosystem.jpg"
-                    alt="Global Enterprise Executive Boardroom Recurring Revenue Operations"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full aspect-[16/9] sm:aspect-auto sm:h-[320px] object-cover transform group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="p-4 bg-white/95 dark:bg-[#070E1E]/95 border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs font-mono">

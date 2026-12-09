@@ -393,7 +393,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'CUSTOMER',
       categoryLabel: 'Customer & Analytics',
       description: 'Machine learning models analyzing sell-through curves, social style sentiment, and localized weather impacts.',
-      image: '/images/fashion_trend_sensing_sellthrough_ai.png',
+      image: '/images/module-heroes/retail-fashion.webp',
       imagePosition: 'center 15%',
       highlights: ['Sell-Through Forecasting', 'Color Shift Prediction', 'Localized Assortment AI'],
       icon: Sparkles
@@ -484,8 +484,8 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/fashion_lifestyle_hero.jpg" 
-            alt="Fashion Enterprise Logistics & Merchandising"
+            src="/images/module-heroes/retail-fashion.webp"
+            alt="A retail team examining garments in a showroom"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -527,8 +527,8 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/fashion_lifestyle_hero.jpg"
-                alt="Intelligent ERP for Fashion & Lifestyle - Architecture Blueprint"
+                src="/images/module-heroes/retail-fashion.webp"
+                alt="A retail team examining garments in a showroom"
                 className="w-full h-auto block select-none"
               />
             </div>

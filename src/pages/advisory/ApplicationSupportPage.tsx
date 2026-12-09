@@ -243,8 +243,8 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
         {/* Desktop-Only Full-Bleed Background Visual (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/application-support/application_support_hero_widescreen.jpg"
-            alt="SAP Enterprise Application Support and Functional Helpdesk"
+            src="/images/module-heroes/it-operations.webp"
+            alt="IT staff monitoring systems at an operations desk"
             className="w-full h-full object-cover object-top lg:object-[85%_top] brightness-105 contrast-105 select-none"
           />
         </div>
@@ -304,8 +304,8 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/application-support/application_support_hero_widescreen.jpg"
-                  alt="SAP Enterprise Application Support and Functional Helpdesk"
+                  src="/images/module-heroes/it-operations.webp"
+                  alt="IT staff monitoring systems at an operations desk"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -758,8 +758,8 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
                 <img
-                  src="/images/application-support/app-support-runbooks.jpg"
-                  alt="Codified Enterprise SAP Runbook Knowledge Mesh"
+                  src="/images/module-details/cloud-operations-center.webp"
+                  alt="Engineers reviewing system status at an operations center"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
@@ -912,8 +912,8 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
                 <img
-                  src="/images/application-support/app-support-shift-left.jpg"
-                  alt="Shift-Left Application Support Optimization and In-App Guided Help"
+                  src="/images/module-details/cloud-operations-center.webp"
+                  alt="Engineers reviewing system status at an operations center"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

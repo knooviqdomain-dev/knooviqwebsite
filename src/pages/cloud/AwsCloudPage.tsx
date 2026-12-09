@@ -495,8 +495,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/cloud/aws/aws_datacenter_hero.jpg"
-            alt="Amazon Web Services Enterprise Practice"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -541,8 +541,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/aws/aws_datacenter_hero.jpg"
-                alt="Amazon Web Services Enterprise Practice - AWS Cloud Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -747,8 +747,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                   className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-md aspect-video bg-slate-900"
                 >
                   <img
-                    src="/images/cloud/aws/aws_architecture_visual.png"
-                    alt="AWS Enterprise Cloud Architecture Diagram"
+                    src="/images/module-sections/cloud-architecture.webp"
+                    alt="Cloud architects reviewing plans next to server equipment"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-slate-950/10 pointer-events-none" />
@@ -816,8 +816,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-900 w-full h-[400px] lg:h-[460px]">
                 <img
-                  src="/images/cloud/aws/aws_migration_modernization.jpg"
-                  alt="Enterprise Legacy to AWS Cloud Migration Journey"
+                  src="/images/module-sections/cloud-migration.webp"
+                  alt="Engineers working with server hardware during a migration"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -898,8 +898,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-900 w-full h-[460px] lg:h-[540px]"
               >
                 <img
-                  src="/images/cloud/aws/aws_security_governance.jpg"
-                  alt="Enterprise AWS Security, Governance & Compliance - Collaborative human developer and AI robotic assistant engineering secure cloud control planes"
+                  src="/images/module-sections/cyber-governance.webp"
+                  alt="Colleagues reviewing security and access controls"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1069,8 +1069,8 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-900 w-full h-[440px] lg:h-[520px]"
               >
                 <img
-                  src="/images/cloud/aws/aws_data_analytics.jpg"
-                  alt="Enterprise Data Lakes, Analytics & Machine Learning on AWS - Advanced AI humanoid robot synthesizing neural network models and predictive analytics"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

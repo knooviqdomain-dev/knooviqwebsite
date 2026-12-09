@@ -394,8 +394,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/cloud/cloud_architecture_designer_robot.png"
-            alt="Enterprise Cloud Architecture & Technical Foundation"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -424,8 +424,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/cloud_architecture_designer_robot.png"
-                alt="Architect the Foundation of Your Cloud Future - Cloud Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -630,8 +630,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               <div className="lg:col-span-6 relative">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/cloud_architecture_blueprint.png"
-                    alt="Enterprise Cloud Architecture Blueprint - Centralized cloud platform with container pods, microservices, databases, and datacenter server interconnects"
+                    src="/images/module-sections/cloud-architecture.webp"
+                    alt="Cloud architects reviewing plans next to server equipment"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -710,8 +710,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-xl">
                 <img
-                  src="/images/cloud/cloud_compute_storage.png"
-                  alt="Enterprise Infrastructure, Compute & Storage Design - Workstations, high-density server racks, cloud orchestrators, and multi-device telemetry"
+                  src="/images/module-sections/cloud-capacity.webp"
+                  alt="A technician checking equipment inside a data center"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
@@ -802,8 +802,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-cyan-500/30 bg-slate-950 aspect-[4/3] group shadow-2xl">
                 <img
-                  src="/images/cloud/cloud_networking_connectivity.png"
-                  alt="Cloud Networking & Connectivity Architecture - Central mesh cloud connected to distributed server cabinets and datacenter nodes"
+                  src="/images/module-sections/cloud-networking.webp"
+                  alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                 />
                 <div className="absolute bottom-4 left-4 right-4 p-3 rounded-xl bg-slate-900/90 backdrop-blur-md border border-cyan-500/40 space-y-1 select-text">
@@ -1035,8 +1035,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               <div className="lg:col-span-5 relative">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/cloud_security_trust_boundaries.png"
-                    alt="Security Architecture & Trust Boundaries - Executive security council with holographic shield and document lock in command center"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -1123,8 +1123,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/cloud_resilience_recovery.png"
-                    alt="Resilience, Observability & Recovery Architecture - Global digital earth, space rocket launch, server infrastructure, and telemetry circuits"
+                    src="/images/module-sections/change-management.webp"
+                    alt="Colleagues reviewing a planned change at a project board"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -1226,8 +1226,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/5] bg-slate-950 group shadow-md">
                   <img
-                    src="/images/cloud/cloud_architecture_governance.png"
-                    alt="Architecture Governance, Standards & Evolution - AI Code Generator holographic interface with robotic engineering assistant"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />

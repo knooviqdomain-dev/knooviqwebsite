@@ -511,8 +511,8 @@ export const BusinessIntelligencePage: React.FC<BusinessIntelligencePageProps> =
         {/* Full-Bleed 16:9 Panoramic Image - 100% Clear with Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/business-intelligence/enterprise_bi_augmented_analytics_hero.jpg"
-            alt="Enterprise Business Intelligence & Augmented Analytics Collaborative Cockpit"
+            src="/images/module-heroes/data-analytics.webp"
+            alt="Analysts reviewing business data together"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -554,8 +554,8 @@ export const BusinessIntelligencePage: React.FC<BusinessIntelligencePageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/business-intelligence/enterprise_bi_augmented_analytics_hero.jpg"
-                alt="Enterprise Business Intelligence & Augmented Analytics - Architecture Blueprint"
+                src="/images/module-heroes/data-analytics.webp"
+                alt="Analysts reviewing business data together"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -673,8 +673,8 @@ export const BusinessIntelligencePage: React.FC<BusinessIntelligencePageProps> =
               >
                 {/* IMAGE 4: Full box fit, no frame */}
                 <img
-                  src="/images/business-intelligence/architecting_nextgen_enterprise_bi.jpg"
-                  alt="Architecting Next-Generation Enterprise Business Intelligence"
+                  src="/images/module-sections/change-management.webp"
+                  alt="Colleagues reviewing a planned change at a project board"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 
@@ -1116,8 +1116,8 @@ export const BusinessIntelligencePage: React.FC<BusinessIntelligencePageProps> =
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/business-intelligence/augmented_analytics.jpg"
-                    alt="Enterprise Augmented Business Intelligence Architecture Blueprint"
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

@@ -412,8 +412,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/system_conversion_hero_widescreen.jpg"
-            alt="SAP ECC to S/4HANA System Conversion"
+            src="/images/module-heroes/it-operations.webp"
+            alt="IT staff monitoring systems at an operations desk"
             className="w-full h-full object-cover object-top lg:object-[80%_top] brightness-105 contrast-105 select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -479,8 +479,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/system_conversion_hero_widescreen.jpg"
-                  alt="SAP ECC to S/4HANA System Conversion showing automated document and ledger transfer from ECC to S/4HANA"
+                  src="/images/module-heroes/it-operations.webp"
+                  alt="IT staff monitoring systems at an operations desk"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -581,8 +581,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
 
                 <div className="relative p-2.5 bg-[#060D1A]">
                   <img
-                    src="/images/system_conversion_sum_dmo_engine.jpg?v=2"
-                    alt="SAP Software Update Manager SUM 2.0 with Database Migration Option DMO technical architecture showing AnyDB to SAP HANA 2.0 conversion"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none rounded-2xl" />
@@ -953,8 +953,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
 
                 <div className="p-2.5 bg-[#060D1A]">
                   <img
-                    src="/images/system_conversion_command_cockpit.jpg?v=2"
-                    alt="SAP Enterprise Migration Command Cockpit displaying Software Update Manager 2.0 conversion progress and ACDOCA table conversion"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
@@ -1037,8 +1037,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
 
             <div className="relative p-2.5 bg-[#060D1A]">
               <img
-                src="/images/system_conversion_business_success.jpg"
-                alt="Executive boardroom and enterprise operations center celebrating successful SAP S/4HANA system conversion go-live with 4x accelerated closing and zero transaction loss"
+                src="/images/module-sections/cloud-migration.webp"
+                alt="Engineers working with server hardware during a migration"
                 className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[420px] object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-102"
               />
             </div>

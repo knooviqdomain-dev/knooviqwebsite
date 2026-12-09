@@ -189,7 +189,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Subsurface Assets',
       desc: 'Serial number level tracking of rotary steerable systems and MWD pulser units, calculating cumulative rotating hours and downhole shock degradation.',
       tech: 'SAP EAM Equipment Serialization',
-      image: '/images/energy-services/downhole_tool_serialization_rul.jpg',
+      image: '/images/module-sections/factory-inspection.webp',
       icon: Gauge
     },
     {
@@ -225,7 +225,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Revenue Recognition',
       desc: 'Instant translation of signed wellsite e-tickets into approved customer invoices based on complex Master Services Agreement (MSA) pricing schedules.',
       tech: 'SAP S/4HANA Sales & Billing',
-      image: '/images/energy-services/sap_s4hana_dynamic_rate_cards_invoicing.png',
+      image: '/images/module-sections/finance-operations.webp',
       icon: RefreshCw
     }
   ];
@@ -317,7 +317,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'OFS-02',
       title: 'Downhole Motor & MWD Serialization Tracker',
       description: 'End-to-end serialized life tracking for mud motors, rotary steerables, and drill bits, tracking downhole rotating hours and shock telemetry.',
-      image: '/images/energy-services/downhole_motor_mwd_serialization_tracker.png',
+      image: '/images/module-heroes/oil-gas.webp',
       highlights: ['Rotating Hour Accumulation Logs', 'Magnetic Particle NDT Inspection', 'Fatigue-Based Workshop Teardowns']
     },
     {
@@ -347,7 +347,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'OFS-05',
       title: 'Master Service Agreement (MSA) Price Books',
       description: 'Multi-customer price book engine managing rig day-rates, directional drilling hourly charges, mud chemical markups, and standby fees.',
-      image: '/images/energy-services/sap_s4hana_dynamic_rate_cards_invoicing.png',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['Customer-Specific Contract Rates', 'Automated Standby & NPT Billing', 'Universal Ledger Reconciliation']
     },
     {
@@ -506,8 +506,8 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/energy-services/energy_services_hero_widescreen.jpg"
-            alt="Intelligent ERP for Energy & Oilfield Services"
+            src="/images/module-heroes/oil-gas.webp"
+            alt="A refinery technician inspecting plant equipment"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -554,8 +554,8 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/energy-services/energy_services_hero_widescreen.jpg"
-                alt="Intelligent ERP for Energy & Oilfield Services"
+                src="/images/module-heroes/oil-gas.webp"
+                alt="A refinery technician inspecting plant equipment"
                 className="w-full h-auto block select-none"
               />
             </div>

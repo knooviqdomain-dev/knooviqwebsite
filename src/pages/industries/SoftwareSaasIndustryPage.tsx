@@ -179,7 +179,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       sublabel: 'Idempotent Telemetry',
       desc: 'Stream high-velocity API calls, data throughput, and compute seconds into real-time convergent charging mediation with sub-second latency.',
       tech: 'SAP BTP Event Mesh',
-      image: '/images/saas_journey_usage_ingestion.jpg',
+      image: '/images/module-sections/data-workflow.webp',
       icon: Zap
     },
     {
@@ -188,7 +188,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       sublabel: 'Coterminous Align',
       desc: 'Unify tiered subscriptions, seat licenses, minimum commitments, and add-on upgrades into automated coterminous contract lifecycles.',
       tech: 'SAP Subscription Billing',
-      image: '/images/saas_journey_subscription_terms.png',
+      image: '/images/module-heroes/customer-experience.webp',
       icon: FileCheck
     },
     {
@@ -197,7 +197,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       sublabel: 'Unified Billing Core',
       desc: 'Consolidate flat recurring fees, dynamic usage overages, and partner add-ons on a single transparent enterprise billing statement.',
       tech: 'SAP Convergent Invoicing',
-      image: '/images/saas_journey_convergent_invoicing.jpg',
+      image: '/images/module-sections/document-review.webp',
       icon: CreditCard
     },
     {
@@ -206,7 +206,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       sublabel: 'ASC 606 / IFRS 15',
       desc: 'Automate standalone selling price (SSP) allocation, contract liability schedules, and cumulative catch-ups for mid-term amendments.',
       tech: 'SAP Revenue Accounting (RAR)',
-      image: '/images/saas_journey_revenue_accounting.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: ShieldCheck
     },
     {
@@ -224,7 +224,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       sublabel: 'ARR & NRR Analytics',
       desc: 'Deliver real-time Net Retention Rate, customer lifetime value, and cohort margins reconciled directly against general ledgers.',
       tech: 'SAP Analytics Cloud',
-      image: '/images/saas_journey_cohort_telemetry.png',
+      image: '/images/module-heroes/data-analytics.webp',
       icon: BarChart3
     }
   ];
@@ -306,7 +306,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: CreditCard,
       title: 'Enterprise Subscription Core',
       description: 'Manage complex recurring billing plans, annual advance invoices, coterminous add-ons, and payment gateway collections on Clean Core.',
-      image: '/images/saas_solution_enterprise_subscription_core.jpg',
+      image: '/images/module-heroes/enterprise-erp.webp',
       highlights: ['Seat & Tier Plans', 'Coterminous Alignment', 'Consolidated Statements', 'Gateway Auto-Settlement']
     },
     {
@@ -316,7 +316,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: Zap,
       title: 'High-Volume Consumption Rating',
       description: 'Capture cloud application telemetry, API calls, and computational consumption, transforming raw usage records into rated line items.',
-      image: '/images/saas_solution_high_volume_rating.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       highlights: ['Idempotent Ingestion', 'Dynamic Volume Tiers', 'Prepaid Drawdowns', 'Real-Time Quota Triggers']
     },
     {
@@ -326,7 +326,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: ShieldCheck,
       title: 'Automated ASC 606 Revenue RAR',
       description: 'Comply effortlessly with statutory revenue recognition standards through automated contract allocation, SSP scheduling, and catch-ups.',
-      image: '/images/saas_solution_automated_asc606_rar.png',
+      image: '/images/module-heroes/automation.webp',
       highlights: ['Automated SSP Allocations', 'Contract Asset/Liability', 'Cumulative Catch-Ups', 'Audit-Ready Reporting']
     },
     {
@@ -347,7 +347,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: Database,
       title: 'Prepaid Commitments & Drawdowns',
       description: 'Manage enterprise prepaid consumption commitments, burndown drawdowns, and use-it-or-lose-it expiration schedules with full transparency.',
-      image: '/images/saas_solution_prepaid_commitments.png',
+      image: '/images/module-details/billing-operations.webp',
       highlights: ['Enterprise Burndown', 'Prepaid Balance Ledger', 'Expiration Schedules', 'Self-Service Telemetry']
     },
     {
@@ -357,7 +357,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: Split,
       title: 'Multi-Party Marketplace RevShare',
       description: 'Calculate and distribute developer royalties, agency commissions, and cloud platform revenue splits across multi-sided marketplaces.',
-      image: '/images/saas_solution_marketplace_revshare.png',
+      image: '/images/module-details/store-inventory.webp',
       highlights: ['Developer Royalty Splits', 'Self-Invoicing Portals', 'Tax Withholding Rules', 'Consolidated Ledgers']
     },
     {
@@ -367,7 +367,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: RefreshCw,
       title: 'Smart Dunning & Churn Defense',
       description: 'Defend recurring ARR against card expirations and network declines using intelligent multi-attempt retry schedules and card updaters.',
-      image: '/images/saas_solution_smart_dunning_churn.png',
+      image: '/images/module-sections/data-workflow.webp',
       highlights: ['Tokenized Card Updaters', 'Smart Decline Retries', 'Dunning Email Sequences', 'Card Updater Portal']
     },
     {
@@ -377,7 +377,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: Sliders,
       title: 'Real-Time Usage Alerts & Tiers',
       description: 'Trigger automated customer notifications and in-app upgrade prompts when usage reaches commitment thresholds, driving expansion.',
-      image: '/images/saas_solution_usage_alerts_tiers.png',
+      image: '/images/module-heroes/finance.webp',
       highlights: ['Real-Time Quota Triggers', 'Automated Tier Step-Ups', 'In-App Upgrade Webhooks', 'Overage Buffer Policies']
     },
     {
@@ -387,7 +387,7 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
       icon: BarChart3,
       title: 'SaaS Unit Economics & Cockpit',
       description: 'Deliver real-time Net Retention Rate (NRR), customer lifetime value (LTV), and cohort margin visibility directly linked to hosting ledgers.',
-      image: '/images/saas_solution_unit_economics_cockpit.png',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['Real-Time NRR Tracking', 'Cohort Gross Margins', 'Cloud Cost Attribution', 'Predictive Churn Alerts']
     }
   ];
@@ -467,8 +467,8 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
         {/* Full-Bleed Enterprise SaaS Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/software_saas_erp_hero.jpg" 
-            alt="Intelligent ERP for Software & SaaS" 
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-center lg:object-right"
           />
         </div>
@@ -510,8 +510,8 @@ export const SoftwareSaasIndustryPage: React.FC<SoftwareSaasIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/software_saas_erp_hero.jpg"
-                alt="Intelligent ERP for Software & SaaS"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-auto block select-none"
               />
             </div>

@@ -148,7 +148,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
       tag: 'DISC-04',
       title: 'Inline Machine Vision & Defect Containment',
       description: 'AI vision camera integration verifying dimensional tolerances and surface finishes, triggering immediate automated rework routing.',
-      image: '/images/discrete/inline_machine_vision_defect_containment.png',
+      image: '/images/module-sections/factory-inspection.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['AI Vision Defect Inspection', 'Automated Rework Routing', 'Statistical Process Control']
     },
@@ -278,8 +278,8 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/discrete/discrete_manufacturing_hero.jpg" 
-            alt="Intelligent ERP for Discrete Manufacturing Smart Factory" 
+            src="/images/module-heroes/industrial-manufacturing.webp"
+            alt="Engineers inspecting a factory assembly line"
             className="w-full h-full object-cover object-[center_30%] lg:object-[65%_35%] filter brightness-[1.04] contrast-[1.03]"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase vibrant facility on right */}
@@ -321,8 +321,8 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/discrete/discrete_manufacturing_hero.jpg"
-                alt="Intelligent ERP for Discrete Manufacturing - Architecture Blueprint"
+                src="/images/module-heroes/industrial-manufacturing.webp"
+                alt="Engineers inspecting a factory assembly line"
                 className="w-full h-auto block select-none"
               />
             </div>

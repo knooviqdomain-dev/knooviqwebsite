@@ -40,8 +40,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/sap_hana_in_memory_analytics_hero.jpg"
-            alt="SAP HANA Silicon In-Memory Analytics Platform"
+            src="/images/module-heroes/data-analytics.webp"
+            alt="Analysts reviewing business data together"
             className="w-full h-full object-cover object-center select-none"
           />
         </div>
@@ -110,8 +110,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/sap_hana_in_memory_analytics_hero.jpg"
-                  alt="SAP HANA Silicon In-Memory Analytics Platform"
+                  src="/images/module-heroes/data-analytics.webp"
+                  alt="Analysts reviewing business data together"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -189,8 +189,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-64">
                 <img
-                  src="/images/sap_hana_columnar_in_memory_database.png"
-                  alt="Why Columnar In-Memory Defeats Traditional Disk Databases - SAP HANA Architecture"
+                  src="/images/module-heroes/data-analytics.webp"
+                  alt="Analysts reviewing business data together"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -252,8 +252,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_hana_vector_engine.png"
-                    alt="SAP HANA Vector Engine for GenAI"
+                    src="/images/module-sections/data-controls.webp"
+                    alt="Analysts checking a data report against a printed checklist"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -284,8 +284,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_hana_spatial_gis_engine.png"
-                    alt="Spatial GIS Engine"
+                    src="/images/module-details/construction-planning.webp"
+                    alt="Civil engineers surveying a highway construction site"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -316,8 +316,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="/images/sap_hana_property_graph_engine.png"
-                    alt="Property Graph Engine"
+                    src="/images/module-details/financial-review.webp"
+                    alt="A treasury specialist reviewing financial statements at a workstation"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -348,8 +348,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
               <div>
                 <div className="h-44 w-full relative overflow-hidden bg-slate-950">
                   <img
-                    src="/images/sap_hana_predictive_analysis_pal.jpg"
-                    alt="Predictive Analysis Library PAL"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover object-center"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -404,8 +404,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md aspect-[16/9] w-full bg-slate-900">
                 <img
-                  src="/images/sap_hana_memory_sizing_s4hana_workload.png"
-                  alt="SAP HANA Certified Memory Sizing & S/4HANA Workload Benchmarks"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center select-none"
                 />
               </div>
@@ -485,8 +485,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-60">
                 <img
-                  src="/images/sap_hana_property_graph_engine.png"
-                  alt="Operations Control & Analytics Center"
+                  src="/images/module-sections/finance-operations.webp"
+                  alt="Finance staff reconciling invoices and records"
                   className="w-full h-full object-cover"
                 />
               </div>

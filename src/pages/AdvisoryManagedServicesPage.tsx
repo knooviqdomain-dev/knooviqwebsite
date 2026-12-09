@@ -141,8 +141,8 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
 
                 <div className="p-2.5 bg-[#071324]">
                   <img
-                    src="/images/advisory_hero_consulting.jpg"
-                    alt="Knooviq senior SAP consultants and technology architects reviewing enterprise landscape architecture and digital operations"
+                    src="/images/module-heroes/business-advisory.webp"
+                    alt="Advisors working with a client around a meeting table"
                     className="w-full h-[280px] sm:h-[340px] object-cover rounded-xl transition-transform duration-700 group-hover:scale-102"
                   />
                   <div className="mt-3 p-3 rounded-lg bg-slate-900/80 border border-slate-800 text-xs text-slate-300 flex items-center justify-between">
@@ -487,8 +487,8 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
                   <img
-                    src="/images/sap_data_migration_pipeline.jpg"
-                    alt="Clean enterprise solution architecture connecting SAP, cloud, applications, data, and business systems"
+                    src="/images/module-sections/cloud-networking.webp"
+                    alt="Technicians checking fiber connections in a server rack"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>
@@ -754,8 +754,8 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
                   <img
-                    src="/images/sap_btp_command_center.jpg"
-                    alt="Professional SAP application monitoring center with dashboards, alerts, performance graphs, and system status"
+                    src="/images/module-sections/workplace-collaboration.webp"
+                    alt="Colleagues reviewing an operational process at a desk"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>
@@ -1029,8 +1029,8 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
                   <img
-                    src="/images/system_conversion_dmo_pipeline.jpg"
-                    alt="Modern SAP technical operations environment showing servers, databases, cloud infrastructure, monitoring, and security"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>

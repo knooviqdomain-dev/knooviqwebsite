@@ -127,7 +127,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Server administration, operating environment maintenance, and compute resource oversight.',
       description:
         'We manage physical bare-metal and hypervisor compute fleets to ensure consistent execution environments. Our operations encompass hardware health oversight, operating system maintenance, patch scheduling, and coordination with application teams to maintain steady server performance.',
-      image: '/images/cloud/infra_ops_server_compute.png',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Physical server hardware diagnostic reviews, firmware patch management, and component health monitoring',
         'Operating system administration across enterprise Linux distributions and Windows Server platforms',
@@ -142,7 +142,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Network health oversight, connectivity validation, and device configuration management.',
       description:
         'Our network operations focus on maintaining stable, secure connectivity across local enterprise networks, data center fabrics, and external cloud interconnects. We monitor link health, manage network device configurations, and coordinate rapid triage when connectivity degradation occurs.',
-      image: '/images/cloud/infra_ops_network.png',
+      image: '/images/module-sections/cloud-networking.webp',
       points: [
         'Continuous link health monitoring across switches, routers, firewalls, and cloud direct connections',
         'Network device configuration backup, baseline version control, and change validation',
@@ -172,7 +172,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Virtual machine administration, host resource balancing, and cloud infrastructure oversight.',
       description:
         'We support virtualized and cloud-connected infrastructure across VMware, Hyper-V, and public hyperscaler environments. Our team coordinates host resource allocations, virtual machine lifecycles, and cloud compute instances to maintain operational consistency across heterogeneous environments.',
-      image: '/images/cloud/infra_ops_virtualization.png',
+      image: '/images/module-sections/cloud-networking.webp',
       points: [
         'Hypervisor cluster management, virtual machine sizing, and dynamic host load balancing',
         'Operational oversight of cloud compute instances, virtual private clouds (VPCs), and managed services',
@@ -378,8 +378,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/infra_ops_hero_wide.jpg"
-            alt="Enterprise Infrastructure Operations Datacenter"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -421,8 +421,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/infra_ops_hero_wide.jpg"
-                alt="Infrastructure Operations - Enterprise Datacenter and Hybrid Operations Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -974,8 +974,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
           {/* Dedicated Architecture Image Card */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[4/5] sm:aspect-[16/7] group">
             <img
-              src="/images/cloud/infra_ops_architecture.jpg"
-              alt="Connected enterprise infrastructure architecture across physical, virtual, and cloud systems"
+              src="/images/module-sections/cyber-monitoring.webp"
+              alt="Security analysts working at an operations center"
               className="w-full h-full object-cover object-top sm:object-center group-hover:scale-102 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#050B17]/95 via-[#050B17]/40 to-transparent pointer-events-none" />
@@ -1219,8 +1219,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/cloud/infra_ops_hero_wide.jpg"
-                alt="Infrastructure Operations"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

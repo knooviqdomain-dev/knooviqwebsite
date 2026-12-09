@@ -506,8 +506,8 @@ export const DataQualityPage: React.FC<DataQualityPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/data-quality/enterprise_quality_observability_hero.png"
-            alt="Enterprise Data Quality Control Center and Autonomous Observability Fabric"
+            src="/images/module-heroes/data-governance.webp"
+            alt="A team reviewing audit records at a meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -548,8 +548,8 @@ export const DataQualityPage: React.FC<DataQualityPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/data-quality/enterprise_quality_observability_hero.png"
-                alt="Enterprise Data Quality & Autonomous Observability - Architecture Blueprint"
+                src="/images/module-heroes/data-governance.webp"
+                alt="A team reviewing audit records at a meeting table"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -667,8 +667,8 @@ export const DataQualityPage: React.FC<DataQualityPageProps> = ({
               >
                 {/* IMAGE 5: Full box fit, no frame */}
                 <img
-                  src="/images/data-quality/architecting_autonomous_quality_fabric.png"
-                  alt="Architecting the Autonomous Data Quality & Observability Fabric"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 
@@ -1110,8 +1110,8 @@ export const DataQualityPage: React.FC<DataQualityPageProps> = ({
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/data-quality/remediation_mesh.jpg"
-                    alt="Enterprise Data Quality Self-Healing Remediation Mesh and Ingestion Firewalls"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

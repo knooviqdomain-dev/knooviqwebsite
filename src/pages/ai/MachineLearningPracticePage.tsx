@@ -569,8 +569,8 @@ export const MachineLearningPracticePage: React.FC<MachineLearningPracticePagePr
         {/* Full-Screen Static Background Image with Localized Left Scrim (No Image Animation, Uncut from Above & Below) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/machine_learning_hero.png"
-            alt="Enterprise Machine Learning & MLOps"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-[right_20%] lg:object-[right_20%]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -613,8 +613,8 @@ export const MachineLearningPracticePage: React.FC<MachineLearningPracticePagePr
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/machine_learning_hero.png"
-                alt="Enterprise Machine Learning & Predictive MLOps - Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-right scale-[1.38] origin-right"
               />
             </div>
@@ -752,8 +752,8 @@ export const MachineLearningPracticePage: React.FC<MachineLearningPracticePagePr
             <div className="lg:col-span-6 space-y-3.5">
               <div className="relative h-80 sm:h-96 lg:h-[430px] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group">
                 <img
-                  src="/images/machine_learning_indatabase.png"
-                  alt="Operationalizing In-Database Machine Learning"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1348,8 +1348,8 @@ export const MachineLearningPracticePage: React.FC<MachineLearningPracticePagePr
               {/* Left Column: Visual AI Document Scan (Image 4 of 4 - Zero Dead Space Above or Below) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
                 <img
-                  src="/images/machine_learning_sandbox_execution.jpg"
-                  alt="Enterprise Machine Learning Real-Time Monitoring & Inference Console"
+                  src="/images/module-sections/incident-response.webp"
+                  alt="An operations team coordinating an incident response"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

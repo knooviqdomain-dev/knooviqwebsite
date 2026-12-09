@@ -97,8 +97,8 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/greenfield_clean_slate.jpg"
-            alt="Building a completely new S/4HANA environment from scratch"
+            src="/images/module-heroes/business-planning.webp"
+            alt="Colleagues reviewing demand charts in a planning meeting"
             className="w-full h-full object-cover object-top lg:object-[80%_top] brightness-105 contrast-105 select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -164,8 +164,8 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/greenfield_clean_slate.jpg"
-                  alt="Building a completely new S/4HANA environment from scratch"
+                  src="/images/module-heroes/business-planning.webp"
+                  alt="Colleagues reviewing demand charts in a planning meeting"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -238,8 +238,8 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
                 <div className="relative p-2.5 bg-slate-950">
                   <div className="relative overflow-hidden rounded-2xl border border-slate-800 bg-[#06101E] flex items-center justify-center">
                     <img
-                      src="/images/sap_greenfield_enterprise_choice.png?v=3"
-                      alt="What is Greenfield & Why High-Growth Enterprises Choose It - Strategic Enterprise Architecture"
+                      src="/images/module-heroes/enterprise-erp.webp"
+                      alt="An implementation team reviewing a workflow in an office"
                       className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>

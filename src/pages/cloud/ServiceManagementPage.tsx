@@ -161,7 +161,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Structured request intake, categorization, approval workflows, and status tracking.',
       description:
         'We help organizations implement structured request management workflows that eliminate lost requests. From initial multi-channel intake and automated categorization to approval routing and resolution verification, requests are handled with consistent precision.',
-      image: '/images/cloud/service_mgmt_request.png',
+      image: '/images/module-sections/service-desk.webp',
       points: [
         'Centralized request portal aggregating inquiries across business units and communication tools',
         'Standardized categorization and severity tagging aligned with pre-agreed service expectations',
@@ -176,7 +176,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service definitions, request options, service ownership, and clear information.',
       description:
         'A comprehensive service catalogue defines the full spectrum of IT services available across the enterprise. We assist teams in cataloguing offerings, documenting service dependencies, defining ownership, and articulating clear fulfillment procedures for end users.',
-      image: '/images/cloud/service_mgmt_catalogue.jpg',
+      image: '/images/module-sections/service-desk.webp',
       points: [
         'Clearly structured service listings outlining request prerequisites, options, and estimated fulfillment times',
         'Explicit ownership assignment connecting every catalog item with responsible technical teams',
@@ -191,7 +191,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service expectations, responsibility alignment, and cross-team communication.',
       description:
         'Effective service delivery requires mutual clarity between technology teams and business units. We help establish realistic service expectations, define communication protocols, and structure regular service review meetings to maintain cross-functional alignment.',
-      image: '/images/cloud/service_mgmt_coordination.jpg',
+      image: '/images/module-sections/service-desk.webp',
       points: [
         'Defined service expectations and operational guidelines tailored to business criticality',
         'Documented communication protocols for scheduled maintenance, service changes, and major events',
@@ -206,7 +206,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Knowledge article organization, documented procedures, and reusable operational guidance.',
       description:
         'Knowledge management transforms individual troubleshooting experience into institutional capability. We structure searchable knowledge repositories, standardize article authoring templates, and maintain verified workarounds to accelerate request fulfillment.',
-      image: '/images/cloud/service_mgmt_knowledge.png',
+      image: '/images/module-sections/service-desk.webp',
       points: [
         'Centralized, searchable knowledge base organizing technical runbooks and user self-help guides',
         'Standardized article curation workflows ensuring documentation is validated, versioned, and current',
@@ -221,7 +221,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service reviews, process documentation, ownership models, and continuous refinement.',
       description:
         'Service management is an evolving discipline. We guide organizations in establishing continuous service improvement (CSI) frameworks, conducting blameless operational retrospectives, analyzing service trends, and refining workflows to sustain operational excellence.',
-      image: '/images/cloud/service_mgmt_governance.jpg',
+      image: '/images/module-sections/service-desk.webp',
       points: [
         'Structured service review framework evaluating fulfillment consistency and process bottlenecks',
         'Periodic operational governance reviews ensuring runbooks, ownership matrices, and tools remain aligned',
@@ -380,8 +380,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/service_mgmt_hero_wide.jpg"
-            alt="Enterprise Service Management Platform"
+            src="/images/module-heroes/it-operations.webp"
+            alt="IT staff monitoring systems at an operations desk"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -423,8 +423,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/service_mgmt_hero_wide.jpg"
-                alt="Service Management - Structured IT Service Delivery Architecture Blueprint"
+                src="/images/module-heroes/it-operations.webp"
+                alt="IT staff monitoring systems at an operations desk"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -1055,8 +1055,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
           {/* Wide Relationship Visual */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[4/5] sm:aspect-[16/7] group">
             <img
-              src="/images/cloud/service_mgmt_across_org.png"
-              alt="Connected enterprise service ecosystem bridging business users, IT support, apps, and infrastructure"
+              src="/images/module-sections/service-desk.webp"
+              alt="IT support staff working at a service desk"
               className="w-full h-full object-cover object-top sm:object-center group-hover:scale-102 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#050B17]/95 via-[#050B17]/40 to-transparent pointer-events-none" />
@@ -1171,8 +1171,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
           <img
-            src="/images/cloud/service_mgmt_closing_banner.jpg"
-            alt="Connected enterprise IT service ecosystem"
+            src="/images/module-sections/workplace-collaboration.webp"
+            alt="Colleagues reviewing an operational process at a desk"
             className="w-full h-full object-cover"
           />
         </div>
@@ -1245,8 +1245,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/cloud/service_mgmt_hero_wide.jpg"
-                alt="Service Management"
+                src="/images/module-heroes/it-operations.webp"
+                alt="IT staff monitoring systems at an operations desk"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

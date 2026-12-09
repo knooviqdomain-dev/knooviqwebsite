@@ -265,8 +265,8 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
         {/* Desktop-Only Panoramic Widescreen Hero Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/generative_ai_hero.jpg"
-            alt="Knooviq Enterprise Generative AI Command Center"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right lg:object-[65%_center] select-none brightness-105 contrast-105"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -296,8 +296,8 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="lg:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/generative_ai_hero.jpg"
-                alt="Knooviq Enterprise Generative AI Command Center - Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -526,8 +526,8 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
               {/* Accompanying Architecture Visual on the Right */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border-2 border-slate-200 shadow-lg">
                 <img
-                  src="/images/generative_ai_knowledge_mesh.jpg"
-                  alt="Enterprise RAG Neural Mesh"
+                  src="/images/module-sections/data-workflow.webp"
+                  alt="Data engineers reviewing a workflow at their workstations"
                   className="w-full h-64 sm:h-72 object-cover rounded-xl"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent pointer-events-none" />
@@ -587,8 +587,8 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
                 {/* Visual Clean Core Automation Preview */}
                 <div className="mb-6 rounded-xl overflow-hidden relative border border-slate-200 h-44 sm:h-52 group/card shadow-sm">
                   <img
-                    src="/images/sap_genai_erp_modernization_clean_core.png"
-                    alt="ERP Modernization & Clean Core Assessment"
+                    src="/images/module-heroes/enterprise-erp.webp"
+                    alt="An implementation team reviewing a workflow in an office"
                     className="w-full h-full object-cover filter brightness-105 contrast-105 group-hover/card:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
@@ -755,8 +755,8 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
               {/* Left Column: Visual Document Intelligence Image Card */}
               <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border-2 border-slate-200 shadow-md group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
                 <img
-                  src="/images/generative_ai_contract_analysis.jpg"
-                  alt="Enterprise Document Intelligence"
+                  src="/images/module-sections/document-review.webp"
+                  alt="An employee scanning paperwork at a desk"
                   className="w-full h-full object-cover rounded-xl transform transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />

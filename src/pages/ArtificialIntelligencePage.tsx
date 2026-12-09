@@ -203,7 +203,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       sublabel: 'Domain Foundation Models',
       desc: 'Private domain-tuned LLMs, dynamic context synthesis, automated document understanding, and enterprise Retrieval-Augmented Generation (RAG).',
       tech: 'Enterprise LLM & RAG',
-      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       icon: Sparkles
     },
     {
@@ -307,7 +307,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'GEN_AGENTS',
       categoryLabel: 'Generative & Agents',
       description: 'Private semantic retrieval synthesizing thousands of internal documents, SOPs, and system manuals into authoritative instant answers.',
-      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       highlights: ['Hybrid Vector Search', 'Zero Hallucination Guard', 'Document Citation Links'],
       icon: Sparkles
     },
@@ -475,8 +475,8 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
         {/* Full-Bleed Enterprise AI Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=2000&q=80"
-            alt="Enterprise Artificial Intelligence Neural Architecture"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-center"
           />
         </div>

@@ -203,7 +203,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       sublabel: 'Primary Logistics',
       tech: 'SAP TM Line-Haul',
       desc: 'Coordinating palletized full-truckload dispatches to master distributors and regional redistribution centers.',
-      image: '/images/consumer_goods_mother_dc_dispatch.jpg',
+      image: '/images/module-sections/warehouse-controls.webp',
       icon: Truck
     },
     {
@@ -212,7 +212,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       sublabel: 'Secondary Stock Pool',
       tech: 'SAP DMS Portal',
       desc: 'Harmonizing inventory positions and electronic advance ship notice validation across stockists without latency.',
-      image: '/images/consumer_goods_distributor_hub.png',
+      image: '/images/module-details/warehouse-distribution.webp',
       icon: Building2
     },
     {
@@ -311,7 +311,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'COMMERCE',
       categoryLabel: 'Trade & Commercial',
       description: 'End-to-end promotional budgeting, scheme formulation, bill-back validation, and rebate clearing on ERP.',
-      image: '/images/consumer_goods_trade_promotion_management.jpg',
+      image: '/images/module-heroes/warehouse-logistics.webp',
       highlights: ['Scheme Rule Engine', 'Automated Claim Settlement', 'Trade Spend ROI Tracking'],
       icon: Sliders
     },
@@ -341,7 +341,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'Unified sales, operations, and inventory planning aligning plant packaging lines with field demand signals.',
-      image: '/images/consumer_goods_integrated_business_planning.png',
+      image: '/images/module-sections/cloud-networking.webp',
       highlights: ['Multi-Echelon Balancing', 'Demand Consensus Modeling', 'Dynamic MRP Live Sync'],
       icon: Workflow
     },
@@ -351,7 +351,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'High-density automated pallet shuttles, cross-dock flow sortation, and serialized pallet tagging on EWM.',
-      image: '/images/consumer_goods_mother_dc_warehouse_automation.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       highlights: ['Cross-Dock Staging', 'Dynamic Wave Allocation', 'Pallet Barcode Harmonization'],
       icon: PackageCheck
     },
@@ -371,7 +371,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Direct EDI electronic order ingestion, automatic fill-rate SLA monitoring, and penalty deduction dispute clearing.',
-      image: '/images/consumer_goods_key_account_modern_trade_hub.jpg',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['EDI Advance Ship Notices', 'Fill-Rate SLA Tracking', 'Deduction Dispute Engine'],
       icon: Users
     },
@@ -481,8 +481,8 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=90" 
-            alt="Consumer Goods Enterprise Logistics & SCM"
+            src="/images/module-heroes/warehouse-logistics.webp"
+            alt="A worker checking a shipment at a warehouse"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -524,8 +524,8 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=90"
-                alt="Intelligent ERP for Consumer Goods - Architecture Blueprint"
+                src="/images/module-heroes/warehouse-logistics.webp"
+                alt="A worker checking a shipment at a warehouse"
                 className="w-full h-auto block select-none"
               />
             </div>

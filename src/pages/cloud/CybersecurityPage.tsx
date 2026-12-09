@@ -127,7 +127,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Evaluate security posture, identify exposure, prioritize risks, and build actionable roadmaps.',
       description:
         'Knooviq helps organizations systematically evaluate their security controls against practical operational risks. We identify critical assets, analyze threat exposure across architecture tiers, evaluate existing preventive safeguards, and translate assessment findings into a prioritized, business-aligned security remediation roadmap.',
-      image: '/images/cloud/cyber_assessment.jpg?v=11',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Security posture assessments evaluating technical controls across on-premise, cloud, and hybrid tiers',
         'Asset discovery and business-criticality classification to focus protection on core revenue drivers',
@@ -142,7 +142,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Identify vulnerabilities, contextualize threats, prioritize by exploitability, and track remediation.',
       description:
         'Managing vulnerabilities requires moving beyond uncurated vulnerability scanner output. We help teams evaluate vulnerability severity by factoring in asset criticality, network exposure, active exploitability, and compensating controls, ensuring technical teams address genuinely dangerous weaknesses first.',
-      image: '/images/cloud/cyber_vulnerability.jpg?v=8',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Continuous vulnerability identification and validation across applications, OS fleets, and container hosts',
         'Risk-based prioritization factoring in real-world exploit availability and asset exposure',
@@ -157,7 +157,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Architect layered preventive, detective, and corrective controls across enterprise technology.',
       description:
         'A single security control should never be the sole barrier between an attacker and critical business data. We help organizations design layered security architectures founded on Zero Trust principles, incorporating strict network segmentation, secure API gateways, mutual TLS, and least-privilege access boundaries.',
-      image: '/images/cloud/cyber_architecture.jpg?v=8',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Enterprise security architecture reviews ensuring controls operate coherently across all tiers',
         'Network micro-segmentation and software-defined perimeter boundaries to prevent lateral movement',
@@ -172,7 +172,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Collect relevant security telemetry, correlate events, identify suspicious activity, and triage alerts.',
       description:
         'Early detection prevents localized anomalies from escalating into enterprise-wide crises. We assist teams in defining meaningful security detection use cases, aggregating audit logs from identity providers, endpoints, and cloud infrastructures into SIEM platforms, and designing structured alert triage workflows.',
-      image: '/images/cloud/cyber_monitoring.jpg?v=8',
+      image: '/images/module-sections/cyber-monitoring.webp',
       points: [
         'Security event collection and normalization across cloud audit trails, firewalls, and endpoints',
         'High-fidelity detection rules tailored to identify unauthorized privilege escalations and data exfiltration',
@@ -187,7 +187,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Prepare incident response plans, classify security threats, contain compromises, and coordinate recovery.',
       description:
         'Cybersecurity incident response requires distinct procedures from routine IT troubleshooting. We help organizations establish dedicated security response frameworks that define incident classification, rapid threat containment protocols, digital evidence preservation, and coordinated communication with executive leadership.',
-      image: '/images/cloud/cyber_incident_response.jpg?v=8',
+      image: '/images/module-sections/incident-response.webp',
       points: [
         'Incident response planning defining severity thresholds, containment procedures, and commander ownership',
         'Threat containment runbooks providing pre-approved steps to isolate compromised hosts and revoke credentials',
@@ -202,7 +202,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       tagline: 'Establish security policies, define accountability, maintain risk registers, and align with frameworks.',
       description:
         'Sustainable cybersecurity requires strong governance and clear organizational ownership. We assist clients in drafting practical security policies, maintaining institutional risk registers, preparing audit evidence, and aligning security controls with recognized industry standards such as ISO/IEC 27001, NIST CSF, and CIS Controls.',
-      image: '/images/cloud/cyber_governance.jpg?v=8',
+      image: '/images/module-sections/cyber-governance.webp',
       points: [
         'Development of practical, readable security policies tailored to enterprise operating models',
         'Security risk registers mapping technical findings, assigned risk owners, and agreed treatment plans',
@@ -474,8 +474,8 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
         {/* 100% Full-Bleed Panoramic Background Image — Spans Corner to Corner */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/cloud/cyber_hero_wide.jpg"
-            alt="Cybersecurity Threat Defense and 24/7 Security Operations Center"
+            src="/images/module-heroes/security-operations.webp"
+            alt="Security analysts reviewing systems on computer monitors"
             className="w-full h-full object-cover object-[72%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -513,8 +513,8 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/cyber_hero_wide.jpg"
-                alt="Cybersecurity Threat Defense and 24/7 Security Operations Center - Architecture Blueprint"
+                src="/images/module-heroes/security-operations.webp"
+                alt="Security analysts reviewing systems on computer monitors"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -645,8 +645,8 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               <div className="lg:col-span-6">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/11] group">
                   <img
-                    src="/images/cloud/cyber_overview.jpg?v=2"
-                    alt="Enterprise security architecture showing connections between applications, identities, cloud perimeters, and governance"
+                    src="/images/module-sections/incident-response.webp"
+                    alt="An operations team coordinating an incident response"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#070E1E]/80 via-transparent to-transparent pointer-events-none" />
@@ -1274,8 +1274,8 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[4/3] group">
                 <img
-                  src="/images/cloud/cyber_environments.jpg?v=3"
-                  alt="Enterprise technology environments connected through security boundaries and shared security governance"
+                  src="/images/module-sections/cyber-monitoring.webp"
+                  alt="Security analysts working at an operations center"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#070E1E] via-[#070E1E]/40 to-transparent pointer-events-none" />
@@ -1606,8 +1606,8 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
           <img
-            src="/images/cloud/cyber_closing_banner.jpg"
-            alt="Enterprise cybersecurity and operational resilience background"
+            src="/images/module-sections/cyber-monitoring.webp"
+            alt="Security analysts working at an operations center"
             className="w-full h-full object-cover"
           />
         </div>

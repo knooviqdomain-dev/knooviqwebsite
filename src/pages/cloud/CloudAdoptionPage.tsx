@@ -217,8 +217,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/cloud/cloud_adoption_hero.png"
-            alt="Move to the Cloud with Confidence"
+            src="/images/module-heroes/enterprise-erp.webp"
+            alt="An implementation team reviewing a workflow in an office"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -247,8 +247,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/cloud_adoption_hero.png"
-                alt="Move to the Cloud with Confidence - Cloud Adoption Architecture Blueprint"
+                src="/images/module-heroes/enterprise-erp.webp"
+                alt="An implementation team reviewing a workflow in an office"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -290,8 +290,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
             onClick={(e) => e.stopPropagation()}
           >
             <img 
-              src="/images/cloud/cloud_adoption_hero.jpg" 
-              alt="Enterprise Cloud Architecture Visualization"
+              src="/images/module-sections/cloud-migration.webp"
+              alt="Engineers working with server hardware during a migration"
               className="max-w-full max-h-[85vh] object-contain rounded-2xl border border-white/20 shadow-2xl"
             />
             <span className="px-4 py-2 rounded-full bg-black/80 border border-white/20 text-xs font-mono font-bold text-cyan-300 backdrop-blur-md shadow-xl text-center">
@@ -564,8 +564,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_migration.jpg"
-                    alt="Enterprise application migration from legacy infrastructure to modern cloud environments"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -833,8 +833,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_platforms.jpg"
-                    alt="A sophisticated multi-cloud infrastructure visualization with interconnected cloud environments"
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -903,8 +903,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_security.jpg"
-                    alt="Enterprise cloud security architecture showing identity controls, protected data flows, and secure infrastructure"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -1081,8 +1081,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_transition.jpg"
-                    alt="Data pipelines and interconnected enterprise workloads moving between legacy systems and cloud infrastructure"
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -1153,8 +1153,8 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_operations.jpg"
-                    alt="Cloud operations engineers examining infrastructure telemetry and resource utilization in a realistic operations environment"
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />

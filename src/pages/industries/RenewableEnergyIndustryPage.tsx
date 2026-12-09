@@ -179,7 +179,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Photovoltaic Assets',
       desc: 'Real-time string combiner monitoring, soiling ratio calculations, and automated tracker pitch adjustments maximizing solar yield.',
       tech: 'IoT Edge & SCADA Integration',
-      image: '/images/renewable-energy/solar_string_central_inverter_predictive_apm_control_room.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       icon: Activity
     },
     {
@@ -188,7 +188,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Onshore & Offshore Wind',
       desc: 'Predictive main bearing temperature analysis, blade pitch vibration monitoring, and automated offshore technician vessel dispatch.',
       tech: 'SAP APM & Digital Twin',
-      image: '/images/renewable-energy/wind_turbine_aerodynamic_twin.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       icon: RefreshCw
     },
     {
@@ -215,7 +215,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Energy Commercialization',
       desc: 'Nodal price reconciliation, day-ahead dispatch balancing, and multi-buyer virtual PPA settlement calculation with zero billing discrepancies.',
       tech: 'SAP S/4HANA Financial Settlement',
-      image: '/images/renewable-energy/automated_ppa_nodal_market_settlements.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       icon: FileText
     },
     {
@@ -224,7 +224,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Sustainability Ledger',
       desc: 'Tamper-proof generation timestamp certification and seamless issuance into international renewable energy attribute tracking systems.',
       tech: 'SAP Sustainability Control Tower',
-      image: '/images/renewable-energy/rec_provenance_sustainability_control_tower.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       icon: ShieldCheck
     }
   ];
@@ -306,7 +306,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-01',
       title: 'Solar String & Central Inverter Predictive APM',
       description: 'Continuous string combiner box telemetry, automated soiling loss estimation, and automated tracker recalibration for maximum solar output.',
-      image: '/images/renewable-energy/solar_string_central_inverter_predictive_apm_control_room.jpg',
+      image: '/images/module-heroes/construction.webp',
       highlights: ['Automated String Fault Isolation', 'Solar Irradiance Degradation Curves', 'Tracker Calibration Work Orders']
     },
     {
@@ -316,7 +316,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-02',
       title: 'Wind Turbine Drivetrain Digital Twin & APM',
       description: 'High-frequency vibration monitoring, main bearing oil particle detection, and offshore technician crew vessel dispatching.',
-      image: '/images/renewable-energy/wind_turbine_drivetrain_digital_twin_apm.jpg',
+      image: '/images/module-sections/urban-facilities.webp',
       highlights: ['Gearbox Vibration Telemetry', 'Blade Pitch Fatigue Analytics', 'Offshore Vessel Scheduling']
     },
     {
@@ -326,7 +326,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-03',
       title: 'BESS State-of-Health & Warranty Protection',
       description: 'Module-level thermal runaway monitoring, cycle depth tracking, and automated capacity degradation documentation for EPC warranties.',
-      image: '/images/renewable-energy/bess_state_of_health_warranty_protection.jpg',
+      image: '/images/module-sections/renewable-maintenance.webp',
       highlights: ['Cell-Level State-of-Health', 'Thermal Runaway Early Warning', 'Warranty Dispute Audit Trail']
     },
     {
@@ -346,7 +346,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-05',
       title: 'Automated PPA & Nodal Market Settlements',
       description: 'Automated settlement billing for physical, synthetic, and sleeved power purchase agreements with real-time ISO/RTO nodal price feeds.',
-      image: '/images/renewable-energy/automated_ppa_nodal_market_settlements.jpg',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['Virtual & Physical PPA Billing', 'Nodal LMP Price Sync', 'Negative Pricing Auto-Curtailment']
     },
     {
@@ -356,7 +356,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-06',
       title: 'REC Provenance & Sustainability Control Tower',
       description: 'Granular hourly renewable energy certificate generation, automated Scope 2 reporting, and retirement governance on international registries.',
-      image: '/images/renewable-energy/rec_provenance_sustainability_control_tower.jpg',
+      image: '/images/module-details/construction-planning.webp',
       highlights: ['24/7 Carbon-Free Energy Matching', 'Automated Registry Submission', 'Auditor-Ready Carbon Ledgers']
     }
   ];
@@ -505,8 +505,8 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/renewable-energy/renewable_energy_hero_widescreen.jpg"
-            alt="Intelligent ERP for Renewable & Clean Energy"
+            src="/images/module-heroes/renewables.webp"
+            alt="Solar panels and wind turbines at a utility installation"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -553,8 +553,8 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/renewable-energy/renewable_energy_hero_widescreen.jpg"
-                alt="Intelligent ERP for Renewable & Clean Energy"
+                src="/images/module-heroes/renewables.webp"
+                alt="Solar panels and wind turbines at a utility installation"
                 className="w-full h-auto block select-none"
               />
             </div>

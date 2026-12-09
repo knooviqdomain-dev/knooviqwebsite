@@ -121,7 +121,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       name: 'Industrial Products',
       tag: 'EQUIPMENT TELEMATICS',
       icon: Factory,
-      image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-details/industrial-safety.webp',
       headline: 'Capital Equipment Lifecycle & Predictive Asset Telematics',
       desc: 'Deliver engineered-to-order (ETO) machinery with embedded IoT sensors, enabling predictive maintenance, field service dispatch, and remote digital twin analytics.',
       kpis: [
@@ -251,7 +251,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'AUTO-02',
       title: 'Connected EV Battery & Powertrain Assembly',
       description: 'Automated battery module cell tracking, high-voltage testing telemetry, and torque verification linked to unique vehicle identification numbers (VIN).',
-      image: 'https://images.unsplash.com/photo-1558441719-aa3445544f50?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/automotive.webp',
       highlights: ['Cell-Level Serialization', 'Torque Gun Telemetry', 'High-Voltage Safety Logs']
     },
     {
@@ -291,7 +291,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'PROC-02',
       title: 'Process Plant Clean-In-Place & Quality Audit',
       description: 'Automated monitoring of CIP wash cycles, temperature curves, and chemical titration logs to prevent cross-contamination in shared vessels.',
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/chemicals.webp',
       highlights: ['Automated CIP Tracking', 'Vessel Cross-Contamination Check', '21 CFR / ISA-88 Ready']
     },
     {
@@ -301,7 +301,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'PROD-01',
       title: 'Heavy Equipment Telematics & Predictive EAM',
       description: 'Embedding vibration, heat, and hydraulic pressure sensors into capital machinery to enable predictive maintenance and avoid field breakdowns.',
-      image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['IoT Sensor Telemetry', 'Predictive Failure Alerts', 'Remote Digital Twins']
     },
     {
@@ -435,8 +435,8 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
         {/* Full-Bleed Enterprise Industrial Background Image with Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2000&q=80" 
-            alt="Intelligent Industrial Robotics & Smart Factory Floor" 
+            src="/images/module-heroes/industrial-manufacturing.webp"
+            alt="Engineers inspecting a factory assembly line"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/80 sm:via-slate-950/60 to-transparent pointer-events-none" />

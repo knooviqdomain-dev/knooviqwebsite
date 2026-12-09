@@ -225,7 +225,7 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
       sublabel: 'Enterprise Grounding',
       desc: 'Connecting dense vector embeddings in SAP HANA Cloud Vector Engine with sparse keyword indices to deliver real-time in-memory semantic document lookups.',
       tech: 'HANA Cloud Vector Engine',
-      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       icon: Database
     },
     {
@@ -261,7 +261,7 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
       sublabel: 'Developer Copilot',
       desc: 'Natural language to Clean Core ABAP, SAP CAP services, and optimized SQL queries, accelerating core modernization sprints.',
       tech: 'Enterprise Coding Engine',
-      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-heroes/software-engineering.webp',
       icon: Workflow
     },
     {
@@ -329,7 +329,7 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
       category: 'RETRIEVAL',
       categoryLabel: 'Retrieval & Context',
       description: 'Unified search index across internal manuals, SharePoint, and ERP documentation returning verified answers with line-item citations.',
-      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       highlights: ['HANA Vector Engine', 'Citation Footnotes', 'Role-Based Filtering'],
       icon: Database
     },
@@ -369,7 +369,7 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
       category: 'MODELS',
       categoryLabel: 'Models & Synthesis',
       description: 'Transform user stories into production-ready ABAP Cloud, CAP CDS definitions, and Fiori UI5 components in minutes.',
-      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/software-engineering.webp',
       highlights: ['ABAP Cloud Ready', 'Automated Unit Tests', 'Clean Core Compliance'],
       icon: Workflow
     },
@@ -601,8 +601,8 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
         {/* Full-Screen Panoramic Widescreen Hero Image (100% Uncut Artwork, Zero Overlap, Crystal Clear) */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/generative_ai_llm_hero.png" 
-            alt="Enterprise Generative AI & Sovereign LLMs"
+            src="/images/module-heroes/software-engineering.webp"
+            alt="Software engineers collaborating at their workstations"
             className="w-full h-full object-cover object-right lg:object-center select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -657,8 +657,8 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/generative_ai_llm_hero.png"
-                alt="Enterprise Generative AI & Sovereign LLMs - Architecture Blueprint"
+                src="/images/module-heroes/software-engineering.webp"
+                alt="Software engineers collaborating at their workstations"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -789,8 +789,8 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
             <div className="lg:col-span-6 space-y-3.5">
               <div className="relative h-80 sm:h-96 lg:h-[430px] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group">
                 <img
-                  src="/images/generative_ai_hero.jpg"
-                  alt="Knooviq Enterprise Generative AI Command Center"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1519,8 +1519,8 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
               {/* Left Column: Natural 5G Knowledge Mesh Architecture (Fits Pure Box Seamlessly) */}
               <div className="lg:col-span-5 relative w-full h-auto lg:h-full min-h-[320px] sm:min-h-[400px] lg:min-h-[480px] p-3 sm:p-5 lg:p-0 flex items-center justify-center bg-gradient-to-b from-[#0d3b6d] via-[#09264f] to-[#002b52] overflow-hidden border-b lg:border-b-0 lg:border-r border-cyan-500/20">
                 <img
-                  src="/images/generative_ai_knowledge_mesh_network.png"
-                  alt="Multi-Model Knowledge Mesh & Clean Core Gateway Network"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-auto max-h-[420px] lg:max-h-none lg:h-full object-contain filter brightness-105 contrast-105 block"
                 />
                 <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-lg bg-slate-950/90 backdrop-blur-md border border-cyan-400/50 text-[10px] sm:text-xs font-mono font-bold text-cyan-300 shadow-sm flex items-center gap-1.5 pointer-events-none z-10">
@@ -1840,8 +1840,8 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
               <div className="lg:col-span-4 relative rounded-xl overflow-hidden border border-cyan-400/40 bg-[#061124] shadow-xl group flex flex-col items-center justify-center p-2.5 sm:p-3 min-h-[260px] sm:min-h-[300px] lg:min-h-[340px]">
                 <div className="relative w-full h-full flex items-center justify-center overflow-hidden rounded-lg">
                   <img
-                    src="/images/generative_ai_contract_policy_analysis.png"
-                    alt="Autonomous Contract & Policy Analysis Across Global Value Chains"
+                    src="/images/module-sections/data-controls.webp"
+                    alt="Analysts checking a data report against a printed checklist"
                     className="w-full h-auto max-h-[320px] sm:max-h-[340px] object-contain rounded-lg drop-shadow-md transform transition-transform duration-700 group-hover:scale-[1.02] filter brightness-105 contrast-105"
                   />
                   <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-[10px] font-mono font-bold text-cyan-300 flex items-center gap-1.5 z-10 shadow-sm pointer-events-none">

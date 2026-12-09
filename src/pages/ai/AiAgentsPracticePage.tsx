@@ -273,7 +273,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Specialized autonomous agents collaborating concurrently, from procurement verification to credit release, with verified message passing.',
       tech: 'Actor Model Swarm Fabric',
       icon: Network,
-      image: '/images/ai_agents_actor_model_swarm_fabric.jpg'
+      image: '/images/module-heroes/it-operations.webp'
     },
     {
       id: 'tool-execution',
@@ -282,7 +282,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Translating model intent into strictly typed JSON RPC parameters, validating against live SAP metadata dictionaries before execution.',
       tech: 'SAP BAPI Gateway',
       icon: Cpu,
-      image: '/images/ai_agents_typed_json_rpc_sap_metadata.png'
+      image: '/images/module-heroes/software-engineering.webp'
     },
     {
       id: 'hitl-gate',
@@ -291,7 +291,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Automatic escalation to corporate stakeholders whenever variance corridors, sovereign budget thresholds, or compliance limits are exceeded.',
       tech: 'Governance Escalation Engine',
       icon: ShieldCheck,
-      image: '/images/ai_agents_stakeholder_escalation_variance.png'
+      image: '/images/module-sections/workplace-collaboration.webp'
     },
     {
       id: 'action-execution',
@@ -309,7 +309,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Complete immutable recording of every intermediate thought step, tool argument, execution result, and user sign-off for corporate compliance.',
       tech: 'Sovereign Telemetry Vault',
       icon: Lock,
-      image: '/images/ai_agents_immutable_audit_logging.png'
+      image: '/images/module-sections/cyber-governance.webp'
     }
   ];
 
@@ -609,7 +609,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       fileInfo: 'Target System: SAP BTP / Sovereign Governance Cloud &bull; Policy: #SOX-404',
       riskLevel: 'ACTIVE ENFORCEMENT',
       riskBadgeColor: 'bg-purple-500/20 text-purple-300 border-purple-500/40',
-      image: '/images/ai_agents_governance_sentinel.png',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       recommendation: 'All autonomous actions validated against enterprise role definitions. Zero segregation of duties violations.',
       findings: [
         {
@@ -660,8 +660,8 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
         {/* Desktop-Only Full-Bleed 16:9 Panoramic Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/ai_agents_hero_widescreen.jpg"
-            alt="Autonomous Enterprise AI Agents"
+            src="/images/module-heroes/automation.webp"
+            alt="Operations staff reviewing paperwork beside a document scanner"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -696,8 +696,8 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/ai_agents_hero_widescreen.jpg"
-                alt="Autonomous Enterprise AI Agents - Architecture Blueprint"
+                src="/images/module-heroes/automation.webp"
+                alt="Operations staff reviewing paperwork beside a document scanner"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -1263,8 +1263,8 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 relative h-72 sm:h-80 lg:h-96 overflow-hidden">
                 <img
-                  src="/images/ai_agents_architecture_mesh.jpg"
-                  alt="Multi-Agent Autonomous Neural Architecture Mesh"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-950/90 hidden lg:block pointer-events-none" />
@@ -1529,7 +1529,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
                 title="Click to view image in full screen"
               >
                 <img
-                  src={auditDocuments[activeDocTab].image || "/images/ai_agents_sandbox_execution.jpg"}
+                  src={auditDocuments[activeDocTab].image || "/images/module-sections/cyber-monitoring.webp"}
                   alt={auditDocuments[activeDocTab].title}
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105 brightness-105 contrast-105"
                 />

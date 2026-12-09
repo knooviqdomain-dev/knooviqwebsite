@@ -114,8 +114,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/cloud/cloud_op_model_hero.png"
-            alt="Design a Cloud Operating Model Built for Enterprise Scale"
+            src="/images/module-heroes/business-planning.webp"
+            alt="Colleagues reviewing demand charts in a planning meeting"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -144,8 +144,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/cloud_op_model_hero.png"
-                alt="Design a Cloud Operating Model Built for Enterprise Scale - Cloud Operating Model Architecture Blueprint"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -540,8 +540,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_op_model_service_delivery.jpg"
-                    alt="Enterprise service delivery illustration showing business teams accessing curated cloud platform services"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -709,8 +709,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_op_model_platform_engineering.jpg"
-                    alt="Technical architecture illustration showing shared cloud platform, reusable infrastructure modules, and deployment pipelines"
+                    src="/images/module-sections/change-management.webp"
+                    alt="Colleagues reviewing a planned change at a project board"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -783,8 +783,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_op_model_financial_mgmt.jpg"
-                    alt="Enterprise architecture visual showing cloud resource ownership connected to finance, engineering, and business functions"
+                    src="/images/module-sections/finance-operations.webp"
+                    alt="Finance staff reconciling invoices and records"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -953,8 +953,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_op_model_security_risk.jpg"
-                    alt="Enterprise responsibility architecture illustration showing shared security responsibilities across platform, application, and risk teams"
+                    src="/images/module-sections/cloud-networking.webp"
+                    alt="Technicians checking fiber connections in a server rack"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />
@@ -1026,8 +1026,8 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_op_model_continuous_improvement.jpg"
-                    alt="Enterprise illustration showing connected teams, knowledge-sharing pathways, and continuous improvement cycles"
+                    src="/images/module-sections/warehouse-controls.webp"
+                    alt="Warehouse staff using a handheld scanner to check a shipment"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />

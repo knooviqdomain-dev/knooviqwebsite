@@ -710,7 +710,7 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
 
             </div>
 
-            {/* Right Column: Premium High-Definition Logistics Cargo Video with Digital Overlay (6 Cols) */}
+            {/* Right Column: Highway dispatch visual */}
             <div className="lg:col-span-6 relative flex items-center justify-center">
               
               <motion.div 
@@ -721,13 +721,13 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
               >
                 {/* Commercial Cargo Logistics Hero Visual */}
                 <img
-                  src="/images/ewaybill_hero_goods_movement.jpg?v=2"
-                  alt="Move Goods. Manage Compliance. Stay in Control."
+                  src="/images/module-heroes/eway-bill-highway.webp"
+                  alt="An orange cargo truck carrying goods on an Indian highway"
                   className="w-full h-[390px] sm:h-[450px] lg:h-[490px] object-cover rounded-3xl group-hover:scale-104 transition-transform duration-700"
                 />
 
-                {/* Transparent Subtle Darkening Gradient */}
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-slate-900/10 pointer-events-none" />
+                {/* Keep the shipment details legible over the road. */}
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 via-30% to-transparent to-65% pointer-events-none" />
 
                 {/* SUBTLE DIGITAL OVERLAY (Transparent Information Layer: Invoice → E-Way Bill → Shipment) */}
                 <div className="absolute top-4 left-4 right-4 z-20 flex items-center justify-between pointer-events-none">
@@ -739,7 +739,7 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
                     <span className="text-emerald-400 font-bold">Shipment</span>
                   </div>
 
-                  <div className="px-2.5 py-1 rounded-lg bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 text-[10px] font-mono font-bold flex items-center gap-1.5">
+                  <div className="px-2.5 py-1 rounded-lg bg-emerald-950/90 border border-emerald-400/40 text-emerald-300 text-[10px] font-mono font-bold flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
                     <span>Active Highway Dispatch</span>
                   </div>

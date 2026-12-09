@@ -574,8 +574,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Process Discovery & Mining Operations */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/process_discovery_mining_hero.jpg"
-            alt="Enterprise Process Discovery & Mining Operations"
+            src="/images/module-heroes/process-improvement.webp"
+            alt="An operations manager and technician checking a factory process"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -610,8 +610,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/process_discovery_mining_hero.jpg"
-                alt="Enterprise Process Discovery & Mining Operations - Architecture Blueprint"
+                src="/images/module-heroes/process-improvement.webp"
+                alt="An operations manager and technician checking a factory process"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -713,8 +713,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
                 title="Click image to advance to next architecture step"
               >
                 <img
-                  src="/images/process_discovery_dark_factory.jpg"
-                  alt="Illuminating Dark Processes & Operational Inefficiencies"
+                  src="/images/module-sections/incident-response.webp"
+                  alt="An operations team coordinating an incident response"
                   className="w-full h-full object-cover object-left sm:object-center select-none transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1177,8 +1177,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
           {/* Architectural Digital Twin Graphic Showcase (Image 3) */}
           <div className="rounded-2xl overflow-hidden shadow-2xl border border-slate-800 bg-slate-950 relative group">
             <img
-              src="/images/process_discovery_architecture_command.png"
-              alt="Enterprise Process Intelligence Architecture Command Center"
+              src="/images/module-sections/workplace-collaboration.webp"
+              alt="Colleagues reviewing an operational process at a desk"
               className="w-full h-[280px] sm:h-[380px] lg:h-[460px] object-cover object-center transform group-hover:scale-[1.01] transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
@@ -1569,8 +1569,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
               {/* Left Column: Visual Process Discovery Scan (Image 4) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
                 <img
-                  src="/images/process_discovery_diagnostic.jpg"
-                  alt="Process Mining Diagnostic Telemetry Graph"
+                  src="/images/module-sections/incident-response.webp"
+                  alt="An operations team coordinating an incident response"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

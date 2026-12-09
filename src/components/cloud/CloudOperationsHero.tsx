@@ -37,7 +37,7 @@ export const CloudOperationsHero: React.FC<CloudOperationsHeroProps> = ({
   secondaryCtaText,
   secondaryCtaAction,
   currentPage,
-  heroImage = 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
+  heroImage = '/images/module-heroes/cloud-infrastructure.webp',
   stats = [
     { label: "Target Availability", value: "99.99%", subtext: "Multi-Zone Resilience" },
     { label: "Interconnect Latency", value: "< 3ms", subtext: "Dedicated 10Gbps Links" },
@@ -54,7 +54,7 @@ export const CloudOperationsHero: React.FC<CloudOperationsHeroProps> = ({
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
             src={heroImage}
-            alt={headline}
+            alt=""
             className="w-full h-full object-cover object-[70%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Directional scrim: smoothly protects text readability on the left while keeping right 50%+ visuals 100% crisp & untouched */}

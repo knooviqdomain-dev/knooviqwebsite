@@ -446,8 +446,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/cloud/azure/azure_hero_datacenter.jpg"
-            alt="Microsoft Azure Enterprise Practice"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -492,8 +492,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/azure/azure_hero_datacenter.jpg"
-                alt="Microsoft Azure Enterprise Practice - Azure Cloud Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -682,8 +682,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
               className="w-full h-[260px] sm:h-[300px] relative bg-slate-950"
             >
               <img
-                src="/images/cloud/azure/azure_architecture_systems.jpg"
-                alt="Unified Multi-Tier Cloud Interconnect - Central cloud infrastructure connected to laptops, smartphones, and distributed management consoles"
+                src="/images/module-sections/cloud-architecture.webp"
+                alt="Cloud architects reviewing plans next to server equipment"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/70 to-transparent flex items-center">
@@ -766,8 +766,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
                   <img
-                    src="/images/cloud/azure/azure_migration_modernize.jpg"
-                    alt="Move to the Cloud with Confidence - Enterprise cloud architect evaluating illuminated cloud network topology and workload telemetry"
+                    src="/images/module-sections/cloud-migration.webp"
+                    alt="Engineers working with server hardware during a migration"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />
@@ -820,8 +820,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
                   <img
-                    src="/images/cloud/azure/azure_security_governance.jpg"
-                    alt="Protect Every Layer of Your Cloud - Secure datacenter servers transmitting encrypted telemetry to multi-layered cloud security envelopes"
+                    src="/images/module-sections/cyber-monitoring.webp"
+                    alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />
@@ -1020,8 +1020,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
                   <img
-                    src="/images/cloud/azure/azure_app_engineering.jpg"
-                    alt="Engineer Applications for the Next Stage - Autonomous ChatGPT and Claude AI agents engineering next-generation application architectures"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />
@@ -1148,8 +1148,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg aspect-video lg:aspect-square bg-slate-950"
               >
                 <img
-                  src="/images/cloud/azure/azure_data_analytics_ai.jpg"
-                  alt="Scalable Data Governance & Responsible AI - Cybernetic AI interface with holographic GPT-4 neural parameters and data governance metadata"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1286,8 +1286,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
                   <img
-                    src="/images/cloud/azure/azure_cloud_operations.jpg"
-                    alt="Operate Azure with Clarity and Control - Azure Active Directory diamond network topology, biometric zero-trust shield, and enterprise server clusters"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />

@@ -182,7 +182,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'Program Milestone Control',
       desc: 'Earned Value Management (EVM), WBS budgeting, and contract milestone tracking compliant with ANSI/EIA-748 and DFARS.',
       tech: 'SAP Project Systems (PS)',
-      image: '/images/aerospace_defense_program_planning_evm.png',
+      image: '/images/module-heroes/business-planning.webp',
       icon: BarChart3
     },
     {
@@ -191,7 +191,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'MRO Inbound Inspection',
       desc: 'Aircraft logbooks, teardown condition reports, logbook cross-checks, and service bulletin compliance audits.',
       tech: 'SAP Complex Maintenance MRO',
-      image: '/images/aerospace_rotable_induction_triage.png',
+      image: '/images/module-heroes/technology-hardware.webp',
       icon: RefreshCw
     },
     {
@@ -209,7 +209,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'Export Data Protection',
       desc: 'Role-based technical data access firewalls restricting engineering drawings, work cards, and defense specs to authorized personnel.',
       tech: 'SAP BTP Defense Vault',
-      image: '/images/aerospace/aerospace_itar_defense_vault.png',
+      image: '/images/module-sections/cyber-governance.webp',
       imagePosition: 'object-[center_top]',
       icon: ShieldCheck
     },
@@ -309,7 +309,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'MRO_OPERATIONS',
       categoryLabel: 'Hangar & MRO Operations',
       description: 'Closed-loop repair, overhaul, and pool management tracking rotable engines and avionics with flight hours and cycles.',
-      image: '/images/aerospace_rotable_induction_triage.png',
+      image: '/images/module-heroes/aerospace.webp',
       highlights: ['Flight Hour & Cycle Ingestion', 'Rotable Pool Sizing', 'Shop Work Scope Authoring'],
       icon: RefreshCw
     },
@@ -319,7 +319,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'DEFENSE_PROGRAMS',
       categoryLabel: 'Defense & Programs',
       description: 'Zero-trust defense data architecture restricting CAD models, repair drawings, and technical manuals by nationality and clearance.',
-      image: '/images/aerospace/aerospace_itar_defense_vault.png',
+      image: '/images/module-sections/data-workflow.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['US-Persons Access Enclaves', 'End-User Verification Gates', 'Immutable Export Audit Logs'],
       icon: ShieldCheck
@@ -350,7 +350,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'DEFENSE_PROGRAMS',
       categoryLabel: 'Defense & Programs',
       description: 'ANSI/EIA-748 compliant budgeting linking Work Breakdown Structure (WBS) milestones, planned costs, and actual labor burn.',
-      image: '/images/aerospace_defense_program_planning_evm.png',
+      image: '/images/module-details/aircraft-service.webp',
       highlights: ['BCWS / BCWP / ACWP Calculations', 'Schedule Variance Tracking', 'DCAA-Ready Reporting'],
       icon: BarChart3
     },
@@ -360,7 +360,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'AIRWORTHINESS',
       categoryLabel: 'Airworthiness & Safety',
       description: 'Tail-number level configuration control managing engineering changes, Airworthiness Directives (AD), and Service Bulletins (SB).',
-      image: '/images/aerospace/aerospace_as_designed_as_maintained_cmii.jpg',
+      image: '/images/module-sections/data-controls.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['Tail-Number CMII Baseline', 'Service Bulletin Compliance', 'Airworthiness Directive Audits'],
       icon: Workflow
@@ -381,7 +381,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'MRO_OPERATIONS',
       categoryLabel: 'Hangar & MRO Operations',
       description: 'Machine learning forecasting shop teardown discoveries, non-destructive testing (NDT) bottlenecks, and delivery commitments.',
-      image: '/images/aerospace/aerospace_mro_turnaround_time_tat_ai.jpg',
+      image: '/images/module-heroes/airport.webp',
       imagePosition: 'object-center',
       highlights: ['TAT Prediction Models', 'NDT Bottleneck Isolation', 'Overhaul Labor Leveling'],
       icon: Sparkles
@@ -392,7 +392,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'DEFENSE_PROGRAMS',
       categoryLabel: 'Defense & Programs',
       description: 'Secure B2B collaboration portals for tier-1 and tier-2 defense suppliers with automated quality acceptance and delivery sync.',
-      image: '/images/aerospace/aerospace_defense_subcontractor_network.jpg',
+      image: '/images/module-heroes/business-planning.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['First Article Inspection (AS9102)', 'CMMC Security Standards', 'Supplier Quality Scorecards'],
       icon: Factory
@@ -482,8 +482,8 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
         {/* Full-Bleed Enterprise Aerospace Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/aerospace_defense_mro_hero.png" 
-            alt="Aerospace Hangar and Defense Aviation Facility Atmosphere" 
+            src="/images/module-heroes/aerospace.webp"
+            alt="Aircraft maintenance inside an airport hangar"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -525,8 +525,8 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/aerospace_defense_mro_hero.png"
-                alt="Aerospace Hangar and Defense Aviation Facility Atmosphere"
+                src="/images/module-heroes/aerospace.webp"
+                alt="Aircraft maintenance inside an airport hangar"
                 className="w-full h-auto block select-none"
               />
             </div>

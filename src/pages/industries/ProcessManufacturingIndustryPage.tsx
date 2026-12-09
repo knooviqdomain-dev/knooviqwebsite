@@ -130,7 +130,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-02',
       title: 'Paperless Electronic Batch Records (EBR)',
       description: 'Streamlined digital batch execution with barcode-verified raw material additions, automated in-process test results, and e-signatures.',
-      image: '/images/process_electronic_batch_records.jpg',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['21 CFR Part 11 Compliant', 'Dual-Witness Verification', 'Instant Exception Review']
     },
     {
@@ -140,7 +140,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-03',
       title: 'Vessel Clean-In-Place (CIP) & Sterilization Log',
       description: 'Automated tracking of CIP wash temperatures, flow rates, and chemical rinse conductivity to certify vessel cleanliness before new batch charging.',
-      image: '/images/process_vessel_cip_sterilization.png',
+      image: '/images/module-details/industrial-safety.webp',
       highlights: ['Automated CIP Telemetry', 'Contamination Prevention', 'Vessel History Tracking']
     },
     {
@@ -150,7 +150,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-04',
       title: 'Tank Farm Inventory & Continuous Material Balance',
       description: 'Real-time telemetry from storage silos, cryogenic tanks, and pipeline flowmeters, reconciling physical volumes with book inventory.',
-      image: '/images/process_tank_farm_material_balance.png',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['Continuous Level Sensors', 'Pipeline Mass Balance', 'Co-Product Allocation']
     },
     {
@@ -278,8 +278,8 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/process/process_manufacturing_hero.jpg" 
-            alt="Process Manufacturing Cleanroom Automated Processing & Quality Inspection Team" 
+            src="/images/module-heroes/process-improvement.webp"
+            alt="An operations manager and technician checking a factory process"
             className="w-full h-full object-cover object-[center_35%] lg:object-[68%_35%] filter brightness-[1.04] contrast-[1.03]"
           />
           {/* Targeted cinematic gradient scrim: left dark for crisp text readability, right side clear, sharp and bright */}
@@ -321,8 +321,8 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/process/process_manufacturing_hero.jpg"
-                alt="Intelligent ERP for Process Manufacturing - Architecture Blueprint"
+                src="/images/module-heroes/process-improvement.webp"
+                alt="An operations manager and technician checking a factory process"
                 className="w-full h-auto block select-none"
               />
             </div>

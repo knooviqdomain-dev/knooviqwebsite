@@ -194,7 +194,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Web & Channels',
       desc: 'Headless storefronts, multi-tenant catalog orchestration, and centralized live stock allocation across channels.',
       tech: 'SAP Commerce Cloud',
-      image: '/images/retail_digital_commerce.png',
+      image: '/images/module-sections/retail-checkout.webp',
       icon: ShoppingBag
     },
     {
@@ -221,7 +221,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Unified Profiles',
       desc: 'Omnichannel loyalty programs, personalized promotions, and integrated cross-channel return governance.',
       tech: 'SAP Emarsys / CX',
-      image: '/images/retail_customer_loyalty.png',
+      image: '/images/module-sections/retail-checkout.webp',
       icon: Users
     },
     {
@@ -480,8 +480,8 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
         {/* Full-Bleed Enterprise Retail Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2000&q=80" 
-            alt="Connected Retail Flagship Enterprise Atmosphere" 
+            src="/images/module-heroes/retail.webp"
+            alt="A store employee checking shelf inventory"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -524,8 +524,8 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2000&q=80"
-                alt="Intelligent ERP for Retail & E-Commerce - Architecture Blueprint"
+                src="/images/module-heroes/retail.webp"
+                alt="A store employee checking shelf inventory"
                 className="w-full h-auto block select-none"
               />
             </div>

@@ -194,7 +194,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated Bundling',
       desc: 'Automated combining of flight segments, hotel allotments, car rentals, and excursions with margin-protected dynamic markup rules.',
       tech: 'S/4HANA Dynamic Pricing',
-      image: '/images/travel-tourism/dynamic_tour_packaging_allotments_v2.png',
+      image: '/images/module-heroes/hospitality.webp',
       icon: Luggage
     },
     {
@@ -203,7 +203,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated FX Hedging',
       desc: 'Instant localized currency charging, split payments, and real-time automated hedge booking in SAP S/4HANA Treasury.',
       tech: 'SAP Treasury & Risk',
-      image: '/images/travel-tourism/multicurrency_checkout_v2.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       icon: DollarSign
     },
     {
@@ -212,7 +212,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Instant Digital Passes',
       desc: 'Instant QR code generation, digital boarding pass delivery, and automated confirmation transmission to local ground operators.',
       tech: 'SAP BTP Mobile Services',
-      image: '/images/travel-tourism/supplier_voucher_dispatch_v2.png',
+      image: '/images/module-sections/warehouse-controls.webp',
       icon: Ticket
     },
     {
@@ -221,7 +221,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: '3-Way Reconciliation',
       desc: 'Algorithmic reconciliation between ticket sales logs, BSP billing statements, and credit card acquirer settlement files.',
       tech: 'S/4HANA Settlement Engine',
-      image: '/images/travel-tourism/iata_bsp_clearing_v2.jpg',
+      image: '/images/module-heroes/air-freight.webp',
       icon: Receipt
     },
     {
@@ -230,7 +230,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated Re-Ticketing',
       desc: 'Automated re-ticketing, hotel accommodation vouchers, and customer compensation payouts dispatched via event-driven microservices.',
       tech: 'SAP Event Mesh',
-      image: '/images/travel-tourism/autonomous_disruption_reaccommodation.png',
+      image: '/images/module-sections/field-dispatch.webp',
       icon: RefreshCw
     }
   ];
@@ -265,7 +265,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'BOOKING',
       categoryLabel: 'Booking & Distribution',
       description: 'Streamline multi-source inventory queries across global reservation engines with sub-second response caching and zero seat lockouts.',
-      image: '/images/travel-tourism/global_gds_direct_ndc_aggregator.jpg',
+      image: '/images/module-heroes/air-freight.webp',
       highlights: ['NDC Direct Pipe', 'GDS Aggregation', 'Sub-Second Cache'],
       icon: Plane
     },
@@ -275,7 +275,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'BOOKING',
       categoryLabel: 'Booking & Distribution',
       description: 'Package hotel allotments, flight legs, transfers, and activities into customized branded itineraries with automated margin yields.',
-      image: '/images/travel-tourism/dynamic_tour_packaging_allotments_v2.png',
+      image: '/images/module-details/aircraft-service.webp',
       highlights: ['Dynamic Markups', 'Hotel Allotments', 'Multi-Leg Assembly'],
       icon: Luggage
     },
@@ -295,7 +295,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Generate multi-provider booking vouchers, mobile boarding passes, and emergency contact details straight to traveler devices.',
-      image: '/images/travel-tourism/automated_voucher_pass_dispatch_v2.png',
+      image: '/images/module-heroes/airport.webp',
       highlights: ['QR Pass Generator', 'Ground Operator Sync', 'Offline Mobile'],
       icon: Ticket
     },
@@ -305,7 +305,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Instant flight delay sensing triggering automated alternate bookings, hotel meal vouchers, and passenger compensation credits.',
-      image: '/images/travel-tourism/autonomous_disruption_reaccommodation.png',
+      image: '/images/module-heroes/transport.webp',
       highlights: ['Delay Sensing', 'Auto Re-Ticketing', 'Meal Voucher Bot'],
       icon: RefreshCw
     },
@@ -315,7 +315,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Enforce enterprise travel spending limits, pre-trip approval routing, and flight carbon emissions tracking for EU ESG disclosures.',
-      image: '/images/travel-tourism/corporate_travel_policy_carbon_audit.png',
+      image: '/images/module-heroes/business-planning.webp',
       highlights: ['Spend Compliance', 'SAF Offsets', 'Corporate Approval'],
       icon: Globe2
     },
@@ -325,7 +325,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'CLEARING',
       categoryLabel: 'Clearing & Finance',
       description: 'Real-time multi-currency settlement protecting tour operator margins from foreign exchange fluctuations on international hotel buys.',
-      image: '/images/travel-tourism/multicurrency_hedging_fx_gateway_v2.jpg',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['FX Auto-Hedge', 'Cross-Border Clearing', 'Split Settlement'],
       icon: DollarSign
     },
@@ -335,7 +335,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'CLEARING',
       categoryLabel: 'Clearing & Finance',
       description: 'Reconcile airline billing statements against ticketing records and credit card acquirer merchant statements automatically.',
-      image: '/images/travel-tourism/automated_iata_bsp_arc_clearinghouse_v2.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       highlights: ['IATA BSP Auto-Match', 'ADM/ACM Defense', 'Acquirer Reconcile'],
       icon: Receipt
     },
@@ -480,8 +480,8 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
         {/* Full-Bleed Enterprise Travel Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0 bg-slate-950">
           <img 
-            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=80" 
-            alt="Aviation and Global Travel Enterprise Infrastructure" 
+            src="/images/module-heroes/airport.webp"
+            alt="Passenger aircraft at an airport terminal"
             className="w-full h-full object-cover object-top"
           />
         </div>
@@ -524,8 +524,8 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/travel-tourism/travel_tourism_hero_mobile.jpg"
-                alt="Aviation and Global Travel Enterprise Infrastructure"
+                src="/images/module-heroes/airport.webp"
+                alt="Passenger aircraft at an airport terminal"
                 className="w-full h-auto block select-none"
               />
             </div>

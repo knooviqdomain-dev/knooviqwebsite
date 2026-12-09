@@ -165,7 +165,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Document proposed modifications, categorize by risk profile, assign ownership, and establish scope.',
       description:
         'Knooviq helps organizations establish standardized change intake workflows. Every proposal is documented using clear parameters that capture technical intent, business justification, affected configuration items, and target deployment windows. Changes are classified into standard, normal, or emergency tracks to apply the right balance of governance and delivery velocity.',
-      image: '/images/cloud/change_mgmt_request.jpg?v=2',
+      image: '/images/module-sections/change-management.webp',
       points: [
         'Standardized Request for Change (RFC) templates ensuring consistent baseline information',
         'Categorization into standard, normal, and emergency paths based on risk and repeatability',
@@ -180,7 +180,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Evaluate potential service disruption, technical dependencies, business consequences, and rollback feasibility.',
       description:
         'Before any change proceeds to review, its potential operational reach must be evaluated. We guide teams through structured dependency mapping, analyzing whether a modification touches mission-critical transactions, external API contracts, or high-availability databases, and determining the feasibility of a clean rollback if unforeseen anomalies occur.',
-      image: '/images/cloud/change_mgmt_risk.jpg?v=2',
+      image: '/images/module-details/training-workshop.webp',
       points: [
         'Multi-tier dependency mapping to identify upstream triggers and downstream blast radius',
         'Risk-scoring matrices evaluating technical complexity, user impact, and regulatory sensitivity',
@@ -195,7 +195,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Multi-tier approval routing, technical consultations, Change Advisory Board (CAB) alignment, and recorded authorizations.',
       description:
         'Governance should provide clarity rather than bureaucracy. We help organizations design pragmatic approval pathways tailored to organizational risk tolerance. Routine low-risk changes follow automated peer reviews, while significant architectural alterations undergo structured cross-functional review with the Change Advisory Board (CAB).',
-      image: '/images/cloud/change_mgmt_approval.png',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       points: [
         'Automated routing to designated service owners, security leads, and infrastructure specialists',
         'Facilitated Change Advisory Board (CAB) reviews focused on cross-system dependency alignment',
@@ -210,7 +210,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Implementation sequencing, resource readiness, communication plans, verification steps, and documented rollback paths.',
       description:
         'Flawless execution requires disciplined preparation. We help teams develop granular implementation runbooks detailing task sequences, responsible engineers, estimated execution durations, and definitive health-check verification milestones. Crucially, every plan includes predefined rollback trigger thresholds and step-by-step reversal procedures.',
-      image: '/images/cloud/change_mgmt_rollback.png',
+      image: '/images/module-heroes/education.webp',
       points: [
         'Chronological execution runbooks with explicit task assignments and time estimates',
         'Defined rollback criteria specifying exact latency, error-rate, or failure thresholds requiring abort',
@@ -225,7 +225,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       tagline: 'Outcome validation, change-record completion, configuration documentation updates, and operational learning.',
       description:
         'A change is not finalized when code deploys; it concludes when operational stability is verified. We facilitate post-implementation reviews to validate that systems perform as intended, reconcile CMDB asset configurations, document any unexpected behaviors encountered during cutover, and refine future change models.',
-      image: '/images/cloud/change_mgmt_review.png',
+      image: '/images/module-sections/data-workflow.webp',
       points: [
         'Synthetic and business-transaction validation confirming expected application performance',
         'CMDB and architecture documentation updates reflecting new configuration baselines',
@@ -482,8 +482,8 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/cloud/change_mgmt_hero_wide.jpg?v=2"
-            alt="Enterprise Technology Change Management and Digital Transformation"
+            src="/images/module-heroes/business-planning.webp"
+            alt="Colleagues reviewing demand charts in a planning meeting"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -525,8 +525,8 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/cloud/change_mgmt_hero_wide.jpg?v=2"
-                alt="Change Management - Enterprise Technology Change Management Architecture Blueprint"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -1270,8 +1270,8 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
             <div className="lg:col-span-5 space-y-6">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[4/3] group">
                 <img
-                  src="/images/cloud/change_mgmt_readiness.png"
-                  alt="Implementation readiness planning illustration showing sequenced runbooks, dependency verifications, and rollback preparations"
+                  src="/images/module-sections/change-management.webp"
+                  alt="Colleagues reviewing a planned change at a project board"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#070E1E] via-[#070E1E]/40 to-transparent pointer-events-none" />
@@ -1450,8 +1450,8 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
           <img
-            src="/images/cloud/change_mgmt_closing_banner.jpg"
-            alt="Controlled enterprise technology transition background"
+            src="/images/module-sections/cloud-migration.webp"
+            alt="Engineers working with server hardware during a migration"
             className="w-full h-full object-cover"
           />
         </div>
@@ -1524,8 +1524,8 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/cloud/change_mgmt_hero_wide.jpg?v=2"
-                alt="Change Management"
+                src="/images/module-heroes/business-planning.webp"
+                alt="Colleagues reviewing demand charts in a planning meeting"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

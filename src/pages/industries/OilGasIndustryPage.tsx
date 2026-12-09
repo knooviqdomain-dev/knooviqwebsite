@@ -232,7 +232,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       sublabel: 'Commercial Delivery',
       desc: 'Dynamic multi-compartment fuel tanker dispatch, electronic bill of lading processing, and real-time underground tank wet-stock monitoring.',
       tech: 'SAP SDM & RFNO',
-      image: '/images/oil-gas/sap_sdm_rfno_forecourt.jpg',
+      image: '/images/module-sections/finance-operations.webp',
       imagePosition: 'object-[center_top]',
       icon: Truck
     },
@@ -242,7 +242,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       sublabel: 'Compliance Shield',
       desc: 'Continuous flare stack metering, optical leak detection repair tracking, and automated Scope 1 & 2 carbon ledgers for regulatory reporting.',
       tech: 'SAP Sustainability Control Tower',
-      image: '/images/oil-gas/sap_sustainability_control_tower_esg.jpg',
+      image: '/images/module-heroes/process-improvement.webp',
       icon: ShieldCheck
     }
   ];
@@ -324,7 +324,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       tag: 'OIL-01',
       title: 'Automated Wellhead Allocation & Production Accounting',
       description: 'End-to-end SAP Production and Revenue Accounting (PRA) automating complex division of interest (DOI) calculations, severance tax, and royalty disbursements.',
-      image: '/images/oil-gas/automated_wellhead_allocation_production_accounting.png',
+      image: '/images/module-details/industrial-safety.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['SAP PRA Volumetric Balancing', 'Automated DOI Royalty Calculations', 'Severance Tax Compliance']
     },
@@ -529,8 +529,8 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/oil-gas/oil_gas_hero_widescreen.jpg"
-            alt="Intelligent ERP for Oil & Gas Energy"
+            src="/images/module-heroes/oil-gas.webp"
+            alt="A refinery technician inspecting plant equipment"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -577,8 +577,8 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/oil-gas/oil_gas_hero_uncropped.jpg"
-                alt="Intelligent ERP for Oil & Gas Energy"
+                src="/images/module-heroes/oil-gas.webp"
+                alt="A refinery technician inspecting plant equipment"
                 className="w-full h-auto block select-none"
               />
             </div>

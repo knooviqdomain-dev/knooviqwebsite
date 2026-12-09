@@ -229,8 +229,8 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/distribution_management_hero.jpg"
-                  alt="3D Digital Distribution Network with Autonomous Warehouses and Fleet Connectivity"
+                  src="/images/module-heroes/warehouse-logistics.webp"
+                  alt="A worker checking a shipment at a warehouse"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
@@ -450,8 +450,8 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
             <div className="lg:col-span-7">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-950 group">
                 <img
-                  src="/images/distribution_ecosystem_map.jpg"
-                  alt="Connected Distribution Ecosystem showing Orders, Inventory, Warehouse, Transit and Delivery"
+                  src="/images/module-sections/warehouse-controls.webp"
+                  alt="Warehouse staff using a handheld scanner to check a shipment"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-102 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -989,8 +989,8 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
         {/* Background Cinematic 3D Global Network Visual */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/distribution_global_net.jpg"
-            alt="Cinematic Global Distribution Network from Orbit"
+            src="/images/module-heroes/sea-freight.webp"
+            alt="A container ship and cranes at a cargo terminal"
             className="w-full h-full object-cover object-center opacity-35 select-none"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-950/70" />

@@ -509,8 +509,8 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/data-platforms/enterprise_data_platforms_multicloud_lakehouse.jpg"
-            alt="Enterprise Data Platforms & Multi-Cloud Lakehouse Architecture"
+            src="/images/module-heroes/cloud-infrastructure.webp"
+            alt="A technician inspecting server racks in a data center"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -551,8 +551,8 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/data-platforms/enterprise_data_platforms_multicloud_lakehouse.jpg"
-                alt="Enterprise Data Platforms & Multi-Cloud Lakehouse - Architecture Blueprint"
+                src="/images/module-heroes/cloud-infrastructure.webp"
+                alt="A technician inspecting server racks in a data center"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -670,8 +670,8 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
               >
                 {/* IMAGE 2: Full box fit, no frame */}
                 <img
-                  src="/images/data-platforms/architecting_sovereign_elastic_platforms.png"
-                  alt="Architecting Sovereign, Elastic Enterprise Data Platforms"
+                  src="/images/module-sections/cloud-networking.webp"
+                  alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 
@@ -1113,8 +1113,8 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
                   <img
-                    src="/images/data-platforms/multi_cloud_mesh.jpg"
-                    alt="Enterprise Multi-Cloud Data Platform Mesh Blueprint"
+                    src="/images/module-sections/data-workflow.webp"
+                    alt="Data engineers reviewing a workflow at their workstations"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

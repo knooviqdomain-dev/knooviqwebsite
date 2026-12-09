@@ -264,8 +264,8 @@ export const DocumentIntelligencePage: React.FC<DocumentIntelligencePageProps> =
                 {/* Long Image Container with Dedicated Height and Darker Border */}
                 <div className="relative rounded-[14px] bg-[#070E1C] border-2 border-slate-300/40 dark:border-slate-700/80 overflow-hidden shadow-2xl h-[380px] sm:h-[460px] lg:h-[500px] xl:h-[540px]">
                   <img 
-                    src="/images/document_intelligence_hero.jpg" 
-                    alt="Document Intelligence - Cognitive Multi-Page Agreement Extraction" 
+                    src="/images/module-heroes/automation.webp"
+                    alt="Operations staff reviewing paperwork beside a document scanner"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                   />
                   

@@ -576,8 +576,8 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
         {/* Full-Bleed 16:9 Panoramic Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/ai_assistants_hero.png" 
-            alt="Enterprise AI Assistants & Copilots"
+            src="/images/module-heroes/customer-experience.webp"
+            alt="A service specialist assisting a customer"
             className="w-full h-full object-cover object-[75%_top] lg:object-top"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -608,8 +608,8 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/ai_assistants_hero.png"
-                alt="Enterprise AI Assistants & Intelligent Copilots - Architecture Blueprint"
+                src="/images/module-heroes/customer-experience.webp"
+                alt="A service specialist assisting a customer"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -710,8 +710,8 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
             <div className="lg:col-span-6 space-y-3.5">
               <div className="relative h-80 sm:h-96 lg:h-[430px] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group">
                 <img
-                  src="/images/ai_assistants_copilots.png"
-                  alt="Architecting Context-Aware Enterprise Copilots"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1050,8 +1050,8 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 relative w-full aspect-[16/9] sm:aspect-auto sm:h-80 lg:h-96 overflow-hidden bg-slate-950 flex items-center justify-center">
                 <img
-                  src="/images/ai_assistants_architecture_mesh.jpg"
-                  alt="Enterprise AI Assistants & Copilots Architecture Blueprint"
+                  src="/images/module-sections/enterprise-machine-learning.webp"
+                  alt="An engineer and an analyst reviewing model results at a computer"
                   className="w-full h-full object-contain sm:object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-950/90 hidden lg:block pointer-events-none" />
@@ -1312,8 +1312,8 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
               <div className="lg:col-span-4 relative rounded-xl overflow-hidden border border-cyan-400/40 bg-[#061124] shadow-xl group flex flex-col items-center justify-center p-2.5 sm:p-3 min-h-[240px] sm:min-h-[280px] lg:min-h-[320px]">
                 <div className="relative w-full h-full flex items-center justify-center overflow-hidden rounded-lg">
                   <img
-                    src="/images/ai_assistants_shopfloor.jpg"
-                    alt="Shop-Floor Plant Maintenance Voice & Visual Copilot"
+                    src="/images/module-sections/enterprise-machine-learning.webp"
+                    alt="An engineer and an analyst reviewing model results at a computer"
                     className="w-full h-auto max-h-[280px] sm:max-h-[310px] object-contain rounded-lg drop-shadow-md transform transition-transform duration-700 group-hover:scale-[1.02] filter brightness-105 contrast-105"
                   />
                   <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-[10px] font-mono font-bold text-cyan-300 flex items-center gap-1.5 z-10 shadow-sm pointer-events-none">
