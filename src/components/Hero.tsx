@@ -140,9 +140,10 @@ export const Hero: React.FC<HeroProps> = () => {
           className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none"
           style={{
             willChange: 'transform',
-            filter: 'contrast(1.06) saturate(1.12) brightness(1.04)',
           }}
         >
+          <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
+          <source src="/videos/hero-4k-ultra.mp4" type="video/mp4" />
           <source src="/videos/hero-4k-uhd.mp4" type="video/mp4" />
           <source src="/videos/hero-video.webm" type="video/webm" />
           <source src="/videos/hero-video-web.mp4" type="video/mp4" />
@@ -152,8 +153,8 @@ export const Hero: React.FC<HeroProps> = () => {
         </video>
       )}
 
-      {/* Clean Subtle Sapphire Contrast Shade: Preserves Video Clarity & Text Legibility */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/55 via-[#061530]/15 to-transparent z-10 pointer-events-none" />
+      {/* Ultra-Light Bottom Sapphire Contrast Shade: Zero Fog or Blur Over Video */}
+      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/35 via-transparent to-transparent z-10 pointer-events-none" />
 
       {/* Hero Foreground Content: Dynamic Heading, Subtitle & Interactive Telemetry Highlights */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8 sm:py-10 lg:py-16 flex flex-col justify-center items-start text-left">
@@ -181,10 +182,10 @@ export const Hero: React.FC<HeroProps> = () => {
             <AnimatePresence mode="wait">
               <motion.span
                 key={phraseIndex}
-                initial={{ opacity: 0, y: 18, filter: 'blur(6px)' }}
-                animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                exit={{ opacity: 0, y: -18, filter: 'blur(6px)' }}
-                transition={{ duration: 0.45, ease: 'easeInOut' }}
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -14 }}
+                transition={{ duration: 0.4, ease: 'easeInOut' }}
                 className={`inline-block pb-2.5 sm:pb-3.5 -mb-2.5 sm:-mb-3.5 pr-2 overflow-visible bg-gradient-to-r ${dynamicPhrases[phraseIndex].gradient} bg-clip-text text-transparent drop-shadow-[0_4px_24px_rgba(0,0,0,0.98)] drop-shadow-[0_0_35px_rgba(0,210,255,0.75)]`}
               >
                 {dynamicPhrases[phraseIndex].text}
@@ -213,9 +214,9 @@ export const Hero: React.FC<HeroProps> = () => {
               className="w-full h-full object-cover bg-[#04122B]"
               style={{
                 willChange: 'transform',
-                filter: 'contrast(1.06) saturate(1.12) brightness(1.04)',
               }}
             >
+              <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
               <source src="/videos/hero-video-web.mp4" type="video/mp4" />
               <source src="/videos/hero-video.mp4" type="video/mp4" />
               <source src="/videos/hero-mobile.mp4" type="video/mp4" />
