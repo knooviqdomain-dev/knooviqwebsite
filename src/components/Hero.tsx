@@ -19,29 +19,29 @@ const highlights = [
     icon: Zap,
     title: 'Near-Zero Cutover',
     desc: 'Risk-Resilient Deployment',
-    color: 'text-amber-400',
-    border: 'hover:border-amber-400/40',
+    color: 'text-[#38BDF8]',
+    border: 'hover:border-[#38BDF8]/50',
   },
   {
     icon: Layers,
     title: 'Clean Core Architecture',
     desc: 'SAP S/4HANA & BTP Governance',
-    color: 'text-cyan-400',
-    border: 'hover:border-cyan-400/40',
+    color: 'text-[#00D2FF]',
+    border: 'hover:border-[#00D2FF]/50',
   },
   {
     icon: Brain,
     title: 'Autonomous AI Workflows',
     desc: 'Intelligent Enterprise Automation',
-    color: 'text-indigo-400',
-    border: 'hover:border-indigo-400/40',
+    color: 'text-[#60A5FA]',
+    border: 'hover:border-[#60A5FA]/50',
   },
   {
     icon: Globe2,
     title: 'Global Delivery Mesh',
     desc: 'High-Availability Cloud Scaling',
-    color: 'text-emerald-400',
-    border: 'hover:border-emerald-400/40',
+    color: 'text-[#BAE6FD]',
+    border: 'hover:border-[#BAE6FD]/50',
   },
 ];
 
@@ -124,7 +124,7 @@ export const Hero: React.FC<HeroProps> = () => {
   return (
     <section
       id="hero"
-      className="relative w-full overflow-hidden bg-[#020617] flex items-center justify-center select-none pt-[72px] sm:pt-[80px] lg:pt-[84px] min-h-[600px] sm:min-h-[660px] lg:h-screen lg:min-h-[680px] lg:max-h-[1080px]"
+      className="relative w-full overflow-hidden bg-[#020617] flex items-center justify-center select-none pt-[72px] sm:pt-[80px] lg:pt-[84px] min-h-[540px] sm:min-h-[640px] lg:h-[100dvh] lg:min-h-[680px] lg:max-h-[1080px]"
     >
       {/* 100% Screen Cover Background Video for Laptops & Desktops - Only mounted on desktop to eliminate duplicate mobile payload */}
       {isDesktop && (
@@ -176,7 +176,7 @@ export const Hero: React.FC<HeroProps> = () => {
         </div>
 
         {/* Dynamic Changing Headline: Transforms Smoothly Between Core Domains */}
-        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-display tracking-tight text-[#FFFFFF] leading-[1.22] sm:leading-[1.18] pb-1 sm:pb-2 max-w-5xl drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] overflow-visible">
+        <h1 className="text-[26px] min-[375px]:text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-display tracking-tight text-[#FFFFFF] leading-[1.22] sm:leading-[1.18] pb-1 sm:pb-2 max-w-5xl drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] overflow-visible">
           Transforming Enterprises Through{' '}
           <span className="inline-block relative min-h-[1.25em] overflow-visible pb-1">
             <AnimatePresence mode="wait">
@@ -228,13 +228,13 @@ export const Hero: React.FC<HeroProps> = () => {
         )}
 
         {/* Floating Enterprise Telemetry Highlights Strip (Fills Space with High-Credibility Architecture Metrics) */}
-        <div className="mt-2 sm:mt-4 lg:mt-8 xl:mt-12 w-full grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 pointer-events-auto">
+        <div className="mt-2 sm:mt-4 lg:mt-8 xl:mt-12 w-full grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 pointer-events-auto">
           {highlights.map((item, idx) => {
             const Icon = item.icon;
             return (
               <div
                 key={idx}
-                className={`group flex items-center gap-3 p-2.5 sm:p-3.5 rounded-2xl bg-slate-950/45 hover:bg-slate-900/65 backdrop-blur-md border border-white/10 ${item.border} transition-all duration-300 shadow-xl hover:shadow-cyan-950/40 hover:-translate-y-0.5 cursor-default`}
+                className={`group flex items-center gap-3 p-2.5 sm:p-3.5 rounded-2xl bg-[#061530]/65 hover:bg-[#0A224A]/80 backdrop-blur-md border border-sky-300/20 ${item.border} transition-all duration-300 shadow-xl hover:shadow-sky-500/20 hover:-translate-y-0.5 cursor-default`}
               >
                 <div className={`p-2 rounded-xl bg-white/5 border border-white/10 ${item.color} group-hover:scale-110 transition-transform duration-300`}>
                   <Icon className="w-4 h-4 sm:w-5 sm:h-5" />

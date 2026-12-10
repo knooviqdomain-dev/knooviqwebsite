@@ -58,7 +58,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
       icon: <Boxes className="h-5 w-5" />,
       iconColor: 'bg-sky-50 border-sky-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
-      accentGradient: 'from-sky-400 via-blue-500 to-indigo-600',
+      accentGradient: 'from-sky-400 via-[#00A3E0] to-[#0070C0]',
       borderColor: 'hover:border-[#00A3E0]',
       description: 'Continuous RFID and sensor-based asset localization across warehouses, factories, and global logistics routes.',
       points: [
@@ -75,11 +75,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Predictive Maintenance',
       subtitle: 'Condition-Based Health & Telemetry',
       tag: 'ISO 55001 READY',
-      tagColor: 'bg-emerald-50 border-emerald-300 text-emerald-700',
+      tagColor: 'bg-sky-50 border-sky-300 text-[#0070C0]',
       icon: <Wrench className="h-5 w-5" />,
-      iconColor: 'bg-emerald-50 border-emerald-200 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
-      accentGradient: 'from-emerald-400 to-teal-500',
-      borderColor: 'hover:border-emerald-500',
+      iconColor: 'bg-sky-50 border-sky-200 text-[#0070C0] group-hover:bg-[#0070C0] group-hover:text-white',
+      accentGradient: 'from-[#00A3E0] to-[#0070C0]',
+      borderColor: 'hover:border-[#0070C0]',
       description: 'Shift from reactive firefighting to predictive maintenance using vibration analysis and automated SAP PM orders.',
       points: [
         'Predictive failure alerts generated well in advance',
@@ -87,7 +87,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Reliability Status',
       statusValue: 'Autonomous Prevention Active',
-      statusColor: 'text-emerald-600',
+      statusColor: 'text-[#0070C0]',
       widgetType: 'maintenance'
     },
     {
@@ -95,11 +95,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Workforce Management',
       subtitle: 'Intelligent Field Dispatch & Matching',
       tag: 'FIORI OFFLINE-FIRST',
-      tagColor: 'bg-purple-50 border-purple-300 text-purple-700',
+      tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
       icon: <Users2 className="h-5 w-5" />,
-      iconColor: 'bg-purple-50 border-purple-200 text-purple-600 group-hover:bg-purple-600 group-hover:text-white',
-      accentGradient: 'from-purple-500 to-indigo-600',
-      borderColor: 'hover:border-purple-500',
+      iconColor: 'bg-blue-50 border-blue-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
+      accentGradient: 'from-sky-400 to-[#0070C0]',
+      borderColor: 'hover:border-[#00A3E0]',
       description: 'AI-assisted technician assignment, dynamic SLA route dispatching, and mobile digital work-order sign-offs in real time.',
       points: [
         'Algorithmic technician dispatch based on live proximity',
@@ -107,7 +107,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Dispatch Protocol',
       statusValue: 'Automated Proximity Routing',
-      statusColor: 'text-purple-600',
+      statusColor: 'text-[#00A3E0]',
       widgetType: 'workforce'
     },
     {
@@ -135,11 +135,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Energy & ESG Sustainability',
       subtitle: 'Carbon Footprint & Net-Zero Operations',
       tag: 'ESG NET-ZERO READY',
-      tagColor: 'bg-teal-50 border-teal-300 text-teal-700',
+      tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
       icon: <Leaf className="h-5 w-5" />,
-      iconColor: 'bg-teal-50 border-teal-200 text-teal-600 group-hover:bg-teal-600 group-hover:text-white',
-      accentGradient: 'from-teal-400 via-emerald-500 to-cyan-500',
-      borderColor: 'hover:border-teal-500',
+      iconColor: 'bg-sky-50 border-sky-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
+      accentGradient: 'from-[#38BDF8] via-[#00A3E0] to-[#0070C0]',
+      borderColor: 'hover:border-[#00A3E0]',
       description: 'Automated carbon emission accounting, intelligent grid peak-load shaving, and continuous environmental compliance.',
       points: [
         'Carbon tracking linked to SAP Sustainability Control Tower',
@@ -147,7 +147,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Net-Zero Standard',
       statusValue: 'Continuous Green Compliance',
-      statusColor: 'text-teal-600',
+      statusColor: 'text-[#00A3E0]',
       widgetType: 'sustainability'
     }
   ];
@@ -229,39 +229,39 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                 </p>
 
                 {/* COMPACT ANIMATED VISUAL WIDGET (Shorter 105px Height, Rich Live Animations) */}
-                <div className="rounded-xl bg-slate-900 text-white p-2.5 mb-3 border border-slate-700/80 relative overflow-hidden shadow-inner h-[105px] flex flex-col justify-between">
-                  <div className="absolute inset-0 bg-[radial-gradient(#00A3E016_1px,transparent_1px)] [background-size:12px_12px] pointer-events-none" />
+                <div className="rounded-xl bg-[#071A38] text-white p-2.5 mb-3 border border-sky-500/25 relative overflow-hidden shadow-inner min-h-[105px] flex flex-col justify-between">
+                  <div className="absolute inset-0 bg-[radial-gradient(#38BDF820_1px,transparent_1px)] [background-size:12px_12px] pointer-events-none" />
 
                   {/* Widget 1: Facility Management (Spatial Floorplan with Scanning Beam) */}
                   {item.widgetType === 'facility' && (
                     <div className="relative z-10 h-full flex flex-col justify-between">
                       <div className="flex items-center justify-between text-[10px] font-mono border-b border-white/10 pb-1">
-                        <span className="text-cyan-400 flex items-center gap-1 font-bold">
-                          <Compass className="h-3 w-3 text-cyan-400" />
+                        <span className="text-sky-300 flex items-center gap-1 font-bold">
+                          <Compass className="h-3 w-3 text-sky-300" />
                           Spatial Floorplan Telemetry
                         </span>
-                        <span className="text-emerald-400 font-semibold text-[9px] flex items-center gap-1">
-                          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                        <span className="text-[#38BDF8] font-semibold text-[9px] flex items-center gap-1">
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8] animate-pulse" />
                           Live Sync
                         </span>
                       </div>
                       <div className="grid grid-cols-3 gap-1.5 text-center text-[9px] font-mono my-0.5">
-                        <div className="p-1 rounded bg-slate-800/90 border border-slate-700">
-                          <div className="text-slate-400">HQ Zone</div>
-                          <div className="text-emerald-400 font-bold">Occupied</div>
+                        <div className="p-1 rounded bg-[#0C2752]/90 border border-sky-400/20">
+                          <div className="text-sky-200/75">HQ Zone</div>
+                          <div className="text-white font-bold">Occupied</div>
                         </div>
-                        <div className="p-1 rounded bg-slate-800/90 border border-slate-700">
-                          <div className="text-slate-400">R&amp;D Lab</div>
-                          <div className="text-cyan-400 font-bold">Optimal</div>
+                        <div className="p-1 rounded bg-[#0C2752]/90 border border-sky-400/20">
+                          <div className="text-sky-200/75">R&amp;D Lab</div>
+                          <div className="text-[#38BDF8] font-bold">Optimal</div>
                         </div>
-                        <div className="p-1 rounded bg-slate-800/90 border border-slate-700">
-                          <div className="text-slate-400">Plant Unit</div>
+                        <div className="p-1 rounded bg-[#0C2752]/90 border border-sky-400/20">
+                          <div className="text-sky-200/75">Plant Unit</div>
                           <div className="text-sky-300 font-bold">Balanced</div>
                         </div>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
                         <span>Grid State:</span>
-                        <span className="text-cyan-300 font-bold">Dynamic Load Balanced</span>
+                        <span className="text-[#38BDF8] font-bold">Dynamic Load Balanced</span>
                       </div>
                     </div>
                   )}
@@ -271,39 +271,39 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                     <div className="relative z-10 h-full flex flex-col justify-between">
                       <div className="flex items-center justify-between text-[10px] font-mono border-b border-white/10 pb-1">
                         <span className="text-sky-300 flex items-center gap-1 font-bold">
-                          <Radio className="h-3 w-3 text-[#00A3E0] animate-pulse" />
+                          <Radio className="h-3 w-3 text-[#38BDF8] animate-pulse" />
                           Continuous Sensory Radar
                         </span>
-                        <span className="text-emerald-400 font-semibold text-[9px]">Mesh Active</span>
+                        <span className="text-[#38BDF8] font-semibold text-[9px]">Mesh Active</span>
                       </div>
                       <div className="flex items-center gap-2.5 my-0.5">
-                        <div className="relative h-11 w-11 rounded-full border border-sky-500/40 flex items-center justify-center bg-slate-950 overflow-hidden flex-shrink-0">
-                          <div className="absolute inset-1 rounded-full border border-sky-500/20" />
+                        <div className="relative h-11 w-11 rounded-full border border-sky-400/40 flex items-center justify-center bg-[#041024] overflow-hidden flex-shrink-0">
+                          <div className="absolute inset-1 rounded-full border border-sky-400/20" />
                           <motion.div 
                             animate={{ rotate: 360 }}
                             transition={{ duration: 3.5, repeat: Infinity, ease: 'linear' }}
                             className="absolute inset-0 origin-center pointer-events-none"
                           >
-                            <div className="w-1/2 h-1/2 bg-gradient-to-br from-cyan-400/50 via-sky-500/10 to-transparent rounded-tl-full origin-bottom-right" />
+                            <div className="w-1/2 h-1/2 bg-gradient-to-br from-sky-400/50 via-[#00A3E0]/15 to-transparent rounded-tl-full origin-bottom-right" />
                           </motion.div>
-                          <span className="absolute top-2 left-2.5 h-1.5 w-1.5 rounded-full bg-cyan-400 animate-ping" />
-                          <span className="absolute top-2 left-2.5 h-1.5 w-1.5 rounded-full bg-cyan-400" />
-                          <span className="absolute bottom-2 right-2 h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                          <span className="absolute top-2 left-2.5 h-1.5 w-1.5 rounded-full bg-[#38BDF8] animate-ping" />
+                          <span className="absolute top-2 left-2.5 h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
+                          <span className="absolute bottom-2 right-2 h-1.5 w-1.5 rounded-full bg-white" />
                         </div>
                         <div className="flex-1 space-y-0.5 text-[9px] font-mono">
-                          <div className="p-0.5 px-1.5 rounded bg-slate-800/90 border border-slate-700 flex justify-between">
-                            <span className="text-slate-300">Machinery Fleet</span>
-                            <span className="text-emerald-400 font-bold">Yard Zone</span>
+                          <div className="p-0.5 px-1.5 rounded bg-[#0C2752]/90 border border-sky-400/20 flex justify-between">
+                            <span className="text-sky-100/85">Machinery Fleet</span>
+                            <span className="text-white font-bold">Yard Zone</span>
                           </div>
-                          <div className="p-0.5 px-1.5 rounded bg-slate-800/90 border border-slate-700 flex justify-between">
-                            <span className="text-slate-300">Geofence Alarm</span>
-                            <span className="text-cyan-400 font-bold">Secure</span>
+                          <div className="p-0.5 px-1.5 rounded bg-[#0C2752]/90 border border-sky-400/20 flex justify-between">
+                            <span className="text-sky-100/85">Geofence Alarm</span>
+                            <span className="text-[#38BDF8] font-bold">Secure</span>
                           </div>
                         </div>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
                         <span>Accuracy:</span>
-                        <span className="text-emerald-400 font-bold">High Precision Mesh</span>
+                        <span className="text-[#38BDF8] font-bold">High Precision Mesh</span>
                       </div>
                     </div>
                   )}
@@ -311,19 +311,19 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                   {/* Widget 3: Predictive Maintenance (Continuous Dual Vibration Wave) */}
                   {item.widgetType === 'maintenance' && (
                     <div className="relative z-10 h-full flex flex-col justify-between">
-                      <div className="flex items-center justify-between text-[10px] font-mono text-emerald-400 border-b border-white/10 pb-1">
+                      <div className="flex items-center justify-between text-[10px] font-mono text-sky-300 border-b border-white/10 pb-1">
                         <span className="flex items-center gap-1 font-bold">
-                          <Activity className="h-3 w-3 text-emerald-400 animate-pulse" />
+                          <Activity className="h-3 w-3 text-[#38BDF8] animate-pulse" />
                           Vibration Frequency Wave
                         </span>
                         <span className="text-white text-[9px]">Pattern: Nominal</span>
                       </div>
-                      <div className="h-8 w-full flex items-center justify-center relative overflow-hidden bg-slate-950/80 rounded my-0.5">
+                      <div className="h-8 w-full flex items-center justify-center relative overflow-hidden bg-[#041024]/85 rounded my-0.5">
                         <svg className="w-full h-7" viewBox="0 0 200 40" preserveAspectRatio="none">
                           <motion.path
                             d="M0,20 Q25,5 50,20 T100,20 T150,20 T200,20"
                             fill="none"
-                            stroke="#10B981"
+                            stroke="#38BDF8"
                             strokeWidth="2.5"
                             initial={{ pathOffset: 0 }}
                             animate={{ pathOffset: [0, 1] }}
@@ -332,7 +332,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                           <motion.path
                             d="M0,20 Q25,35 50,20 T100,20 T150,20 T200,20"
                             fill="none"
-                            stroke="#06B6D4"
+                            stroke="#93C5FD"
                             strokeWidth="1.5"
                             strokeOpacity="0.7"
                             initial={{ pathOffset: 0 }}
@@ -341,9 +341,9 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                           />
                         </svg>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
                         <span>Thermal State: <strong className="text-white">Optimal</strong></span>
-                        <span className="text-emerald-400 font-bold">Auto PM Ready</span>
+                        <span className="text-[#38BDF8] font-bold">Auto PM Ready</span>
                       </div>
                     </div>
                   )}
@@ -351,26 +351,26 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                   {/* Widget 4: Workforce Management (AI Proximity Dispatch Node) */}
                   {item.widgetType === 'workforce' && (
                     <div className="relative z-10 h-full flex flex-col justify-between">
-                      <div className="flex items-center justify-between text-[10px] font-mono text-purple-300 border-b border-white/10 pb-1">
+                      <div className="flex items-center justify-between text-[10px] font-mono text-sky-300 border-b border-white/10 pb-1">
                         <span className="flex items-center gap-1 font-bold">
-                          <Zap className="h-3 w-3 text-purple-400" />
+                          <Zap className="h-3 w-3 text-[#38BDF8]" />
                           AI Proximity Dispatch Node
                         </span>
-                        <span className="text-cyan-400 text-[9px]">Instant Match</span>
+                        <span className="text-white text-[9px]">Instant Match</span>
                       </div>
                       <div className="space-y-0.5 my-0.5 text-[9px] font-mono">
-                        <div className="p-0.5 px-1.5 rounded bg-slate-800/90 border border-slate-700 flex justify-between">
-                          <span className="text-slate-300">Specialized Work Order</span>
-                          <span className="text-purple-300 font-bold">Certified Tech</span>
+                        <div className="p-0.5 px-1.5 rounded bg-[#0C2752]/90 border border-sky-400/20 flex justify-between">
+                          <span className="text-sky-100/85">Specialized Work Order</span>
+                          <span className="text-sky-300 font-bold">Certified Tech</span>
                         </div>
-                        <div className="p-0.5 px-1.5 rounded bg-purple-950/60 border border-purple-500/40 flex justify-between">
-                          <span className="text-purple-200">Nearest Mobile Node</span>
-                          <span className="text-emerald-400 font-bold">En Route</span>
+                        <div className="p-0.5 px-1.5 rounded bg-[#0070C0]/30 border border-sky-400/40 flex justify-between">
+                          <span className="text-sky-100">Nearest Mobile Node</span>
+                          <span className="text-white font-bold">En Route</span>
                         </div>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
                         <span>Digital Log: <strong className="text-white">Mobile Fiori</strong></span>
-                        <span className="text-purple-300 font-bold">Auto-Logged</span>
+                        <span className="text-[#38BDF8] font-bold">Auto-Logged</span>
                       </div>
                     </div>
                   )}
@@ -378,43 +378,43 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                   {/* Widget 5: Executive Analytics (Equalizer Bars & Rotating Cockpit) */}
                   {item.widgetType === 'analytics' && (
                     <div className="relative z-10 h-full flex flex-col justify-between">
-                      <div className="flex items-center justify-between text-[10px] font-mono text-cyan-300 border-b border-white/10 pb-1">
+                      <div className="flex items-center justify-between text-[10px] font-mono text-sky-300 border-b border-white/10 pb-1">
                         <span className="flex items-center gap-1 font-bold">
-                          <TrendingUp className="h-3 w-3 text-cyan-400" />
+                          <TrendingUp className="h-3 w-3 text-[#38BDF8]" />
                           360° Cockpit Stream
                         </span>
-                        <span className="text-emerald-400 text-[9px]">Real-Time</span>
+                        <span className="text-white text-[9px]">Real-Time</span>
                       </div>
                       <div className="flex items-center justify-between gap-2.5 my-0.5">
-                        <div className="relative h-9 w-9 rounded-full flex items-center justify-center bg-slate-950 border border-slate-800 flex-shrink-0">
+                        <div className="relative h-9 w-9 rounded-full flex items-center justify-center bg-[#041024] border border-sky-400/25 flex-shrink-0">
                           <svg className="h-8 w-8 -rotate-90">
-                            <circle cx="16" cy="16" r="13" stroke="#334155" strokeWidth="2" fill="none" />
+                            <circle cx="16" cy="16" r="13" stroke="#1E3A5F" strokeWidth="2" fill="none" />
                             <motion.circle
                               cx="16" cy="16" r="13"
-                              stroke="#00A3E0" strokeWidth="2" fill="none"
+                              stroke="#38BDF8" strokeWidth="2" fill="none"
                               strokeDasharray="81.6"
                               initial={{ strokeDashoffset: 81.6 }}
                               animate={{ strokeDashoffset: [81.6, 18, 12] }}
                               transition={{ duration: 2, ease: 'easeOut' }}
                             />
                           </svg>
-                          <Activity className="absolute h-3.5 w-3.5 text-cyan-400 animate-pulse" />
+                          <Activity className="absolute h-3.5 w-3.5 text-[#38BDF8] animate-pulse" />
                         </div>
-                        <div className="flex-1 flex items-end justify-between gap-1 h-7 bg-slate-950/70 p-1 rounded border border-white/5">
+                        <div className="flex-1 flex items-end justify-between gap-1 h-7 bg-[#041024]/75 p-1 rounded border border-sky-400/15">
                           {[65, 88, 72, 95, 80, 92].map((val, bIdx) => (
                             <motion.div
                               key={bIdx}
                               initial={{ height: '30%' }}
                               animate={{ height: [`${val * 0.4}%`, `${val}%`, `${val * 0.7}%`] }}
                               transition={{ duration: 1.6 + bIdx * 0.2, repeat: Infinity, repeatType: 'reverse' }}
-                              className="w-1.5 rounded-xs bg-gradient-to-t from-[#0070C0] to-[#00F0FF]"
+                              className="w-1.5 rounded-xs bg-gradient-to-t from-[#0070C0] to-[#38BDF8]"
                             />
                           ))}
                         </div>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
-                        <span>Datasphere: <strong className="text-emerald-400">Synced</strong></span>
-                        <span className="text-sky-300 font-bold">CapEx Model OK</span>
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
+                        <span>Datasphere: <strong className="text-white">Synced</strong></span>
+                        <span className="text-[#38BDF8] font-bold">CapEx Model OK</span>
                       </div>
                     </div>
                   )}
@@ -422,30 +422,30 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                   {/* Widget 6: Energy & Sustainability (Net-Zero Eco Controller) */}
                   {item.widgetType === 'sustainability' && (
                     <div className="relative z-10 h-full flex flex-col justify-between">
-                      <div className="flex items-center justify-between text-[10px] font-mono text-teal-300 border-b border-white/10 pb-1">
+                      <div className="flex items-center justify-between text-[10px] font-mono text-sky-300 border-b border-white/10 pb-1">
                         <span className="flex items-center gap-1 font-bold">
-                          <Leaf className="h-3 w-3 text-teal-400" />
+                          <Leaf className="h-3 w-3 text-[#38BDF8]" />
                           Net-Zero Eco Controller
                         </span>
-                        <span className="text-emerald-400 text-[9px]">Eco-Grid Active</span>
+                        <span className="text-white text-[9px]">Eco-Grid Active</span>
                       </div>
                       <div className="grid grid-cols-3 gap-1.5 text-center text-[9px] font-mono my-0.5">
-                        <div className="p-1 rounded bg-slate-800/90 border border-slate-700">
-                          <div className="text-slate-400">Carbon Track</div>
-                          <div className="text-teal-300 font-bold">Audited</div>
+                        <div className="p-1 rounded bg-[#0C2752]/90 border border-sky-400/20">
+                          <div className="text-sky-200/75">Carbon Track</div>
+                          <div className="text-sky-300 font-bold">Audited</div>
                         </div>
-                        <div className="p-1 rounded bg-slate-800/90 border border-slate-700">
-                          <div className="text-slate-400">Peak Shave</div>
-                          <div className="text-emerald-400 font-bold">Automated</div>
+                        <div className="p-1 rounded bg-[#0C2752]/90 border border-sky-400/20">
+                          <div className="text-sky-200/75">Peak Shave</div>
+                          <div className="text-white font-bold">Automated</div>
                         </div>
-                        <div className="p-1 rounded bg-teal-950/60 border border-teal-500/40">
-                          <div className="text-teal-300">ESG Status</div>
-                          <div className="text-cyan-300 font-bold">Compliant</div>
+                        <div className="p-1 rounded bg-[#0070C0]/30 border border-sky-400/40">
+                          <div className="text-sky-200">ESG Status</div>
+                          <div className="text-[#38BDF8] font-bold">Compliant</div>
                         </div>
                       </div>
-                      <div className="flex items-center justify-between text-[9px] font-mono text-slate-300 pt-0.5 border-t border-white/10">
-                        <span>Control Tower: <strong className="text-emerald-400">SAP Synced</strong></span>
-                        <span className="text-teal-300 font-bold">Green Certified</span>
+                      <div className="flex items-center justify-between text-[9px] font-mono text-sky-100/85 pt-0.5 border-t border-white/10">
+                        <span>Control Tower: <strong className="text-white">SAP Synced</strong></span>
+                        <span className="text-[#38BDF8] font-bold">Green Certified</span>
                       </div>
                     </div>
                   )}
@@ -473,8 +473,8 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
                     {item.statusValue}
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100/90 border border-slate-200 text-[10px] font-mono text-slate-600 font-semibold">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-50/90 border border-sky-200 text-[10px] font-mono text-[#0070C0] font-semibold">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#00A3E0] animate-pulse" />
                   <span>Online</span>
                 </div>
               </div>

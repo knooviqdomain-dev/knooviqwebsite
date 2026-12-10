@@ -148,15 +148,15 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
                 transition={{ duration: 0.4, delay: idx * 0.06 }}
                 className="min-h-[410px] h-full rounded-xl bg-white border-2 border-slate-300 shadow-xs hover:border-[#0070C0] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col group"
               >
-                {/* 1. TOP IMAGE BANNER */}
-                <div className="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-100 shrink-0">
+                {/* 1. TOP IMAGE BANNER (Full Uncropped Image) */}
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-br from-sky-50 via-white to-blue-50/70 shrink-0 flex items-center justify-center">
                   <img
                     src={sol.image}
                     alt={sol.title}
-                    className={`w-full h-full object-cover ${sol.imagePosition || 'object-center'} group-hover:scale-105 transition-transform duration-500`}
+                    className="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />
+                  <div className="absolute inset-0 bg-[#061530]/5 group-hover:bg-transparent transition-colors pointer-events-none" />
 
                   {/* Floating Tag Pill (Top-Right Dark Badge) */}
                   <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-slate-950/80 border border-white/20 text-[9px] font-mono font-bold text-sky-300 uppercase tracking-wider backdrop-blur-md shadow-xs">

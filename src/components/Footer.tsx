@@ -472,7 +472,6 @@ export const Footer: React.FC = () => {
                 </p>
               </div>
             </div>
-
           </div>
 
           {/* Newsletter Signup */}

@@ -60,7 +60,7 @@ export default {
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'hero-glow': 'radial-gradient(circle at 50% 30%, rgba(0, 210, 255, 0.18), transparent 70%)',
-        'aurora': 'radial-gradient(ellipse at top, rgba(0, 163, 224, 0.25), rgba(99, 102, 241, 0.15), transparent 70%)',
+        'aurora': 'radial-gradient(ellipse at top, rgba(0, 163, 224, 0.25), rgba(0, 112, 192, 0.15), transparent 70%)',
       },
       animation: {
         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',

@@ -11,7 +11,7 @@ export const FeaturedSolutionsSection: React.FC<{ onOpenContact?: (service?: str
     <section id="home-cta" className="relative py-16 sm:py-20 bg-white text-slate-900 overflow-hidden select-none border-b border-slate-200/80">
 
       {/* Background Soft Radiance */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-gradient-to-r from-sky-100/40 via-blue-100/30 to-indigo-100/30 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-gradient-to-r from-sky-100/40 via-blue-100/30 to-cyan-100/30 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
@@ -23,7 +23,7 @@ export const FeaturedSolutionsSection: React.FC<{ onOpenContact?: (service?: str
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="dark-enterprise-cta relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#061224] via-[#0A1931] to-[#003B73] border border-sky-500/25 shadow-2xl shadow-sky-950/40 p-8 sm:p-10 lg:p-14"
+          className="dark-enterprise-cta relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#061224] via-[#0A1931] to-[#003B73] border border-sky-500/25 shadow-2xl shadow-sky-950/40 p-6 sm:p-10 lg:p-14"
         >
           {/* Subtle Ambient Background Glows */}
           <div className="absolute -top-32 -right-32 w-96 h-96 bg-sky-500/20 rounded-full blur-3xl pointer-events-none" />
@@ -68,7 +68,7 @@ export const FeaturedSolutionsSection: React.FC<{ onOpenContact?: (service?: str
               {/* Enterprise Trust Highlights */}
               <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-[11.5px] text-[#B8C7D9] font-medium">
                 <div className="flex items-center gap-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                  <div className="w-1.5 h-1.5 rounded-full bg-[#38BDF8]" />
                   <span>Clean Core SAP Strategy</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -83,7 +83,7 @@ export const FeaturedSolutionsSection: React.FC<{ onOpenContact?: (service?: str
             </div>
 
             {/* Right Visual Area: Interactive 3D Industries Globe */}
-            <div className="w-full lg:w-[460px] xl:w-[500px] h-[320px] sm:h-[380px] lg:h-[440px] flex-shrink-0 flex items-center justify-center relative">
+            <div className="w-full lg:w-[460px] xl:w-[500px] h-[260px] min-[400px]:h-[320px] sm:h-[380px] lg:h-[440px] flex-shrink-0 flex items-center justify-center relative">
               <IndustriesGlobe3D />
             </div>
 

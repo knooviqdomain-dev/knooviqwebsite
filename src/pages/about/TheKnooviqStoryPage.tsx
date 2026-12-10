@@ -157,7 +157,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
                 <img 
                   src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1200&auto=format&fit=crop" 
                   alt="Knooviq Senior Enterprise Leadership & Consultants"
-                  className="w-full h-[440px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-auto block object-contain group-hover:scale-[1.02] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent pointer-events-none" />
                 
@@ -359,7 +359,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
                 <img 
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" 
                   alt="Knooviq Dedicated Professionals Team"
-                  className="w-full h-[420px] object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-auto block object-contain group-hover:scale-[1.02] transition-transform duration-500"
                 />
                 {/* Distinct Executive KNOOVIQ Brand Banner */}
                 <div className="absolute bottom-8 left-0 z-20">

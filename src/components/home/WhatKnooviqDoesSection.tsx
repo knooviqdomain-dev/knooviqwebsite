@@ -86,7 +86,7 @@ export const WhatKnooviqDoesSection: React.FC<WhatKnooviqDoesSectionProps> = ({ 
             className="lg:col-span-6 relative"
           >
             {/* Ambient Behind-Glow */}
-            <div className="absolute -inset-2 bg-gradient-to-tr from-sky-400/20 via-blue-500/15 to-indigo-500/10 rounded-3xl blur-2xl -z-10 opacity-70" />
+            <div className="absolute -inset-2 bg-gradient-to-tr from-sky-400/20 via-blue-500/15 to-[#0070C0]/10 rounded-3xl blur-2xl -z-10 opacity-70" />
 
             {/* Main Showcase Image Frame - Fully responsive natural aspect ratio without distortion */}
             <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xl bg-white w-full">

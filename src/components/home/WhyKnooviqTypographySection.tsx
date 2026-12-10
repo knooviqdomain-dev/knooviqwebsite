@@ -198,7 +198,7 @@ export const WhyKnooviqTypographySection: React.FC = () => {
         }}
       />
       <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[600px] h-[360px] bg-gradient-to-tr from-sky-200/35 via-blue-100/20 to-transparent rounded-full blur-[130px] pointer-events-none" />
-      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[600px] h-[360px] bg-gradient-to-bl from-indigo-200/30 via-cyan-100/20 to-transparent rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[600px] h-[360px] bg-gradient-to-bl from-blue-200/30 via-cyan-100/20 to-transparent rounded-full blur-[130px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
@@ -289,10 +289,10 @@ export const WhyKnooviqTypographySection: React.FC = () => {
                   <stop offset="100%" stopColor="#FFFFFF" stopOpacity="1" />
                 </linearGradient>
 
-                {/* Violet-Cyan Complementary Laser Gradient */}
+                {/* Blue-Cyan Complementary Laser Gradient */}
                 <linearGradient id="violetLaserGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="#6366F1" stopOpacity="0" />
-                  <stop offset="40%" stopColor="#8B5CF6" stopOpacity="0.8" />
+                  <stop offset="0%" stopColor="#0070C0" stopOpacity="0" />
+                  <stop offset="40%" stopColor="#38BDF8" stopOpacity="0.85" />
                   <stop offset="75%" stopColor="#00E5FF" stopOpacity="1" />
                   <stop offset="100%" stopColor="#FFFFFF" stopOpacity="1" />
                 </linearGradient>
@@ -629,7 +629,7 @@ export const WhyKnooviqTypographySection: React.FC = () => {
                     </div>
 
                     {/* Capability Tag */}
-                    <span className="inline-block text-[10.5px] font-semibold text-indigo-800 bg-indigo-50/90 px-2.5 py-0.5 rounded-md border border-indigo-200/60">
+                    <span className="inline-block text-[10.5px] font-semibold text-[#0070C0] bg-sky-50/90 px-2.5 py-0.5 rounded-md border border-sky-200/60">
                       {capabilities[1].tag}
                     </span>
                   </div>
@@ -695,7 +695,7 @@ export const WhyKnooviqTypographySection: React.FC = () => {
                     </div>
 
                     {/* Capability Tag */}
-                    <span className="inline-block text-[10.5px] font-semibold text-emerald-800 bg-emerald-50/90 px-2.5 py-0.5 rounded-md border border-emerald-200/60">
+                    <span className="inline-block text-[10.5px] font-semibold text-[#0070C0] bg-sky-50/90 px-2.5 py-0.5 rounded-md border border-sky-200/60">
                       {capabilities[3].tag}
                     </span>
                   </div>

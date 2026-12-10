@@ -59,7 +59,7 @@ export const NumbersImpactSection: React.FC = () => {
       badge: 'GLOBAL SLA',
       badgeColor: 'text-blue-700 bg-blue-100/80 border-blue-300',
       description: 'Continuous ITIL-governed application management across all global regional zones.',
-      gradient: 'from-[#0070C0] to-indigo-600',
+      gradient: 'from-[#0070C0] to-[#00A3E0]',
       borderClass: 'border-2 border-blue-200/90',
       hoverBorderClass: 'hover:border-[#0070C0]',
       bgGradient: 'bg-gradient-to-b from-blue-50/80 via-white to-white',
@@ -75,7 +75,7 @@ export const NumbersImpactSection: React.FC = () => {
             <circle cx="30" cy="6" r="4.5" fill="#0070C0" opacity="0.3" className="animate-ping" />
           </g>
           <g className="origin-center animate-spin" style={{ animationDuration: '12s', animationDirection: 'reverse' }}>
-            <circle cx="44" cy="30" r="2" fill="#6366F1" />
+            <circle cx="44" cy="30" r="2" fill="#38BDF8" />
           </g>
         </svg>
       )
@@ -84,26 +84,26 @@ export const NumbersImpactSection: React.FC = () => {
       value: '360°',
       label: 'Business Intelligence',
       badge: 'SPECTRUM',
-      badgeColor: 'text-indigo-700 bg-indigo-100/80 border-indigo-300',
+      badgeColor: 'text-[#0070C0] bg-sky-100/80 border-sky-300',
       description: 'Unified cross-functional cockpit bridging operational edge telemetry with finance.',
-      gradient: 'from-indigo-600 to-purple-600',
-      borderClass: 'border-2 border-indigo-200/90',
-      hoverBorderClass: 'hover:border-indigo-600',
-      bgGradient: 'bg-gradient-to-b from-indigo-50/80 via-white to-white',
-      accentBar: 'bg-gradient-to-r from-indigo-600 to-indigo-400',
-      shadowGlow: 'hover:shadow-lg hover:shadow-indigo-100',
+      gradient: 'from-[#0070C0] to-[#38BDF8]',
+      borderClass: 'border-2 border-sky-200/90',
+      hoverBorderClass: 'hover:border-[#0070C0]',
+      bgGradient: 'bg-gradient-to-b from-sky-50/80 via-white to-white',
+      accentBar: 'bg-gradient-to-r from-[#0070C0] to-sky-400',
+      shadowGlow: 'hover:shadow-lg hover:shadow-sky-100',
       visualGraphic: (
         <svg className="w-12 h-12" viewBox="0 0 60 60">
-          <circle cx="30" cy="30" r="24" fill="none" stroke="#E0E7FF" strokeWidth="1.5" />
-          <line x1="30" y1="8" x2="30" y2="52" stroke="#C7D2FE" strokeWidth="1" strokeDasharray="2 2" />
-          <line x1="8" y1="30" x2="52" y2="30" stroke="#C7D2FE" strokeWidth="1" strokeDasharray="2 2" />
-          <circle cx="30" cy="30" r="13" fill="#EEF2FF" stroke="#6366F1" strokeWidth="1.5" />
-          <circle cx="30" cy="17" r="1.5" fill="#4F46E5" />
-          <circle cx="43" cy="30" r="1.5" fill="#6366F1" />
-          <circle cx="30" cy="43" r="1.5" fill="#818CF8" />
-          <circle cx="17" cy="30" r="1.5" fill="#6366F1" />
+          <circle cx="30" cy="30" r="24" fill="none" stroke="#E0F2FE" strokeWidth="1.5" />
+          <line x1="30" y1="8" x2="30" y2="52" stroke="#BAE6FD" strokeWidth="1" strokeDasharray="2 2" />
+          <line x1="8" y1="30" x2="52" y2="30" stroke="#BAE6FD" strokeWidth="1" strokeDasharray="2 2" />
+          <circle cx="30" cy="30" r="13" fill="#F0F9FF" stroke="#00A3E0" strokeWidth="1.5" />
+          <circle cx="30" cy="17" r="1.5" fill="#0070C0" />
+          <circle cx="43" cy="30" r="1.5" fill="#00A3E0" />
+          <circle cx="30" cy="43" r="1.5" fill="#38BDF8" />
+          <circle cx="17" cy="30" r="1.5" fill="#00A3E0" />
           <g className="origin-center animate-spin" style={{ animationDuration: '5s' }}>
-            <polygon points="30,30 46,14 42,6" fill="#6366F1" opacity="0.4" />
+            <polygon points="30,30 46,14 42,6" fill="#00A3E0" opacity="0.4" />
           </g>
         </svg>
       )
@@ -112,24 +112,24 @@ export const NumbersImpactSection: React.FC = () => {
       value: '∞',
       label: 'Clean Scalability',
       badge: 'CLEAN CORE',
-      badgeColor: 'text-emerald-700 bg-emerald-100/80 border-emerald-300',
+      badgeColor: 'text-blue-700 bg-blue-100/80 border-blue-300',
       description: 'Future-proof Clean Core foundations engineered to scale with enterprise growth.',
-      gradient: 'from-emerald-600 to-teal-500',
-      borderClass: 'border-2 border-emerald-200/90',
-      hoverBorderClass: 'hover:border-emerald-600',
-      bgGradient: 'bg-gradient-to-b from-emerald-50/80 via-white to-white',
-      accentBar: 'bg-gradient-to-r from-emerald-600 to-emerald-400',
-      shadowGlow: 'hover:shadow-lg hover:shadow-emerald-100',
+      gradient: 'from-[#0070C0] to-blue-500',
+      borderClass: 'border-2 border-blue-200/90',
+      hoverBorderClass: 'hover:border-[#0070C0]',
+      bgGradient: 'bg-gradient-to-b from-blue-50/80 via-white to-white',
+      accentBar: 'bg-gradient-to-r from-[#0070C0] to-blue-400',
+      shadowGlow: 'hover:shadow-lg hover:shadow-blue-100',
       visualGraphic: (
         <svg className="w-12 h-12" viewBox="0 0 60 60">
-          <circle cx="21" cy="30" r="11" fill="none" stroke="#D1FAE5" strokeWidth="2.5" />
-          <circle cx="39" cy="30" r="11" fill="none" stroke="#D1FAE5" strokeWidth="2.5" />
+          <circle cx="21" cy="30" r="11" fill="none" stroke="#DBEAFE" strokeWidth="2.5" />
+          <circle cx="39" cy="30" r="11" fill="none" stroke="#DBEAFE" strokeWidth="2.5" />
           <circle 
             cx="21" 
             cy="30" 
             r="11" 
             fill="none" 
-            stroke="#10B981" 
+            stroke="#00A3E0" 
             strokeWidth="2.5" 
             strokeDasharray="30 40" 
             strokeLinecap="round" 
@@ -141,14 +141,14 @@ export const NumbersImpactSection: React.FC = () => {
             cy="30" 
             r="11" 
             fill="none" 
-            stroke="#059669" 
+            stroke="#0070C0" 
             strokeWidth="2.5" 
             strokeDasharray="30 40" 
             strokeLinecap="round" 
             className="animate-spin origin-[39px_30px]" 
             style={{ animationDuration: '6s', animationDirection: 'reverse' }} 
           />
-          <circle cx="30" cy="30" r="2" fill="#047857" />
+          <circle cx="30" cy="30" r="2" fill="#0070C0" />
         </svg>
       )
     }
@@ -158,7 +158,7 @@ export const NumbersImpactSection: React.FC = () => {
     <section className="relative py-12 sm:py-14 bg-slate-50/70 text-slate-900 overflow-hidden select-none border-b border-slate-200/80">
       
       {/* Background Soft Ambient Light */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[220px] bg-gradient-to-r from-sky-100/40 via-blue-100/30 to-indigo-100/30 rounded-full blur-[130px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[220px] bg-gradient-to-r from-sky-100/40 via-blue-100/30 to-cyan-100/30 rounded-full blur-[130px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         

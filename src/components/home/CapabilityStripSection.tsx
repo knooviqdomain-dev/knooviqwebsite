@@ -6,8 +6,8 @@ export const CapabilityStripSection: React.FC = () => {
   const capabilities = [
     { title: 'Technology', icon: <Cpu className="h-5 w-5 text-[#00A3E0]" />, desc: 'Clean Core & BTP Architecture' },
     { title: 'Infrastructure', icon: <Server className="h-5 w-5 text-[#0070C0]" />, desc: 'Resilient Multi-Cloud Foundations' },
-    { title: 'Intelligence', icon: <Brain className="h-5 w-5 text-indigo-600" />, desc: 'Predictive & Autonomous AI' },
-    { title: 'Automation', icon: <Workflow className="h-5 w-5 text-emerald-600" />, desc: 'End-to-End Orchestrated Workflows' },
+    { title: 'Intelligence', icon: <Brain className="h-5 w-5 text-[#00A3E0]" />, desc: 'Predictive & Autonomous AI' },
+    { title: 'Automation', icon: <Workflow className="h-5 w-5 text-[#0070C0]" />, desc: 'End-to-End Orchestrated Workflows' },
   ];
 
   const enterpriseTrustBadges = [
