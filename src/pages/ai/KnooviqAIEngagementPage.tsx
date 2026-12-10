@@ -217,8 +217,8 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-300/80 dark:border-cyan-500/40 bg-slate-950 group">
                 <img
-                  src="/images/module-heroes/customer-experience.webp"
-                  alt="A service specialist assisting a customer"
+                  src="/images/module-photos/staff-training-desk.webp"
+                  alt="Coworkers learning a process at a laptop"
                   className="w-full h-[400px] sm:h-[580px] lg:h-[620px] object-cover object-top select-none group-hover:scale-103 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

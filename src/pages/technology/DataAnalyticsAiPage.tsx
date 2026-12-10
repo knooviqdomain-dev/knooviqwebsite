@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -43,7 +44,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Unify distributed transactional and analytical data across SAP S/4HANA, BW/4HANA, Databricks, Snowflake, and Google BigQuery without moving physical bytes. Preserves enterprise business semantics and data lineage across hybrid estates.',
       costModel: 'Capacity Units (CUs) & Storage Tiers',
       useCase: 'Cross-system corporate reporting, federated enterprise data mesh, and live procurement analytics across heterogeneous ERP systems.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/spreadsheets-and-notes.webp',
       cleanCoreRating: 'Zero-Copy Virtualization Standard'
     },
     {
@@ -54,7 +55,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Empower C-suite leaders and financial controllers with unified business intelligence, collaborative extended planning and analysis (xP&A), and natural language augmented analytics directly connected to SAP Datasphere and S/4HANA.',
       costModel: 'User Subscription (BI, Planning & Predictive Tiers)',
       useCase: 'Executive board cockpits, multi-entity financial consolidation, driver-based revenue forecasting, and ESG regulatory compliance reporting.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/planning-analytics-table.webp',
       cleanCoreRating: 'Native Live CDS Connection'
     },
     {
@@ -65,7 +66,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Infuse purpose-built artificial intelligence directly into core SAP transactional workflows. Automate routine reconciliations, extract unstructured document data, and surface contextual recommendations via Joule across finance and supply chain.',
       costModel: 'AI Units (AIUs) & User Entitlement',
       useCase: 'Intelligent cash application matching, touchless AP invoice processing, predictive stock replenishment, and contract compliance auditing.',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-photos/data-at-desk.webp',
       cleanCoreRating: 'Native S/4HANA Embedded AI'
     },
     {
@@ -76,7 +77,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Orchestrate premier foundational LLMs (GPT-4o, Claude 3.5 Sonnet, Mistral Large) inside the SAP BTP security perimeter, grounded on real-time enterprise SAP business data without ever training external public models on corporate intellectual property.',
       costModel: 'Token Consumption & Inference Units',
       useCase: 'Multi-lingual supplier RFP evaluation, automated financial variance narration, complex contract clause extraction, and conversational customer support.',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/service-plan-review.webp',
       cleanCoreRating: 'Sovereign Enterprise AI Boundary'
     },
     {
@@ -87,7 +88,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
       description: 'Centralize the creation, validation, and continuous maintenance of master data domains including Business Partners, Materials, Chart of Accounts, and Supplier hierarchies with rigorous audit-compliant workflow approvals.',
       costModel: 'Managed Entity Volume & User Licenses',
       useCase: 'Global vendor deduplication, harmonized material taxonomies across multi-country manufacturing plants, and automated international address verification.',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/security-operations.webp',
       cleanCoreRating: 'Decoupled Master Hub Architecture'
     },
     {
@@ -113,7 +114,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
 
         <div className="absolute inset-0 z-0 hidden lg:block">
           <img
-            src="/images/module-heroes/data-analytics.webp"
+            src="/images/module-photos/workflow-verification.webp"
             alt=""
             className="w-full h-full object-cover object-center"
           />
@@ -148,8 +149,8 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
             </motion.div>
 
             <img
-              src="/images/module-heroes/data-analytics.webp"
-              alt="Analysts reviewing business data together"
+              src="/images/module-photos/workflow-verification.webp"
+              alt="A systems analyst checking data on two plain monitors in a naturally lit office with real notebooks"
               className="block w-full rounded-2xl lg:hidden"
             />
 
@@ -367,7 +368,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
               >
                 <div>
                   <div className="h-44 w-full relative overflow-hidden">
-                    <img
+                    <ModuleImage
                       src={srv.image}
                       alt={srv.title}
                       className="w-full h-full object-cover"
@@ -432,9 +433,9 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-60">
-                <img
-                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"
-                  alt="Enterprise Modern Corporate Data Center"
+                <ModuleImage
+                  src="/images/module-heroes/data-analytics.webp"
+                  alt="Analysts reviewing business data together"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -503,9 +504,9 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
             <div className="rounded-2xl bg-white border border-blue-100 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
-                  <img
-                    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
-                    alt="Hybrid Data Fabric Architecture"
+                  <ModuleImage
+                    src="/images/module-sections/document-review.webp"
+                    alt="An employee scanning paperwork at a desk"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">
@@ -581,9 +582,9 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
             <div className="rounded-2xl bg-white border border-blue-100 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
               <div>
                 <div className="h-48 w-full relative overflow-hidden">
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-card-photos/coding-review.webp"
+                    alt="Two software developers discussing an issue at a normal shared workstation, one taking notes on paper"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2.5 py-1 rounded bg-blue-900 text-[10px] font-mono text-white font-bold">
@@ -645,9 +646,9 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
               </p>
 
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md mt-6 h-60">
-                <img
-                  src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
-                  alt="Enterprise Executive Data Governance"
+                <ModuleImage
+                  src="/images/module-photos/equipment-testing.webp"
+                  alt="A technician performing pre-installation tests on a server chassis at a data-center workbench, equipment visibly real and accurately proportioned"
                   className="w-full h-full object-cover"
                 />
               </div>

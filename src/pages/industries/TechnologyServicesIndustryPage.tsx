@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -192,7 +193,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
       sublabel: 'Talent Deployment',
       desc: 'Dynamic matching algorithms evaluating consultant skill certifications, regional cost rates, and rolling calendar availability.',
       tech: 'SAP Resource Management',
-      image: '/images/module-heroes/human-resources.webp',
+      image: '/images/module-photos/service-coordination.webp',
       icon: Users2
     },
     {
@@ -359,7 +360,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
       category: 'PROJECT_FINANCIALS',
       categoryLabel: 'Financials & Billing',
       description: 'Hierarchical Work Breakdown Structure (WBS) budgeting uniting time-and-materials, fixed-price, and retainer contracts into one ledger.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-localized/order-billing-review.webp',
       highlights: ['WBS Cost Budget Allocation', 'Live Cost-to-Complete Tracking', 'Multi-Currency Revaluation'],
       icon: FileText
     },
@@ -478,8 +479,8 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
         {/* Full-Bleed Enterprise Technology Services Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/development-review.webp"
+            alt="Two developers reviewing a computer screen at a workbench"
             className="w-full h-full object-cover object-center lg:object-right"
           />
         </div>
@@ -521,8 +522,8 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/development-review.webp"
+                alt="Two developers reviewing a computer screen at a workbench"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -689,7 +690,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/10] sm:aspect-auto sm:h-72 w-full min-h-0 rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950 flex items-center justify-center">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-contain sm:object-cover object-center transition-all duration-500"
@@ -1254,7 +1255,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../ModuleImage';
 import React, { useState } from 'react';
 import {
   Lock,
@@ -282,8 +283,8 @@ export const SapFinanceSolutionView: React.FC<SapFinanceSolutionViewProps> = ({ 
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img 
-            src="/images/module-heroes/finance.webp"
-            alt="Finance staff reviewing invoices and spreadsheets"
+            src="/images/journey/fresh_s1_male_exec.jpg"
+            alt="A professional checking a document beside an office staircase"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
@@ -347,8 +348,8 @@ export const SapFinanceSolutionView: React.FC<SapFinanceSolutionViewProps> = ({ 
                 title="Click to view full screen"
               >
                 <img 
-                  src="/images/module-heroes/finance.webp"
-                  alt="Finance staff reviewing invoices and spreadsheets"
+                  src="/images/journey/fresh_s1_male_exec.jpg"
+                  alt="A professional checking a document beside an office staircase"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -377,8 +378,8 @@ export const SapFinanceSolutionView: React.FC<SapFinanceSolutionViewProps> = ({ 
             onClick={(e) => e.stopPropagation()}
           >
             <img 
-              src="/images/module-heroes/finance.webp"
-              alt="Finance staff reviewing invoices and spreadsheets"
+              src="/images/journey/fresh_s1_male_exec.jpg"
+              alt="A professional checking a document beside an office staircase"
               className="max-w-full max-h-[90vh] object-contain rounded-2xl border border-white/20 shadow-2xl"
             />
             <div className="absolute bottom-4 left-4 right-4 text-center">
@@ -476,7 +477,7 @@ export const SapFinanceSolutionView: React.FC<SapFinanceSolutionViewProps> = ({ 
 
         {/* Universal Journal Architecture Visual Banner */}
         <div className="rounded-2xl overflow-hidden relative border border-[#00A3E0]/30 shadow-xl group h-auto aspect-[16/9] sm:aspect-auto sm:h-72 lg:h-80 bg-slate-950">
-          <img
+          <ModuleImage
             src="/images/module-sections/data-controls.webp"
             alt="Analysts checking a data report against a printed checklist"
             className="w-full h-full object-contain sm:object-cover object-center filter brightness-105 contrast-105 group-hover:scale-102 transition-transform duration-700"

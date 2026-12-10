@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -194,7 +195,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated Bundling',
       desc: 'Automated combining of flight segments, hotel allotments, car rentals, and excursions with margin-protected dynamic markup rules.',
       tech: 'S/4HANA Dynamic Pricing',
-      image: '/images/module-heroes/hospitality.webp',
+      image: '/images/module-photos/aircraft-maintenance.webp',
       icon: Luggage
     },
     {
@@ -203,7 +204,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated FX Hedging',
       desc: 'Instant localized currency charging, split payments, and real-time automated hedge booking in SAP S/4HANA Treasury.',
       tech: 'SAP Treasury & Risk',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-heroes/bank-branch.webp',
       icon: DollarSign
     },
     {
@@ -212,7 +213,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Instant Digital Passes',
       desc: 'Instant QR code generation, digital boarding pass delivery, and automated confirmation transmission to local ground operators.',
       tech: 'SAP BTP Mobile Services',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/food_beverage_cold_dispatch_extended.jpg',
       icon: Ticket
     },
     {
@@ -221,7 +222,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: '3-Way Reconciliation',
       desc: 'Algorithmic reconciliation between ticket sales logs, BSP billing statements, and credit card acquirer settlement files.',
       tech: 'S/4HANA Settlement Engine',
-      image: '/images/module-heroes/air-freight.webp',
+      image: '/images/module-localized/consumer-shelf-dispatch.webp',
       icon: Receipt
     },
     {
@@ -230,7 +231,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       sublabel: 'Automated Re-Ticketing',
       desc: 'Automated re-ticketing, hotel accommodation vouchers, and customer compensation payouts dispatched via event-driven microservices.',
       tech: 'SAP Event Mesh',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-heroes/transport.webp',
       icon: RefreshCw
     }
   ];
@@ -265,7 +266,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'BOOKING',
       categoryLabel: 'Booking & Distribution',
       description: 'Streamline multi-source inventory queries across global reservation engines with sub-second response caching and zero seat lockouts.',
-      image: '/images/module-heroes/air-freight.webp',
+      image: '/images/module-localized/farm-supply-inspection.webp',
       highlights: ['NDC Direct Pipe', 'GDS Aggregation', 'Sub-Second Cache'],
       icon: Plane
     },
@@ -275,7 +276,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'BOOKING',
       categoryLabel: 'Booking & Distribution',
       description: 'Package hotel allotments, flight legs, transfers, and activities into customized branded itineraries with automated margin yields.',
-      image: '/images/module-details/aircraft-service.webp',
+      image: '/images/module-heroes/pharmaceuticals.webp',
       highlights: ['Dynamic Markups', 'Hotel Allotments', 'Multi-Leg Assembly'],
       icon: Luggage
     },
@@ -295,7 +296,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Generate multi-provider booking vouchers, mobile boarding passes, and emergency contact details straight to traveler devices.',
-      image: '/images/module-heroes/airport.webp',
+      image: '/images/module-details/store-inventory.webp',
       highlights: ['QR Pass Generator', 'Ground Operator Sync', 'Offline Mobile'],
       icon: Ticket
     },
@@ -305,7 +306,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Instant flight delay sensing triggering automated alternate bookings, hotel meal vouchers, and passenger compensation credits.',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/module-photos/warehouse-tablet.webp',
       highlights: ['Delay Sensing', 'Auto Re-Ticketing', 'Meal Voucher Bot'],
       icon: RefreshCw
     },
@@ -315,7 +316,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'OPERATIONS',
       categoryLabel: 'Operations & Logistics',
       description: 'Enforce enterprise travel spending limits, pre-trip approval routing, and flight carbon emissions tracking for EU ESG disclosures.',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-localized/cloud-risk-work.webp',
       highlights: ['Spend Compliance', 'SAF Offsets', 'Corporate Approval'],
       icon: Globe2
     },
@@ -325,7 +326,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
       category: 'CLEARING',
       categoryLabel: 'Clearing & Finance',
       description: 'Real-time multi-currency settlement protecting tour operator margins from foreign exchange fluctuations on international hotel buys.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-photos/interview.webp',
       highlights: ['FX Auto-Hedge', 'Cross-Border Clearing', 'Split Settlement'],
       icon: DollarSign
     },
@@ -692,7 +693,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100 flex items-center justify-center">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1257,7 +1258,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo (Covers Full Box, 100% Uncut) */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

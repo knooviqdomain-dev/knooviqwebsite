@@ -1,3 +1,4 @@
+import { ModuleImage, MotionModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -273,7 +274,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Specialized autonomous agents collaborating concurrently, from procurement verification to credit release, with verified message passing.',
       tech: 'Actor Model Swarm Fabric',
       icon: Network,
-      image: '/images/module-heroes/it-operations.webp'
+      image: '/images/module-photos/multi-monitor-testing.webp'
     },
     {
       id: 'tool-execution',
@@ -282,7 +283,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Translating model intent into strictly typed JSON RPC parameters, validating against live SAP metadata dictionaries before execution.',
       tech: 'SAP BAPI Gateway',
       icon: Cpu,
-      image: '/images/module-heroes/software-engineering.webp'
+      image: '/images/module-heroes/technology-hardware.webp'
     },
     {
       id: 'hitl-gate',
@@ -291,7 +292,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Automatic escalation to corporate stakeholders whenever variance corridors, sovereign budget thresholds, or compliance limits are exceeded.',
       tech: 'Governance Escalation Engine',
       icon: ShieldCheck,
-      image: '/images/module-sections/workplace-collaboration.webp'
+      image: '/images/module-heroes/human-resources.webp'
     },
     {
       id: 'action-execution',
@@ -309,7 +310,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       desc: 'Complete immutable recording of every intermediate thought step, tool argument, execution result, and user sign-off for corporate compliance.',
       tech: 'Sovereign Telemetry Vault',
       icon: Lock,
-      image: '/images/module-sections/cyber-governance.webp'
+      image: '/images/module-photos/audit-report-meeting.webp'
     }
   ];
 
@@ -609,7 +610,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
       fileInfo: 'Target System: SAP BTP / Sovereign Governance Cloud &bull; Policy: #SOX-404',
       riskLevel: 'ACTIVE ENFORCEMENT',
       riskBadgeColor: 'bg-purple-500/20 text-purple-300 border-purple-500/40',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-card-photos/support-ticket-check.webp',
       recommendation: 'All autonomous actions validated against enterprise role definitions. Zero segregation of duties violations.',
       findings: [
         {
@@ -803,7 +804,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
                 title="Click image to advance to next architecture step"
               >
                 <AnimatePresence mode="wait">
-                  <motion.img
+                  <MotionModuleImage
                     key={journeySteps[activeJourneyStep].id}
                     src={journeySteps[activeJourneyStep].image}
                     alt={journeySteps[activeJourneyStep].label}
@@ -1262,9 +1263,9 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
           <div className="rounded-3xl overflow-hidden border-2 border-slate-200 bg-slate-950 shadow-xl relative group">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 relative h-72 sm:h-80 lg:h-96 overflow-hidden">
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-photos/data-entry-review.webp"
+                  alt="An analyst comparing real inventory entries on a computer screen with an ordinary paper sheet"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-950/90 hidden lg:block pointer-events-none" />
@@ -1528,8 +1529,8 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
                 onClick={() => setFullScreenAuditDoc(auditDocuments[activeDocTab])}
                 title="Click to view image in full screen"
               >
-                <img
-                  src={auditDocuments[activeDocTab].image || "/images/module-sections/cyber-monitoring.webp"}
+                <ModuleImage
+                  src={auditDocuments[activeDocTab].image || "/images/module-card-photos/incident-review-room.webp"}
                   alt={auditDocuments[activeDocTab].title}
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105 brightness-105 contrast-105"
                 />
@@ -1743,7 +1744,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
             className="relative flex-1 w-full max-w-7xl flex items-center justify-center p-2 sm:p-4 my-auto overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
+            <ModuleImage
               src={fullScreenAgentStep.image}
               alt={fullScreenAgentStep.label}
               className="max-w-full max-h-[82vh] w-auto h-auto object-contain rounded-2xl shadow-2xl border border-cyan-500/40 ring-2 ring-cyan-400/30 filter brightness-105 contrast-105"
@@ -1803,7 +1804,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
             className="relative flex-1 w-full max-w-7xl flex items-center justify-center p-2 sm:p-4 my-auto overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
+            <ModuleImage
               src={fullScreenAuditDoc.image}
               alt={fullScreenAuditDoc.title}
               className="max-w-full max-h-[82vh] w-auto h-auto object-contain rounded-2xl shadow-2xl border border-cyan-500/40 ring-2 ring-cyan-400/30 filter brightness-105 contrast-105"

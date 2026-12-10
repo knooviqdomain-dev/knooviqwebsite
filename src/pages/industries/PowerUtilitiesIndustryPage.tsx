@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -178,7 +179,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Power Plants',
       desc: 'Predictive thermal stress monitoring, turbine vibration telemetry, and automated maintenance scheduling across hydro, thermal, and nuclear generation facilities.',
       tech: 'SAP APM & Asset Central',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/module-photos/plant-supervision.webp',
       icon: Factory
     },
     {
@@ -205,7 +206,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'AMI Infrastructure',
       desc: 'Sub-second validation of interval power consumption, automated outage ping detection, and seamless bridge to SAP Billing without database deadlocks.',
       tech: 'SAP AMI / MDUS Clean Core',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-details/clinical-logistics.webp',
       icon: Activity
     },
     {
@@ -214,7 +215,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Emergency Response',
       desc: 'Automated restoration crew dispatching based on real-time vehicle GPS, storm hazard assessment, and automated customer SMS outage status updates.',
       tech: 'SAP Field Service Management',
-      image: '/images/power-utilities/outage_field_service_dispatch.png',
+      image: '/images/module-photos/quality-metrology.webp',
       icon: Workflow
     },
     {
@@ -223,7 +224,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Commercial Ledgers',
       desc: 'Dynamic time-of-use tariff calculations, solar net metering reconciliations, and automated bill generation delivering transparent customer experiences.',
       tech: 'SAP IS-U & C4C Utilities',
-      image: '/images/module-heroes/customer-experience.webp',
+      image: '/images/module-photos/customer-roundtable.webp',
       icon: RefreshCw
     }
   ];
@@ -305,7 +306,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-01',
       title: 'SAP AMI / MDUS Advanced Meter Infrastructure',
       description: 'End-to-end integration between head-end meter networks and SAP S/4HANA for high-frequency consumption validation, estimation, and editing (VEE).',
-      image: '/images/module-details/construction-planning.webp',
+      image: '/images/module-photos/lab-testing.webp',
       highlights: ['Automated VEE Validation Logic', 'Instant Outage & Tamper Detection', 'Sub-Second Billing Event Sync']
     },
     {
@@ -315,7 +316,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-02',
       title: 'Predictive Substation & Transformer APM',
       description: 'Online dissolved gas analysis (DGA), thermal imaging, and vibration telemetry anticipating catastrophic transformer faults before grid disruption.',
-      image: '/images/module-heroes/energy.webp',
+      image: '/images/module-sections/renewable-maintenance.webp',
       highlights: ['Dissolved Gas Analysis (DGA)', 'Remaining Useful Life (RUL) Modeling', 'Condition-Based Work Orders']
     },
     {
@@ -335,7 +336,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-04',
       title: 'Storm Restoration & Mobile Workforce Cockpit',
       description: 'Intelligent dispatch algorithm routing high-voltage line crews based on skills, truck inventory, and live traffic during major weather events.',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/journey/fresh_s5_dock_doors.jpg',
       highlights: ['Automated Storm Dispatching', 'Truck Spares Inventory Sync', 'Mobile Offline Work Execution']
     },
     {
@@ -345,7 +346,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-05',
       title: 'Dynamic Time-of-Use & Net Metering Billing',
       description: 'Flexible tariff configuration engine handling multi-register smart meters, distributed generation buybacks, and omni-channel customer invoicing.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-photos/cashbook.webp',
       highlights: ['Time-of-Use Dynamic Tariffs', 'BTM Solar Net Metering', 'Omni-Channel Customer Statements']
     },
     {
@@ -355,7 +356,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-06',
       title: 'NERC-CIP & Critical Infrastructure Governance',
       description: 'Centralized access governance, electronic security perimeter monitoring, and automated evidence harvesting for federal NERC-CIP reliability audits.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/cloud/cloud_adoption_strategy.jpg',
       highlights: ['Automated NERC-CIP Audit Logs', 'Substation Perimeter Security', 'Patch Management Tracking']
     }
   ];
@@ -700,7 +701,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             <div className="lg:col-span-6 space-y-3.5">
               <div className="rounded-2xl overflow-hidden shadow-md bg-slate-950 border border-slate-800/80">
                 <div className="relative aspect-[16/9] w-full bg-slate-950 overflow-hidden">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover object-center"
@@ -1238,7 +1239,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover object-center"

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -205,7 +206,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       sublabel: 'Vibration & Thermal FFT',
       tech: 'SAP Predictive Maintenance',
       desc: 'Algorithmic pattern recognition detecting bearing wear and refrigerant leaks weeks before physical equipment failure.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-heroes/pharmaceuticals.webp',
       icon: Gauge
     },
     {
@@ -214,7 +215,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       sublabel: 'Priority & SLA Tagging',
       tech: 'SAP S/4HANA PM / EAM',
       desc: 'Translating sensor anomaly triggers into formal maintenance orders with pre-populated bill-of-materials and safety procedures.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-heroes/wellness.webp',
       icon: Wrench
     },
     {
@@ -223,7 +224,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       sublabel: 'Field App & Navigation',
       tech: 'SAP Service & Asset Manager',
       desc: 'Field technicians receive step-by-step digital work instructions, electrical schematics, and indoor GPS asset locations on mobile.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-heroes/medical-lab.webp',
       icon: Workflow
     },
     {
@@ -232,7 +233,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       sublabel: 'MRO Store Inventory',
       tech: 'SAP Inventory Management',
       desc: 'Automated reservation and stock issue of replacement impellers, gaskets, and filters directly charged to the maintenance work order.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       icon: Boxes
     },
     {
@@ -241,7 +242,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       sublabel: 'SLA Verification & ESG',
       tech: 'SAP Sustainability Ledger',
       desc: 'Digital supervisor sign-off confirming vibration normalization, restoring baseline energy efficiency and updating ESG carbon metrics.',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-heroes/energy.webp',
       icon: ShieldCheck
     }
   ];
@@ -329,7 +330,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       tag: 'SAP APM CORE',
       title: 'Predictive Asset Performance Management (APM)',
       description: 'Ingests vibration, acoustic, and thermal telemetry from chillers, cooling towers, and pumps to predict mechanical failures weeks in advance.',
-      image: '/images/asset_iiot_acoustic_monitoring.png',
+      image: '/images/module-photos/performance-conversation.webp',
       icon: Gauge,
       highlights: ['FFT vibration spectrum monitoring', 'Automated anomaly threshold triggers', 'Remaining Useful Life (RUL) estimation']
     },
@@ -339,7 +340,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       tag: 'SAP SAM SUITE',
       title: 'SAP Service & Asset Manager (Mobile Field Suite)',
       description: 'Equips facility maintenance technicians with offline-capable mobile tablets for work order execution, barcode scanning, and spare parts booking.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/process-improvement.webp',
       icon: Wrench,
       highlights: ['Offline digital work pack execution', 'Asset barcode & RFID verification', 'Direct labor time & parts charging']
     },
@@ -349,7 +350,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       tag: 'ENERGY OPTIMIZATION',
       title: 'Smart Building Energy & Carbon Ledger',
       description: 'Synchronizes building smart submetering data with SAP Sustainability Footprint Management to track real-time Energy Star performance.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-photos/facility-inspection.webp',
       icon: Zap,
       highlights: ['Automated Energy Star benchmark sync', 'Real-time Scope 1 & 2 GHG tracking', 'Peak demand shaving notifications']
     },
@@ -359,7 +360,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       tag: 'BMS GATEWAY',
       title: 'Unified Multi-BMS Ingestion Gateway',
       description: 'Normalizes BACnet, Modbus, and OPC-UA sensor streams across Johnson Controls, Honeywell, and Siemens hardware into SAP Clean Core.',
-      image: '/images/facilities_bms_ingestion_gateway.jpg',
+      image: '/images/module-heroes/human-resources.webp',
       icon: Radio,
       highlights: ['Universal hardware protocol bridge', 'Edge telemetry data cleansing', 'Direct SAP Asset Central sync']
     },
@@ -369,7 +370,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
       tag: 'MRO INVENTORY',
       title: 'MRO Spare Parts & Store Optimization',
       description: 'Automates min-max inventory replenishment for HVAC filters, pump seals, and electrical contactors tied directly to equipment BOMs.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-localized/consumer-shelf-dispatch.webp',
       icon: Boxes,
       highlights: ['Equipment-to-part BOM relationship', 'Automated purchase reorder points', 'Zero stockout of critical breakdown spares']
     },
@@ -667,7 +668,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
               
               <div className="rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-lg relative overflow-hidden">
                 <div className="relative aspect-[16/10] sm:aspect-auto sm:h-80 w-full min-h-0 rounded-xl overflow-hidden mb-4 bg-slate-950 flex items-center justify-center">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-contain sm:object-cover object-center"
@@ -1229,7 +1230,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

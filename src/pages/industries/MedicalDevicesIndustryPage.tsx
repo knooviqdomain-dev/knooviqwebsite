@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -57,7 +58,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       description: 'Automated Device Identifier (DI) and Production Identifier (PI) assignment publishes validated attributes directly to FDA GUDID and European EUDAMED databases.',
       tag: 'REGULATORY LABELING',
       icon: QrCode,
-      image: '/images/module-sections/cyber-governance.webp'
+      image: '/images/module-photos/device-testing.webp'
     },
     {
       label: 'Field Service & Post-Market',
@@ -65,7 +66,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       description: 'IoT telemetry from deployed scanners, surgical robots, and diagnostic analyzers triggers automated preventive maintenance, corrective recalls, and eMDR reporting.',
       tag: 'AFTERMARKET GOVERNANCE',
       icon: Wrench,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-photos/clinical-reception.webp'
     }
   ];
 
@@ -179,7 +180,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
       category: 'COMPLIANCE',
       categoryLabel: 'Regulatory Compliance',
       description: 'Automated adverse event categorization, electronic Medical Device Reporting (eMDR), and rapid targeted lot recall execution.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-localized/flexible-factory-floor.webp',
       highlights: ['FDA eMDR XML Generation', 'Sub-Component Recall Blast Radius', 'Customer Notification Audit'],
       icon: ShieldCheck
     },
@@ -284,8 +285,8 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
         {/* Full-Bleed Background Image with Crystal-Clear Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/technology-hardware.webp"
-            alt="A technician examining a circuit board at a workbench"
+            src="/images/module-photos/workbench-tablet.webp"
+            alt="A desktop support engineer checking a laptop and tablet on a wooden workbench, neatly arranged spare cables and hardware"
             className="w-full h-full object-cover object-[center_top] lg:object-[68%_top] filter brightness-[1.03] contrast-[1.04]"
           />
           {/* Balanced cinematic scrim: guarantees high contrast on left for typography while keeping center and right clinical imaging suite crystal-clear */}
@@ -327,8 +328,8 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/technology-hardware.webp"
-                alt="A technician examining a circuit board at a workbench"
+                src="/images/module-photos/workbench-tablet.webp"
+                alt="A desktop support engineer checking a laptop and tablet on a wooden workbench, neatly arranged spare cables and hardware"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -424,7 +425,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
 
             <div className="lg:col-span-6 space-y-3">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border border-slate-300 shadow-xl bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover object-center"
@@ -678,12 +679,10 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
                 >
                   {/* 1. Top Image Portion */}
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
-                      onError={(e) => {
-                        e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                      }}
+                      fallbackSrc="/images/module-localized/plant-controls-check.webp"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

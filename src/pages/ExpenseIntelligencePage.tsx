@@ -265,7 +265,7 @@ export const ExpenseIntelligencePage: React.FC<ExpenseIntelligencePageProps> = (
                 {/* 1:1 Aspect Ratio Image Container matching the 736x736 visual perfectly */}
                 <div className="relative rounded-[14px] bg-white dark:bg-[#070E1C] border-2 border-slate-300 dark:border-slate-700 overflow-hidden shadow-2xl aspect-square w-full">
                   <img 
-                    src="/images/module-heroes/finance.webp"
+                    src="/images/module-details/payment-terminal.webp"
                     alt="Finance staff reviewing invoices and spreadsheets"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />

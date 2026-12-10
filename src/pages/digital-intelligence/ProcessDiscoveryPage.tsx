@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -574,8 +575,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Process Discovery & Mining Operations */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/process-improvement.webp"
-            alt="An operations manager and technician checking a factory process"
+            src="/images/module-photos/plant-supervision.webp"
+            alt="A floor supervisor and a technician standing at the end of a real assembly conveyor in a modern Indian factory, natural practical lighting"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -610,8 +611,8 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/process-improvement.webp"
-                alt="An operations manager and technician checking a factory process"
+                src="/images/module-photos/plant-supervision.webp"
+                alt="A floor supervisor and a technician standing at the end of a real assembly conveyor in a modern Indian factory, natural practical lighting"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -712,7 +713,7 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next architecture step"
               >
-                <img
+                <ModuleImage
                   src="/images/module-sections/incident-response.webp"
                   alt="An operations team coordinating an incident response"
                   className="w-full h-full object-cover object-left sm:object-center select-none transform transition-transform duration-700 group-hover:scale-105"
@@ -1176,7 +1177,7 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
 
           {/* Architectural Digital Twin Graphic Showcase (Image 3) */}
           <div className="rounded-2xl overflow-hidden shadow-2xl border border-slate-800 bg-slate-950 relative group">
-            <img
+            <ModuleImage
               src="/images/module-sections/workplace-collaboration.webp"
               alt="Colleagues reviewing an operational process at a desk"
               className="w-full h-[280px] sm:h-[380px] lg:h-[460px] object-cover object-center transform group-hover:scale-[1.01] transition-transform duration-700"
@@ -1568,9 +1569,9 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
               
               {/* Left Column: Visual Process Discovery Scan (Image 4) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-photos/incident-workshop.webp"
+                  alt="An operations team gathering around plans and laptops"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

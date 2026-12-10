@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -196,7 +197,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Land & Environmental',
       tech: 'GIS & SAP Cadastral Portal',
       desc: 'Mapping land acquisition parcels, environmental permits, and statutory compensation disbursement to WBS milestones.',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-card-photos/yard-loading.webp',
       icon: MapPin
     },
     {
@@ -205,7 +206,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Funding & Sovereign Grants',
       tech: 'SAP PS Funds Management',
       desc: 'Locking multilateral development bank tranches and sovereign bond appropriations against multi-year capital expenditure schedules.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-details/payment-terminal.webp',
       icon: Landmark
     },
     {
@@ -214,7 +215,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Chainage & Mileposts',
       tech: 'SAP Linear Asset Mgmt',
       desc: 'Structuring civil infrastructure assets into continuous linear segments with dynamic starting/ending chainage offsets.',
-      image: '/images/module-heroes/energy.webp',
+      image: '/images/module-localized/flexible-factory-floor.webp',
       icon: Route
     },
     {
@@ -232,7 +233,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Toll & Annuity Sharing',
       tech: 'SAP Revenue Accounting',
       desc: 'Achieving Commercial Operation Date (COD) and transitioning project ledgers into automated concessionaire toll and annuity revenue sharing.',
-      image: '/images/module-heroes/property.webp',
+      image: '/images/module-photos/aircraft-maintenance.webp',
       icon: BarChart3
     },
     {
@@ -241,7 +242,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Predictive Monitoring',
       tech: 'SAP Asset Central IoT',
       desc: 'Streaming continuous bridge strain gauge, vibration, and foundation telemetry to schedule predictive civil maintenance work orders.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/journey/fresh_s2_warehouse_boxes.jpg',
       icon: Gauge
     }
   ];
@@ -329,7 +330,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'SAP LAM CORE',
       title: 'Linear Asset Management (SAP LAM)',
       description: 'Native chainage-based asset structuring mapping maintenance work orders, pavement condition indexes, and rail inspections to exact mileposts.',
-      image: '/images/module-details/construction-planning.webp',
+      image: '/images/module-heroes/retail-fashion.webp',
       icon: Route,
       highlights: ['Chainage start/end offset tracking', 'GIS map overlay integration', 'Dynamic linear defect logging']
     },
@@ -339,7 +340,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'SAP FIN & RAR',
       title: 'PPP Concessionaire & Annuity Suite',
       description: 'Automated tolling fee reconciliation, traffic volume indexing, concessionaire revenue sharing, and statutory debt-service escrow controls.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/backup-team.webp',
       icon: Landmark,
       highlights: ['Automated tolling ledger clearing', 'Traffic volume variance indexing', 'DSRA debt reserve monitoring']
     },
@@ -349,7 +350,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'FUNDS MANAGEMENT',
       title: 'Multi-Year Capital Appropriation Engine',
       description: 'Manages sovereign bond tranches, multilateral development bank funds, and contractor milestone disbursements with strict multi-tier approval rules.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-heroes/healthcare.webp',
       icon: BarChart3,
       highlights: ['Multi-currency funding pool ledgers', 'Sovereign grant compliance tracking', 'Progressive milestone drawdowns']
     },
@@ -359,7 +360,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'GIS & ROW',
       title: 'Right-of-Way & Land Cadastral Portal',
       description: 'Integrates geospatial parcel data with SAP Project Systems to coordinate statutory environmental clearances and compensation disbursements.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-heroes/chemicals.webp',
       icon: MapPin,
       highlights: ['Geospatial parcel boundary sync', 'Digital statutory clearance gates', 'Compensation disbursement audits']
     },
@@ -369,7 +370,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'IOT DIGITAL TWIN',
       title: 'Structural Health Monitoring (SHM) Hub',
       description: 'Continuous ingestion of strain, tilt, and temperature sensor streams from bridges, tunnels, and dams to trigger predictive maintenance.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-photos/lab-testing.webp',
       icon: Gauge,
       highlights: ['Real-time strain & vibration feeds', 'Automated civil safety alerts', 'Digital twin deflection modeling']
     },
@@ -379,7 +380,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'GREEN INFRASTRUCTURE',
       title: 'Embodied Carbon & Green Asset Ledger',
       description: 'Calculates embedded Scope 3 greenhouse gas emissions from low-carbon concrete and steel, generating audited green bond compliance reports.',
-      image: '/images/module-heroes/property.webp',
+      image: '/images/module-sections/clinical-workflow.webp',
       icon: ShieldCheck,
       highlights: ['Material embodied carbon tracking', 'Green bond certification reporting', 'Life-cycle sustainability scoring']
     }
@@ -488,8 +489,8 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/construction.webp"
-            alt="Civil engineers reviewing plans at a construction site"
+            src="/images/module-photos/site-survey.webp"
+            alt="Two engineers working with a tripod survey instrument at a real highway construction site under clear daylight"
             className="w-full h-full object-cover object-[center_top] lg:object-[68%_top] filter brightness-[1.06] contrast-[1.05]"
           />
         </div>
@@ -532,8 +533,8 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/construction.webp"
-                alt="Civil engineers reviewing plans at a construction site"
+                src="/images/module-photos/site-survey.webp"
+                alt="Two engineers working with a tripod survey instrument at a real highway construction site under clear daylight"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -667,7 +668,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               
               <div className="rounded-2xl border-2 border-slate-200 bg-white p-4 sm:p-5 shadow-lg relative overflow-hidden">
                 <div className="relative aspect-[16/9] sm:aspect-auto sm:h-72 rounded-xl overflow-hidden mb-3 sm:mb-4 bg-slate-950 flex items-center justify-center border border-slate-200/50">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-contain sm:object-cover object-center"
@@ -1244,7 +1245,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-52 sm:h-56 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover object-[center_top] group-hover:scale-105 transition-transform duration-500"

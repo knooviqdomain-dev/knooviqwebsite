@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -179,7 +180,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Skills & Availability Matching',
       desc: 'Identify available practitioners, evaluate seniority tiers, and reserve capacity before proposals are signed.',
       tech: 'SAP Resource Management & S/4HANA',
-      image: '/images/module-sections/workplace-collaboration.webp',
+      image: '/images/module-photos/employee-welcome.webp',
       icon: Users
     },
     {
@@ -197,7 +198,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Automated Invoice Generation',
       desc: 'Consolidate approved timesheets, reimbursable expenses, and deliverable signoffs into verified client invoices.',
       tech: 'SAP Project Billing Engine',
-      image: '/images/module-sections/document-review.webp',
+      image: '/images/module-photos/desktop-support-lead.webp',
       icon: DollarSign
     },
     {
@@ -206,7 +207,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'IFRS 15 / ASC 606 Standards',
       desc: 'Post automated contractual revenue recognitions based on completion milestones and work-in-progress (WIP) valuations.',
       tech: 'SAP Event-Based Revenue Recognition',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-card-photos/customer-service-counter.webp',
       icon: Scale
     },
     {
@@ -215,7 +216,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Real-Time Engagement Profitability',
       desc: 'Track realization rates, direct consultant compensation, and overhead loadings against contract caps in real time.',
       tech: 'SAP Profitability Analysis (CO-PA)',
-      image: '/images/module-heroes/data-analytics.webp',
+      image: '/images/module-photos/bench-collaboration.webp',
       icon: PieChart
     },
     {
@@ -224,7 +225,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       sublabel: 'Executive Practice Leadership',
       desc: 'Review practice utilization, bench ratios, and pipeline demand forecasts to make informed hiring and partner promotion decisions.',
       tech: 'SAP S/4HANA Cloud Professional Services',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-photos/performance-conversation.webp',
       icon: BarChart3
     }
   ];
@@ -305,7 +306,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'STAFFING ENGINE',
       title: 'SAP Resource Management for Consultancies',
       description: 'Centralized practitioner directory matching skills, certifications, and availability against open client project demands.',
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/customer-roundtable.webp',
       icon: Users,
       highlights: ['Skills-Based AI Matching', 'Capacity & Bench Forecasts', 'Engagement Request Workflows']
     },
@@ -345,7 +346,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'IFRS 15 / ASC 606',
       title: 'SAP Event-Based Revenue Recognition',
       description: 'Continuous revenue recognition recognizing earnings upon milestone signoffs without month-end batch calculations.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-details/aircraft-service.webp',
       icon: Scale,
       highlights: ['Percentage of Completion (PoC)', 'Real-Time WIP Asset Postings', 'Contract Asset & Liability Ledger']
     },
@@ -365,7 +366,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'MARGIN INTELLIGENCE',
       title: 'Real-Time Engagement Profitability (CO-PA)',
       description: 'Continuous tracking of realization rates, practitioner direct costs, and overhead loadings against fixed contract price caps.',
-      image: '/images/module-heroes/data-analytics.webp',
+      image: '/images/module-photos/database-review.webp',
       icon: PieChart,
       highlights: ['Real-Time Contribution Margin', 'Billable Realization Analytics', 'Over-Budget Early Warning']
     },
@@ -385,7 +386,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
       tag: 'GOVERNANCE',
       title: 'Engagement Change Order & Governance Hub',
       description: 'Formal digital scope amendment workflows ensuring out-of-scope requests are authorized and billed before delivery.',
-      image: '/images/module-heroes/business-advisory.webp',
+      image: '/images/module-photos/department-review.webp',
       icon: ShieldCheck,
       highlights: ['Digital Change Order Signoffs', 'Audit-Proof SOW Amendments', 'Zero Unbilled Scope Creep']
     }
@@ -466,8 +467,8 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/business-advisory.webp"
-            alt="Advisors working with a client around a meeting table"
+            src="/images/module-photos/project-kickoff.webp"
+            alt="Architects and a client holding an informal project kickoff around a corkboard of unlabeled sketches, a side view of a modest Mumbai office"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -515,8 +516,8 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/business-advisory.webp"
-                alt="Advisors working with a client around a meeting table"
+                src="/images/module-photos/project-kickoff.webp"
+                alt="Architects and a client holding an informal project kickoff around a corkboard of unlabeled sketches, a side view of a modest Mumbai office"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -667,7 +668,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
               
               {/* Dynamic Photo Showcase */}
               <div className="relative aspect-[16/9] sm:aspect-[1024/558] w-full min-h-0 sm:min-h-[300px] rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950 flex items-center justify-center">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-contain sm:object-cover sm:object-top object-center"
@@ -1231,7 +1232,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

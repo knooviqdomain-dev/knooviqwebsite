@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -129,7 +130,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       tag: 'PROD-02',
       title: 'Interactive 3D Exploded Spares Portal',
       description: 'Customer self-service portal featuring interactive 3D exploded machinery assemblies linked directly to SAP S/4HANA spare parts inventory.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/journey/stage5_truck_dock.jpg',
       highlights: ['3D Visual Assemblies', 'One-Click Spares Ordering', 'Serial-Specific Catalogs']
     },
     {
@@ -139,7 +140,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       tag: 'PROD-03',
       title: 'Connected Equipment Telematics & Predictive EAM',
       description: 'Real-time vibration, thermal, and hydraulic pressure analytics that trigger automated service work orders before machine failure occurs.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-localized/cold-room-inventory.webp',
       highlights: ['Predictive Anomaly Alerts', 'Automated Service Work Orders', 'Remote Diagnostics']
     },
     {
@@ -149,7 +150,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       tag: 'PROD-04',
       title: 'Mobile Field Service Management & SLA Dispatch',
       description: 'AI-assisted technician scheduling based on route proximity, parts availability in service vans, and required technical certifications.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/warehouse-dispatch.webp',
       highlights: ['Dynamic Schedule Board', 'Van Stock Synchronization', 'Digital Customer Sign-Off']
     },
     {
@@ -169,7 +170,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       tag: 'PROD-06',
       title: 'As-Built to As-Maintained Digital Twin Hub',
       description: 'Maintains an immutable digital asset ledger recording every field retrofit, software patch, and replaced component over 30-year equipment lifecycles.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/shopfloor-checklist.webp',
       highlights: ['30-Year Asset Genealogy', 'Retrofit Revision Tracking', 'Equipment Service Passport']
     }
   ];
@@ -277,8 +278,8 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/industrial-manufacturing.webp"
-            alt="Engineers inspecting a factory assembly line"
+            src="/images/module-photos/utility-inspection.webp"
+            alt="Hard-hatted workers inspecting real electrical switchgear in a utility compound under clear afternoon daylight"
             className="w-full h-full object-cover object-center brightness-[1.04] contrast-[1.02]"
           />
           {/* Targeted cinematic gradient scrim: left dark for crisp text readability, right side clear, sharp and bright */}
@@ -320,8 +321,8 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/industrial-manufacturing.webp"
-                alt="Engineers inspecting a factory assembly line"
+                src="/images/module-photos/utility-inspection.webp"
+                alt="Hard-hatted workers inspecting real electrical switchgear in a utility compound under clear afternoon daylight"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -416,9 +417,9 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
             </div>
 
             <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900 min-h-[320px]">
-              <img 
-                src="/images/module-sections/factory-inspection.webp"
-                alt="A quality engineer inspecting factory machinery"
+              <ModuleImage
+                src="/images/module-heroes/energy.webp"
+                alt="Utility workers inspecting electrical substation equipment"
                 className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent flex flex-col justify-end p-6" />
@@ -599,7 +600,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
                   >
                     {/* 1. Top Image Portion */}
                     <div className={`relative h-56 sm:h-60 w-full overflow-hidden shrink-0 border-b border-slate-100 flex items-center justify-center ${isWhiteBg ? 'bg-white p-3' : 'bg-slate-900'}`}>
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         onError={(e) => {

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -138,7 +139,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Ingest & Invite',
       label: 'DIGITAL INTAKE DISPATCH',
       summary: 'Initiate encrypted supplier invitations mapped directly to plant categories and SAP Purchasing Organizations.',
-      image: '/images/module-sections/document-review.webp',
+      image: '/images/module-card-photos/database-team.webp',
       tcode: 'SAP BP Initiation • RFQ / Sourcing Event',
       technicalDesc: 'Event-driven background dispatchers generate unique, 72-hour SHA-256 encrypted portal tokens. Pre-configures corporate terms, NDA covenants, and material groups directly tied to SAP Purchasing Organizations (EKORG) without unsecured email exchanges.',
       checkpoints: [
@@ -152,7 +153,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Register',
       label: 'SELF-SERVICE REGISTRATION',
       summary: 'Guided digital supplier portal with automated GSTIN, MCA, and penny-drop banking master data capture.',
-      image: '/images/module-heroes/business-advisory.webp',
+      image: '/images/module-localized/enterprise-ai-standup.webp',
       tcode: 'Supplier Self-Service • MCA / GSTN Registry',
       technicalDesc: 'Vendors enter their credentials into a self-service portal. Real-time API listeners call government GSTN and MCA databases to automatically pre-fill legal name, registered address, and director details, while penny-drop automated testing verifies bank account ownership.',
       checkpoints: [
@@ -166,7 +167,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Verify & Validate',
       label: 'STATUTORY RISK SCREENING',
       summary: 'AI-driven OCR certificate validation, sanctions list screening, and real-time GST tax compliance checks.',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-localized/office-integration-planning.webp',
       tcode: 'Compliance Guard • OFAC / PEP / GSTN Checks',
       technicalDesc: 'Deep OCR extracts dates, certificate numbers, and entity names from ISO certificates, cancelled cheques, and tax clearances. Real-time background queries cross-screen directors and corporate entities against international OFAC, PEP, and domestic tax defaulter registries.',
       checkpoints: [
@@ -180,7 +181,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Authorize',
       label: 'MULTI-TIER GOVERNANCE',
       summary: 'Configurable approval routing across Procurement, Legal, Tax, and Finance with automatic SAP BP creation.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-sections/incident-response.webp',
       tcode: 'SAP BP / XK01 • Business Partner Creation',
       technicalDesc: 'Dynamic approval matrices route supplier packets across cross-functional departments based on spend threshold and category risk. Upon final CFO authorization, the system programmatically generates the SAP Business Partner (BP) and populates LFA1/LFB1 master records.',
       checkpoints: [
@@ -194,7 +195,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Transact',
       label: 'PROCUREMENT COLLABORATION',
       summary: 'Real-time SAP Purchase Order delivery, Advance Shipping Notices (ASN), and automated 3-way invoice matching.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-localized/trade-paperwork-desk.webp',
       tcode: 'SAP MM-PUR • ME21N / MIGO / MIRO',
       technicalDesc: 'Suppliers receive Purchase Orders (ME21N) directly in their portal, submit digital order acknowledgments, and generate Advance Shipping Notices (ASN) synchronized with E-Way Bill portals. Facilitates automated 3-way matching between PO, GRN (MIGO), and invoice line items.',
       checkpoints: [
@@ -208,7 +209,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
       title: 'Evaluate & Settle',
       label: 'OTIF SCORING & SETTLEMENT',
       summary: 'Data-driven supplier scorecards, automated OTIF rating, payment advice dispatch, and SAP financial settlement.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-card-photos/customer-service-counter.webp',
       tcode: 'SAP FI-AP • FBL1N / ACDOCA Universal Journal',
       technicalDesc: 'Computes objective supplier performance indices from actual Goods Receipt timestamps and quality inspection lots (SAP QM). Automatically dispatches electronic payment advices upon invoice clearance and posts final tax and payment settlements into the SAP Universal Journal.',
       checkpoints: [
@@ -464,7 +465,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
 
               <div className="relative w-full max-w-[620px] aspect-[16/9] rounded-3xl overflow-hidden shadow-2xl border-2 border-slate-200/80 dark:border-cyan-500/40">
                 <img
-                  src="/images/module-heroes/data-governance.webp"
+                  src="/images/module-sections/change-management.webp"
                   alt="A team reviewing audit records at a meeting table"
                   className="w-full h-full object-cover select-none"
                 />
@@ -542,7 +543,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
               
               {/* Left Column: Stage Photo (5 Cols) */}
               <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 aspect-[16/9] sm:aspect-auto sm:h-80 shadow-lg bg-slate-900 group">
-                <img
+                <ModuleImage
                   src={journeyStages[activeJourneyIndex].image}
                   alt={journeyStages[activeJourneyIndex].title}
                   className="w-full h-full object-cover brightness-[1.03] contrast-[1.02] group-hover:scale-105 transition-transform duration-500"

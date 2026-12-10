@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -394,8 +395,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/multi-monitor-testing.webp"
+            alt="Engineers working at several desktop monitors"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -424,8 +425,8 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/multi-monitor-testing.webp"
+                alt="Engineers working at several desktop monitors"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -629,9 +630,9 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               {/* Visual 1: Technical Engineering Blueprint */}
               <div className="lg:col-span-6 relative">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/cloud-architecture.webp"
-                    alt="Cloud architects reviewing plans next to server equipment"
+                  <ModuleImage
+                    src="/images/module-details/cloud-operations-center.webp"
+                    alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -709,9 +710,9 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             {/* Prominent Editorial Image 3 */}
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-xl">
-                <img
-                  src="/images/module-sections/cloud-capacity.webp"
-                  alt="A technician checking equipment inside a data center"
+                <ModuleImage
+                  src="/images/module-card-photos/network-cabinet.webp"
+                  alt="A network specialist tracing cables inside a clean patch cabinet, shown naturally from the side"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
@@ -801,7 +802,7 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             {/* Visual 4: Network Architecture Image */}
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-cyan-500/30 bg-slate-950 aspect-[4/3] group shadow-2xl">
-                <img
+                <ModuleImage
                   src="/images/module-sections/cloud-networking.webp"
                   alt="Technicians checking fiber connections in a server rack"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
@@ -1034,9 +1035,9 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               {/* Supporting Visual 6: Security Architecture */}
               <div className="lg:col-span-5 relative">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/cyber-monitoring.webp"
-                    alt="Security analysts working at an operations center"
+                  <ModuleImage
+                    src="/images/module-heroes/security-operations.webp"
+                    alt="Security analysts reviewing systems on computer monitors"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -1122,9 +1123,9 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               {/* Supporting Visual 7: Observability & Resilience */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/change-management.webp"
-                    alt="Colleagues reviewing a planned change at a project board"
+                  <ModuleImage
+                    src="/images/cloud/cloud_adoption_strategy.jpg"
+                    alt="Colleagues reviewing an infrastructure plan in a meeting room"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -1225,9 +1226,9 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
               {/* Supporting Visual 8: Architecture Governance */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/5] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/enterprise-machine-learning.webp"
-                    alt="An engineer and an analyst reviewing model results at a computer"
+                  <ModuleImage
+                    src="/images/module-photos/data-validation.webp"
+                    alt="A quality analyst in a white shirt checking a physical printout against a computer near an ordinary office window"
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />

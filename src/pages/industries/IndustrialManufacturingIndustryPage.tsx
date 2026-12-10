@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -121,7 +122,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       name: 'Industrial Products',
       tag: 'EQUIPMENT TELEMATICS',
       icon: Factory,
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/process-improvement.webp',
       headline: 'Capital Equipment Lifecycle & Predictive Asset Telematics',
       desc: 'Deliver engineered-to-order (ETO) machinery with embedded IoT sensors, enabling predictive maintenance, field service dispatch, and remote digital twin analytics.',
       kpis: [
@@ -241,7 +242,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'AUTO-01',
       title: 'Tier-1 Automotive JIT / JIS Sequencing',
       description: 'End-to-end electronic data interchange (EDI 850/862) processing with automated line-side broadcast sequencing for zero-stop OEM delivery.',
-      image: 'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-details/industrial-safety.webp',
       highlights: ['JIT / JIS Broadcast Sync', 'EDI 850/862 Automation', 'Line-Side Sequencing']
     },
     {
@@ -251,7 +252,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'AUTO-02',
       title: 'Connected EV Battery & Powertrain Assembly',
       description: 'Automated battery module cell tracking, high-voltage testing telemetry, and torque verification linked to unique vehicle identification numbers (VIN).',
-      image: '/images/module-heroes/automotive.webp',
+      image: '/images/module-card-photos/assembly-line-review.webp',
       highlights: ['Cell-Level Serialization', 'Torque Gun Telemetry', 'High-Voltage Safety Logs']
     },
     {
@@ -261,7 +262,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'DISC-01',
       title: 'Discrete Shop-Floor Execution & MES Live',
       description: 'Real-time routing, digital work instructions, automated tool calibration alerts, and instant scrap root-cause analysis on operator touchscreens.',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/manufacturing-inspection-bench.webp',
       highlights: ['Operator Touch Cockpits', 'Live OEE Telemetry', 'Automated Scrap Logging']
     },
     {
@@ -281,7 +282,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'PROC-01',
       title: 'Process Batch Formulation & Potency Control',
       description: 'Automated recipe management with dynamic potency compensation algorithms for continuous yield stability across fluid and chemical batches.',
-      image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/tooling-workshop.webp',
       highlights: ['Active Potency Balancing', 'ISA-88 Batch Execution', 'Electronic Batch Records']
     },
     {
@@ -291,7 +292,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'PROC-02',
       title: 'Process Plant Clean-In-Place & Quality Audit',
       description: 'Automated monitoring of CIP wash cycles, temperature curves, and chemical titration logs to prevent cross-contamination in shared vessels.',
-      image: '/images/module-heroes/chemicals.webp',
+      image: '/images/module-photos/process-facility.webp',
       highlights: ['Automated CIP Tracking', 'Vessel Cross-Contamination Check', '21 CFR / ISA-88 Ready']
     },
     {
@@ -301,7 +302,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'PROD-01',
       title: 'Heavy Equipment Telematics & Predictive EAM',
       description: 'Embedding vibration, heat, and hydraulic pressure sensors into capital machinery to enable predictive maintenance and avoid field breakdowns.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/electronics-bench-review.webp',
       highlights: ['IoT Sensor Telemetry', 'Predictive Failure Alerts', 'Remote Digital Twins']
     },
     {
@@ -321,7 +322,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'CHEM-01',
       title: 'Chemicals & Hazmat Compliance Suite',
       description: 'Automating multi-national Safety Data Sheets (SDS), GHS hazardous container labeling, REACH substance registration, and dangerous goods transport.',
-      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80',
+      image: '/images/journey/fresh_s4_freight_transit.jpg',
       highlights: ['Automated SDS Generation', 'GHS Hazard Labeling', 'REACH & Hazmat Manifests']
     }
   ];
@@ -435,8 +436,8 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
         {/* Full-Bleed Enterprise Industrial Background Image with Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/industrial-manufacturing.webp"
-            alt="Engineers inspecting a factory assembly line"
+            src="/images/module-photos/quality-metrology.webp"
+            alt="A manufacturing quality technician examining a metal component with calipers at a workbench, plausible mechanics"
             className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/80 sm:via-slate-950/60 to-transparent pointer-events-none" />
@@ -579,7 +580,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
             >
               {/* Left Image (5 cols) */}
               <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-full overflow-hidden bg-slate-900">
-                <img 
+                <ModuleImage
                   src={sectors[activeSectorTab].image} 
                   alt={sectors[activeSectorTab].name}
                   className="w-full h-full object-cover object-center" 
@@ -826,7 +827,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
                   >
                     {/* 1. Top Image Portion - Exactly 50% Height */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

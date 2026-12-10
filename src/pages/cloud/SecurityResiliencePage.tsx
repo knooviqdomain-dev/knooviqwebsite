@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -56,7 +57,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Enterprise Cybersecurity & 24/7 SOC',
       badge: '24/7 SOC & MDR',
       subtitle: 'Managed Detection and Response (MDR), SIEM/SOAR automated defense, and MITRE ATT&CK threat hunting.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-localized/managed-support-work.webp',
       subParts: [
         {
           name: '24/7 Managed SOC & Threat Intelligence',
@@ -85,7 +86,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Identity & Access Management (Zero Trust IAM)',
       badge: 'ZERO TRUST IAM',
       subtitle: 'Single Sign-On federation, Privileged Access Management (PAM), and Just-In-Time (JIT) least-privilege elevation.',
-      image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-localized/cloud-risk-work.webp',
       subParts: [
         {
           name: 'Privileged Access Management (PAM) Vaults',
@@ -114,7 +115,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Cryptographic Data Protection & Compliance',
       badge: 'KMS ENVELOPE ENCRYPTION',
       subtitle: 'Customer-managed encryption keys (CMEK), field-level tokenization, and Data Loss Prevention (DLP).',
-      image: '/images/module-heroes/software-engineering.webp',
+      image: '/images/module-photos/development-review.webp',
       subParts: [
         {
           name: 'Customer-Managed KMS Envelope Encryption',
@@ -143,7 +144,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Business Continuity Planning (BCP ISO 22301)',
       badge: 'ISO 22301 COMPLIANT',
       subtitle: 'Comprehensive business impact analysis (BIA), executive crisis simulation drills, and operational resilience.',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-card-photos/customer-service-counter.webp',
       subParts: [
         {
           name: 'Business Impact Analysis (BIA) & Tiering',
@@ -322,7 +323,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
         secondaryCtaText="Consult Chief Security Architect"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Security & Resilience Architecture')}
         currentPage="Security & Resilience"
-        heroImage="/images/module-heroes/security-operations.webp"
+        heroImage="/images/module-sections/access-management.webp"
         stats={[
           { label: "Target RTO", value: "<15 Mins", subtext: "Automated Multi-Region DR" },
           { label: "Target RPO", value: "<5 Mins", subtext: "Continuous Data Sync" },
@@ -390,7 +391,7 @@ export const SecurityResiliencePage: React.FC<ChildPageProps> = ({ onOpenContact
               </div>
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg aspect-video">
-                  <img
+                  <ModuleImage
                     src={securityPillars[activeTab].image}
                     alt={securityPillars[activeTab].title}
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"

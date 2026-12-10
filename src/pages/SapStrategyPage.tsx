@@ -148,8 +148,8 @@ export const SapStrategyPage: React.FC<SapStrategyPageProps> = ({ onOpenContact 
         {/* Desktop-Only Full-Bleed Background Visual (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/business-advisory.webp"
-            alt="Advisors working with a client around a meeting table"
+            src="/images/module-photos/erp-implementation.webp"
+            alt="An implementation team working beside a whiteboard"
             className="w-full h-full object-cover object-top lg:object-[82%_top] brightness-105 contrast-105 select-none"
           />
         </div>
@@ -190,8 +190,8 @@ export const SapStrategyPage: React.FC<SapStrategyPageProps> = ({ onOpenContact 
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/business-advisory.webp"
-                  alt="Advisors working with a client around a meeting table"
+                  src="/images/module-photos/erp-implementation.webp"
+                  alt="An implementation team working beside a whiteboard"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -535,8 +536,8 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
       <section className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[660px] flex items-center pt-28 sm:pt-32 lg:pt-36 pb-16 sm:pb-20 overflow-hidden bg-slate-950 text-white">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/process-improvement.webp"
-            alt="An operations manager and technician checking a factory process"
+            src="/images/module-photos/electronics-bench-review.webp"
+            alt="A technician inspecting equipment at an electronics workbench"
             className="w-full h-full object-cover object-top select-none contrast-[1.02]"
           />
         </div>
@@ -565,8 +566,8 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/process-improvement.webp"
-                alt="An operations manager and technician checking a factory process"
+                src="/images/module-photos/electronics-bench-review.webp"
+                alt="A technician inspecting equipment at an electronics workbench"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -670,9 +671,9 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next architecture step"
               >
-                <img
-                  src="/images/module-sections/change-management.webp"
-                  alt="Colleagues reviewing a planned change at a project board"
+                <ModuleImage
+                  src="/images/module-photos/service-plan-review.webp"
+                  alt="Two colleagues comparing a printed project plan"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1112,9 +1113,9 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
           {/* Architectural Optimization Mesh Graphic Showcase (Image 3) */}
           <div className="mb-10 rounded-2xl overflow-hidden border-2 border-slate-200 bg-slate-950 relative shadow-xl group">
             <div className="relative h-64 sm:h-80 md:h-96 w-full overflow-hidden">
-              <img
-                src="/images/module-sections/change-management.webp"
-                alt="Colleagues reviewing a planned change at a project board"
+              <ModuleImage
+                src="/images/module-photos/planning-conversation.webp"
+                alt="An operations lead capturing notes as colleagues review project options together in a real meeting room"
                 className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1436,9 +1437,9 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
 
               {/* Left Column: Visual Process Optimization Scan (Image 4) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
-                <img
-                  src="/images/module-sections/data-controls.webp"
-                  alt="Analysts checking a data report against a printed checklist"
+                <ModuleImage
+                  src="/images/module-photos/vendor-review.webp"
+                  alt="Two procurement staff checking ordinary shipping documents with a vendor at an actual business desk"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

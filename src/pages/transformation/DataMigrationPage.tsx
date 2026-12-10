@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -94,8 +95,8 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/data-governance.webp"
-            alt="A team reviewing audit records at a meeting table"
+            src="/images/module-photos/planning-notes.webp"
+            alt="A top-down documentary view of three coworkers organizing ordinary printed planning notes on a maple conference table"
             className="w-full h-full object-cover object-top lg:object-[80%_top] brightness-105 contrast-105 select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -161,8 +162,8 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/data-governance.webp"
-                  alt="A team reviewing audit records at a meeting table"
+                  src="/images/module-photos/planning-notes.webp"
+                  alt="A top-down documentary view of three coworkers organizing ordinary printed planning notes on a maple conference table"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -226,9 +227,9 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-900 group">
                 <div className="relative">
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-card-photos/data-entry-check.webp"
+                    alt="An analyst verifying records against a paper list at a standard monitor near an office window"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[440px] object-contain sm:object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent pointer-events-none" />
@@ -495,7 +496,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
                 </div>
 
                 <div className="p-3 bg-[#060D1A]">
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/cloud-networking.webp"
                     alt="Technicians checking fiber connections in a server rack"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-80 object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950"

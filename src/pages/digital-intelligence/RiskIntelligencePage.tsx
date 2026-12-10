@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -214,8 +215,8 @@ export const RiskIntelligencePage: React.FC<RiskIntelligencePageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/data-governance.webp"
-            alt="A team reviewing audit records at a meeting table"
+            src="/images/module-photos/service-coordination.webp"
+            alt="An IT service manager and two staff members discussing a practical checklist at a real meeting table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.10] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -257,8 +258,8 @@ export const RiskIntelligencePage: React.FC<RiskIntelligencePageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-governance.webp"
-                alt="A team reviewing audit records at a meeting table"
+                src="/images/module-photos/service-coordination.webp"
+                alt="An IT service manager and two staff members discussing a practical checklist at a real meeting table"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -390,7 +391,7 @@ export const RiskIntelligencePage: React.FC<RiskIntelligencePageProps> = ({
             {/* Right Column: Visual Dashboard Screen (5th Image: Eliminate Blind Spots Across Global Enterprise Operations) */}
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
-                <img
+                <ModuleImage
                   src="/images/module-sections/cyber-governance.webp"
                   alt="Colleagues reviewing security and access controls"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
@@ -703,8 +704,8 @@ export const RiskIntelligencePage: React.FC<RiskIntelligencePageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/data-governance.webp"
-                alt="A team reviewing audit records at a meeting table"
+                src="/images/module-photos/service-coordination.webp"
+                alt="An IT service manager and two staff members discussing a practical checklist at a real meeting table"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

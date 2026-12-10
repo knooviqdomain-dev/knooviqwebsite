@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -198,7 +199,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       sublabel: 'Parametric Testing',
       desc: 'Automated ingestion of multi-gigabyte probe telemetry files linking parametric test values to spatial die defect maps.',
       tech: 'S/4HANA Quality Core',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-localized/plant-controls-check.webp',
       icon: Activity
     },
     {
@@ -216,7 +217,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       sublabel: 'DHR Verification',
       desc: 'Final stress screening at temperature extremes with laser-etched 2D DataMatrix marking and digital Device History Records.',
       tech: 'SAP Serial & Batch Lineage',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/module-photos/quality-metrology.webp',
       icon: ShieldCheck
     },
     {
@@ -225,7 +226,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       sublabel: 'Machine Learning',
       desc: 'Predictive algorithmic anomaly detection identifying subtle etching and chemical-mechanical planarization drifts.',
       tech: 'SAP Analytics Cloud',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/executive-table.webp',
       icon: BarChart3
     }
   ];
@@ -326,7 +327,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       category: 'DESIGN_FAB',
       categoryLabel: 'Design & Fab Core',
       description: 'Sub-second machine and air-handling integration locking photolithography steppers automatically upon environmental particle breaches.',
-      image: '/images/module-details/electronics-testing.webp',
+      image: '/images/module-photos/workbench-tablet.webp',
       highlights: ['SECS/GEM Protocols', 'Sub-Second Machine Lockouts', 'Laminar Flow Velocity'],
       icon: Radio
     },
@@ -336,7 +337,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       category: 'TEST_PACKAGING',
       categoryLabel: 'Test & Packaging',
       description: 'High-speed automated ingestion of electronic wafer sort files, translating test parameters into spatial defect density heatmaps.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-card-photos/automation-workbench.webp',
       highlights: ['Multi-Bin Classification', 'Defect Heatmap Generation', 'Instant Die Pegging'],
       icon: Activity
     },
@@ -346,7 +347,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       category: 'TEST_PACKAGING',
       categoryLabel: 'Test & Packaging',
       description: 'Stage-gate validation, wafer consignment tracking, and packaging assembly yield reconciliation across third-party OSAT facilities.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/warehouse-tablet.webp',
       highlights: ['Consignment Reconciliation', 'Assembly Yield Accounting', 'Subcontracting Stage-Gates'],
       icon: Factory
     },
@@ -356,7 +357,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       category: 'TEST_PACKAGING',
       categoryLabel: 'Test & Packaging',
       description: 'Configurable multi-level semiconductor bill-of-materials managing silicon substrates, micro-bumps, interposers, and resin encapsulation.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/automotive.webp',
       highlights: ['2.5D/3D Multi-Die Modules', 'Interposer Lot Tracking', 'Micro-Bump Verification'],
       icon: Layers
     },
@@ -386,7 +387,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
       category: 'GOVERNANCE',
       categoryLabel: 'Yield & Compliance',
       description: 'Shot count tracking, reticle degradation curves, cleanroom pod maintenance, and automated stepper inspection schedules.',
-      image: '/images/module-heroes/process-improvement.webp',
+      image: '/images/module-heroes/renewables.webp',
       highlights: ['Shot Count Accumulation', 'Inspection Triggers', 'Reticle Cleaning Cadence'],
       icon: Workflow
     }
@@ -475,8 +476,8 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
         {/* Full-Bleed Enterprise High-Tech Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/technology-hardware.webp"
-            alt="A technician examining a circuit board at a workbench"
+            src="/images/module-photos/plant-technology-desk.webp"
+            alt="A technician working at a computer beside a factory floor"
             className="w-full h-full object-cover object-center lg:object-right"
           />
         </div>
@@ -518,8 +519,8 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/technology-hardware.webp"
-                alt="A technician examining a circuit board at a workbench"
+                src="/images/module-photos/plant-technology-desk.webp"
+                alt="A technician working at a computer beside a factory floor"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -686,7 +687,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1251,7 +1252,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

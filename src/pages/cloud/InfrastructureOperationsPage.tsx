@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -127,7 +128,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Server administration, operating environment maintenance, and compute resource oversight.',
       description:
         'We manage physical bare-metal and hypervisor compute fleets to ensure consistent execution environments. Our operations encompass hardware health oversight, operating system maintenance, patch scheduling, and coordination with application teams to maintain steady server performance.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-heroes/cloud-infrastructure.webp',
       points: [
         'Physical server hardware diagnostic reviews, firmware patch management, and component health monitoring',
         'Operating system administration across enterprise Linux distributions and Windows Server platforms',
@@ -142,7 +143,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Network health oversight, connectivity validation, and device configuration management.',
       description:
         'Our network operations focus on maintaining stable, secure connectivity across local enterprise networks, data center fabrics, and external cloud interconnects. We monitor link health, manage network device configurations, and coordinate rapid triage when connectivity degradation occurs.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-localized/cloud-capacity-office.webp',
       points: [
         'Continuous link health monitoring across switches, routers, firewalls, and cloud direct connections',
         'Network device configuration backup, baseline version control, and change validation',
@@ -172,7 +173,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Virtual machine administration, host resource balancing, and cloud infrastructure oversight.',
       description:
         'We support virtualized and cloud-connected infrastructure across VMware, Hyper-V, and public hyperscaler environments. Our team coordinates host resource allocations, virtual machine lifecycles, and cloud compute instances to maintain operational consistency across heterogeneous environments.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-sections/cloud-provisioning.webp',
       points: [
         'Hypervisor cluster management, virtual machine sizing, and dynamic host load balancing',
         'Operational oversight of cloud compute instances, virtual private clouds (VPCs), and managed services',
@@ -378,8 +379,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-details/cloud-operations-center.webp"
+            alt="Engineers reviewing system status at an operations center"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -421,8 +422,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-details/cloud-operations-center.webp"
+                alt="Engineers reviewing system status at an operations center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -599,7 +600,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[0].image}
                       alt="Enterprise data center with server racks and compute equipment"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -621,7 +622,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
                 
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[1].image}
                       alt="Professional network infrastructure visualization showing switches, routers, and connected enterprise systems"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -705,7 +706,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[2].image}
                       alt="Modern enterprise storage arrays and data infrastructure in a clean technical environment"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -727,7 +728,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
                 
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[3].image}
                       alt="Architectural visualization showing virtualized compute resources connected to cloud and on-premises infrastructure"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -811,7 +812,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[4].image}
                       alt="Professional infrastructure engineering environment showing server and network operations"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -973,7 +974,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
 
           {/* Dedicated Architecture Image Card */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[4/5] sm:aspect-[16/7] group">
-            <img
+            <ModuleImage
               src="/images/module-sections/cyber-monitoring.webp"
               alt="Security analysts working at an operations center"
               className="w-full h-full object-cover object-top sm:object-center group-hover:scale-102 transition-transform duration-700"
@@ -1144,9 +1145,9 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
-            src="/images/cloud/infra_ops_closing_banner.jpg"
-            alt="Enterprise IT Infrastructure Operations Background"
+          <ModuleImage
+            src="/images/module-card-photos/monitoring-review.webp"
+            alt="Two operations specialists reviewing standard service alerts on normal monitors at a real network operations desk"
             className="w-full h-full object-cover"
           />
         </div>
@@ -1219,8 +1220,8 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-details/cloud-operations-center.webp"
+                alt="Engineers reviewing system status at an operations center"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

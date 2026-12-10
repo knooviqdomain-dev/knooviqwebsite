@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -140,7 +141,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Provision, update, and deprovision workforce identities seamlessly across their employment lifecycle.',
       description:
         'Identity Lifecycle Management ensures digital accounts accurately mirror personnel changes within an enterprise. By coordinating HR management systems, central identity directories, and business applications, accounts are automatically provisioned when people join, modified when they change roles or departments, and promptly deactivated when they depart.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-photos/cable-management.webp',
       points: [
         'Automated Joiner, Mover, and Leaver (JML) workflows triggered by authoritative HR system events',
         'Role and department change synchronization ensuring legacy entitlements are revoked upon transfer',
@@ -170,7 +171,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Enforce least privilege through structured RBAC, contextual ABAC, and separation of duties.',
       description:
         'Authentication verifies identity, but authorization governs what that identity is allowed to do. We assist organizations in designing Role-Based Access Control (RBAC) hierarchies and Attribute-Based Access Control (ABAC) policies. By enforcing least privilege and strict separation of duties (SoD), businesses prevent toxic combinations of permissions across core financial and operational systems.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-photos/server-controls.webp',
       points: [
         'Structured Role-Based Access Control (RBAC) aligning entitlements with formal job descriptions',
         'Attribute-Based Access Control (ABAC) evaluating dynamic contextual parameters such as classification and IP',
@@ -185,7 +186,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Maintain continuous oversight with periodic access recertification and owner sign-offs.',
       description:
         'Identity Governance and Administration (IGA) provides the administrative oversight needed to satisfy audit and compliance mandates. We establish structured access certification campaigns where department managers and application owners periodically review and re-attest user entitlements, ensuring inappropriate or stale privileges are routinely removed.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/resource-review.webp',
       points: [
         'Scheduled access recertification campaigns enabling managers to affirm or revoke permissions',
         'Resource-owner approval workflows for out-of-band or elevated access requests',
@@ -200,7 +201,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Protect administrative credentials, enforce Just-In-Time elevation, and record sensitive sessions.',
       description:
         'Accounts with elevated administrative privileges represent high-value targets. Privileged Access Management establishes strict safeguards over infrastructure, database, and cloud root accounts. We design PAM architectures incorporating secure credential vaulting, Just-In-Time (JIT) ephemeral elevation, and session recording to ensure administrative activity remains strictly controlled.',
-      image: '/images/module-heroes/security-operations.webp',
+      image: '/images/module-photos/access-controls-workstation.webp',
       points: [
         'Discovery and vaulting of all administrative, domain, database, and cloud root credentials',
         'Just-In-Time (JIT) access elevation granting time-bounded permissions only during approved work windows',
@@ -215,7 +216,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Govern contractor access, third-party accounts, microservice identities, and API credentials.',
       description:
         'Modern enterprise environments feature more machine and partner identities than human employees. We help organizations establish comprehensive governance for contractor logins, vendor integrations, microservice accounts, and CI/CD service principals, ensuring automated credentials undergo lifecycle rotation and strict expiration rules.',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-photos/printed-predictive-chart.webp',
       points: [
         'Governed onboarding, time-bound access, and mandatory termination for third-party contractor accounts',
         'Workload identity federation replacing long-lived static API keys with short-lived cryptographic tokens',
@@ -572,8 +573,8 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
         {/* 100% Full-Bleed Panoramic Background Image — Spans Corner to Corner */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/module-heroes/security-operations.webp"
-            alt="Security analysts reviewing systems on computer monitors"
+            src="/images/module-sections/cyber-monitoring.webp"
+            alt="Security analysts working at an operations center"
             className="w-full h-full object-cover object-[70%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -611,8 +612,8 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/security-operations.webp"
-                alt="Security analysts reviewing systems on computer monitors"
+                src="/images/module-sections/cyber-monitoring.webp"
+                alt="Security analysts working at an operations center"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -694,9 +695,9 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
             {/* Left Diagram / Visual Area */}
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                <img
-                  src="/images/module-sections/access-management.webp"
-                  alt="An employee tapping an ID card at an office entrance"
+                <ModuleImage
+                  src="/images/module-localized/cloud-capacity-office.webp"
+                  alt="A real IT operations team reviewing an ordinary monitor in a warm, neutral modern operations office"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
                 />
@@ -855,7 +856,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
                   {/* Visual Column */}
                   <div className={`lg:col-span-6 ${!isEven ? 'lg:order-2' : 'lg:order-1'}`}>
                     <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 group">
-                      <img
+                      <ModuleImage
                         src={cap.image}
                         alt={`${cap.title} architectural illustration`}
                         className="w-full h-auto block group-hover:scale-105 transition-transform duration-700"
@@ -925,9 +926,9 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
               onClick={() => setIsImageModalOpen(true)}
               title="Click to view full screen"
             >
-              <img
-                src="/images/module-sections/access-management.webp"
-                alt="An employee tapping an ID card at an office entrance"
+              <ModuleImage
+                src="/images/module-localized/fiori-worklist-session.webp"
+                alt="An operations employee reading a normal business queue on a tablet at a bright work counter"
                 className="w-full h-full object-cover object-center group-hover:scale-[1.015] transition-transform duration-700 select-none"
                 loading="eager"
               />
@@ -1071,9 +1072,9 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
 
           {/* Wide Architecture Graphic */}
           <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/7] sm:aspect-[16/6] group">
-            <img
-              src="/images/module-sections/access-management.webp"
-              alt="An employee tapping an ID card at an office entrance"
+            <ModuleImage
+              src="/images/module-photos/enterprise-analysis-desk.webp"
+              alt="Two systems staff checking reports at a desk"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               loading="lazy"
             />
@@ -1452,9 +1453,9 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
             className="relative max-w-6xl w-full max-h-[88vh] flex items-center justify-center p-2"
             onClick={(e) => e.stopPropagation()}
           >
-            <img
-              src="/images/module-sections/access-management.webp"
-              alt="An employee tapping an ID card at an office entrance"
+            <ModuleImage
+              src="/images/module-photos/process-discovery.webp"
+              alt="A process engineer walking through a paper workflow with a colleague in a modest office next to a factory floor"
               className="w-full h-auto max-h-[86vh] object-contain rounded-2xl shadow-2xl border border-white/10 select-none"
             />
           </div>

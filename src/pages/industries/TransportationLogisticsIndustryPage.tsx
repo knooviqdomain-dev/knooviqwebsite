@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -183,7 +184,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'Dynamic Load Building',
       desc: 'Algorithmic 3D truckload optimization combining sales orders, stock transfers, and purchase orders into full truckload (FTL) and LTL routes.',
       tech: 'SAP TM Freight Unit Builder',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-heroes/warehouse-logistics.webp',
       icon: Navigation
     },
     {
@@ -192,7 +193,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'Tender Orchestration',
       desc: 'Automated broadcast and waterfall tendering evaluating carrier contract rates, lane allocation quotas, and historical reliability scorecards.',
       tech: 'SAP Business Network for Logistics',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-card-photos/technical-shift.webp',
       icon: Globe2
     },
     {
@@ -201,7 +202,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'In-Transit Visibility',
       desc: 'Continuous ingestion of OBD-II telematics, GPS coordinates, and real-time highway traffic feeds adjusting arrival ETAs dynamically.',
       tech: 'SAP Event Management & BTP IoT',
-      image: '/images/module-heroes/warehouse-logistics.webp',
+      image: '/images/module-sections/field-dispatch.webp',
       icon: Truck
     },
     {
@@ -219,7 +220,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'Electronic Sign-Off',
       desc: 'Mobile glass signatures, photographic cargo condition captures, and instant geostamped delivery confirmations.',
       tech: 'SAP Fiori Logistics Mobile Apps',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/journey/stage5_truck_dock.jpg',
       icon: QrCode
     },
     {
@@ -228,7 +229,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'Carrier Billing',
       desc: 'Three-way matching of contracted rate tables, actual GPS mileage/detention hours, and carrier invoices with zero manual disputes.',
       tech: 'SAP S/4HANA Finance (FI-CA)',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-heroes/air-freight.webp',
       icon: FileCheck
     }
   ];
@@ -309,7 +310,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'FREIGHT_ROUTING',
       categoryLabel: 'Freight & Routing',
       description: 'Algorithmic 3D truckload optimization combining sales orders, stock transfers, and purchase orders into full truckload (FTL) and LTL routes.',
-      image: '/images/module-heroes/warehouse-dispatch.webp',
+      image: '/images/module-heroes/sea-freight.webp',
       highlights: ['Dynamic 3D Load Building', 'Multi-Modal Leg Linking', 'Cost & Transit Time Balance'],
       icon: Navigation
     },
@@ -319,7 +320,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'SETTLEMENT_ESG',
       categoryLabel: 'Settlement & Analytics',
       description: 'Three-way matching reconciling contract rate agreements, bill of ladings, and carrier invoices with automated dispute resolution.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-card-photos/dispatch-dock.webp',
       highlights: ['Tariff & Fuel Surcharge Verification', 'Accessorial Detention Audits', 'Touchless Invoice Clearing'],
       icon: FileCheck
     },
@@ -329,7 +330,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'FLEET_OPERATIONS',
       categoryLabel: 'Fleet & Yard Operations',
       description: 'Continuous OBD-II engine diagnostic streaming, driver hours-of-service (HOS) compliance, and automated arrival triggers.',
-      image: '/images/module-heroes/warehouse-logistics.webp',
+      image: '/images/module-card-photos/yard-loading.webp',
       highlights: ['Sub-Second GPS Tracking', 'ELD Hours-of-Service Alerts', 'Automated Geofence Arrival'],
       icon: Truck
     },
@@ -349,7 +350,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'FLEET_OPERATIONS',
       categoryLabel: 'Fleet & Yard Operations',
       description: 'Mobile driver app capturing glass signatures, photographic damage proof, and instant GPS delivery geostamps.',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       highlights: ['Sign-on-Glass Capture', 'Cargo Damage Photos', 'Instant Milestone Update'],
       icon: QrCode
     },
@@ -369,7 +370,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'SETTLEMENT_ESG',
       categoryLabel: 'Settlement & Analytics',
       description: 'GLEC framework compliant calculation of per-shipment CO2e emissions across multi-tier subcontracted carriers.',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/journey/stage2_staging.jpg',
       highlights: ['GLEC Standard Calculations', 'Carrier Carbon Benchmarking', 'Eco-Route Recommendations'],
       icon: ShieldCheck
     },
@@ -379,7 +380,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       category: 'FREIGHT_ROUTING',
       categoryLabel: 'Freight & Routing',
       description: 'Automated electronic tendering, lane performance scoring, and spot-bid auction portals for rapid capacity acquisition.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-photos/yard-dispatch.webp',
       highlights: ['Electronic Tender Broadcasts', 'Carrier OTIF Scorecards', 'Spot Market Reverse Auctions'],
       icon: Globe2
     },
@@ -690,7 +691,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/10] sm:aspect-auto sm:h-72 w-full min-h-0 rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950 flex items-center justify-center">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-contain sm:object-cover object-center transition-all duration-500"
@@ -1255,7 +1256,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

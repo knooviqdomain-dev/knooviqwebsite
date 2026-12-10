@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -49,7 +50,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       description: 'End-to-end 2D barcode identification on surgical instrument trays ensures validated autoclave sterilization cycles, lot matching, and perioperative kit readiness.',
       tag: 'PERIOPERATIVE',
       icon: Syringe,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-localized/grocery-replenishment.webp'
     },
     {
       label: 'Dock-to-Bedside Replenishment',
@@ -57,7 +58,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       description: 'Automated warehouse putaway, automated guided vehicle (AGV) internal delivery routing, and RFID two-bin Kanban replenish surgical suites without clinical downtime.',
       tag: 'AUTOMATED INTRALOGISTICS',
       icon: Truck,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-card-photos/care-supply-check.webp'
     },
     {
       label: 'Biomedical Asset Governance',
@@ -149,7 +150,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'GOVERNANCE',
       categoryLabel: 'Enterprise Governance',
       description: 'Bi-directional interoperability connecting Epic and Cerner EHR records directly with SAP S/4HANA material ledger and billing.',
-      image: '/images/module-details/clinical-logistics.webp',
+      image: '/images/module-localized/hospitality-service-counter.webp',
       highlights: ['HL7 / FHIR Native Connectors', 'Real-Time Charge Capture', 'Patient Billing Automation'],
       icon: Activity
     },
@@ -159,7 +160,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'CLINICAL',
       categoryLabel: 'Clinical Workflows',
       description: 'Direct serialization and autoclave cycle logging for multi-piece surgical trays with perioperative schedule synchronization.',
-      image: '/images/module-sections/clinical-workflow.webp',
+      image: '/images/module-photos/aircraft-maintenance.webp',
       highlights: ['Autoclave Cycle Telemetry', 'Tray Level Serialization', 'OR Schedule Alignment'],
       icon: Syringe
     },
@@ -169,7 +170,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'LOGISTICS',
       categoryLabel: 'Supply & Logistics',
       description: 'High-density central hospital warehouse management with automated picking, chilled medication storage, and AGV integration.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-heroes/warehouse-logistics.webp',
       highlights: ['Chilled Drug Management', 'Internal AGV Routing', 'Dock-to-Bedside Flow'],
       icon: Truck
     },
@@ -189,7 +190,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
       category: 'LOGISTICS',
       categoryLabel: 'Supply & Logistics',
       description: 'Continuous IoT temperature sensors and electronic lot verification protecting vaccines, biologics, and blood products.',
-      image: '/images/module-heroes/medical-lab.webp',
+      image: '/images/module-heroes/hospitality.webp',
       highlights: ['IoT Temperature Logging', 'Expiry Quarantine Logic', 'Chain of Custody Proof'],
       icon: ShieldCheck
     }
@@ -423,7 +424,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
 
             <div className="lg:col-span-6 space-y-3">
               <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover"
@@ -673,7 +674,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
                 >
                   {/* Exactly 50% Image Height */}
                   <div className="relative h-1/2 w-full overflow-hidden bg-slate-100">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"

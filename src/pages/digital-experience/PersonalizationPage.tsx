@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -727,7 +728,7 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next decisioning step"
               >
-                <img
+                <ModuleImage
                   src="/images/module-sections/data-controls.webp"
                   alt="Analysts checking a data report against a printed checklist"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
@@ -1156,7 +1157,7 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
 
                 {/* Blueprint Image */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
-                  <img
+                  <ModuleImage
                     src="/images/module-details/cloud-operations-center.webp"
                     alt="Engineers reviewing system status at an operations center"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
@@ -1259,9 +1260,9 @@ export const PersonalizationPage: React.FC<PersonalizationPageProps> = ({
                 {/* Left Telemetry Image */}
                 <div className="lg:col-span-5 space-y-4">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-700 bg-slate-900 p-2 group">
-                    <img
-                      src="/images/personalization_chamber.jpg"
-                      alt="Personalization Diagnostic Telemetry"
+                    <ModuleImage
+                      src="/images/module-card-photos/care-supply-check.webp"
+                      alt="A medical supply worker checking stock on real shelves in a clean hospital storage room"
                       className="w-full h-auto max-h-[340px] object-contain rounded-xl transform group-hover:scale-[1.01] transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-xs font-mono font-bold text-cyan-300 flex items-center gap-1.5 shadow-md">

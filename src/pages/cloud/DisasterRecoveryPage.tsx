@@ -240,8 +240,8 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
         {/* 100% Full-Bleed Panoramic Background Image — Spans Corner to Corner */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-sections/cloud-capacity.webp"
+            alt="A technician checking equipment inside a data center"
             className="w-full h-full object-cover object-[68%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -279,8 +279,8 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-sections/cloud-capacity.webp"
+                alt="A technician checking equipment inside a data center"
                 className="w-full h-full object-cover object-center"
               />
             </div>

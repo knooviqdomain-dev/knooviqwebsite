@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -196,8 +197,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-photos/rack-maintenance.webp"
+            alt="Two engineers checking a rack at the end of a utilitarian data center aisle, one holding a standard clipboard"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -228,8 +229,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-photos/rack-maintenance.webp"
+                alt="Two engineers checking a rack at the end of a utilitarian data center aisle, one holding a standard clipboard"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -294,9 +295,9 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               {/* Wide Visual Diagram / Image 2 */}
               <div className="lg:col-span-7">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700/80 bg-slate-900 aspect-[16/9] group shadow-inner">
-                  <img
-                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=85"
-                    alt="Hybrid Infrastructure Topology: Optical Interconnects, Identity Federation, and Secure Service Mesh"
+                  <ModuleImage
+                    src="/images/module-localized/cloud-risk-work.webp"
+                    alt="Two employees comparing a security audit checklist in a quiet corporate office with physical screens"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90"
                   />
                   <div className="absolute inset-0 bg-gradient-to-tr from-slate-950/80 via-transparent to-slate-950/20 pointer-events-none" />
@@ -633,9 +634,9 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             {/* Visual: Encrypted Matrix Security Image 3 */}
             <div className="lg:col-span-5">
               <div className="relative rounded-2xl overflow-hidden border border-cyan-500/30 bg-slate-950 aspect-[4/3] group shadow-2xl">
-                <img
-                  src="/images/module-sections/cloud-architecture.webp"
-                  alt="Cloud architects reviewing plans next to server equipment"
+                <ModuleImage
+                  src="/images/module-card-photos/server-room-check.webp"
+                  alt="A technician with a clipboard inspecting server racks in an evenly lit enterprise data center"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent" />
@@ -832,9 +833,9 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               {/* Supporting Technical Illustration Image 4 */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/cloud-networking.webp"
-                    alt="Technicians checking fiber connections in a server rack"
+                  <ModuleImage
+                    src="/images/module-card-photos/network-readiness.webp"
+                    alt="Two IT specialists checking a real patch panel and clipboard before a routine deployment"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -875,9 +876,9 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
             {/* Prominent Editorial Image 5 with Differentiated Recovery Callouts */}
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700/80 aspect-[4/3] bg-slate-950 group shadow-xl">
-                <img
-                  src="/images/module-sections/cloud-architecture.webp"
-                  alt="Cloud architects reviewing plans next to server equipment"
+                <ModuleImage
+                  src="/images/module-card-photos/cloud-capacity-review.webp"
+                  alt="Engineers planning equipment expansion with real floor plans on a worktable beside server racks"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
@@ -979,9 +980,9 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               {/* Supporting Technical Illustration Image 6 */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-xl overflow-hidden border border-slate-300 dark:border-slate-700 aspect-[4/3] bg-slate-950 group shadow-md">
-                  <img
-                    src="/images/module-sections/enterprise-machine-learning.webp"
-                    alt="An engineer and an analyst reviewing model results at a computer"
+                  <ModuleImage
+                    src="/images/module-photos/data-entry-review.webp"
+                    alt="An analyst comparing real inventory entries on a computer screen with an ordinary paper sheet"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-95"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -1057,8 +1058,8 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
         {/* Background Image 8 with Deep Overlay */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=85"
-            alt="Enterprise Technology Command Center: Harmonizing Legacy Core Systems with Cloud-Native Platforms"
+            src="/images/module-localized/hybrid-architecture-work.webp"
+            alt="An engineer with a laptop in a real small enterprise server room, checking a rack and physical network patch panel"
             className="w-full h-full object-cover object-center opacity-25"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-slate-900/80" />

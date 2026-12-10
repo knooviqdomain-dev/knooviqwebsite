@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -730,9 +731,9 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next workplace step"
               >
-                <img
-                  src="/images/module-sections/workplace-collaboration.webp"
-                  alt="Colleagues reviewing an operational process at a desk"
+                <ModuleImage
+                  src="/images/module-photos/architecture-planning.webp"
+                  alt="Three professionals reviewing printed construction plans"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1159,9 +1160,9 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
 
                 {/* Blueprint Image */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
-                  <img
-                    src="/images/module-heroes/human-resources.webp"
-                    alt="An HR professional meeting with a colleague"
+                  <ModuleImage
+                    src="/images/module-photos/employee-welcome.webp"
+                    alt="Colleagues being introduced at an open-plan workplace"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1262,9 +1263,9 @@ export const EmployeeExperiencePage: React.FC<EmployeeExperiencePageProps> = ({
                 {/* Left Telemetry Image */}
                 <div className="lg:col-span-5 space-y-4">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-700 bg-slate-900 p-2 group">
-                    <img
-                      src="/images/module-heroes/human-resources.webp"
-                      alt="An HR professional meeting with a colleague"
+                    <ModuleImage
+                      src="/images/module-card-photos/support-ticket-check.webp"
+                      alt="An IT employee with a headset discussing a support ticket with a colleague by a normal display"
                       className="w-full h-auto max-h-[340px] object-contain rounded-xl transform group-hover:scale-[1.01] transition-transform duration-500"
                     />
                     <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-xs font-mono font-bold text-cyan-300 flex items-center gap-1.5 shadow-md">

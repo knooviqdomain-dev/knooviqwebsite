@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -425,8 +426,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
         {/* Full-Bleed Panoramic Background Image — 16:9 Widescreen with complete AI character and global data telemetry */}
         <div className="absolute inset-0 z-0 overflow-hidden bg-[#050B17]">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-photos/cable-management.webp"
+            alt="A network technician checking patch panel connections in a white-lit data center, real fiber wiring neatly bundled"
             className="w-full h-full object-cover object-[right_top] sm:object-[center_top] lg:object-center filter brightness-110 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -477,8 +478,8 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-photos/cable-management.webp"
+                alt="A network technician checking patch panel connections in a white-lit data center, real fiber wiring neatly bundled"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -666,9 +667,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
             <div
               className="w-full h-[340px] sm:h-[440px] lg:h-[500px] relative bg-slate-950 overflow-hidden"
             >
-              <img
-                src="/images/module-sections/cloud-architecture.webp"
-                alt="Cloud architects reviewing plans next to server equipment"
+              <ModuleImage
+                src="/images/module-card-photos/rack-inspection.webp"
+                alt="A technician inspecting equipment in an ordinary bright server aisle, wide documentary composition"
                 className="w-full h-full object-cover object-center filter brightness-105 contrast-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
@@ -780,9 +781,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-card-photos/coding-review.webp"
+                    alt="Two software developers discussing an issue at a normal shared workstation, one taking notes on paper"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -851,9 +852,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center p-2 sm:p-3"
                 >
-                  <img
-                    src="/images/module-sections/enterprise-machine-learning.webp"
-                    alt="An engineer and an analyst reviewing model results at a computer"
+                  <ModuleImage
+                    src="/images/module-photos/desk-ticket-review.webp"
+                    alt="A support analyst reviewing information on a desktop computer"
                     className="w-full h-full object-contain filter brightness-105 contrast-105 rounded-xl"
                   />
                 </div>
@@ -1008,9 +1009,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-card-photos/data-entry-check.webp"
+                    alt="An analyst verifying records against a paper list at a standard monitor near an office window"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1060,9 +1061,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[4/3] sm:aspect-[16/10] lg:aspect-square bg-slate-950 flex items-center justify-center"
                 >
-                  <img
-                    src="/images/module-sections/cloud-migration.webp"
-                    alt="Engineers working with server hardware during a migration"
+                  <ModuleImage
+                    src="/images/module-card-photos/service-restoration.webp"
+                    alt="A service engineer testing a routine recovery procedure on a physical server console in a practical technical room"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1248,9 +1249,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[4/3] sm:aspect-[16/10] lg:aspect-square bg-slate-950 flex items-center justify-center"
                 >
-                  <img
-                    src="/images/module-sections/cyber-monitoring.webp"
-                    alt="Security analysts working at an operations center"
+                  <ModuleImage
+                    src="/images/module-card-photos/access-audit.webp"
+                    alt="A security analyst checking a printed access review checklist beside a laptop in a modest office"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>
@@ -1346,9 +1347,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
               <div
                 className="w-full h-[240px] sm:h-[300px] relative bg-slate-950"
               >
-                <img
-                  src="/images/module-sections/cloud-networking.webp"
-                  alt="Technicians checking fiber connections in a server rack"
+                <ModuleImage
+                  src="/images/module-photos/server-network-inspection.webp"
+                  alt="A technician checking connections on a server rack"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/60 to-transparent flex items-center pointer-events-none">
@@ -1398,9 +1399,9 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
                 <div
                   className="relative rounded-2xl overflow-hidden w-full aspect-[16/10] sm:aspect-[16/9] bg-slate-950 flex items-center justify-center"
                 >
-                  <img
-                    src="/images/module-sections/cyber-monitoring.webp"
-                    alt="Security analysts working at an operations center"
+                  <ModuleImage
+                    src="/images/module-card-photos/backup-team.webp"
+                    alt="An infrastructure team verifying storage and backup equipment in a standard data center, one colleague holding a printed checklist"
                     className="w-full h-full object-cover filter brightness-105 contrast-105"
                   />
                 </div>

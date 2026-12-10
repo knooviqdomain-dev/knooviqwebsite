@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -129,7 +130,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Proactive health assessment, availability monitoring, and operational readiness reviews.',
       description:
         'We evaluate end-to-end service health across application components, runtimes, and external dependencies. Our approach incorporates continuous availability monitoring, synthetic transaction testing, and latent failure detection so engineering teams understand operational state before disruptions affect business users.',
-      image: '/images/module-sections/incident-response.webp',
+      image: '/images/module-card-photos/project-notes.webp',
       points: [
         'Continuous synthetic end-user probing and multi-zone API availability checks',
         'Service health telemetry aggregation tracking golden signals (latency, traffic, errors, saturation)',
@@ -144,7 +145,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Recovery planning, backup verification, and coordinated cross-team restoration procedures.',
       description:
         'Our disaster recovery readiness ensures organizations maintain practical, tested procedures to restore application services after unforeseen outages. We evaluate backup strategies, define recovery sequences, and conduct structured simulation testing between application and infrastructure teams.',
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-card-photos/network-readiness.webp',
       points: [
         'Assessment of Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO)',
         'Multi-tier backup strategy review including snapshot integrity and retention policies',
@@ -159,7 +160,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Redundant architecture, intelligent traffic distribution, and resilient failover pathways.',
       description:
         'We help teams architect resilient application environments that eliminate single points of failure. By implementing appropriate redundancy, automated failover mechanisms, and graceful degradation patterns, applications withstand infrastructure faults without interrupting customer transactions.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-localized/hybrid-architecture-work.webp',
       points: [
         'Multi-Availability Zone and hybrid-cloud active-active and active-passive redundancy design',
         'Intelligent traffic routing, load distribution, and automated DNS/ingress failover mechanisms',
@@ -174,7 +175,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       tagline: 'Systemic risk assessment, structured incident triage, root-cause analysis, and operational learning.',
       description:
         'Reliability engineering relies on structured risk assessment and disciplined learning from operational incidents. We help organizations establish clear incident response workflows, conduct blameless failure analysis, and turn operational findings into preventative engineering safeguards.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-localized/cloud-risk-work.webp',
       points: [
         'Reliability risk assessment identifying architectural vulnerabilities and operational exposures',
         'Structured incident response protocols with defined commander roles and escalation workflows',
@@ -331,8 +332,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-photos/helpdesk-collaboration.webp"
+            alt="Two support staff working together at a desk"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -371,8 +372,8 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/it-operations.webp"
-                alt="IT staff monitoring systems at an operations desk"
+                src="/images/module-photos/helpdesk-collaboration.webp"
+                alt="Two support staff working together at a desk"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -553,7 +554,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                     className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 flex flex-col transition-all duration-300"
                   >
                     <div className="relative w-full aspect-[16/9] overflow-hidden">
-                      <img
+                      <ModuleImage
                         src={capabilities[0].image}
                         alt="Service health and availability operations visual showing infrastructure health and interconnected application nodes"
                         className="w-full h-full object-cover"
@@ -581,7 +582,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                     className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 flex flex-col transition-all duration-300"
                   >
                     <div className="relative w-full aspect-[16/9] overflow-hidden">
-                      <img
+                      <ModuleImage
                         src={capabilities[1].image}
                         alt="Disaster recovery and backup readiness datacenter environment with primary and secondary replication pathways"
                         className="w-full h-full object-cover"
@@ -671,7 +672,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                     className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 flex flex-col transition-all duration-300"
                   >
                     <div className="relative w-full aspect-[16/9] overflow-hidden">
-                      <img
+                      <ModuleImage
                         src={capabilities[2].image}
                         alt="High availability redundant application architecture connected through failover pathways"
                         className="w-full h-full object-cover"
@@ -699,7 +700,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                     className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 flex flex-col transition-all duration-300"
                   >
                     <div className="relative w-full aspect-[16/9] overflow-hidden">
-                      <img
+                      <ModuleImage
                         src={capabilities[3].image}
                         alt="Reliability risk and incident management infrastructure visual featuring protected services and response concepts"
                         className="w-full h-full object-cover"
@@ -895,7 +896,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
 
           {/* Wide Technical Illustration */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-square sm:aspect-[16/7] lg:aspect-[21/9] group">
-            <img
+            <ModuleImage
               src="/images/module-sections/cloud-architecture.webp"
               alt="Cloud architects reviewing plans next to server equipment"
               className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
@@ -1011,9 +1012,9 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
-            src="/images/module-sections/incident-response.webp"
-            alt="An operations team coordinating an incident response"
+          <ModuleImage
+            src="/images/module-photos/incident-workshop.webp"
+            alt="An operations team gathering around plans and laptops"
             className="w-full h-full object-cover"
           />
         </div>
@@ -1085,7 +1086,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
               </button>
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
-              <img
+              <ModuleImage
                 src={fullscreenImage.src}
                 alt={fullscreenImage.title}
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"

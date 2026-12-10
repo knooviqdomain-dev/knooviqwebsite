@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -1087,15 +1088,15 @@ const TRANSFORMATION_PRACTICES: PracticeSection[] = [
 ];
 
 const PRACTICE_IMAGES: Record<string, string> = {
-  'business-transformation': 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
-  'business-applications': 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+  'business-transformation': '/images/module-localized/office-integration-planning.webp',
+  'business-applications': '/images/module-card-photos/database-team.webp',
   'sap-technology': 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
-  'data-analytics-ai': '/images/module-sections/enterprise-machine-learning.webp',
-  'cloud-transformation': 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80',
-  'migration-modernization': 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
-  'integration-ecosystem': '/images/module-heroes/software-engineering.webp',
+  'data-analytics-ai': '/images/module-card-photos/spreadsheet-review.webp',
+  'cloud-transformation': '/images/module-card-photos/project-notes.webp',
+  'migration-modernization': '/images/module-card-photos/coding-review.webp',
+  'integration-ecosystem': '/images/module-card-photos/automation-workbench.webp',
   'advisory-consulting': 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
-  'managed-services': 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+  'managed-services': '/images/module-card-photos/enterprise-planning.webp',
   'compliance-localization': 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80'
 };
 
@@ -1252,8 +1253,8 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/enterprise-erp.webp"
-            alt="An implementation team reviewing a workflow in an office"
+            src="/images/module-photos/review-tabletop.webp"
+            alt="Colleagues studying a printed work schedule during an operational review, photographed naturally from an angle"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -1317,8 +1318,8 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/enterprise-erp.webp"
-                  alt="An implementation team reviewing a workflow in an office"
+                  src="/images/module-photos/review-tabletop.webp"
+                  alt="Colleagues studying a printed work schedule during an operational review, photographed naturally from an angle"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -1637,7 +1638,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
                   <div className="lg:col-span-2">
                     {/* Practice Image Card with Floating Badges */}
                     <div className="relative rounded-2xl overflow-hidden mb-4 border border-slate-200 dark:border-white/10 shadow-lg h-auto aspect-[16/10] sm:aspect-auto sm:h-48 group">
-                      <img
+                      <ModuleImage
                         src={practice.image || PRACTICE_IMAGES[practice.id]}
                         alt={practice.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

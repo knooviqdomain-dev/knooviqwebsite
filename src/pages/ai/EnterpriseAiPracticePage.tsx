@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -230,7 +231,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       sublabel: 'Decoupled Extension Hub',
       desc: 'Isolating enterprise AI inference and agentic pipelines in SAP BTP to preserve 100% cloud ERP upgradability with zero ABAP core modifications.',
       tech: 'SAP BTP Extension Suite',
-      image: '/images/module-sections/cloud-architecture.webp',
+      image: '/images/module-card-photos/network-readiness.webp',
       icon: Layers
     },
     {
@@ -239,7 +240,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       sublabel: 'Private Model VPC',
       desc: 'Dedicated high-throughput vLLM and TensorRT-LLM clusters hosted in air-gapped private sovereign tenants with strict zero-data-retention guarantees.',
       tech: 'Private Sovereign LLM Cluster',
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-card-photos/technical-shift.webp',
       icon: Server
     },
     {
@@ -248,7 +249,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       sublabel: 'In-Flight Sanitization',
       desc: 'Dual-pass deep packet inspection stripping PII, financial identifiers, and employee records in sub-5ms before requests reach the inference cluster.',
       tech: 'Dual-Pass Security Proxy',
-      image: '/images/module-sections/access-management.webp',
+      image: '/images/module-localized/hybrid-architecture-work.webp',
       icon: ShieldCheck
     },
     {
@@ -257,7 +258,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       sublabel: 'Transactional Streaming',
       desc: 'Asynchronous event-driven broker ingesting order changes, delivery blocks, and sensor telemetry in real time directly from SAP S/4HANA.',
       tech: 'SAP Advanced Event Mesh',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-card-photos/document-scan-desk.webp',
       icon: Workflow
     },
     {
@@ -266,7 +267,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       sublabel: 'Verifiable Grounding',
       desc: 'Post-generation verification scoring outputs against SAP CDS views and transactional constraints before committing decisions back to core ledgers.',
       tech: 'Semantic Guardrail Core',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-card-photos/enterprise-planning.webp',
       icon: CheckCircle2
     },
     {
@@ -334,7 +335,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'FINANCE',
       categoryLabel: 'Finance & Compliance',
       description: 'Continuous multi-currency ledger matching reconciling bank statements against open SAP receivables with automated discrepancy triage.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/banking-consultation.webp',
       highlights: ['Zero Human Touch', 'Fiori Inbox Integration', '99.4% Match Precision'],
       icon: Database
     },
@@ -344,7 +345,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'SUPPLY',
       categoryLabel: 'Supply Chain & Logistics',
       description: 'Real-time replenishment optimization ingesting point-of-sale data, weather, and supplier lead-time variances directly into SAP IBP.',
-      image: '/images/consumer_demand_sensing_ai.jpg',
+      image: '/images/module-localized/office-integration-planning.webp',
       highlights: ['Lead Time Forecasting', 'Stockout Reduction', 'Automated Purchase Requisitions'],
       icon: TrendingUp
     },
@@ -354,7 +355,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'CORE',
       categoryLabel: 'Core ERP & Operations',
       description: 'Edge vibration and thermal telemetry analytics predicting industrial equipment failure and auto-reserving spare parts in SAP PM.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/journey/fresh_s4_freight_transit.jpg',
       highlights: ['Acoustic & Thermal ML', 'Auto-Work Orders', 'Zero Unplanned Downtime'],
       icon: Activity
     },
@@ -364,7 +365,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'FINANCE',
       categoryLabel: 'Finance & Compliance',
       description: 'Cognitive parsing of supplier agreements identifying liability deviations, indexation clauses, and payment milestone covenants in SAP Ariba.',
-      image: '/images/module-details/cloud-operations-center.webp',
+      image: '/images/module-localized/managed-support-work.webp',
       highlights: ['Clause Risk Scoring', 'Milestone Auto-Validation', 'Full Line-Item Provenance'],
       icon: FileText
     },
@@ -374,7 +375,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'CORE',
       categoryLabel: 'Core ERP & Operations',
       description: 'Real-time pricing optimization engine adjusting sales quotes based on spot raw-material costs, regional tariffs, and margin tolerances in SAP SD.',
-      image: '/images/billing_architecture_workflow.jpg',
+      image: '/images/module-localized/enterprise-ai-standup.webp',
       highlights: ['Spot Cost Hedging', 'Margin Guardrails', 'Real-Time Pricing Conditions'],
       icon: BarChart3
     },
@@ -384,7 +385,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'FINANCE',
       categoryLabel: 'Finance & Compliance',
       description: 'Sub-second transaction screening detecting supplier banking modifications, circular billing anomalies, and sanctioned entity lists.',
-      image: '/images/module-sections/cloud-architecture.webp',
+      image: '/images/module-card-photos/network-cabinet.webp',
       highlights: ['PEP & Sanctions Lists', 'Dual-Authorization Flags', 'Audit-Proof Trails'],
       icon: ShieldCheck
     },
@@ -394,7 +395,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'SUPPLY',
       categoryLabel: 'Supply Chain & Logistics',
       description: 'Real-time order batching and 3D pallet optimization in SAP EWM dynamically reducing forklift travel distance and truck turnaround times.',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/food_beverage_cold_dispatch_extended.jpg',
       highlights: ['3D Wave Slotting', 'Dynamic Dock Allocation', 'Automated Pick Paths'],
       icon: Boxes
     },
@@ -404,7 +405,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'FINANCE',
       categoryLabel: 'Finance & Compliance',
       description: 'Automated greenhouse gas Scope 1, 2, and 3 footprint calculation linking logistics waybills and procurement line items to SAP Sustainability.',
-      image: '/images/enterprise-ai/enterprise-ai-transformation.jpg',
+      image: '/images/module-photos/advisory-workshop.webp',
       highlights: ['Scope 1-3 Auditing', 'Supplier ESG Scoring', 'Automated CSRD Reporting'],
       icon: Scale
     },
@@ -414,7 +415,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'SUPPLY',
       categoryLabel: 'Supply Chain & Logistics',
       description: 'Real-time Available-to-Promise (aATP) optimization routing customer allocations based on profit margin, transit time, and contract SLA.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-card-photos/warehouse-count.webp',
       highlights: ['Margin-Weighted Routing', 'Dynamic Re-Allocation', 'Split Shipment Minimization'],
       icon: Workflow
     }
@@ -607,8 +608,8 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
         {/* Full-Bleed 16:9 Panoramic Image - Bright & Balanced Vertical Framing */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/enterprise-erp.webp"
-            alt="An implementation team reviewing a workflow in an office"
+            src="/images/module-photos/planning-briefing.webp"
+            alt="A consultant reviewing a printed implementation plan with two colleagues in an Indian office with a large window"
             className="w-full h-full object-cover object-[80%_40%] brightness-[0.98] contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast', objectPosition: '80% 40%' }}
           />
@@ -641,8 +642,8 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/enterprise-erp.webp"
-                alt="An implementation team reviewing a workflow in an office"
+                src="/images/module-photos/planning-briefing.webp"
+                alt="A consultant reviewing a printed implementation plan with two colleagues in an Indian office with a large window"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -735,8 +736,8 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
 
             <div className="lg:col-span-6 space-y-3.5">
               <div className="relative h-80 sm:h-96 lg:h-[430px] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group">
-                <img
-                  src={journeySteps[activeJourneyStep].image || '/images/module-sections/cloud-architecture.webp'}
+                <ModuleImage
+                  src={journeySteps[activeJourneyStep].image || '/images/module-card-photos/rack-inspection.webp'}
                   alt="Architecting Sovereign Enterprise AI Intelligence"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
@@ -1718,9 +1719,9 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
               
               {/* Left Column: Visual AI Document Scan */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-photos/analyst-review.webp"
+                  alt="A data analyst with a normal monitor comparing a genuine paper chart with an on-screen spreadsheet"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />

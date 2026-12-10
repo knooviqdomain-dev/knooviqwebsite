@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -66,7 +67,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dealer Principal submits verified financial statements, digital tax licenses, and security deposits in one unified portal.',
     sapIntegration: 'SAP S/4HANA Credit Management & Dynamic Limit Underwriting',
     badge: 'Zero-Risk Credit Underwriting',
-    image: '/images/module-sections/finance-operations.webp',
+    image: '/images/module-card-photos/billing-records.webp',
     metrics: [
       { label: 'Onboarding Cycle', value: '48 Hrs', trend: 'Digital Verification' },
       { label: 'Credit Risk', value: 'Minimal Risk', trend: 'Dynamic Risk Limits' },
@@ -85,7 +86,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dealership Inventory Manager reviews predictive reorder recommendations and approves indents with one click.',
     sapIntegration: 'SAP Integrated Business Planning & Sales Order Allocation',
     badge: 'Zero-Stockout Forecasting',
-    image: '/images/module-heroes/enterprise-erp.webp',
+    image: '/images/module-card-photos/project-notes.webp',
     metrics: [
       { label: 'Forecast Accuracy', value: 'High Confidence', trend: 'Statistical Demand Sensing' },
       { label: 'Stockout Prevention', value: 'Guaranteed Buffer', trend: 'Dynamic Reorder Points' },
@@ -123,7 +124,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dock Inspector scans serial barcodes via rugged mobile app to verify and sign digital goods receipts.',
     sapIntegration: 'SAP Materials Management (MM) Real-Time Ledger Posting',
     badge: 'Touchless Goods Receipt',
-    image: '/images/module-sections/warehouse-controls.webp',
+    image: '/images/journey/fresh_s5_dock_doors.jpg',
     metrics: [
       { label: 'Dock Verification', value: '12 Mins', trend: 'Sub-Hour Turnaround' },
       { label: 'Dispute Resolution', value: 'Sub-Day', trend: 'Direct Claim Ticket' },
@@ -142,7 +143,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Showroom Sales Consultant configures customer quotes, provisions warranty packages, and processes digital payments.',
     sapIntegration: 'SAP Customer Checkout & Sales Distribution Core',
     badge: 'Rapid Counter Velocity',
-    image: '/images/journey/fresh_s3_contactless_screen.jpg',
+    image: '/images/module-localized/planning-analytics-table.webp',
     metrics: [
       { label: 'Checkout Duration', value: '3 Mins', trend: 'Quote to Tax Invoice' },
       { label: 'Up-Sell Assistance', value: 'Automated Bundles', trend: 'Warranty & Accessories' },
@@ -373,7 +374,7 @@ export const DealerManagementSystemPage: React.FC<DealerManagementSystemPageProp
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-100 group">
                 <img
-                  src="/images/module-heroes/automotive.webp"
+                  src="/images/module-sections/renewable-maintenance.webp"
                   alt="Technicians and vehicles on an automotive assembly line"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
@@ -551,7 +552,7 @@ export const DealerManagementSystemPage: React.FC<DealerManagementSystemPageProp
 
                   {/* Visual Image Showcase (The Knooviq Story Style) */}
                   <div className="relative aspect-[16/9] sm:aspect-auto sm:h-72 rounded-2xl overflow-hidden border border-slate-200/90 shadow-xl group bg-slate-950 select-none">
-                    <img
+                    <ModuleImage
                       src={activeStep.image}
                       alt={activeStep.title}
                       className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -48,7 +49,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       description: 'Regional clinic networks trigger point-of-use inventory replenishments for specialized therapy consumables, vitamins, and skincare regimens from central distribution.',
       tag: 'CLINICAL INTRALOGISTICS',
       icon: Building,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-photos/facility-inspection.webp'
     },
     {
       label: 'Home Care Fulfillment',
@@ -138,7 +139,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'BILLING',
       categoryLabel: 'Billing & Subscriptions',
       description: 'Automate complex recurring membership plans, usage credits, bundled therapy packages, and integrated payment gateway settlement.',
-      image: '/images/module-details/payment-terminal.webp',
+      image: '/images/module-localized/trade-paperwork-desk.webp',
       highlights: ['Tiered Membership Plans', 'Automated Card Tokenization', 'Credit Proration & Upgrades'],
       icon: CreditCard
     },
@@ -158,7 +159,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'FULFILLMENT',
       categoryLabel: 'Fulfillment & Logistics',
       description: 'High-velocity warehouse pick, pack, and ship automation designed for personalized monthly vitamin boxes, test kits, and care regimens.',
-      image: '/images/module-details/clinical-logistics.webp',
+      image: '/images/module-heroes/airport.webp',
       highlights: ['Personalized Regimen Kitting', 'Barcode Verification Flow', 'Carrier Rate Shopping'],
       icon: Package
     },
@@ -178,7 +179,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'CLINIC',
       categoryLabel: 'Clinic Operations',
       description: 'Coordinate physical therapy suites, licensed practitioner shifts, and medical wellness equipment utilization across regional centers.',
-      image: '/images/module-heroes/healthcare.webp',
+      image: '/images/module-heroes/media.webp',
       highlights: ['Room & Asset Scheduling', 'Provider Availability Matrix', 'Capacity Utilization Analytics'],
       icon: Calendar
     },
@@ -188,7 +189,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
       category: 'BILLING',
       categoryLabel: 'Billing & Subscriptions',
       description: 'Strict separation of protected health information (PHI) and payment card credentials with audit-ready role-based authorization.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/audit-report-meeting.webp',
       highlights: ['End-to-End PHI Encryption', 'Tokenized Payment Gateways', 'SOC 2 & HIPAA Ready'],
       icon: ShieldCheck
     }
@@ -423,7 +424,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
 
             <div className="lg:col-span-6 space-y-3">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border border-slate-300 shadow-xl bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover object-center"
@@ -677,12 +678,10 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
                 >
                   {/* 1. Top Image Portion */}
                   <div className="relative h-56 sm:h-60 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
-                      onError={(e) => {
-                        e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                      }}
+                      fallbackSrc="/images/module-card-photos/customer-service-counter.webp"
                       className="w-full h-full object-cover object-[center_top] transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

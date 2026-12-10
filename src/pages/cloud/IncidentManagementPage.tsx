@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -131,7 +132,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       tagline: 'Systematic report intake, initial validation, categorization, and appropriate routing.',
       description:
         'Knooviq helps organizations establish rapid, dependable intake channels that capture disruption signals from monitoring tools, support tickets, and service desk notifications. We categorize reports according to business urgency and potential operational reach, validating raw signals to filter false alarms and route genuine disruptions directly to qualified responders.',
-      image: '/images/module-heroes/it-operations.webp',
+      image: '/images/module-photos/system-alert-check.webp',
       points: [
         'Multi-source ingestion aggregating telemetry alerts, user reports, and system exceptions',
         'Initial signal validation and correlation to prevent alert fatigue and redundant ticket creation',
@@ -146,7 +147,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       tagline: 'Evaluate service dependencies, estimate blast radius, and escalate to technical specialists.',
       description:
         'Understanding how a localized component disruption affects downstream applications and business operations is critical for proper prioritization. We help teams analyze service dependencies, determine user impact, and execute tiered escalation paths that bring the right domain experts and decision-makers together without organizational friction.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-card-photos/incident-review-room.webp',
       points: [
         'Interdependent service mapping to evaluate whether core business transactions are compromised',
         'Impact estimation assessing affected user populations, transactional throughput, and regulatory exposure',
@@ -161,7 +162,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       tagline: 'Single-threaded ownership, technical war-room management, and structured stakeholder updates.',
       description:
         'When multiple engineering groups investigate a complex disruption, centralized coordination is essential. We establish a clear incident coordination framework with designated lead ownership, structured investigation war-rooms, immutable timeline logging, and a predictable communications cadence for both technical responders and executive stakeholders.',
-      image: '/images/module-sections/incident-response.webp',
+      image: '/images/module-sections/change-management.webp',
       points: [
         'Incident Coordinator assignment to maintain command structure, assign investigation tracks, and eliminate distractions',
         'Virtual incident war-room management enabling cross-functional engineering teams to collaborate in real time',
@@ -176,7 +177,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       tagline: 'Execute approved recovery actions, verify system health, and confirm business function resumption.',
       description:
         'Restoring service stability requires disciplined execution of validated recovery runbooks. Whether rolling back a recent deployment, enabling traffic failover, restarting constrained microservices, or adjusting configurations, we ensure that remediation actions are tracked and validated through end-to-end health checks before services are reopened to users.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-localized/retail-service-desk.webp',
       points: [
         'Controlled execution of authorized recovery procedures, configuration rollbacks, and failovers',
         'Synthetic transaction testing to verify database connectivity, API response latency, and authentication',
@@ -191,7 +192,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       tagline: 'Document timelines, summarize resolutions, capture lessons, and hand off to Problem Management.',
       description:
         'An incident is not complete when service is restored. We help teams finalize incident records, publish objective resolution summaries, gather operational feedback, and conduct blameless post-incident reviews. Issues requiring in-depth root cause investigation or permanent architectural remediation are seamlessly handed over to Problem Management.',
-      image: '/images/module-heroes/security-operations.webp',
+      image: '/images/module-card-photos/incident-handoff.webp',
       points: [
         'Comprehensive timeline documentation capturing detection, diagnosis, mitigation, and resolution milestones',
         'Formal resolution summaries published to business service owners and operational leadership',
@@ -432,8 +433,8 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/security-operations.webp"
-            alt="Security analysts reviewing systems on computer monitors"
+            src="/images/module-photos/rack-operations-review.webp"
+            alt="Two technicians reviewing a laptop in a server aisle"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -475,8 +476,8 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/security-operations.webp"
-                alt="Security analysts reviewing systems on computer monitors"
+                src="/images/module-photos/rack-operations-review.webp"
+                alt="Two technicians reviewing a laptop in a server aisle"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -652,7 +653,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-white dark:bg-slate-900 group flex flex-col">
                     <div className="w-full overflow-hidden bg-white dark:bg-slate-900">
-                      <img
+                      <ModuleImage
                         src={capabilities[0].image}
                         alt="Enterprise incident coordination workspace focused on incoming incident reports and structured triage"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -676,7 +677,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[1].image}
                         alt="Connected service-dependency illustration showing how an incident can affect multiple enterprise services"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -762,7 +763,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[2].image}
                         alt="Cross-functional incident response environment with engineers and service coordinators collaborating"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -786,7 +787,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[3].image}
                         alt="Enterprise application restoration visual showing connected services returning to a stable operational state"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -872,7 +873,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[4].image}
                         alt="Professional technical review environment focused on incident documentation and operational learning"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -1205,9 +1206,9 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
             {/* Left Column: Visual & Overview */}
             <div className="lg:col-span-5 space-y-6">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[4/3] group">
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-photos/operations-roundtable.webp"
+                  alt="Three company staff sitting in a plain office reviewing plans on paper at the start of a workday"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#070E1E] via-[#070E1E]/40 to-transparent pointer-events-none" />
@@ -1331,9 +1332,9 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
-            src="/images/module-sections/incident-response.webp"
-            alt="An operations team coordinating an incident response"
+          <ModuleImage
+            src="/images/module-photos/team-briefing.webp"
+            alt="An operations manager briefing colleagues around a small physical whiteboard and paper floor plan in a manufacturing office"
             className="w-full h-full object-cover"
           />
         </div>
@@ -1406,8 +1407,8 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/module-heroes/security-operations.webp"
-                alt="Security analysts reviewing systems on computer monitors"
+                src="/images/module-photos/rack-operations-review.webp"
+                alt="Two technicians reviewing a laptop in a server aisle"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

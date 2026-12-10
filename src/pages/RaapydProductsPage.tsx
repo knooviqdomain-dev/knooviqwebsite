@@ -418,8 +418,8 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
                 {/* Visual Frame */}
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-900">
                   <img
-                    src="/images/module-heroes/enterprise-erp.webp"
-                    alt="An implementation team reviewing a workflow in an office"
+                    src="/images/module-sections/data-controls.webp"
+                    alt="Analysts checking a data report against a printed checklist"
                     className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#050B17] via-transparent to-transparent opacity-80" />

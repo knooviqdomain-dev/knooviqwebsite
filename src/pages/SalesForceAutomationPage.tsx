@@ -1,3 +1,4 @@
+import { ModuleImage, MotionModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -67,8 +68,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'SAP S/4HANA Sales & Distribution',
       role: 'Territory Sales Manager',
       icon: Compass,
-      image: '/images/journey/candidate_s1_woman_laptop.jpg',
-      imageAlt: 'Sales representative scheduling optimized daily retail route on enterprise laptop',
+      image: '/images/module-card-photos/cloud-capacity-review.webp',
+      imageAlt: 'Engineers planning equipment expansion with real floor plans on a worktable beside server racks',
       summary: 'Intelligently sequence daily store visits based on distributor stock positions, historical purchase frequency, credit limits, and geocoded transit corridors.',
       auditTrace: 'Daily beat plan optimized across 28 retail outlets with turn-by-turn routing.',
       checkpoint: 'Automated visit sequence eliminates unproductive transit time and territory overlap',
@@ -97,8 +98,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'Product Master & Pricing Governance',
       role: 'Merchandising Specialist',
       icon: Store,
-      image: '/images/retail_consumer_goods.png',
-      imageAlt: 'Supermarket aisle retail shelf with consumer goods merchandising',
+      image: '/images/module-card-photos/incident-review-room.webp',
+      imageAlt: 'Four colleagues comparing printed incident timelines in an understated conference room',
       summary: 'Equip sales reps with rich digital catalogs, real-time distributor inventory balances, planogram compliance photo audits, and expired stock tracking.',
       auditTrace: 'On-shelf availability verified with automated out-of-stock alerts.',
       checkpoint: 'AI camera vision verifies shelf share against planogram standards',
@@ -127,8 +128,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'Consignment & Mobile Inventory',
       role: 'Route Sales Representative',
       icon: Truck,
-      image: '/images/module-heroes/warehouse-dispatch.webp',
-      imageAlt: 'Field technicians reviewing a work order beside a service van',
+      image: '/images/food_beverage_cold_dispatch_extended.jpg',
+      imageAlt: 'A warehouse employee walking between pallet racks',
       summary: 'Execute immediate on-spot order fulfillment directly from truck consignment inventory with offline invoicing, thermal printing, and lot traceability.',
       auditTrace: 'Consignment inventory deducted and digital delivery confirmation issued.',
       checkpoint: 'Direct-to-store delivery eliminates stock transit discrepancies',
@@ -142,8 +143,8 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       sapContext: 'SAP Accounts Receivable (FI-AR)',
       role: 'Finance Operations Manager',
       icon: Receipt,
-      image: '/images/module-sections/finance-operations.webp',
-      imageAlt: 'Finance staff reconciling invoices and records',
+      image: '/images/module-card-photos/technical-shift.webp',
+      imageAlt: 'A support lead briefing the next shift at a service desk lined with regular workstations',
       summary: 'Collect digital payments via QR codes, capture electronic signatures on screen, reconcile daily collections, and post ledger entries directly into SAP FI-AR.',
       auditTrace: 'Digital payment collected and accounts receivable ledger reconciled in real time.',
       checkpoint: 'Instant payment reconciliation shortens working capital cash cycles',
@@ -266,7 +267,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Instant access to past order cadences, average basket sizes, outstanding credit aging invoices, and owner contact details before entering the shop.',
       tag: 'Outlet Intelligence',
       icon: Store,
-      image: '/images/module-details/store-inventory.webp',
+      image: '/images/module-localized/fashion-returns-station.webp',
       highlight: 'Full Order History Lineage'
     },
     {
@@ -274,7 +275,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Proprietary predictive algorithms compute recommended reorder quantities by comparing store sell-out velocity with seasonal holiday surges.',
       tag: 'Predictive Ordering',
       icon: Package,
-      image: '/images/journey/stage2_worker_tablet.jpg',
+      image: '/images/module-localized/integration-lab-team.webp',
       highlight: 'High-Velocity Basket Sizing'
     },
     {
@@ -290,7 +291,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Basement hypermarkets and rural retail corridors often have zero cellular coverage. The app operates flawlessly offline and background-syncs once connected.',
       tag: 'Offline Resilience',
       icon: RefreshCw,
-      image: '/images/module-heroes/software-engineering.webp',
+      image: '/images/module-card-photos/data-entry-check.webp',
       highlight: 'Zero Field Interruption'
     }
   ];
@@ -306,7 +307,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       title: 'Productive Call Time',
       tag: 'FIELD VELOCITY',
       icon: Clock,
-      image: '/images/module-details/payment-terminal.webp',
+      image: '/images/module-card-photos/care-supply-check.webp',
       headline: 'Eliminating Manual Catalog Lookup & Phone Bookings',
       summary: 'Replace cumbersome printed catalogs and telephone confirmation calls with high-speed digital product books, intelligent reorder predictions, and 1-tap cart checkouts.',
       metricsHighlight: 'Accelerated Store Turnaround',
@@ -321,7 +322,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       title: 'Scheme Compliance',
       tag: 'TRADE GOVERNANCE',
       icon: ShieldCheck,
-      image: '/images/journey/candidate_s1_woman_laptop.jpg',
+      image: '/images/module-heroes/data-governance.webp',
       headline: 'Zero Rogue Discount Claims by Retailers or Reps',
       summary: 'Ensure deterministic price discipline anchored to SAP S/4HANA condition tables (KONP), preventing unauthorized discounts and off-invoice margin leakage.',
       metricsHighlight: 'Zero Claim Audit Discrepancy',
@@ -336,7 +337,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       title: 'Working Capital DSO',
       tag: 'CASH RECOVERY',
       icon: TrendingUp,
-      image: '/images/journey/fresh_s3_contactless_screen.jpg',
+      image: '/images/module-card-photos/backup-team.webp',
       headline: 'Accelerated Cash Collection & Digital Invoice Settlement',
       summary: 'Shorten days sales outstanding by collecting digital payments at the point of delivery, capturing electronic receiver signatures, and generating instant payment clearing entries in SAP FI-AR.',
       metricsHighlight: 'Same-Day Cash Reconciliation',
@@ -606,7 +607,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
                 title="Click image to advance to next stage (pauses 5s)"
               >
                 <AnimatePresence mode="wait">
-                  <motion.img
+                  <MotionModuleImage
                     key={currentRouteStage.image}
                     src={currentRouteStage.image}
                     alt={currentRouteStage.imageAlt}
@@ -1000,7 +1001,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
                   transition={{ duration: 0.2 }}
                   className="relative rounded-3xl overflow-hidden shadow-lg border border-slate-200 group h-96 flex flex-col justify-end p-6 cursor-pointer bg-slate-950 select-none"
                 >
-                  <img
+                  <ModuleImage
                     src={feat.image}
                     alt={feat.title}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 select-none"
@@ -1280,7 +1281,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
 
                   {/* Operational Image Visual */}
                   <div className="relative aspect-[16/9] sm:aspect-auto sm:h-44 rounded-2xl overflow-hidden border border-slate-200/80 shadow-md group bg-slate-950 select-none">
-                    <img
+                    <ModuleImage
                       src={impactDimensions[activeImpactTab].image}
                       alt={impactDimensions[activeImpactTab].title}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 select-none"

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -51,7 +52,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
       title: 'Public Cloud Platforms',
       badge: 'HYPERSCALER INFRASTRUCTURE',
       subtitle: 'Multi-AZ high availability, elastic compute scaling, and globally distributed VPC topologies.',
-      image: '/images/module-sections/cloud-provisioning.webp',
+      image: '/images/module-localized/cloud-capacity-office.webp',
       subParts: [
         {
           name: 'Elastic Compute Clustering',
@@ -109,7 +110,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
       title: 'Hybrid Cloud Mesh & Interconnects',
       badge: 'ENTERPRISE CONNECTIVITY',
       subtitle: 'Dedicated Direct Connect and ExpressRoute fiber pipelines bridging on-prem data centers with hyperscalers.',
-      image: '/images/module-sections/cloud-migration.webp',
+      image: '/images/cloud/cloud_ops_infrastructure.jpg',
       subParts: [
         {
           name: 'Dedicated Cloud Interconnects (DX/ExpressRoute)',
@@ -138,7 +139,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
       title: 'Cloud Architecture & Well-Architected Framework',
       badge: 'ENTERPRISE PATTERNS',
       subtitle: 'Architectural blueprints aligned with Hyperscaler Well-Architected Frameworks across Reliability, Security, and Cost.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-heroes/cloud-infrastructure.webp',
       subParts: [
         {
           name: 'Multi-Region High Availability & Failover',
@@ -288,7 +289,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
         secondaryCtaText="Consult Infrastructure Lead"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Cloud Infrastructure Architecture')}
         currentPage="Cloud Infrastructure & Platforms"
-        heroImage="/images/module-heroes/cloud-infrastructure.webp"
+        heroImage="/images/module-photos/private-rack-aisle.webp"
         stats={[
           { label: "Uptime SLA", value: "99.99%", subtext: "Multi-AZ Resilience" },
           { label: "Interconnect Latency", value: "<5ms", subtext: "Dedicated Cloud Mesh" },
@@ -356,7 +357,7 @@ export const CloudInfrastructurePage: React.FC<ChildPageProps> = ({ onOpenContac
               </div>
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg aspect-video">
-                  <img
+                  <ModuleImage
                     src={infrastructurePillars[activeTab].image}
                     alt={infrastructurePillars[activeTab].title}
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"

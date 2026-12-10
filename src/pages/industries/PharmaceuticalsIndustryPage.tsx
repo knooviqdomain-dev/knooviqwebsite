@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -40,7 +41,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Barcode-guided cleanroom dispensary verifies raw API drum lots, potency variance calculations, and dual-signoff tare weights directly in SAP.',
       tag: 'DISPENSARY CONTROL',
       icon: FlaskConical,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-photos/lab-testing.webp'
     },
     {
       label: 'Batch Execution (EBR)',
@@ -48,7 +49,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Paperless ISA-88 workflow orchestration enforces critical process parameters (CPPs), electronic signatures, and automated deviation flagging.',
       tag: 'MANUFACTURING EXECUTION',
       icon: ClipboardCheck,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/journey/fresh_s2_warehouse_boxes.jpg'
     },
     {
       label: 'Serialization & Pack',
@@ -64,7 +65,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       description: 'Continuous real-time IoT temperature and humidity monitoring tracks in-transit biologics and vaccines with automated excursion quarantine logic.',
       tag: 'DISTRIBUTION INTEGRITY',
       icon: ThermometerSnowflake,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-details/clinical-logistics.webp'
     }
   ];
 
@@ -138,7 +139,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'MANUFACTURING',
       categoryLabel: 'Batch Manufacturing',
       description: '21 CFR Part 11 compliant digital recipe execution with automated in-process limits, step-by-step instructions, and e-signatures.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/journey/fresh_s1_male_exec.jpg',
       highlights: ['21 CFR Part 11 Signatures', 'In-Process Limits Enforcement', 'Exception-Based Review'],
       icon: ClipboardCheck
     },
@@ -148,7 +149,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'SERIALIZATION',
       categoryLabel: 'Serialization & Packaging',
       description: 'Enterprise serialization repository managing GS1 serial number pools, multi-level aggregation, and regulatory reporting.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/food_beverage_cold_dispatch_extended.jpg',
       highlights: ['Unit-to-Pallet Aggregation', 'GS1 EPCIS 1.2 Data Exchange', 'FDA DSCSA Direct Reporting'],
       icon: QrCode
     },
@@ -168,7 +169,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'QUALITY',
       categoryLabel: 'Quality & Regulatory',
       description: 'Integrated Corrective and Preventive Action (CAPA) tracking with root cause analysis, change controls, and out-of-specification audits.',
-      image: '/images/module-sections/clinical-workflow.webp',
+      image: '/images/module-details/aircraft-service.webp',
       highlights: ['Out-of-Specification (OOS) Flow', 'Root Cause Investigation', 'Automated Change Control'],
       icon: ShieldCheck
     },
@@ -178,7 +179,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'SERIALIZATION',
       categoryLabel: 'Serialization & Packaging',
       description: 'IoT temperature loggers embedded into reefer containers and packaging with real-time excursion alert quarantine rules in SAP.',
-      image: '/images/module-details/clinical-logistics.webp',
+      image: '/images/module-details/construction-planning.webp',
       highlights: ['Real-Time Excursion Alerts', 'Automated Lot Quarantine', 'Audit-Ready Thermal Log'],
       icon: ThermometerSnowflake
     },
@@ -188,7 +189,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
       category: 'QUALITY',
       categoryLabel: 'Quality & Regulatory',
       description: 'Seamless bi-directional integration between external LIMS instruments, stability testing chambers, and SAP batch release status.',
-      image: '/images/module-heroes/medical-lab.webp',
+      image: '/images/module-details/store-inventory.webp',
       highlights: ['LIMS Bi-Directional Bridge', 'Stability Study Protocols', 'Automated Certificate of Analysis'],
       icon: Microscope
     }
@@ -423,7 +424,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
 
             <div className="lg:col-span-6 space-y-3">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border border-slate-300 shadow-xl bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover object-center"
@@ -677,12 +678,10 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
                 >
                   {/* 1. Top Image Portion */}
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
-                      onError={(e) => {
-                        e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                      }}
+                      fallbackSrc="/images/module-heroes/education.webp"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

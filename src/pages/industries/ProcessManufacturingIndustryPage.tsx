@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -130,7 +131,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-02',
       title: 'Paperless Electronic Batch Records (EBR)',
       description: 'Streamlined digital batch execution with barcode-verified raw material additions, automated in-process test results, and e-signatures.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-localized/trade-paperwork-desk.webp',
       highlights: ['21 CFR Part 11 Compliant', 'Dual-Witness Verification', 'Instant Exception Review']
     },
     {
@@ -140,7 +141,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-03',
       title: 'Vessel Clean-In-Place (CIP) & Sterilization Log',
       description: 'Automated tracking of CIP wash temperatures, flow rates, and chemical rinse conductivity to certify vessel cleanliness before new batch charging.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/textile.webp',
       highlights: ['Automated CIP Telemetry', 'Contamination Prevention', 'Vessel History Tracking']
     },
     {
@@ -150,7 +151,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-04',
       title: 'Tank Farm Inventory & Continuous Material Balance',
       description: 'Real-time telemetry from storage silos, cryogenic tanks, and pipeline flowmeters, reconciling physical volumes with book inventory.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-heroes/food-production.webp',
       highlights: ['Continuous Level Sensors', 'Pipeline Mass Balance', 'Co-Product Allocation']
     },
     {
@@ -170,7 +171,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       tag: 'PROC-06',
       title: 'Bi-Directional Batch Geneology & Recall Lock',
       description: 'Instant forward and reverse genealogy across raw materials, intermediary blends, bulk tanks, and distributed finished product containers.',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/plant-controls-check.webp',
       highlights: ['Sub-Second Trace Query', 'Targeted Recall Isolation', 'Supplier Lot Correlation']
     }
   ];
@@ -278,7 +279,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
         {/* Full-Bleed Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/process-improvement.webp"
+            src="/images/module-sections/factory-inspection.webp"
             alt="An operations manager and technician checking a factory process"
             className="w-full h-full object-cover object-[center_35%] lg:object-[68%_35%] filter brightness-[1.04] contrast-[1.03]"
           />
@@ -321,7 +322,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/process-improvement.webp"
+                src="/images/module-sections/factory-inspection.webp"
                 alt="An operations manager and technician checking a factory process"
                 className="w-full h-auto block select-none"
               />
@@ -598,12 +599,10 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
                   >
                     {/* 1. Top Image Portion */}
                     <div className="relative h-52 sm:h-56 w-full overflow-hidden bg-slate-900 shrink-0 border-b border-slate-100">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
-                        onError={(e) => {
-                          e.currentTarget.src = 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80';
-                        }}
+                        fallbackSrc="/images/module-heroes/renewables.webp"
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 
                       />
                       <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

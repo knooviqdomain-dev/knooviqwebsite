@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -591,8 +592,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
         {/* Background Visual (Static, Lighter Scrim, No Animation) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/data-analytics.webp"
-            alt="Analysts reviewing business data together"
+            src="/images/module-photos/data-checklist.webp"
+            alt="An employee reviewing a checklist and computer records"
             className="w-full h-full object-cover object-right select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -635,8 +636,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-analytics.webp"
-                alt="Analysts reviewing business data together"
+                src="/images/module-photos/data-checklist.webp"
+                alt="An employee reviewing a checklist and computer records"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -770,9 +771,9 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next telemetry step"
               >
-                <img
-                  src="/images/module-sections/data-workflow.webp"
-                  alt="Data engineers reviewing a workflow at their workstations"
+                <ModuleImage
+                  src="/images/module-localized/planning-analytics-table.webp"
+                  alt="An analyst with a printed chart next to a conventional monitor in a bright office, shown at a natural angle"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1197,7 +1198,7 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
                   <span className="text-[10px] font-mono text-slate-400">DISTRIBUTED STREAMING MESH</span>
                 </div>
                 <div className="p-4 sm:p-6 bg-slate-950 flex items-center justify-center">
-                  <img
+                  <ModuleImage
                     src="/images/module-heroes/data-analytics.webp"
                     alt="Analysts reviewing business data together"
                     className="w-full max-h-[460px] object-contain rounded-lg select-none"
@@ -1297,9 +1298,9 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
 
               {/* Chamber Visual Footer */}
               <div className="mt-8 pt-6 border-t border-slate-800 rounded-xl overflow-hidden">
-                <img
-                  src="/images/module-details/cloud-operations-center.webp"
-                  alt="Engineers reviewing system status at an operations center"
+                <ModuleImage
+                  src="/images/module-photos/rack-maintenance.webp"
+                  alt="Two engineers checking a rack at the end of a utilitarian data center aisle, one holding a standard clipboard"
                   className="w-full max-h-56 object-cover rounded-lg"
                 />
               </div>
@@ -1529,8 +1530,8 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/data-analytics.webp"
-                alt="Analysts reviewing business data together"
+                src="/images/module-photos/data-checklist.webp"
+                alt="An employee reviewing a checklist and computer records"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

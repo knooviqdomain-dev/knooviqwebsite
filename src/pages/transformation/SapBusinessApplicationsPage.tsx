@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { 
@@ -169,7 +170,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS DATA CONSISTENCY',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/module-sections/finance-operations.webp'
+        image: '/images/module-card-photos/customer-service-counter.webp'
       },
       {
         title: 'Embedded Machine Reasoning',
@@ -178,7 +179,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'CONTINUOUS INTELLIGENCE',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/module-sections/enterprise-machine-learning.webp'
+        image: '/images/module-localized/sap-business-ai-review.webp'
       },
       {
         title: 'Clean Core Extensibility',
@@ -187,7 +188,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'DECOUPLED AGILITY',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/module-sections/cloud-migration.webp'
+        image: '/images/module-card-photos/access-audit.webp'
       },
       {
         title: 'Hybrid Cloud Orchestration',
@@ -196,7 +197,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'MAXIMUM RESILIENCE',
         iconBg: 'bg-indigo-50 dark:bg-indigo-950/60',
         iconColor: 'text-indigo-500',
-        image: '/images/module-sections/cloud-networking.webp'
+        image: '/images/module-localized/cloud-risk-work.webp'
       }
     ],
 
@@ -431,7 +432,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PERPETUAL CLOSE',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/module-details/billing-operations.webp'
+        image: '/images/module-photos/close-review.webp'
       },
       {
         title: 'Central Finance Architecture',
@@ -449,7 +450,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'REAL-TIME LIQUIDITY',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/module-heroes/finance.webp'
+        image: '/images/module-card-photos/billing-records.webp'
       },
       {
         title: 'Automated Multi-GAAP Governance',
@@ -458,7 +459,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'UNCOMPROMISING COMPLIANCE',
         iconBg: 'bg-amber-50 dark:bg-amber-950/60',
         iconColor: 'text-amber-500',
-        image: '/images/module-heroes/bank-branch.webp'
+        image: '/images/module-photos/invoice-audit.webp'
       }
     ],
 
@@ -693,7 +694,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PREDICTIVE S&OP',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/module-details/warehouse-distribution.webp'
+        image: '/images/module-card-photos/yard-loading.webp'
       },
       {
         title: 'SAP Extended Warehouse Management (EWM)',
@@ -702,7 +703,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'AUTONOMOUS FULFILLMENT',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/module-sections/warehouse-controls.webp'
+        image: '/images/food_beverage_cold_dispatch_extended.jpg'
       },
       {
         title: 'SAP Transportation Management (TM)',
@@ -711,7 +712,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'OPTIMIZED TRANSIT',
         iconBg: 'bg-blue-50 dark:bg-blue-950/60',
         iconColor: 'text-blue-500',
-        image: '/images/module-heroes/sea-freight.webp'
+        image: '/images/module-card-photos/dispatch-dock.webp'
       },
       {
         title: 'Logistics Business Network (LBN)',
@@ -720,7 +721,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'COLLABORATIVE NETWORK',
         iconBg: 'bg-teal-50 dark:bg-teal-950/60',
         iconColor: 'text-teal-500',
-        image: '/images/module-heroes/transport.webp'
+        image: '/images/module-card-photos/warehouse-count.webp'
       }
     ],
 
@@ -955,7 +956,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'GLOBAL SYSTEM OF RECORD',
         iconBg: 'bg-emerald-50 dark:bg-emerald-950/60',
         iconColor: 'text-emerald-500',
-        image: '/images/module-heroes/education.webp'
+        image: '/images/module-photos/employee-welcome.webp'
       },
       {
         title: 'Dynamic Talent & Skills Intelligence',
@@ -964,7 +965,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'SKILLS-FIRST CULTURE',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/module-heroes/human-resources.webp'
+        image: '/images/module-card-photos/software-validation.webp'
       },
       {
         title: 'Global Employee Payroll Engine',
@@ -973,7 +974,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS PAYROLL',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/module-sections/workplace-collaboration.webp'
+        image: '/images/module-photos/interview.webp'
       },
       {
         title: 'Continuous Employee Listening',
@@ -982,7 +983,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'ACTIONABLE SENTIMENT',
         iconBg: 'bg-purple-50 dark:bg-purple-950/60',
         iconColor: 'text-purple-500',
-        image: '/images/module-details/training-workshop.webp'
+        image: '/images/module-photos/service-coordination.webp'
       }
     ],
 
@@ -1217,7 +1218,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'COMPOSABLE COMMERCE',
         iconBg: 'bg-amber-50 dark:bg-amber-950/60',
         iconColor: 'text-amber-500',
-        image: '/images/module-heroes/customer-experience.webp'
+        image: '/images/module-card-photos/server-room-check.webp'
       },
       {
         title: 'SAP Customer Data Platform (CDP)',
@@ -1226,7 +1227,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'VERIFIED CUSTOMER 360',
         iconBg: 'bg-sky-50 dark:bg-sky-950/60',
         iconColor: 'text-sky-500',
-        image: '/images/module-sections/finance-operations.webp'
+        image: '/images/module-localized/order-billing-review.webp'
       },
       {
         title: 'Intelligent Service Cloud',
@@ -1235,7 +1236,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'TOUCHLESS RESOLUTION',
         iconBg: 'bg-cyan-50 dark:bg-cyan-950/60',
         iconColor: 'text-[#00A3E0]',
-        image: '/images/module-details/payment-terminal.webp'
+        image: '/images/module-card-photos/monitoring-review.webp'
       },
       {
         title: 'Omnichannel Marketing Automation',
@@ -1244,7 +1245,7 @@ const BUSINESS_APPS_DATA: Record<BusinessAppKey, BusinessAppContent> = {
         tag: 'PRECISION ENGAGEMENT',
         iconBg: 'bg-rose-50 dark:bg-rose-950/60',
         iconColor: 'text-rose-500',
-        image: '/images/module-details/financial-review.webp'
+        image: '/images/module-photos/banking-consultation.webp'
       }
     ],
 
@@ -1490,7 +1491,7 @@ interface HeroVisualItem {
 
 const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
   's4hana': {
-    image: '/images/module-heroes/enterprise-erp.webp',
+    image: '/images/module-photos/service-review.webp',
     badgeTop: {
       title: 'Universal Journal ACDOCA',
       subtitle: 'Single Source of Financial & Operational Truth',
@@ -1510,7 +1511,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Source Transactions', 'SAP Event Mesh', 'Universal Journal ACDOCA']
   },
   'finance': {
-    image: '/images/module-heroes/finance.webp',
+    image: '/images/module-photos/cashbook.webp',
     badgeTop: {
       title: 'Perpetual Financial Close',
       subtitle: 'Continuous Touchless Accounting & Reconciliation',
@@ -1530,7 +1531,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Multi-Entity GL', 'Central Finance SLT', 'Continuous Reporting']
   },
   'supply-chain': {
-    image: '/images/module-heroes/warehouse-logistics.webp',
+    image: '/images/module-details/warehouse-distribution.webp',
     badgeTop: {
       title: 'IBP Demand Sensing',
       subtitle: 'AI Multi-Echelon Stock Balancing & Forecast Accuracy',
@@ -1550,7 +1551,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['IBP Demand Sensing', 'EWM Warehouse', 'TM Multi-Modal Routing']
   },
   'human-capital': {
-    image: '/images/module-heroes/human-resources.webp',
+    image: '/images/module-photos/vendor-review.webp',
     badgeTop: {
       title: 'Employee Central Global Core',
       subtitle: 'Universal Master Record & Real-Time Org Hierarchy',
@@ -1570,7 +1571,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
     pipelineStages: ['Employee Central', 'Skills Intelligence', 'Dynamic Workforce']
   },
   'cx': {
-    image: '/images/module-heroes/customer-experience.webp',
+    image: '/images/module-photos/consultants-review.webp',
     badgeTop: {
       title: 'Verified Customer 360 & CDP',
       subtitle: 'Real-Time Cross-Channel Identity Stitching',
@@ -1592,10 +1593,10 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
 };
 
 const PILLAR_FALLBACK_IMAGES = [
-  '/images/module-sections/finance-operations.webp',
-  '/images/module-details/financial-review.webp',
-  '/images/module-details/warehouse-distribution.webp',
-  '/images/module-heroes/human-resources.webp'
+  '/images/module-localized/trade-paperwork-desk.webp',
+  '/images/module-heroes/business-planning.webp',
+  '/images/journey/stage5_truck_dock.jpg',
+  '/images/module-localized/fiori-worklist-session.webp'
 ];
 
 const CARD_COLOR_THEMES = [
@@ -1867,7 +1868,7 @@ export const SapBusinessApplicationsPage: React.FC<SapBusinessApplicationsPagePr
 
             {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
             <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
-              <img 
+              <ModuleImage
                 src={heroVisual.image} 
                 alt={currentData.heroHeadline} 
                 className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
@@ -1927,7 +1928,7 @@ export const SapBusinessApplicationsPage: React.FC<SapBusinessApplicationsPagePr
                     onClick={() => setIsFullscreenImageOpen(true)}
                     title="Click to view full screen"
                   >
-                    <img 
+                    <ModuleImage
                       src={heroVisual.image} 
                       alt={currentData.heroHeadline} 
                       className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
@@ -1957,7 +1958,7 @@ export const SapBusinessApplicationsPage: React.FC<SapBusinessApplicationsPagePr
             className="relative max-w-7xl w-full max-h-[92vh] flex items-center justify-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <img 
+            <ModuleImage
               src={heroVisual.image} 
               alt={currentData.heroHeadline}
               className="max-w-full max-h-[90vh] object-contain rounded-2xl border border-white/20 shadow-2xl"
@@ -2114,7 +2115,7 @@ export const SapBusinessApplicationsPage: React.FC<SapBusinessApplicationsPagePr
                       1. SHORT CINEMATIC IMAGE BANNER (Compact ~115px Height)
                       ============================================================ */}
                   <div className="relative w-full h-28 sm:h-32 overflow-hidden group/img">
-                    <img 
+                    <ModuleImage
                       src={pillarImage} 
                       alt={pillar.title} 
                       className="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-700" 

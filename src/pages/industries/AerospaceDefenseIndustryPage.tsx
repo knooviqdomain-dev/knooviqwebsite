@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -182,7 +183,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'Program Milestone Control',
       desc: 'Earned Value Management (EVM), WBS budgeting, and contract milestone tracking compliant with ANSI/EIA-748 and DFARS.',
       tech: 'SAP Project Systems (PS)',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-photos/architecture-planning.webp',
       icon: BarChart3
     },
     {
@@ -191,7 +192,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'MRO Inbound Inspection',
       desc: 'Aircraft logbooks, teardown condition reports, logbook cross-checks, and service bulletin compliance audits.',
       tech: 'SAP Complex Maintenance MRO',
-      image: '/images/module-heroes/technology-hardware.webp',
+      image: '/images/module-sections/service-desk.webp',
       icon: RefreshCw
     },
     {
@@ -228,7 +229,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       sublabel: 'Aviation BI',
       desc: 'Predictive unscheduled maintenance modeling, turnaround time (TAT) tracking, and rotable pool sizing across global air fleets.',
       tech: 'SAP Analytics Cloud',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-photos/office-knowledge-transfer.webp',
       icon: Plane
     }
   ];
@@ -309,7 +310,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'MRO_OPERATIONS',
       categoryLabel: 'Hangar & MRO Operations',
       description: 'Closed-loop repair, overhaul, and pool management tracking rotable engines and avionics with flight hours and cycles.',
-      image: '/images/module-heroes/aerospace.webp',
+      image: '/images/module-details/construction-planning.webp',
       highlights: ['Flight Hour & Cycle Ingestion', 'Rotable Pool Sizing', 'Shop Work Scope Authoring'],
       icon: RefreshCw
     },
@@ -319,7 +320,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'DEFENSE_PROGRAMS',
       categoryLabel: 'Defense & Programs',
       description: 'Zero-trust defense data architecture restricting CAD models, repair drawings, and technical manuals by nationality and clearance.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-localized/sap-business-ai-review.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['US-Persons Access Enclaves', 'End-User Verification Gates', 'Immutable Export Audit Logs'],
       icon: ShieldCheck
@@ -360,7 +361,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'AIRWORTHINESS',
       categoryLabel: 'Airworthiness & Safety',
       description: 'Tail-number level configuration control managing engineering changes, Airworthiness Directives (AD), and Service Bulletins (SB).',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/implementation-workshop.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['Tail-Number CMII Baseline', 'Service Bulletin Compliance', 'Airworthiness Directive Audits'],
       icon: Workflow
@@ -381,7 +382,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'MRO_OPERATIONS',
       categoryLabel: 'Hangar & MRO Operations',
       description: 'Machine learning forecasting shop teardown discoveries, non-destructive testing (NDT) bottlenecks, and delivery commitments.',
-      image: '/images/module-heroes/airport.webp',
+      image: '/images/module-localized/grocery-replenishment.webp',
       imagePosition: 'object-center',
       highlights: ['TAT Prediction Models', 'NDT Bottleneck Isolation', 'Overhaul Labor Leveling'],
       icon: Sparkles
@@ -392,7 +393,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
       category: 'DEFENSE_PROGRAMS',
       categoryLabel: 'Defense & Programs',
       description: 'Secure B2B collaboration portals for tier-1 and tier-2 defense suppliers with automated quality acceptance and delivery sync.',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-photos/contract-discussion.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['First Article Inspection (AS9102)', 'CMMC Security Standards', 'Supplier Quality Scorecards'],
       icon: Factory
@@ -693,7 +694,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className={`w-full h-full object-cover ${(journeySteps[activeJourneyStep] as any).imagePosition || 'object-center'} transition-all duration-500`}
@@ -1258,7 +1259,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className={`w-full h-full object-cover ${(sol as any).imagePosition || 'object-center'} group-hover:scale-105 transition-transform duration-500`} 

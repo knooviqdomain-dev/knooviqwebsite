@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -147,7 +148,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
     ocean: {
       title: 'Ocean Freight & Container Shipping',
       tag: 'FCL & LCL MARITIME CORRIDORS',
-      image: '/images/module-heroes/sea-freight.webp',
+      image: '/images/exim-operations-jnpt.jpg',
       route: 'JNPT / Nhava Sheva ➔ Jebel Ali ➔ Rotterdam',
       manifest: 'Bill of Lading #BL-992014 • Vessel En Route',
       customs: 'ICEGATE Shipping Bill #849201 Verified'
@@ -163,7 +164,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
     inland: {
       title: 'Inland Container Depots (ICD) & Rail',
       tag: 'MULTI-MODAL BONDED LOGISTICS',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/journey/stage2_staging.jpg',
       route: 'ICD Tughlakabad ➔ Mundra Port Corridor',
       manifest: 'Train Manifest #TR-55301 • Bonded Transit',
       customs: 'Bond Register Quota Debited & Verified'
@@ -1353,7 +1354,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
                   <div className="p-3.5 sm:p-4 bg-slate-100/60 dark:bg-slate-950/60 border-b border-slate-200/80 dark:border-white/10">
                     <div className="relative bg-white rounded-2xl p-3 sm:p-4 flex items-center justify-center overflow-hidden border border-slate-300/90 dark:border-slate-700/80 shadow-[0_8px_30px_rgb(0,0,0,0.12)]">
 
-                      <img
+                      <ModuleImage
                         src="/images/module-heroes/sea-freight.webp"
                         alt="A container ship and cranes at a cargo terminal"
                         className="w-full h-auto max-h-[290px] sm:max-h-[320px] object-contain hover:scale-[1.02] transition-transform duration-500"

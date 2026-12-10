@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -203,7 +204,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       sublabel: 'Domain Foundation Models',
       desc: 'Private domain-tuned LLMs, dynamic context synthesis, automated document understanding, and enterprise Retrieval-Augmented Generation (RAG).',
       tech: 'Enterprise LLM & RAG',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-card-photos/automation-workbench.webp',
       icon: Sparkles
     },
     {
@@ -221,7 +222,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       sublabel: 'Conversational Copilots',
       desc: 'Role-based operational copilots embedded in daily enterprise workflows, automating inquiries and guided business transactions.',
       tech: 'Joule & Custom Copilots',
-      image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/migration_cleancore_clean.jpg',
       icon: MessageSquare
     },
     {
@@ -239,7 +240,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       sublabel: 'Forecasting & Sensing',
       desc: 'Algorithmic time-series forecasting, proactive anomaly detection, customer churn modeling, and supply volatility early warning.',
       tech: 'Prescriptive Analytics',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-photos/bench-collaboration.webp',
       icon: TrendingUp
     },
     {
@@ -248,7 +249,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       sublabel: 'Core ERP Integration',
       desc: 'Seamless architectural embedding into SAP S/4HANA Clean Core, enterprise CRM, and cloud databases with strict security guardrails.',
       tech: 'Clean Core AI Fabric',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-photos/developer-notes.webp',
       icon: Layers
     }
   ];
@@ -327,7 +328,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'GEN_AGENTS',
       categoryLabel: 'Generative & Agents',
       description: 'Domain-specific assistants integrated into Teams, Slack, and SAP Fiori, guiding staff through purchase orders, claims, and approvals.',
-      image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/enterprise-planning.webp',
       highlights: ['SAP Joule Integration', 'Role-Based Prompts', 'Multi-Language Support'],
       icon: MessageSquare
     },
@@ -337,7 +338,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'ML_PREDICTIVE',
       categoryLabel: 'Machine Learning & Predictive',
       description: 'Bespoke deep learning architectures engineered for complex structured tabular data, sensor feeds, and high-frequency transactions.',
-      image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/staff-training-desk.webp',
       highlights: ['Automated Feature Stores', 'Scalable GPU Training', 'Drift Detection Monitoring'],
       icon: Cpu
     },
@@ -347,7 +348,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'ML_PREDICTIVE',
       categoryLabel: 'Machine Learning & Predictive',
       description: 'Machine learning forecasting models ingesting seasonal trends, weather signals, and historic sales to optimize stocking levels.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/cold-room-inventory.webp',
       highlights: ['Time-Series Algorithms', 'Safety Stock Optimization', 'Dynamic Re-order Triggers'],
       icon: TrendingUp
     },
@@ -367,7 +368,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'ENTERPRISE_SYSTEMS',
       categoryLabel: 'Enterprise Systems & Core',
       description: 'Real-time telemetry analysis forecasting machinery component degradation before costly unexpected downtime occurs.',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-details/training-workshop.webp',
       highlights: ['Vibration Anomaly Alerts', 'Automated Work Orders', 'Remaining Useful Life (RUL)'],
       icon: Activity
     },
@@ -377,7 +378,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'ENTERPRISE_SYSTEMS',
       categoryLabel: 'Enterprise Systems & Core',
       description: 'Comprehensive enterprise framework delivering zero data retention, automated PII redaction, and full prompt-response audit trails.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/access-audit.webp',
       highlights: ['PII Masking Firewalls', 'Deterministic Guardrails', 'Regulatory Compliance'],
       icon: ShieldCheck
     },
@@ -387,7 +388,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
       category: 'ENTERPRISE_SYSTEMS',
       categoryLabel: 'Enterprise Systems & Core',
       description: 'Side-by-side artificial intelligence extensions built on SAP BTP, connecting autonomous models while preserving clean S/4HANA core.',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/integration-test.webp',
       highlights: ['SAP BTP AI Core', 'Event-Driven Mesh', 'Decoupled Microservices'],
       icon: Layers
     }
@@ -475,8 +476,8 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
         {/* Full-Bleed Enterprise AI Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/engineer-pairing.webp"
+            alt="Two engineers reviewing code at a desk"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -615,7 +616,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
 
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image}
                   alt={journeySteps[activeJourneyStep].label}
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1169,7 +1170,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img
+                      <ModuleImage
                         src={sol.image}
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"

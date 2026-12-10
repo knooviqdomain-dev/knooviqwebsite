@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -69,7 +70,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: Boxes,
       metric: '38% Reduction in Picker Travel',
       tech: 'Slotting Optimization Algorithms',
-      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80'
+      image: '/images/module-photos/parcel-verification.webp'
     },
     {
       title: 'Voice & RF Directed Wave Picking',
@@ -78,7 +79,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: Workflow,
       metric: '99.8% Pick Accuracy Rate',
       tech: 'SAP EWM Voice Picking Mesh',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-photos/desktop-customer-support.webp',
       imagePosition: 'center center'
     },
     {
@@ -88,7 +89,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: Truck,
       metric: '22% Lower Fleet Fuel Consumption',
       tech: 'SAP Transportation Management (TM)',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/module-localized/consumer-shelf-dispatch.webp',
       imagePosition: 'center 55%'
     },
     {
@@ -98,7 +99,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: CheckCircle2,
       metric: 'Touchless Billing Generation',
       tech: 'SAP Mobile Delivery Cockpit',
-      image: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80'
+      image: '/images/module-sections/field-dispatch.webp'
     },
     {
       title: 'Multi-Client 3PL Rate Settlement',
@@ -107,7 +108,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       icon: TrendingUp,
       metric: 'Zero Freight Accessorial Disputes',
       tech: 'Automated Tariff Billing Engine',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-photos/outbound-loading.webp',
       imagePosition: 'center 45%'
     }
   ];
@@ -337,7 +338,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'Multi-tenant warehouse management with client-specific rate tariffs, space billing, and segregated stock pools.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-card-photos/warehouse-count.webp',
       imagePosition: 'center 45%',
       highlights: ['Client Billing Tariffs', 'Segregated Tenant Ledgers', 'Automated Handling Fees'],
       icon: Building2
@@ -348,7 +349,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'AI load sequencing balancing cube volume, vehicle weight limits, delivery time-windows, and driver shifts.',
-      image: '/images/module-heroes/transport.webp',
+      image: '/images/module-localized/farm-supply-inspection.webp',
       imagePosition: 'center center',
       highlights: ['Cube Maximization', 'Multi-Stop Delivery Sequencing', 'Live Fleet GPS Telemetry'],
       icon: Truck
@@ -359,7 +360,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'COMMERCE',
       categoryLabel: 'Warehouse Logistics',
       description: 'Direct inbound-to-outbound pallet transfer workflows eliminating intermediate storage steps.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-card-photos/dispatch-dock.webp',
       imagePosition: 'center center',
       highlights: ['Dock Door Scheduling', 'Zero-Putaway Flow', 'Transit Milestone Tracking'],
       icon: PackageCheck
@@ -370,7 +371,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Fleet & Freight',
       description: 'Automated freight accruals, accessorial charge verification, and carrier dispute mitigation on ERP.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-photos/invoice-audit.webp',
       imagePosition: 'center center',
       highlights: ['Automated Rate Matrices', 'Accessorial Charge Audit', 'Self-Billing Invoicing'],
       icon: FileCheck
@@ -381,7 +382,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Fleet & Freight',
       description: 'Driver mobile app with navigation guidance, digital checklists, electronic proof of delivery, and delay reporting.',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-photos/yard-dispatch.webp',
       imagePosition: 'center 40%',
       highlights: ['Glass Signature Capture', 'Driver Pre-Trip Check', 'Real-Time ETA Updates'],
       icon: MapPin
@@ -403,7 +404,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Channel Commerce',
       description: 'Intelligent order splitting routing delivery items directly from suppliers to customer doors without hub stopovers.',
-      image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       highlights: ['Supplier Drop-Ship EDI', 'Blind Shipping Slips', 'Split Delivery Tracking'],
       icon: Share2
     },
@@ -413,7 +414,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Channel Commerce',
       description: 'Accelerated reverse logistics inspection, automated restock categorization, and vendor warranty return routing.',
-      image: 'https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=800&q=80',
+      image: '/images/journey/fresh_s5_dock_doors.jpg',
       highlights: ['RMA Barcode Intake', 'Restock Quality Grading', 'Automated Credit Memos'],
       icon: RefreshCw
     },
@@ -423,7 +424,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Channel Commerce',
       description: 'Detailed multidimensional analysis measuring true net margin after freight, handling, and discount allocations.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-details/financial-review.webp',
       highlights: ['Cost-to-Serve Profiling', 'Account Margin Ranking', 'Route Profitability Matrix'],
       icon: Sparkles
     }
@@ -558,8 +559,8 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
         {/* Full-Bleed Enterprise Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/warehouse-logistics.webp"
-            alt="A worker checking a shipment at a warehouse"
+            src="/images/module-photos/warehouse-tablet.webp"
+            alt="A worker in a warehouse checking a tablet and paperwork"
             className="w-full h-full object-cover object-center"
           />
           {/* Multi-layered cinematic gradient scrim: left dark for perfect readability, smooth fade to showcase facility on right */}
@@ -599,8 +600,8 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/warehouse-logistics.webp"
-                alt="A worker checking a shipment at a warehouse"
+                src="/images/module-photos/warehouse-tablet.webp"
+                alt="A worker in a warehouse checking a tablet and paperwork"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -750,7 +751,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
               
               {/* Photo Display Card with Live State */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl group">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover"
@@ -1204,7 +1205,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
                 >
                   {/* Image Header - 50% Height */}
                   <div className="relative h-1/2 w-full overflow-hidden shrink-0">
-                    <img 
+                    <ModuleImage
                       src={item.image} 
                       alt={item.title} 
                       className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105"

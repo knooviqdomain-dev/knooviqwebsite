@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -133,7 +134,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Automate content inspection, map sensitive repositories, and enforce structured sensitivity labels.',
       description:
         'Effective data protection starts with knowing exactly what information you hold. Knooviq deploys automated discovery tools to scan structured databases, cloud object stores, document repositories, and file servers. We establish granular classification schemes—categorizing assets by business value, regulatory scope, and confidentiality—so that security safeguards are applied proportionally.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/executive-table.webp',
       points: [
         'Automated discovery across structured SQL/NoSQL databases, cloud S3/blob storage, and file shares',
         'Multi-tier classification frameworks (Public, Internal, Confidential, Highly Restricted)',
@@ -148,7 +149,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Safeguard information with modern encryption at rest, in transit, and centralized KMS lifecycle.',
       description:
         'Encryption transforms confidential information into unreadable ciphertext unless decrypted with authorized keys. We architect end-to-end cryptographic strategies incorporating AES-256 for storage volumes, TLS 1.3 for network communication, and hardware security modules (HSM) with centralized Key Management Services (KMS) ensuring keys remain isolated from data stores.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-card-photos/data-entry-check.webp',
       points: [
         'Storage volume and database-level Transparent Data Encryption (TDE) for data at rest',
         'Enforced TLS 1.3 cryptographic pipelines with mutual authentication (mTLS) for data in transit',
@@ -163,7 +164,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Detect, monitor, and prevent unauthorized movement of sensitive data across enterprise channels.',
       description:
         'Data Loss Prevention controls inspect data in motion and at rest to block accidental or malicious exfiltration. We design DLP policies across corporate email, cloud collaboration workspaces, endpoints, and web gateways. By contextualizing inspection rules, we protect intellectual property without creating disruptive false positives for daily operational workflows.',
-      image: '/images/module-sections/change-management.webp',
+      image: '/images/module-photos/performance-conversation.webp',
       points: [
         'Real-time content inspection and contextual regex/fingerprint matching for sensitive data types',
         'Endpoint controls restricting USB copying, unauthorized screen captures, and unapproved web uploads',
@@ -178,7 +179,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Control query access, implement dynamic data masking, and enforce least-privilege consumption.',
       description:
         'Unlike identity authentication which verifies user credentials, data access protection focuses specifically on what happens to information once queried. We implement row- and column-level security, dynamic data masking, tokenization, and strict export boundaries, ensuring analysts and applications view only the sanitized attributes necessary for valid tasks.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-photos/rack-maintenance.webp',
       points: [
         'Dynamic data masking and tokenization concealing sensitive fields during operational queries',
         'Row-level and column-level security policies enforcing attribute-based access at the database layer',
@@ -193,7 +194,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Align data management with global privacy standards, data minimization, and statutory obligations.',
       description:
         'Regulatory frameworks such as the EU GDPR and India\'s Digital Personal Data Protection (DPDP) Act 2023 require disciplined personal data stewardship. Knooviq helps organizations embed privacy-by-design principles: documenting lawful business purposes, maintaining consent registers, establishing data minimization gates, and fulfilling Data Subject Access Requests (DSAR).',
-      image: '/images/module-heroes/security-operations.webp',
+      image: '/images/module-card-photos/tooling-workshop.webp',
       points: [
         'Personal data mapping documenting legal bases, cross-border flows, and processing purposes',
         'Data minimization gates restricting collection strictly to verified operational necessities',
@@ -208,7 +209,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       tagline: 'Manage information from ingestion to immutable archival, retention review, and certified sanitization.',
       description:
         'Unmanaged data accumulation invites severe regulatory and operational exposure. We formulate enforceable data retention schedules tailored to statutory preservation mandates. When records reach end-of-life, we execute certified cryptographic erasure or physical sanitization procedures that account for live databases, replica tiers, and long-term backup archives.',
-      image: '/images/module-details/training-workshop.webp',
+      image: '/images/module-photos/planning-table.webp',
       points: [
         'Defensible data retention schedules aligned with tax, legal, and operational compliance mandates',
         'Automated tiering to Write-Once-Read-Many (WORM) immutable archival storage for long-term records',
@@ -267,7 +268,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
     {
       title: 'Data at Rest',
       state: 'STORAGE & ARCHIVES',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-card-photos/spreadsheet-review.webp',
       tagline: 'Securing databases, file systems, object storage, and backup vaults.',
       description:
         'Data at rest refers to inactive information housed across database disks, cloud buckets, file shares, and archival repositories. Protection relies on AES-256 volume encryption, dedicated Key Management Services (KMS), hardware security modules (HSM), immutable WORM backup vaults, and strict operating system access permissions.',
@@ -281,7 +282,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
     {
       title: 'Data in Transit',
       state: 'NETWORK & APIS',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/cloud/cloud_ops_infrastructure.jpg',
       tagline: 'Protecting information moving across networks, APIs, and cloud services.',
       description:
         'Data in transit represents information traversing internal enterprise networks, public internet connections, API gateways, and external partner links. Protection ensures that communications cannot be intercepted or modified through enforced TLS 1.3, mutual TLS (mTLS) authentication, and software-defined perimeters.',
@@ -295,7 +296,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
     {
       title: 'Data in Use',
       state: 'PROCESSING & MEMORY',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/review-tabletop.webp',
       tagline: 'Safeguarding active information being computed, viewed, or analyzed.',
       description:
         'Data in use is information actively loaded into server memory, computed by business applications, or viewed by end users. Protection requires dynamic data masking, confidential computing with hardware-based secure enclaves, memory encryption, and strict least-privilege export boundaries.',
@@ -613,8 +614,8 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
         {/* 100% Full-Bleed Panoramic Background Image — Spans Corner to Corner */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/module-heroes/data-governance.webp"
-            alt="A team reviewing audit records at a meeting table"
+            src="/images/module-photos/audit-report-meeting.webp"
+            alt="Three auditors comparing printed reports"
             className="w-full h-full object-cover object-[70%_center] filter brightness-[1.06] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -652,8 +653,8 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-governance.webp"
-                alt="A team reviewing audit records at a meeting table"
+                src="/images/module-photos/audit-report-meeting.webp"
+                alt="Three auditors comparing printed reports"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -735,9 +736,9 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
             {/* Left Diagram / Visual Area */}
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                <img
-                  src="/images/module-sections/cyber-governance.webp"
-                  alt="Colleagues reviewing security and access controls"
+                <ModuleImage
+                  src="/images/module-photos/architecture-planning.webp"
+                  alt="Three professionals reviewing printed construction plans"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   loading="lazy"
                 />
@@ -896,7 +897,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
                   {/* Visual Column */}
                   <div className={`lg:col-span-6 ${!isEven ? 'lg:order-2' : 'lg:order-1'}`}>
                     <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 group">
-                      <img
+                      <ModuleImage
                         src={cap.image}
                         alt={`${cap.title} architectural illustration`}
                         className="w-full h-auto block group-hover:scale-105 transition-transform duration-700"
@@ -961,9 +962,9 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
 
           {/* Wide Architecture Graphic */}
           <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 group">
-            <img
-              src="/images/module-sections/data-workflow.webp"
-              alt="Data engineers reviewing a workflow at their workstations"
+            <ModuleImage
+              src="/images/module-photos/data-checklist.webp"
+              alt="An employee reviewing a checklist and computer records"
               className="w-full h-auto block group-hover:scale-105 transition-transform duration-700"
               loading="lazy"
             />
@@ -1029,7 +1030,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
               >
                 <div>
                   <div className="h-56 overflow-hidden bg-slate-900">
-                    <img
+                    <ModuleImage
                       src={stateItem.image}
                       alt={`${stateItem.title} technical illustration`}
                       className="w-full h-full object-cover object-center hover:scale-103 transition-transform duration-500"
@@ -1095,9 +1096,9 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
 
           {/* Wide Architecture Graphic */}
           <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 group">
-            <img
-              src="/images/module-sections/cloud-networking.webp"
-              alt="Technicians checking fiber connections in a server rack"
+            <ModuleImage
+              src="/images/module-card-photos/server-room-check.webp"
+              alt="A technician with a clipboard inspecting server racks in an evenly lit enterprise data center"
               className="w-full h-auto block group-hover:scale-105 transition-transform duration-700"
               loading="lazy"
             />

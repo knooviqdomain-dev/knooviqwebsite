@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -187,7 +188,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'Dynamic AI Slotting',
       desc: 'Continuously re-evaluate storage bin assignments based on seasonal velocity profiles, physical dimensions, and forklift deadhead travel reduction.',
       tech: 'SAP Warehouse Insights',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-card-photos/warehouse-count.webp',
       icon: Boxes
     },
     {
@@ -196,7 +197,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'Workload Balancing',
       desc: 'Group open customer sales orders into balanced picking waves factoring in carrier pickup cutoff times, available staffing, and conveyor capacity.',
       tech: 'SAP EWM Wave Engine',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-localized/office-integration-planning.webp',
       icon: Layers
     },
     {
@@ -214,7 +215,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'PLC Telegram Interlock',
       desc: 'Orchestrate automated storage cranes (AS/RS), autonomous mobile robots (AMRs), and conveyor networks with sub-second direct PLC telegrams.',
       tech: 'SAP EWM-MFS Native',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/journey/fresh_s4_freight_transit.jpg',
       icon: Cpu
     },
     {
@@ -315,7 +316,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Boxes,
       title: 'Dynamic Velocity Slotting',
       description: 'Continuously reorganize storage bin assignments based on dynamic SKU turn velocity, product dimensions, and operator ergonomics.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-localized/generative-ai-documents.webp',
       highlights: ['ABC Velocity Profiling', 'Deadhead Travel Reduction', 'Volumetric Bin Sizing', 'Automated Replenishment']
     },
     {
@@ -335,7 +336,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Layers,
       title: 'Multi-Modal Wave Planning',
       description: 'Batch customer sales orders into high-efficiency picking waves synchronized with carrier dispatch cutoff schedules and zone capacity.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-localized/cold-room-inventory.webp',
       highlights: ['Algorithmic Wave Sizing', 'Cluster Multi-Order Carts', 'Zone Workload Balance', 'Priority Override Logic']
     },
     {
@@ -355,7 +356,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Clock,
       title: 'Yard Logistics & Dock Booking',
       description: 'Eliminate trailer gate congestion through collaborative carrier appointment booking, automated driver kiosks, and digital shunter moves.',
-      image: '/images/warehouse_yard_logistics_dock.png',
+      image: '/images/journey/fresh_s5_dock_doors.jpg',
       highlights: ['Carrier Self-Booking', 'Driver Mobile Kiosks', 'Shunter Dispatch Console', 'Zero Detention Fees']
     },
     {
@@ -365,7 +366,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: ScanLine,
       title: 'Voice-Directed Picking & RF Verification',
       description: 'Empower warehouse personnel with hands-free voice guidance and ergonomic wearable scanners, ensuring 99.98% pick accuracy.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['Voice-Directed Paths', 'Checksum Bin Validation', 'Serial Number Capture', 'Multi-Language Voice']
     },
     {
@@ -465,8 +466,8 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
         {/* Full-Bleed Enterprise Warehouse Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/warehouse-logistics.webp"
-            alt="A worker checking a shipment at a warehouse"
+            src="/images/module-photos/parcel-verification.webp"
+            alt="A logistics worker comparing shipping labels on plain cartons using an ordinary hand scanner at a loading desk"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -508,8 +509,8 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/warehouse-logistics.webp"
-                alt="A worker checking a shipment at a warehouse"
+                src="/images/module-photos/parcel-verification.webp"
+                alt="A logistics worker comparing shipping labels on plain cartons using an ordinary hand scanner at a loading desk"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -676,7 +677,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1246,7 +1247,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

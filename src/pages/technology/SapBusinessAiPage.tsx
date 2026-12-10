@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -152,7 +153,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'BSEG, BSID, ACDOCA Universal Journal',
     aiMechanism: 'Deep Learning OCR + Semantic Vector Matching',
     businessImpact: '88% reduction in manual cash application labor; same-day ledger clearance.',
-    image: '/images/module-details/payment-terminal.webp'
+    image: '/images/module-heroes/bank-branch.webp'
   },
   {
     id: 'sc-2',
@@ -164,7 +165,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'RBKP, RSEG, BKPF, LFBK Bank Details',
     aiMechanism: 'Bayesian Anomaly Detection + Pattern Clustering',
     businessImpact: 'Zero unauthorized duplicate payments; 100% audit-proof transaction trail.',
-    image: '/images/module-details/billing-operations.webp'
+    image: '/images/module-photos/invoice-audit.webp'
   },
   {
     id: 'sc-finance-treasury',
@@ -176,7 +177,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'FQM_FLOW, ACDOCA Universal Ledger, VTBFHA Deals',
     aiMechanism: 'Deep Liquidity Forecasting + Monte Carlo Simulation',
     businessImpact: '92% reduction in unhedged FX currency exposure; instant global cash visibility.',
-    image: '/images/module-sections/finance-operations.webp'
+    image: '/images/module-details/financial-review.webp'
   },
   {
     id: 'sc-3',
@@ -188,7 +189,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'MARC, MARD, MD04, EKET Schedule Lines',
     aiMechanism: 'Time-Series Prophet + Gradient Boosted Ensembles',
     businessImpact: '32% decrease in safety stock buffers while lifting order fulfillment to 99.4%.',
-    image: '/images/module-heroes/business-planning.webp'
+    image: '/images/module-photos/advisory-workshop.webp'
   },
   {
     id: 'sc-4',
@@ -200,7 +201,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'VBBE, LIPS, /SCWM/AQUA Available Quantity',
     aiMechanism: 'Constraint Programming & Priority Optimization',
     businessImpact: 'Protects key SLA penalty clauses; reduces cross-dock transit delays by 40%.',
-    image: '/images/module-sections/warehouse-controls.webp'
+    image: '/images/module-localized/distribution-cross-dock.webp'
   },
   {
     id: 'sc-5',
@@ -212,7 +213,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'Ariba Network Master API & LFA1 Supplier Hub',
     aiMechanism: 'Generative AI Hub (Claude 3.5 / GPT-4o on BTP)',
     businessImpact: '4x faster time-to-market for strategic sourcing events and vendor onboarding.',
-    image: '/images/module-sections/workplace-collaboration.webp'
+    image: '/images/module-photos/project-kickoff.webp'
   },
   {
     id: 'sc-6',
@@ -224,7 +225,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'LFA1, BUT000 Business Partners, Risk Feeds',
     aiMechanism: 'NLP Entity Extraction + Multimodal Sentiment Analysis',
     businessImpact: 'Early warning alert 45-60 days before critical tier-1 component supplier defaults.',
-    image: '/images/module-heroes/warehouse-logistics.webp'
+    image: '/images/module-localized/consumer-shelf-dispatch.webp'
   },
   {
     id: 'sc-lksg-due-diligence',
@@ -236,7 +237,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'LFA1, BUT000, ESG Due Diligence Records',
     aiMechanism: 'Multimodal Entity Extraction + LkSG Statutory Rule Guardrails',
     businessImpact: '100% German LkSG & EU CSDDD regulatory compliance; real-time ethical violation alerts.',
-    image: '/images/module-heroes/transport.webp'
+    image: '/images/module-card-photos/dispatch-dock.webp'
   },
   {
     id: 'sc-7',
@@ -248,7 +249,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'SuccessFactors Employee Central & Talent Profiles',
     aiMechanism: 'Graph Neural Networks + Semantic Skill Embeddings',
     businessImpact: '65% higher internal talent retention; 50% savings on external recruitment fees.',
-    image: '/images/module-heroes/human-resources.webp'
+    image: '/images/module-photos/contract-discussion.webp'
   },
   {
     id: 'sc-8',
@@ -260,7 +261,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'VBAK, VBAP, CRM Opportunity Objects',
     aiMechanism: 'Contextual Bandit Algorithms & LLM Summarization',
     businessImpact: '28% higher pipeline win rates; eliminates deal stalling in qualification phase.',
-    image: '/images/module-details/financial-review.webp'
+    image: '/images/module-photos/retail-floor.webp'
   },
   {
     id: 'sc-clean-core',
@@ -272,7 +273,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'TADIR, PROGDIR, CDS View Entities & RAP Interfaces',
     aiMechanism: 'Generative Code Transpilation & Static AST Semantic Analysis',
     businessImpact: '70% reduction in upgrade rework; 100% cloud-compliant RAP objects.',
-    image: '/images/module-heroes/enterprise-erp.webp'
+    image: '/images/module-photos/erp-implementation.webp'
   },
   {
     id: 'sc-governance',
@@ -284,7 +285,7 @@ const PREBUILT_SCENARIOS: ScenarioCatalogItem[] = [
     keyTables: 'Audit Trails, Tenant KMS Keys, PII Redaction Logs',
     aiMechanism: 'Zero Data Retention SLA + Deterministic EU AI Act Guardrails',
     businessImpact: '100% EU AI Act Article 50 compliance; zero enterprise intellectual property leakage.',
-    image: '/images/module-sections/cyber-governance.webp'
+    image: '/images/module-heroes/business-planning.webp'
   }
 ];
 
@@ -434,7 +435,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
     finance: {
       title: 'Finance & Treasury Intelligence',
       badge: 'FINANCIAL ACCURACY',
-      image: '/images/module-heroes/finance.webp',
+      image: '/images/module-sections/finance-operations.webp',
       manualPain: 'Accountants spend 18+ hours weekly manually reconciling obscure remittance notices, cross-referencing bank statements, and calculating currency discrepancies across multiple corporate legal entities.',
       aiSolution: 'Intelligent Cash Application and Anomaly Detection parse bank telecommunication files (MT940/CAMT) in real-time, matching 90%+ of line items autonomously into the ACDOCA universal ledger with full audit traceability.',
       kpis: ['88% Reduction in Manual Matching', 'Sub-Second Anomaly Detection', 'Zero Clean Core Contamination']
@@ -442,7 +443,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
     'supply-chain': {
       title: 'Autonomous Supply Chain & Demand Sensing',
       badge: 'RESILIENT OPERATIONS',
-      image: '/images/module-heroes/data-analytics.webp',
+      image: '/images/module-card-photos/software-validation.webp',
       manualPain: 'Demand planners rely on backward-looking sales reports and static Excel models, resulting in either catastrophic component stockouts or tens of millions in tied-up working capital across regional depots.',
       aiSolution: 'Machine learning algorithms ingest real-time POS velocity, external shipping weather events, and supplier lead-time variances, continuously updating dynamic safety stocks directly inside SAP IBP and S/4HANA.',
       kpis: ['32% Reduction in Safety Stock Buffer', '99.4% Fulfillment Reliability', 'Continuous Automated Rescheduling']
@@ -450,7 +451,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
     procurement: {
       title: 'Cognitive Procurement & Contract Intelligence',
       badge: 'STRATEGIC SPEND',
-      image: '/images/module-sections/workplace-collaboration.webp',
+      image: '/images/module-photos/planning-notes.webp',
       manualPain: 'Procurement teams struggle to inspect thousands of line-item bids and supplier sustainability declarations, leaving companies exposed to single-source disruptions and unvetted supplier solvency risks.',
       aiSolution: 'Natural Language Processing scans hundreds of pages of RFP documentation, scoring suppliers against ESG compliance, historical delivery performance, and contractual liability clauses in minutes.',
       kpis: ['4x Faster RFP Bid Synthesis', '100% Contract Clause Compliance', 'Real-Time Vendor Financial Health Alerts']
@@ -458,7 +459,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
     hr: {
       title: 'Workforce Agility & Talent Intelligence',
       badge: 'EMPLOYEE EXPERIENCE',
-      image: '/images/module-details/training-workshop.webp',
+      image: '/images/module-card-photos/project-notes.webp',
       manualPain: 'Enterprise talent managers lack visibility into true internal employee capabilities, resulting in expensive outside hiring while internal staff disengage due to stagnant career progression pathways.',
       aiSolution: 'Ethical AI models in SAP SuccessFactors continuously map institutional employee skills, automatically surfacing internal project gigs, personalized mentorship opportunities, and targeted career paths.',
       kpis: ['65% Higher Internal Mobility', '3x Faster Project Staffing', 'Zero Unconscious Bias in Candidate Matching']
@@ -478,8 +479,8 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
         {/* Desktop-Only Full-Screen Edge-to-Edge Hero Image Background (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/business-planning.webp"
-            alt="Colleagues reviewing demand charts in a planning meeting"
+            src="/images/module-photos/employee-welcome.webp"
+            alt="Colleagues being introduced at an open-plan workplace"
             className="w-full h-full object-cover object-center lg:object-[78%_center] opacity-100 brightness-110 contrast-105 transition-all duration-700"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -539,8 +540,8 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
               <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
                 <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                   <img
-                    src="/images/module-heroes/business-planning.webp"
-                    alt="Colleagues reviewing demand charts in a planning meeting"
+                    src="/images/module-photos/employee-welcome.webp"
+                    alt="Colleagues being introduced at an open-plan workplace"
                     className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                     loading="eager"
                   />
@@ -797,7 +798,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
               >
                 {/* Visual Header Image */}
                 <div className="relative h-48 w-full overflow-hidden bg-slate-800">
-                  <img
+                  <ModuleImage
                     src={sc.image}
                     alt={sc.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 filter brightness-105 contrast-105"
@@ -897,7 +898,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
 
           {/* Visual Showcase Banner for Active Department */}
           <div className="mb-8 rounded-2xl overflow-hidden relative border border-slate-200 dark:border-white/10 h-56 sm:h-72 shadow-xl group/lob">
-            <img
+            <ModuleImage
               src={currentLob.image}
               alt={currentLob.title}
               className="w-full h-full object-cover filter brightness-105 contrast-105 group-hover/lob:scale-105 transition-transform duration-500"
@@ -1013,9 +1014,9 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
 
           {/* Visual Security Banner */}
           <div className="mb-10 rounded-2xl overflow-hidden relative border border-slate-200 dark:border-white/10 h-64 sm:h-80 shadow-xl group/sec">
-            <img
-              src="/images/module-sections/data-controls.webp"
-              alt="Analysts checking a data report against a printed checklist"
+            <ModuleImage
+              src="/images/module-photos/vendor-review.webp"
+              alt="Two procurement staff checking ordinary shipping documents with a vendor at an actual business desk"
               className="w-full h-full object-cover object-[center_30%] sm:object-cover filter brightness-105 contrast-105 group-hover/sec:scale-105 transition-transform duration-500"
             />
             {/* Scrim confined strictly to left side so robot judge and EU flag on right remain 100% bright, pure, and vibrant */}
@@ -1370,8 +1371,8 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
             <div className="flex items-center gap-5">
               <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shrink-0 border-2 border-[#00A3E0]/50 shadow-md">
                 <img
-                  src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80"
-                  alt="Knooviq SAP AI Advisory Team"
+                  src="/images/module-localized/sap-business-ai-review.webp"
+                  alt="A business analyst checking an ordinary report at a real desk with a laptop and several printed pages"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -1462,9 +1463,9 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
         
         {/* Full-Bleed Background Image */}
         <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=2400&q=85"
-            alt="SAP Business AI Consultation Background"
+          <ModuleImage
+            src="/images/module-card-photos/database-team.webp"
+            alt="Two systems staff working at standard monitors with modest office lighting and ordinary desk equipment"
             className="w-full h-full object-cover object-center filter brightness-[0.25] contrast-[1.15]"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#061426]/95 via-[#0A1931]/90 to-[#040D1A]/95" />

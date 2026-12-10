@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -218,8 +219,8 @@ export const DecisionSupportPage: React.FC<DecisionSupportPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/business-planning.webp"
-            alt="Colleagues reviewing demand charts in a planning meeting"
+            src="/images/module-photos/customer-roundtable.webp"
+            alt="A program manager asking customers for feedback in a small routine business meeting"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.10] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -260,8 +261,8 @@ export const DecisionSupportPage: React.FC<DecisionSupportPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/business-planning.webp"
-                alt="Colleagues reviewing demand charts in a planning meeting"
+                src="/images/module-photos/customer-roundtable.webp"
+                alt="A program manager asking customers for feedback in a small routine business meeting"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -393,7 +394,7 @@ export const DecisionSupportPage: React.FC<DecisionSupportPageProps> = ({
             {/* Right Column: Visual Showcase (5th Image: Bridge the Gap Between Strategic Intent and Operational Reality) */}
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
-                <img
+                <ModuleImage
                   src="/images/module-sections/cyber-monitoring.webp"
                   alt="Security analysts working at an operations center"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
@@ -615,9 +616,9 @@ export const DecisionSupportPage: React.FC<DecisionSupportPageProps> = ({
           {activeTab === 'architecture' && (
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
-                <img
-                  src="/images/module-details/cloud-operations-center.webp"
-                  alt="Engineers reviewing system status at an operations center"
+                <ModuleImage
+                  src="/images/module-photos/rack-operations-review.webp"
+                  alt="Two technicians reviewing a laptop in a server aisle"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"
                 />
               </div>
@@ -762,8 +763,8 @@ export const DecisionSupportPage: React.FC<DecisionSupportPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/business-planning.webp"
-                alt="Colleagues reviewing demand charts in a planning meeting"
+                src="/images/module-photos/customer-roundtable.webp"
+                alt="A program manager asking customers for feedback in a small routine business meeting"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

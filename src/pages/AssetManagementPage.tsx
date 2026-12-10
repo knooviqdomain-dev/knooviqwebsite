@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -63,7 +64,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Enterprise OPC-UA & MQTT Telemetry Framework',
     sapTrigger: 'SAP S/4HANA Equipment & Functional Location Master Sync',
     badge: 'Full Asset Traceability',
-    image: '/images/module-sections/factory-inspection.webp',
+    image: '/images/journey/fresh_s4_freight_transit.jpg',
     metrics: [
       { label: 'Asset Taxonomy', value: 'ISO 14224', note: 'Standardized hierarchy' },
       { label: 'Onboarding Speed', value: '<5 Mins', note: 'Automated CAD ingestion' },
@@ -99,7 +100,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Embedded Edge AI Spectral Frequency Analysis',
     sapTrigger: 'Automated Predictive Anomaly & Degradation Event Dispatch',
     badge: 'Predictive Fault Isolation',
-    image: '/images/module-sections/factory-inspection.webp',
+    image: '/images/module-card-photos/tooling-workshop.webp',
     metrics: [
       { label: 'Lead Time Horizon', value: '28 Days', note: 'Pre-failure warning window' },
       { label: 'Signal Stability', value: 'Calibrated', note: 'Self-tuning baseline' },
@@ -117,7 +118,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Real-Time OData Event-Driven Integration',
     sapTrigger: 'Automated SAP PM Work Order & Notification Dispatch',
     badge: 'Automated Work Dispatch',
-    image: '/images/module-heroes/process-improvement.webp',
+    image: '/images/module-localized/manufacturing-inspection-bench.webp',
     metrics: [
       { label: 'Order Creation', value: 'Immediate', note: 'Automated ERP generation' },
       { label: 'Dispatch Lag', value: 'Zero Latency', note: 'Direct to millwright tablet' },
@@ -135,7 +136,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Real-Time ERP Inventory & Reservation Connectivity',
     sapTrigger: 'Automated Material Reservation & Consignment Draw',
     badge: 'First-Time Fix Ready',
-    image: '/images/module-heroes/warehouse-logistics.webp',
+    image: '/images/module-localized/cold-room-inventory.webp',
     metrics: [
       { label: 'Parts Availability', value: 'Pre-Kitted', note: 'Staged at warehouse dock' },
       { label: 'Wrench Time Gain', value: 'Optimized', note: 'Zero waiting at parts crib' },
@@ -153,7 +154,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Post-Overhaul Diagnostic Baseline Calibration',
     sapTrigger: 'Automated Technical Completion & Maintenance Ledger Closeout',
     badge: 'Reliability Restored',
-    image: '/images/module-sections/factory-inspection.webp',
+    image: '/images/module-localized/flexible-factory-floor.webp',
     metrics: [
       { label: 'Asset Life Cycle', value: 'Extended', note: 'Precision laser alignment' },
       { label: 'Safety Compliance', value: 'Full Audit', note: 'Multi-signature LOTO verification' },
@@ -336,7 +337,7 @@ export const AssetManagementPage: React.FC<AssetManagementPageProps> = ({ onOpen
             <div className="lg:col-span-5 relative flex items-center justify-center">
               <div className="relative w-full aspect-[3/2] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/module-heroes/industrial-manufacturing.webp"
+                  src="/images/module-details/industrial-safety.webp"
                   alt="Engineers inspecting a factory assembly line"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
@@ -533,7 +534,7 @@ export const AssetManagementPage: React.FC<AssetManagementPageProps> = ({ onOpen
 
                   {/* Visual Showcase — The Knooviq Story aesthetic with frosted badges */}
                   <div className="relative aspect-[16/9] sm:aspect-auto sm:h-72 rounded-2xl overflow-hidden border border-slate-200/90 shadow-xl group bg-slate-950 select-none">
-                    <img
+                    <ModuleImage
                       src={activeStage.image}
                       alt={activeStage.title}
                       className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"

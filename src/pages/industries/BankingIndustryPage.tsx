@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -178,7 +179,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Automated Due Diligence',
       desc: 'Verify customer identities, beneficial ownership, and risk scoring in seconds through automated digital identity APIs and sanction screening.',
       tech: 'SAP Customer Experience & AI Risk',
-      image: '/images/module-sections/access-management.webp',
+      image: '/images/migration_conversion_clean.jpg',
       icon: Users
     },
     {
@@ -187,7 +188,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'High-Volume Settlement',
       desc: 'Execute real-time deposits, withdrawals, and merchant settlements on in-memory Universal Ledger with zero transaction reconciliation lag.',
       tech: 'SAP S/4HANA Universal Journal',
-      image: '/images/module-heroes/finance.webp',
+      image: '/images/module-photos/invoice-audit.webp',
       icon: CreditCard
     },
     {
@@ -205,7 +206,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Automated Loan Underwriting',
       desc: 'Evaluate commercial and retail loan portfolios with predictive behavioral scoring models and automated covenant compliance tracking.',
       tech: 'SAP Banking Loans Management',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/planning-table.webp',
       icon: Scale
     },
     {
@@ -214,7 +215,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Basel IV & AML Governance',
       desc: 'Streamline continuous compliance monitoring across regulatory bodies with automated Capital Adequacy and Suspicious Activity reports.',
       tech: 'SAP Financial Risk Management',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/risk-workshop.webp',
       icon: ShieldCheck
     },
     {
@@ -223,7 +224,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       sublabel: 'Multi-GAAP Financial Close',
       desc: 'Perform statutory financial consolidation across IFRS 9, US GAAP, and local banking regulators without month-end batch stalls.',
       tech: 'SAP S/4HANA Group Reporting',
-      image: '/images/module-details/cloud-operations-center.webp',
+      image: '/images/module-card-photos/incident-review-room.webp',
       icon: FileText
     }
   ];
@@ -304,7 +305,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'FINANCIAL SUB-LEDGER',
       title: 'SAP S/4HANA Universal Banking Ledger',
       description: 'Single source of financial truth unifying retail deposits, commercial loans, and interbank transactions with continuous sub-second GL postings.',
-      image: '/images/module-heroes/bank-branch.webp',
+      image: '/images/module-photos/banking-consultation.webp',
       icon: Landmark,
       highlights: ['In-Memory Universal Journal', 'Multi-Currency Subledger', 'Real-Time GL Balance']
     },
@@ -314,7 +315,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'TREASURY OPTIMIZATION',
       title: 'Intraday Cash & Liquidity Suite',
       description: 'Centralized liquidity management monitoring multi-bank balances, automatic sweep arrangements, and central bank reserve allocations in real time.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-photos/cashbook.webp',
       icon: Coins,
       highlights: ['Real-Time Cash Positioning', 'Automated Target Balancing', 'Nostro/Vostro Reconciliation']
     },
@@ -334,7 +335,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'COMMERCIAL CREDIT',
       title: 'Syndicated Loan Management Hub',
       description: 'End-to-end agency administration for complex syndicated credit lines, automated interest resets, and live collateral monitoring.',
-      image: '/images/module-heroes/finance.webp',
+      image: '/images/module-card-photos/billing-records.webp',
       icon: Building2,
       highlights: ['Multi-Participant Tranches', 'Automated Margin Calculations', 'Covenant Early Warning']
     },
@@ -344,7 +345,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'RETAIL ORIGINATION',
       title: 'Digital Mortgages & Retail Underwriting',
       description: 'Instant credit decisioning engine evaluating credit bureau scores, verified income streams, and property collateral appraisals in minutes.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-sections/retail-checkout.webp',
       icon: Scale,
       highlights: ['Automated Bureau Ingestion', 'Algorithmic Credit Scoring', 'Digital Contract Signing']
     },
@@ -354,7 +355,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'IFRS 9 COMPLIANCE',
       title: 'Credit Loss & Impairment Calculation Engine',
       description: 'Dynamic staging calculation for Stage 1, 2, and 3 loans calculating forward-looking macroeconomic loss provisions automatically.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-details/payment-terminal.webp',
       icon: BarChart3,
       highlights: ['3-Stage Impairment Model', 'Macroeconomic Scenario Weighting', 'Automated GL Provision Postings']
     },
@@ -374,7 +375,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'CRIME DETECTION',
       title: 'AI Anti-Money Laundering & Sanctions Engine',
       description: 'Autonomous financial transaction monitoring identifying structuring, layered transfers, and high-risk sanctions violations in real time.',
-      image: '/images/module-sections/document-review.webp',
+      image: '/images/migration_cleancore_clean.jpg',
       icon: ShieldCheck,
       highlights: ['Real-Time Sanction Watchlists', 'Behavioral Anomaly AI', 'Automated SAR Generation']
     },
@@ -384,7 +385,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
       tag: 'CAPITAL ADEQUACY',
       title: 'Basel IV Capital & Stress Simulation Suite',
       description: 'Enterprise regulatory modeling computing standardized and internal ratings-based risk-weighted assets across market and operational risks.',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-photos/quick-huddle.webp',
       icon: Activity,
       highlights: ['Output Floor Calculations', 'Capital Buffer Tracking', 'Dynamic Stress Test Scenarios']
     }
@@ -666,7 +667,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
               
               {/* Dynamic Photo Showcase */}
               <div className="relative aspect-[16/9] sm:aspect-[1024/558] w-full min-h-0 sm:min-h-[300px] rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950 flex items-center justify-center">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-contain sm:object-cover sm:object-top object-center"
@@ -1245,7 +1246,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

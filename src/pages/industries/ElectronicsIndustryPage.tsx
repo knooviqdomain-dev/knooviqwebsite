@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -180,7 +181,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       sublabel: 'Preparation & Centroid',
       desc: 'Translating CAD centroid files and gerber designs into optimized SMT feeder charts, nozzle assignments, and pick-up coordinates.',
       tech: 'SAP Engineering Change & PLM',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-heroes/mining.webp',
       icon: Cpu
     },
     {
@@ -189,7 +190,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       sublabel: 'Moisture Control',
       desc: 'Automated countdown timers monitoring moisture sensitive ICs from dry cabinet removal to reflow exit compliant with J-STD-033.',
       tech: 'SAP Quality Management',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/plant-supervision.webp',
       icon: Clock
     },
     {
@@ -207,7 +208,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       sublabel: 'Defect Containment',
       desc: 'Automated solder paste thickness measurement and optical inspection telemetry immediately halting the line on consecutive defects.',
       tech: 'SAP Quality Issue Management',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/utility-inspection.webp',
       icon: Activity
     },
     {
@@ -216,7 +217,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       sublabel: 'Electrical Verification',
       desc: 'Bed-of-nails and flying probe telemetry recording component electrical resistance, pin continuity, and functional firmware flash logs.',
       tech: 'SAP Serial & Batch Lineage',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/module-heroes/oil-gas.webp',
       icon: ShieldCheck
     },
     {
@@ -316,7 +317,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'QUALITY_MSD',
       categoryLabel: 'Quality & Lineage',
       description: 'Automated countdown timers monitoring moisture sensitive IC packages from dry storage bags through bake cycles and reflow.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-localized/farm-supply-inspection.webp',
       highlights: ['Automated Floor-Life Timers', 'Bake Oven Cycle Tracking', 'Dry Cabinet IoT Telemetry'],
       icon: Clock
     },
@@ -326,7 +327,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'QUALITY_MSD',
       categoryLabel: 'Quality & Lineage',
       description: 'Real-time ingestion of solder paste thickness and optical inspection images with automated line interlocks on recurring flaws.',
-      image: '/images/module-heroes/process-improvement.webp',
+      image: '/images/module-photos/process-facility.webp',
       highlights: ['Automatic Stencil Offset Sync', 'Consecutive Defect Stops', 'High-Res Image Archiving'],
       icon: Activity
     },
@@ -336,7 +337,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'SMT_LINE',
       categoryLabel: 'SMT Floor Execution',
       description: 'Full genealogical tracking linking every passive chip, diode, and BGA package manufacturer lot number to the board 2D DataMatrix.',
-      image: '/images/module-heroes/technology-hardware.webp',
+      image: '/images/module-card-photos/support-ticket-check.webp',
       highlights: ['Reel-to-Board Pegging', 'Instant RMA Blast Radius', 'Component Vendor Scorecards'],
       icon: QrCode
     },
@@ -346,7 +347,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'SMT_LINE',
       categoryLabel: 'SMT Floor Execution',
       description: 'Continuous logging of thermocouple oven profiles linking peak reflow temperatures and zone cooling curves to individual PCBA serials.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-photos/electronics-bench-review.webp',
       highlights: ['Zone Temperature Ingestion', 'Peak Solder Dwell Verification', 'Lead-Free Profile Audits'],
       icon: Sliders
     },
@@ -356,7 +357,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'COMPLIANCE',
       categoryLabel: 'Supply & Compliance',
       description: 'Controlled rule-based substitute component allocations triggered during component shortages with automatic customer change validation.',
-      image: '/images/module-details/electronics-testing.webp',
+      image: '/images/module-localized/fiori-worklist-session.webp',
       highlights: ['Form-Fit-Function Rules', 'Dynamic Line Cutover', 'Client Approval Gates'],
       icon: Layers
     },
@@ -386,7 +387,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
       category: 'COMPLIANCE',
       categoryLabel: 'Supply & Compliance',
       description: 'Squeegee wear, solder paste pot-life timers, stencil wash cycle counts, and preventive tool maintenance tracking.',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/module-sections/factory-inspection.webp',
       highlights: ['Stencil Wash Counts', 'Solder Paste Pot-Life Locks', 'Feeder Calibration Schedules'],
       icon: Workflow
     }
@@ -687,7 +688,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1252,7 +1253,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

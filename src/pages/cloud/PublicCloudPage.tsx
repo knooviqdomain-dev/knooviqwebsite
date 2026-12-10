@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -192,9 +193,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Backup and recovery integration',
         'Storage governance and protection'
       ],
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-photos/equipment-testing.webp',
       imageAlt:
-        'A technician checking equipment inside a data center',
+        'A technician performing pre-installation tests on a server chassis at a data-center workbench, equipment visibly real and accurately proportioned',
       badge: 'HIGH-IOPS STORAGE & DISTRIBUTED DBS',
       imageLeft: true
     },
@@ -252,9 +253,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Disaster recovery architecture',
         'Capacity and resilience assessment'
       ],
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-photos/cable-management.webp',
       imageAlt:
-        'A technician checking equipment inside a data center',
+        'A network technician checking patch panel connections in a white-lit data center, real fiber wiring neatly bundled',
       badge: 'HIGH-AVAILABILITY & RESILIENCE CLUSTERS',
       imageLeft: false
     }
@@ -341,8 +342,8 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Subject */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-photos/server-network-inspection.webp"
+            alt="A technician checking connections on a server rack"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -369,8 +370,8 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-photos/server-network-inspection.webp"
+                alt="A technician checking connections on a server rack"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -511,7 +512,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
                   <div className="group relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 transition-all">
                     {/* Fixed High-DPI Aspect Ratio Container */}
                     <div className="relative aspect-auto lg:aspect-[16/10] w-full overflow-hidden bg-slate-950 flex items-center justify-center">
-                      <img
+                      <ModuleImage
                         src={service.image}
                         alt={service.imageAlt}
                         className="w-full h-auto lg:h-full object-contain lg:object-cover transform group-hover:scale-105 transition-transform duration-700 filter brightness-100 contrast-105 block"
@@ -680,7 +681,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
 
             {/* Modal Image Display */}
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-3 sm:p-6 min-h-[350px]">
-              <img
+              <ModuleImage
                 src={lightboxImage.url}
                 alt={lightboxImage.title}
                 className="max-w-full max-h-[76vh] object-contain rounded-xl shadow-2xl border border-white/5"

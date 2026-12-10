@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -87,7 +88,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'IFRS 16 & US GAAP ASC 842 Lease Accounting Protocol',
     erpTrigger: 'Automated Lease Posting & Right-of-Use Asset Recognition',
     badge: 'IFRS 16 Compliant',
-    image: '/images/module-heroes/business-advisory.webp',
+    image: '/images/module-photos/contract-discussion.webp',
     metrics: [
       { label: 'Compliance', value: 'IFRS 16 / ASC 842', note: 'Automated ROU schedules' },
       { label: 'Renewal Horizon', value: 'Six-Month Horizon', note: 'Proactive expiry alerts' },
@@ -105,7 +106,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'Smart IoT Modbus / BACnet Sub-Meter Telemetry Stream',
     erpTrigger: 'SAP Settlement Unit Service Charge Settlement Run',
     badge: 'Zero Recovery Leakage',
-    image: '/images/module-sections/urban-facilities.webp',
+    image: '/images/module-photos/aircraft-maintenance.webp',
     metrics: [
       { label: 'Recovery Precision', value: 'Exact Pro-Rata', note: 'Formulaic tenant distribution' },
       { label: 'Dispute Frequency', value: 'Virtually Eliminated', note: 'Transparent itemized audits' },
@@ -123,7 +124,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'Peppol & National E-Invoicing Real-Time Clearance API',
     erpTrigger: 'Periodic Contract Execution & Customer Account Clearing',
     badge: 'Touchless Fiscal Close',
-    image: '/images/module-heroes/finance.webp',
+    image: '/images/journey/fresh_s1_male_exec.jpg',
     metrics: [
       { label: 'Posting Mode', value: 'Fully Autonomous', note: 'Nightly batch settlement' },
       { label: 'Tax Compliance', value: 'Government Pre-Cleared', note: 'Instant QR code generation' },
@@ -141,7 +142,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'FIDO2 Biometric & Mobile BLE Credential Integration',
     erpTrigger: 'Automated Plant Maintenance & Service Notification Routing',
     badge: 'Rapid SLA Resolution',
-    image: '/images/module-heroes/customer-experience.webp',
+    image: '/images/module-photos/audit-report-meeting.webp',
     metrics: [
       { label: 'Ticket Routing', value: 'Immediate Triage', note: 'Direct technician mobile dispatch' },
       { label: 'Tenant Satisfaction', value: 'Top Tier Rating', note: 'Real-time feedback loop' },
@@ -159,7 +160,7 @@ const REAL_ESTATE_STAGES: RealEstateStage[] = [
     protocolStandard: 'GRESB & LEED Green Building Sustainability Governance',
     erpTrigger: 'SAP S/4HANA Asset Accounting Capex Capitalization',
     badge: 'Institutional Grade',
-    image: '/images/module-sections/urban-facilities.webp',
+    image: '/images/module-localized/sap-business-ai-review.webp',
     metrics: [
       { label: 'NOI Visibility', value: 'Continuous Real-Time', note: 'Instant yield benchmarking' },
       { label: 'Capex Planning', value: 'Multi-Year Horizon', note: 'Predictive lifecycle reserves' },
@@ -421,8 +422,8 @@ export const RealEstateManagementPage: React.FC<RealEstateManagementPageProps> =
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-100 group">
                 <img
-                  src="/images/module-heroes/property.webp"
-                  alt="A property manager outside a commercial office building"
+                  src="/images/module-photos/facility-inspection.webp"
+                  alt="A facilities manager looking over plant controls inside the mechanical room of a commercial office building"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
@@ -560,7 +561,7 @@ export const RealEstateManagementPage: React.FC<RealEstateManagementPageProps> =
 
                   {/* Visual Showcase — The Knooviq Story aesthetic with frosted badges */}
                   <div className="relative aspect-[16/9] sm:aspect-auto sm:h-72 rounded-2xl overflow-hidden border border-slate-200/90 shadow-xl group bg-slate-950 select-none">
-                    <img
+                    <ModuleImage
                       src={activeStage.image}
                       alt={activeStage.title}
                       className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"

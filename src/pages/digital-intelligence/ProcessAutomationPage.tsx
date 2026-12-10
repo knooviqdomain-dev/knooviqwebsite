@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -220,8 +221,8 @@ export const ProcessAutomationPage: React.FC<ProcessAutomationPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0 pt-10 sm:pt-14">
           <img
-            src="/images/module-heroes/process-improvement.webp"
-            alt="An operations manager and technician checking a factory process"
+            src="/images/module-photos/assembly-inspection.webp"
+            alt="A technician inspecting a real vehicle assembly fixture and checking the fasteners against a clipboard at a modern factory"
             className="w-full h-full object-cover object-top sm:object-[78%_top] lg:object-top brightness-[1.10] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -262,8 +263,8 @@ export const ProcessAutomationPage: React.FC<ProcessAutomationPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/process-improvement.webp"
-                alt="An operations manager and technician checking a factory process"
+                src="/images/module-photos/assembly-inspection.webp"
+                alt="A technician inspecting a real vehicle assembly fixture and checking the fasteners against a clipboard at a modern factory"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -395,9 +396,9 @@ export const ProcessAutomationPage: React.FC<ProcessAutomationPageProps> = ({
             {/* Right Column: Visual Dashboard Screen */}
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl border border-slate-200 shadow-xl overflow-hidden group aspect-[16/10] sm:aspect-none h-auto sm:h-[440px] w-full bg-slate-900 flex items-center justify-center">
-                <img
-                  src="/images/module-sections/workplace-collaboration.webp"
-                  alt="Colleagues reviewing an operational process at a desk"
+                <ModuleImage
+                  src="/images/module-photos/process-discovery.webp"
+                  alt="A process engineer walking through a paper workflow with a colleague in a modest office next to a factory floor"
                   className="w-full h-auto sm:h-full object-contain sm:object-cover sm:object-center transition-transform duration-700 group-hover:scale-105 block"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -776,8 +777,8 @@ export const ProcessAutomationPage: React.FC<ProcessAutomationPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/process-improvement.webp"
-                alt="An operations manager and technician checking a factory process"
+                src="/images/module-photos/assembly-inspection.webp"
+                alt="A technician inspecting a real vehicle assembly fixture and checking the fasteners against a clipboard at a modern factory"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -341,7 +342,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'COMMERCE',
       categoryLabel: 'Trading Operations',
       description: 'Physical and financial trade contract capture, tolerance bands, formula pricing, and back-to-back matching.',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/trade-paperwork-desk.webp',
       highlights: ['Formula Pricing Engine', 'Back-to-Back Trade Link', 'Contract Amendment Log'],
       icon: Briefcase
     },
@@ -393,7 +394,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Global Logistics',
       description: 'Automated laytime calculation sheets, demurrage claim validation, and carrier freight invoice audit.',
-      image: '/images/module-heroes/sea-freight.webp',
+      image: '/images/module-heroes/air-freight.webp',
       imagePosition: 'center 40%',
       highlights: ['Laytime Statement Engine', 'Demurrage Dispute Mitigation', 'Carrier Freight Matching'],
       icon: Anchor
@@ -414,7 +415,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Finance & Analytics',
       description: 'Dynamic credit scoring, open order exposure tracking, and collateral guarantee management.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-heroes/bank-branch.webp',
       imagePosition: 'center 40%',
       highlights: ['Dynamic Exposure Ceiling', 'Collateral Margin Tracking', 'Default Risk Alert Engine'],
       icon: Zap
@@ -425,7 +426,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Finance & Analytics',
       description: 'Trade-level net margin reporting factoring all physical commodity, freight, insurance, and duty cost components.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/billing-records.webp',
       highlights: ['True Net Margin by Trade', 'Mark-to-Market Valuation', 'Voyage Profitability Matrix'],
       icon: Sparkles
     }
@@ -751,7 +752,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
               
               {/* Photo Display Card with Live State */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl group">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover"
@@ -1205,7 +1206,7 @@ export const TradingIndustryPage: React.FC<TradingIndustryPageProps> = ({
                 >
                   {/* Image Header - 50% Height */}
                   <div className="relative h-1/2 w-full overflow-hidden shrink-0">
-                    <img 
+                    <ModuleImage
                       src={item.image} 
                       alt={item.title} 
                       className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105"

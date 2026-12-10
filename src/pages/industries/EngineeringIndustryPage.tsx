@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -195,7 +196,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Parametric Geometry',
       tech: 'Revit & Tekla Gateway',
       desc: 'Parametric BIM and mechanical assemblies synchronized through SAP Engineering Control Center (ECTR) into master PLM records.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-card-photos/assembly-line-review.webp',
       icon: Compass
     },
     {
@@ -204,7 +205,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Hierarchical Breakdown',
       tech: 'SAP PS Project Systems',
       desc: 'Decomposing complex contracts into structured engineering deliverables, baseline budgets, and progressive stage-gate milestones.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-heroes/textile.webp',
       icon: FolderKanban
     },
     {
@@ -222,7 +223,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Digital ECO/ECR',
       tech: 'BTP Change Workflow',
       desc: 'Simulating engineering revision impacts across cost, procurement lead times, and shop floor inventory before releasing modifications.',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-photos/assembly-inspection.webp',
       icon: Workflow
     },
     {
@@ -240,7 +241,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       sublabel: 'Digital Twin Delivery',
       tech: 'SAP Asset Central Hub',
       desc: 'Consolidating operational manuals, certified inspection certificates, and asset tag hierarchies for smooth customer handover.',
-      image: '/images/module-heroes/construction.webp',
+      image: '/images/module-localized/hospitality-service-counter.webp',
       icon: ShieldCheck
     }
   ];
@@ -328,7 +329,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'SAP ECTR SUITE',
       title: 'SAP Engineering Control Center (ECTR)',
       description: 'Integrates SolidWorks, AutoCAD, Revit, and Tekla into SAP PLM, ensuring version-controlled CAD structures and direct metadata authoring.',
-      image: '/images/module-heroes/process-improvement.webp',
+      image: '/images/module-photos/shopfloor-checklist.webp',
       icon: Compass,
       highlights: ['Direct CAD session metadata sync', 'Automated neutral document generation', 'Bi-directional part attribute mapping']
     },
@@ -338,7 +339,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'SAP PS CORE',
       title: 'WBS Cost & Milestone Governance Suite',
       description: 'Deploys multi-tier Work Breakdown Structures with automated Earned Value Management, milestone billing, and baseline budget freezes.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/tooling-workshop.webp',
       icon: FolderKanban,
       highlights: ['Real-time cost & schedule tracking', 'Stage-gate milestone billing triggers', 'Progressive revenue recognition']
     },
@@ -348,7 +349,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'BTP WORKFLOW',
       title: 'Closed-Loop Engineering Change (ECO/ECR)',
       description: 'Audited digital approval workflows that simulate procurement scrap, supplier tooling impact, and schedule delays before approving revisions.',
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/paired-debugging.webp',
       icon: Workflow,
       highlights: ['Multi-stakeholder impact matrix', 'Automated scrap & rework ledger entries', 'Instant procurement revision lockouts']
     },
@@ -358,7 +359,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'BOM RECONCILIATION',
       title: 'Automated EBOM-to-MBOM Synchronizer',
       description: 'Translates functional engineering structures into operational routing and assembly BOMs without manual re-entry or transcription discrepancies.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-heroes/food-production.webp',
       icon: Split,
       highlights: ['Visual redline diff comparison', 'Make-or-buy attribute preservation', 'Automated phantom assembly resolution']
     },
@@ -368,7 +369,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'LONG-LEAD SUPPLY',
       title: 'Early Stage Project Procurement Engine',
       description: 'Empowers project engineers to release advance material reservations for forging, castings, and critical valves before final design approval.',
-      image: '/images/module-details/construction-planning.webp',
+      image: '/images/module-card-photos/care-supply-check.webp',
       imagePosition: 'object-[center_top]',
       icon: Boxes,
       highlights: ['Pre-engineering purchase orders', 'Critical path supply chain alerts', 'Vendor document requirement tracking']
@@ -379,7 +380,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
       tag: 'DIGITAL TWIN',
       title: 'As-Built Commissioning & Handover Hub',
       description: 'Compiles technical dossiers, inspection certs, asset tag hierarchies, and warranty documentation into a compliant digital twin for client operations.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/industrial-manufacturing.webp',
       icon: ShieldCheck,
       highlights: ['Automated tag-to-equipment mapping', 'Digital vendor sign-off punch lists', 'Accelerated contract closeout cycles']
     }
@@ -488,8 +489,8 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
         {/* Full-bleed High Resolution Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/process-improvement.webp"
-            alt="An operations manager and technician checking a factory process"
+            src="/images/module-photos/process-facility.webp"
+            alt="Two industrial technicians reviewing a real pump installation beside familiar plant equipment during a safety inspection"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -531,8 +532,8 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/process-improvement.webp"
-                alt="An operations manager and technician checking a factory process"
+                src="/images/module-photos/process-facility.webp"
+                alt="Two industrial technicians reviewing a real pump installation beside familiar plant equipment during a safety inspection"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -667,7 +668,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
               
               <div className="rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-lg relative overflow-hidden">
                 <div className="relative h-64 sm:h-72 rounded-xl overflow-hidden mb-4">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover"
@@ -1229,7 +1230,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-52 sm:h-56 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className={`w-full h-full object-cover ${(sol as any).imagePosition || 'object-[center_top]'} group-hover:scale-105 transition-transform duration-500`}

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -194,7 +195,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Web & Channels',
       desc: 'Headless storefronts, multi-tenant catalog orchestration, and centralized live stock allocation across channels.',
       tech: 'SAP Commerce Cloud',
-      image: '/images/module-sections/retail-checkout.webp',
+      image: '/images/module-details/aircraft-service.webp',
       icon: ShoppingBag
     },
     {
@@ -203,7 +204,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Universal Stock',
       desc: 'Unified stock pooling across regional distribution centers, dark stores, and retail shelves without data silos.',
       tech: 'S/4HANA ATP Engine',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       icon: Boxes
     },
     {
@@ -221,7 +222,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Unified Profiles',
       desc: 'Omnichannel loyalty programs, personalized promotions, and integrated cross-channel return governance.',
       tech: 'SAP Emarsys / CX',
-      image: '/images/module-sections/retail-checkout.webp',
+      image: '/images/module-details/construction-planning.webp',
       icon: Users
     },
     {
@@ -230,7 +231,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       sublabel: 'Decision Support',
       desc: 'Continuous basket analysis, predictive trend forecasting, and executive margin transparency across channels.',
       tech: 'SAP Analytics Cloud',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/journey/fresh_s2_warehouse_boxes.jpg',
       icon: BarChart3
     }
   ];
@@ -285,7 +286,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       category: 'COMMERCE',
       categoryLabel: 'Stores & Channels',
       description: 'Field rep mobility, tablet order booking, dealer consignment tracking, and visual merchandising compliance.',
-      image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/retail-service-desk.webp',
       highlights: ['Route Beat Planning', 'Mobile Order Booking', 'Visual Planogram Audit'],
       icon: Share2
     },
@@ -295,7 +296,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Inventory & SCM',
       description: 'Real-time inventory pooling across regional distribution centers, in-transit shipments, and store backrooms.',
-      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
+      image: '/images/journey/stage5_truck_dock.jpg',
       highlights: ['Unified Stock Pool', 'Safety Stock Control', 'Cross-Channel Allocation'],
       icon: Boxes
     },
@@ -305,7 +306,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Inventory & SCM',
       description: 'High-velocity warehouse automation with RF scanner directed putaway, wave picking, and automated dispatch.',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/warehouse-count.webp',
       highlights: ['Direct Dispatch Flow', 'Multi-Zone Picking', 'Reverse Logistics Triage'],
       icon: PackageCheck
     },
@@ -335,7 +336,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       category: 'CUSTOMER',
       categoryLabel: 'Customer & Analytics',
       description: 'Unified customer profiles uniting in-store POS purchase records with digital browsing for personalized engagement.',
-      image: 'https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/customer-service-counter.webp',
       highlights: ['Single Customer ID', 'Tiered Reward Rules', 'Targeted Engagement'],
       icon: Users
     },
@@ -480,8 +481,8 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
         {/* Full-Bleed Enterprise Retail Background Image with Seamless Cinematic Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/module-heroes/retail.webp"
-            alt="A store employee checking shelf inventory"
+            src="/images/module-details/store-inventory.webp"
+            alt="A store employee checking stock with a barcode scanner"
             className="w-full h-full object-cover object-center"
           />
         </div>
@@ -524,8 +525,8 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/retail.webp"
-                alt="A store employee checking shelf inventory"
+                src="/images/module-details/store-inventory.webp"
+                alt="A store employee checking stock with a barcode scanner"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -692,7 +693,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1258,7 +1259,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

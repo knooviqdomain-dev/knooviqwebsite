@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -119,7 +120,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-01',
       title: 'Automated Safety Data Sheet (SDS) Engine',
       description: 'Generates multi-jurisdiction, 16-section Safety Data Sheets and GHS shipping labels dynamically from formulation recipes in 35+ languages.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-card-photos/assembly-line-review.webp',
       highlights: ['Automated 16-Section SDS', '35+ Languages Supported', 'GHS Hazard Pictograms']
     },
     {
@@ -129,7 +130,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-02',
       title: 'REACH, TSCA & Substance Volume Tracking',
       description: 'Automated tracking of chemical substance volumes across procurement, production, and distribution against statutory import quotas.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-details/billing-operations.webp',
       highlights: ['Statutory Quota Alerts', 'REACH SVHC Screening', 'Pre-Shipment Compliance Block']
     },
     {
@@ -139,7 +140,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-03',
       title: 'Dangerous Goods Transport & Segregation Suite',
       description: 'Enforces ADR, IMDG, and DOT dangerous goods rules, verifying vehicle placards, mixed loading segregations, and driver certifications.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/journey/fresh_s4_freight_transit.jpg',
       highlights: ['Dangerous Goods Shipping Papers', 'Tanker Co-Loading Validation', 'Automated Port Placards']
     },
     {
@@ -169,7 +170,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-06',
       title: 'Product Carbon Footprint (PCF) & Circularity',
       description: 'Calculates cradle-to-gate Scope 1, 2, and 3 emissions per ton of polymer or chemical blend for corporate ESG reporting.',
-      image: '/images/module-heroes/chemicals.webp',
+      image: '/images/module-card-photos/tooling-workshop.webp',
       highlights: ['Cradle-to-Gate Emission Log', 'Recycled Feedstock Accounting', 'CBAM Export Ready']
     }
   ];
@@ -416,9 +417,9 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
             </div>
 
             <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900 min-h-[340px]">
-              <img 
-                src="/images/module-sections/factory-inspection.webp"
-                alt="A quality engineer inspecting factory machinery"
+              <ModuleImage
+                src="/images/module-localized/manufacturing-inspection-bench.webp"
+                alt="A worker inspecting a metal component using calipers on a busy but tidy factory workbench"
                 className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent flex flex-col justify-end p-6" />
@@ -602,12 +603,10 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
                         ? 'aspect-[1024/572] bg-[#020b18]' 
                         : 'h-52 sm:h-56 bg-slate-900 border-b border-slate-100'
                     }`}>
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
-                        onError={(e) => {
-                          e.currentTarget.src = 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80';
-                        }}
+                        fallbackSrc="/images/module-heroes/customer-experience.webp"
                         className={`w-full h-full ${
                           isSds
                             ? 'object-contain object-center select-none'

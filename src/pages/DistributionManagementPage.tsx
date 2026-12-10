@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -229,8 +230,8 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/module-heroes/warehouse-logistics.webp"
-                  alt="A worker checking a shipment at a warehouse"
+                  src="/images/module-photos/outbound-loading.webp"
+                  alt="A forklift moving a wrapped shipment toward a docked truck at an ordinary distribution facility, subject well centered"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
@@ -449,7 +450,7 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
             {/* Visual Centerpiece (7 Cols) */}
             <div className="lg:col-span-7">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-950 group">
-                <img
+                <ModuleImage
                   src="/images/module-sections/warehouse-controls.webp"
                   alt="Warehouse staff using a handheld scanner to check a shipment"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-102 transition-transform duration-700"
@@ -988,7 +989,7 @@ export const DistributionManagementPage: React.FC<DistributionManagementPageProp
         
         {/* Background Cinematic 3D Global Network Visual */}
         <div className="absolute inset-0 z-0">
-          <img
+          <ModuleImage
             src="/images/module-heroes/sea-freight.webp"
             alt="A container ship and cranes at a cargo terminal"
             className="w-full h-full object-cover object-center opacity-35 select-none"

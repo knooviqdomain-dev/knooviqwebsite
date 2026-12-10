@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -125,7 +126,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'In-depth transaction analysis and runtime behavior investigation.',
       description:
         'We examine application execution threads, call stacks, and transaction workflows under operational conditions. Our assessment identifies inefficient processing loops, memory allocation churn, and excessive lock times before they impact users.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-card-photos/technical-shift.webp',
       points: [
         'Method-level execution timing across core business transaction paths',
         'Call-stack inspection to detect thread blocking, lock contention, and wait states',
@@ -140,7 +141,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Balancing compute, memory, and database consumption for maximum efficiency.',
       description:
         'Our capacity optimization evaluates how physical, virtual, and cloud resources are allocated to workloads. We help teams align resource sizing with true consumption patterns, eliminating wasteful headroom while preserving stability.',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-localized/fiori-worklist-session.webp',
       points: [
         'Compute and memory utilization profiling across virtual machines and container fleets',
         'Database memory buffer, cache sizing, and connection pool right-sizing',
@@ -155,7 +156,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Isolating hidden constraints across databases, APIs, and network tiers.',
       description:
         'Performance issues rarely reside in a single tier. We trace end-to-end request flows across application services, message queues, relational databases, and third-party integrations to isolate exact latency hotspots.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-photos/analysis-collaboration.webp',
       points: [
         'Database query execution plan review to identify missing indexes, full table scans, and lock escalations',
         'Downstream API and synchronous microservice latency impact mapping',
@@ -170,7 +171,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       tagline: 'Refining configurations, query efficiency, and elastic scaling architecture.',
       description:
         'We design and apply targeted technical optimizations across application runtimes, database parameters, caching tiers, and scaling policies to prepare systems for sustainable growth and workload variability.',
-      image: '/images/module-sections/cloud-provisioning.webp',
+      image: '/images/module-card-photos/network-cabinet.webp',
       points: [
         'Runtime configuration tuning for JVM, .NET, Node.js, and containerized runtimes',
         'Strategic caching architecture implementation (Redis, in-memory buffers) for high-frequency queries',
@@ -564,7 +565,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
                         className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-950 shadow-xl flex flex-col transition-all duration-300"
                       >
                         <div className="w-full overflow-hidden bg-slate-950">
-                          <img
+                          <ModuleImage
                             src={cap.image}
                             alt={cap.title}
                             className="w-full h-auto block"
@@ -824,9 +825,9 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background technical graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
-            src="/images/module-sections/cyber-monitoring.webp"
-            alt="Security analysts working at an operations center"
+          <ModuleImage
+            src="/images/module-heroes/security-operations.webp"
+            alt="Security analysts reviewing systems on computer monitors"
             className="w-full h-full object-cover"
           />
         </div>
@@ -898,7 +899,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
               </button>
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
-              <img
+              <ModuleImage
                 src={fullscreenImage.src}
                 alt={fullscreenImage.title}
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"

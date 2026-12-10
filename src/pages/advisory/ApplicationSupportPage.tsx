@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -757,9 +758,9 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
             {/* Right 4 Cols: Compact Runbook Image */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
-                  src="/images/module-details/cloud-operations-center.webp"
-                  alt="Engineers reviewing system status at an operations center"
+                <ModuleImage
+                  src="/images/module-card-photos/assembly-line-review.webp"
+                  alt="An operations supervisor and a worker walking together along a real assembly line"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
@@ -911,9 +912,9 @@ export const ApplicationSupportPage: React.FC<ApplicationSupportPageProps> = ({ 
             {/* Right 4 Cols: Compact Image Card */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
-                  src="/images/module-details/cloud-operations-center.webp"
-                  alt="Engineers reviewing system status at an operations center"
+                <ModuleImage
+                  src="/images/module-card-photos/tooling-workshop.webp"
+                  alt="Two machinists reviewing a production fixture on a tidy industrial workbench"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

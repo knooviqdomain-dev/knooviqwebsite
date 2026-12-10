@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -223,7 +224,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       sublabel: 'Revenue Optimization',
       desc: 'AI-driven dynamic room pricing algorithms factoring in local events, historical occupancy rates, and competitor ADR indexation.',
       tech: 'SAP Analytics Cloud',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-sections/clinical-workflow.webp',
       icon: DollarSign
     },
     {
@@ -232,7 +233,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       sublabel: 'Franchise Settlements',
       desc: 'Global loyalty point accruals, tier upgrades, and automated inter-property commission splits across multinational franchise chains.',
       tech: 'S/4HANA Universal Journal',
-      image: '/images/module-heroes/enterprise-erp.webp',
+      image: '/images/module-photos/operations-roundtable.webp',
       icon: HeartHandshake
     }
   ];
@@ -267,7 +268,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       category: 'GUEST',
       categoryLabel: 'Guest Experience',
       description: 'Eliminate OTA overbookings with millisecond bi-directional rate and inventory distribution between PMS and SAP S/4HANA Core.',
-      image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/property.webp',
       highlights: ['OTA Sync', 'Dynamic Rates', 'Channel Manager'],
       icon: CalendarDays
     },
@@ -327,7 +328,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       category: 'FINANCE',
       categoryLabel: 'Finance & Governance',
       description: 'Real-time dining charge routing to guest rooms with automatic gratuity allocation and multi-department tax accounting.',
-      image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/hospitality-service-counter.webp',
       highlights: ['F&B Integration', 'Banquet Billing', 'Micro-Posting'],
       icon: CreditCard
     },
@@ -347,7 +348,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
       category: 'FINANCE',
       categoryLabel: 'Finance & Governance',
       description: 'Automate city bed taxes, state occupancy levies, and foreign guest passport registration with sovereign government compliance.',
-      image: '/images/module-heroes/hospitality.webp',
+      image: '/images/module-photos/lab-testing.webp',
       highlights: ['City Tax Engine', 'Passport Registry', 'Audit Defense'],
       icon: ShieldCheck
     }
@@ -694,7 +695,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-top transition-all duration-500"
@@ -1259,7 +1260,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-950 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" 

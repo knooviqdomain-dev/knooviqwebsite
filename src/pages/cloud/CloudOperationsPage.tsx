@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -47,7 +48,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'Cloud Strategy & Economics',
       path: '/cloud-operations/strategy',
       subtitle: 'Readiness assessments, target architectures, FinOps cost governance, and business-led cloud adoption.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-card-photos/monitoring-review.webp',
       badge: 'STRATEGY & FINOPS',
       subParts: [
         {
@@ -77,7 +78,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'Cloud Infrastructure & Platforms',
       path: '/cloud-operations/infrastructure',
       subtitle: 'Public, private, and hybrid cloud foundations, multi-zone compute, and Kubernetes platform engineering.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-card-photos/network-readiness.webp',
       badge: 'PLATFORMS & KUBERNETES',
       subParts: [
         {
@@ -107,7 +108,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'Cloud Provider Platforms (Hyperscalers)',
       path: '/cloud-operations/aws',
       subtitle: 'Deep certified engineering across Amazon Web Services, Microsoft Azure, and Google Cloud (GCP).',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-card-photos/network-cabinet.webp',
       badge: 'HYPERSCALER FLEETS',
       subParts: [
         {
@@ -137,7 +138,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'Application Operations & SRE',
       path: '/cloud-operations/application-operations',
       subtitle: 'End-to-end OpenTelemetry distributed tracing, P99 latency tuning, and automated SRE runbooks.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-card-photos/rack-inspection.webp',
       badge: 'APM & RELIABILITY',
       subParts: [
         {
@@ -167,7 +168,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'IT Operations & Managed Operations',
       path: '/cloud-operations/managed-operations',
       subtitle: '24/7/365 Global Operations Center, disciplined ITIL v4 Incident & Change CAB governance, and CMDB.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-localized/managed-support-work.webp',
       badge: '24/7 GOC & ITIL v4',
       subParts: [
         {
@@ -197,7 +198,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       title: 'Security & Operational Resilience',
       path: '/cloud-operations/security',
       subtitle: 'Zero-Trust network segmentation, Customer-Managed KMS keys, and sub-hour Disaster Recovery (DR).',
-      image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-localized/cloud-risk-work.webp',
       badge: 'ZERO-TRUST & CONTINUITY',
       subParts: [
         {
@@ -323,7 +324,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
         secondaryCtaText="Schedule Architecture Workshop"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Cloud & Operations Consulting')}
         currentPage="Cloud & Operations"
-        heroImage="/images/module-heroes/it-operations.webp"
+        heroImage="/images/module-photos/governance-notes.webp"
         stats={[
           { label: "Target Availability", value: "99.99%", subtext: "Multi-Zone Resilience" },
           { label: "Interconnect Latency", value: "< 3ms", subtext: "Dedicated 10Gbps Circuits" },
@@ -404,7 +405,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
 
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-md h-48 sm:h-56 group">
-                  <img
+                  <ModuleImage
                     src={coreDomains[activeDomain].image}
                     alt={coreDomains[activeDomain].title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -541,7 +542,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
 
               {/* Reference Blueprint Image */}
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 h-44 group">
-                <img
+                <ModuleImage
                   src="/images/module-sections/cloud-architecture.webp"
                   alt="Cloud architects reviewing plans next to server equipment"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -684,8 +685,8 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
           {/* High-Resolution Operations Center Photo */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg h-64 sm:h-80 group">
             <img
-              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80"
-              alt="Cloud Operations War Room"
+              src="/images/module-localized/cloud-capacity-office.webp"
+              alt="A real IT operations team reviewing an ordinary monitor in a warm, neutral modern operations office"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent flex items-end p-8">

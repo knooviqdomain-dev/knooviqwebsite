@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -482,9 +483,9 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
 
           {/* IMAGE 3: Integration Mesh & Event-Driven Architecture Visual */}
           <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/30 shadow-lg bg-[#08152B]">
-            <img
-              src="/images/module-sections/cloud-networking.webp"
-              alt="Technicians checking fiber connections in a server rack"
+            <ModuleImage
+              src="/images/module-card-photos/rack-inspection.webp"
+              alt="A technician inspecting equipment in an ordinary bright server aisle, wide documentary composition"
               className="w-full h-auto object-contain block mx-auto"
             />
           </div>
@@ -619,8 +620,8 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
           {/* IMAGE 5: Operations & Multi-Cloud Global Command Center Visual */}
           <div className="mb-12 rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-white">
             <img
-              src="/images/module-sections/cloud-migration.webp"
-              alt="Engineers working with server hardware during a migration"
+              src="/images/migration_conversion_clean.jpg"
+              alt="An aisle in a server facility"
               className="w-full h-auto object-cover"
             />
           </div>

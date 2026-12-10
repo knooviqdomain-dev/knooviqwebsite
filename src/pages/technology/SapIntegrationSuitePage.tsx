@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -52,7 +53,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Bi-directional real-time sync of Account, Opportunity, Sales Order, and Delivery tracking with automated error queues.',
       protocol: 'OData v4 / REST Webhook',
       certified: 'SAP Certified Package',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'
+      image: '/images/module-card-photos/automation-workbench.webp'
     },
     {
       id: 'acc-2',
@@ -61,7 +62,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Automated worker onboarding, organizational unit mapping, and compensation change propagation across HR domains.',
       protocol: 'SOAP / REST / JSON',
       certified: 'Enterprise Standard',
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'
+      image: '/images/module-card-photos/document-scan-desk.webp'
     },
     {
       id: 'acc-3',
@@ -70,7 +71,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Pre-mapped EDI 850 (Purchase Order), 855 (PO Ack), 856 (ASN Ship Notice), and 810 (Invoice) with AS2 cryptographic signing.',
       protocol: 'AS2 / SFTP / EDIFACT',
       certified: 'GS1 Compliant',
-      image: '/images/module-details/warehouse-distribution.webp'
+      image: '/images/module-localized/farm-supply-inspection.webp'
     },
     {
       id: 'acc-4',
@@ -79,7 +80,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Legally compliant electronic tax invoice signing, clearance integration with government tax revenue authorities.',
       protocol: 'AS4 / Peppol BIS 3.0',
       certified: 'Government Approved',
-      image: '/images/module-details/billing-operations.webp'
+      image: '/images/module-localized/office-integration-planning.webp'
     },
     {
       id: 'acc-5',
@@ -88,7 +89,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Auto-sync equipment breakdown tickets, maintenance work orders, and spare parts inventory requisition status.',
       protocol: 'REST / OData v2',
       certified: 'SAP Certified Package',
-      image: '/images/module-heroes/automation.webp'
+      image: '/images/module-photos/plant-technology-desk.webp'
     },
     {
       id: 'acc-6',
@@ -97,7 +98,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
       description: 'Daily automated reconciliation of credit card settlement batches, dispute fees, and bank cash allocation ledgers.',
       protocol: 'REST Webhooks / OData',
       certified: 'PCI-DSS Compliant',
-      image: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80'
+      image: '/images/module-photos/cashbook.webp'
     }
   ];
 
@@ -113,8 +114,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/integration-test.webp"
+            alt="An engineer connecting a physical test device to a laptop in a practical computer lab"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-[center_25%] brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -170,8 +171,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/software-engineering.webp"
-                  alt="Software engineers collaborating at their workstations"
+                  src="/images/module-photos/integration-test.webp"
+                  alt="An engineer connecting a physical test device to a laptop in a practical computer lab"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -236,8 +237,8 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
                 <img
-                  src="/images/sap_integration_suite_enterprise_patterns_action.png"
-                  alt="Enterprise Integration Patterns in Action - Data Integration Strategy"
+                  src="/images/module-localized/integration-lab-team.webp"
+                  alt="Two software engineers examining a real integration test device at an ordinary computer station"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-transparent to-transparent flex items-end p-5">
@@ -449,7 +450,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
               >
                 <div>
                   <div className="h-44 w-full relative overflow-hidden bg-slate-950">
-                    <img
+                    <ModuleImage
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -585,9 +586,9 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
-                <img
-                  src="/images/module-sections/cloud-networking.webp"
-                  alt="Technicians checking fiber connections in a server rack"
+                <ModuleImage
+                  src="/images/module-photos/cable-management.webp"
+                  alt="A network technician checking patch panel connections in a white-lit data center, real fiber wiring neatly bundled"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-transparent to-transparent flex items-end p-5">

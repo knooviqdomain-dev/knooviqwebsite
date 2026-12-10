@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -187,7 +188,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Student Onboarding',
       desc: 'Seamless digital application ingestion, transcript verification, and automated registration fee clearing in SAP SLcM.',
       tech: 'SAP SLcM Admissions',
-      image: '/images/module-sections/workplace-collaboration.webp',
+      image: '/images/module-photos/review-tabletop.webp',
       icon: GraduationCap
     },
     {
@@ -214,7 +215,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Post-Award Compliance',
       desc: 'Rigorous cost-matching for federal and corporate research grants, labor distribution schedules, and automated overhead recovery.',
       tech: 'SAP Grants Management (GM)',
-      image: '/images/module-heroes/business-advisory.webp',
+      image: '/images/module-photos/erp-implementation.webp',
       icon: Landmark
     },
     {
@@ -232,7 +233,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       sublabel: 'Restricted Funds',
       desc: 'Perpetual endowment fund accounting, donor restriction compliance, and scholarship payout disbursements on SAP S/4HANA Finance.',
       tech: 'S/4HANA Fund Accounting',
-      image: '/images/module-heroes/property.webp',
+      image: '/images/module-card-photos/care-supply-check.webp',
       icon: Award
     }
   ];
@@ -267,7 +268,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'STUDENT',
       categoryLabel: 'Student Lifecycle',
       description: 'Streamline the applicant lifecycle from prospect inquiry and transcript evaluation through class enrollment and alumni transition.',
-      image: '/images/module-details/training-workshop.webp',
+      image: '/images/module-heroes/human-resources.webp',
       highlights: ['Applicant Portal', 'Transcript Verification', 'Automated Registration'],
       icon: GraduationCap
     },
@@ -287,7 +288,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'STUDENT',
       categoryLabel: 'Student Lifecycle',
       description: 'AI-assisted degree audit pathfinding alerting academic advisors to prerequisite bottlenecks and student credit milestones.',
-      image: '/images/module-heroes/education.webp',
+      image: '/images/module-photos/staff-training-desk.webp',
       highlights: ['Prerequisite Engine', 'Graduation Pathing', 'Advisor Cockpit'],
       icon: Award
     },
@@ -297,7 +298,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'RESEARCH',
       categoryLabel: 'Research & Grants',
       description: 'Complete lifecycle accounting for federal, state, and foundation awards with real-time budget burn rate validation.',
-      image: '/images/module-heroes/human-resources.webp',
+      image: '/images/module-photos/team-briefing.webp',
       highlights: ['Uniform Guidance Audit', 'Post-Award Budget', 'Sub-Award Tracking'],
       icon: Landmark
     },
@@ -347,7 +348,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
       category: 'CAMPUS',
       categoryLabel: 'Campus Operations',
       description: 'Multi-tiered fund accounting tracking donor gift covenants, unitized endowment investment pools, and scholarship disbursements.',
-      image: '/images/module-sections/workplace-collaboration.webp',
+      image: '/images/module-heroes/business-advisory.webp',
       highlights: ['Donor Covenants', 'Unitized Pool GL', 'Scholarship Payouts'],
       icon: Building2
     }
@@ -694,7 +695,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   key={journeySteps[activeJourneyStep].id}
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
@@ -1260,7 +1261,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center" 

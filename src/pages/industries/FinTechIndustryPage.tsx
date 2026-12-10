@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -178,7 +179,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       sublabel: 'Tokenized Card & Pay Ingestion',
       desc: 'Authorize high-velocity payment requests with sub-20ms latency, cryptographic token validation, and instant balance checks.',
       tech: 'SAP BTP & Distributed Cloud Gateway',
-      image: '/images/module-heroes/field-sales.webp',
+      image: '/images/module-photos/clinical-reception.webp',
       icon: Zap
     },
     {
@@ -187,7 +188,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       sublabel: 'Behavioral Anomaly Interception',
       desc: 'Evaluate device fingerprints, IP proxy risk, and transactional velocities to block synthetic identities and bot-driven fraud.',
       tech: 'Machine Learning Risk Engine',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-card-photos/access-audit.webp',
       icon: Lock
     },
     {
@@ -196,7 +197,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       sublabel: 'Multi-Rail Routing',
       desc: 'Route structured XML payment messages dynamically through the most cost-effective and immediate global clearing corridor.',
       tech: 'SAP Integration Suite & Event Mesh',
-      image: '/images/module-sections/document-review.webp',
+      image: '/images/module-photos/analysis-collaboration.webp',
       icon: Workflow
     },
     {
@@ -223,7 +224,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       sublabel: 'Clean-Core GL Synchronization',
       desc: 'Batch millions of micro-transactions into compressed, audit-ready summary postings on the SAP S/4HANA Universal Journal.',
       tech: 'SAP S/4HANA Clean-Core Finance',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/automation-test.webp',
       icon: Database
     }
   ];
@@ -304,7 +305,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'INSTANT RAILS',
       title: 'Multi-Rail Real-Time Clearing Gateway',
       description: 'Ultra-low latency payment orchestration routing transactions dynamically across FedNow, RTP, SEPA Instant, and local clearing networks.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-photos/multi-monitor-testing.webp',
       icon: Zap,
       highlights: ['Sub-20ms Transaction Routing', 'ISO 20022 Native XML', 'Zero-Downtime Multi-Region Active']
     },
@@ -334,7 +335,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'VIRTUAL SUB-LEDGER',
       title: 'SAP Financial Products Subledger for FinTech',
       description: 'High-scale multi-currency sub-ledger tracking millions of virtual customer accounts and stored-value digital wallets.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/device-testing.webp',
       icon: Layers,
       highlights: ['High-Concurrency Account Pools', 'Continuous Balance Validation', 'Safeguarding Float Auditing']
     },
@@ -344,7 +345,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'EMBEDDED FINANCE',
       title: 'Banking-as-a-Service (BaaS) Orchestration Hub',
       description: 'Turnkey API platform enabling platforms and retailers to embed branded checking accounts, debit cards, and credit lines.',
-      image: '/images/module-details/cloud-operations-center.webp',
+      image: '/images/module-localized/managed-support-work.webp',
       icon: Building2,
       highlights: ['White-Label Account APIs', 'Instant KYC Verification', 'Partner Deposit Sweeps']
     },
@@ -354,7 +355,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'ERP INTEGRATION',
       title: 'SAP S/4HANA Clean-Core GL Synchronizer',
       description: 'Intelligent compression engine summarizing high-frequency payment batches into audit-proof journal entries on Universal Journal.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-heroes/it-operations.webp',
       icon: Database,
       highlights: ['High-Volume Data Compression', 'Zero Reconciliation Breaks', 'Statutory Financial Audit Lineage']
     },
@@ -364,7 +365,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'AI FRAUD DEFENSE',
       title: 'Sub-Second Machine Learning Fraud Interceptor',
       description: 'Continuous transactional risk scoring evaluating behavioral anomalies, synthetic identities, and device velocity indicators.',
-      image: '/images/module-sections/cloud-architecture.webp',
+      image: '/images/module-sections/enterprise-machine-learning.webp',
       icon: Lock,
       highlights: ['Sub-20ms Scoring SLA', 'Behavioral Biometric Pattern AI', 'Automated Step-Up Authentication']
     },
@@ -374,7 +375,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'TRAVEL RULE & AML',
       title: 'Digital AML & Travel Rule Messaging Mesh',
       description: 'Automated compliance framework verifying originator and beneficiary identities across domestic and international payments.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/blueprint-markup.webp',
       icon: ShieldCheck,
       highlights: ['Automated Sanctions Screening', 'Encrypted Identity Exchange', 'Regulatory SAR Case Tracking']
     },
@@ -384,7 +385,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
       tag: 'EVENT MESH',
       title: 'Cloud-Native ISO 20022 Financial Event Mesh',
       description: 'High-throughput Kafka and SAP Event Mesh pipelines ensuring guaranteed event delivery and state synchronization.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-sections/cloud-provisioning.webp',
       icon: Workflow,
       highlights: ['100,000+ TPS Throughput', 'Schema Registry Validation', 'End-to-End Tracing Telemetry']
     }
@@ -465,8 +466,8 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/finance.webp"
-            alt="Finance staff reviewing invoices and spreadsheets"
+            src="/images/module-photos/close-review.webp"
+            alt="Three accounting staff review printouts and a normal spreadsheet before close, modest open-plan finance department"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -514,8 +515,8 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/finance.webp"
-                alt="Finance staff reviewing invoices and spreadsheets"
+                src="/images/module-photos/close-review.webp"
+                alt="Three accounting staff review printouts and a normal spreadsheet before close, modest open-plan finance department"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -666,7 +667,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
               
               {/* Dynamic Photo Showcase */}
               <div className="relative aspect-[16/9] sm:aspect-[1024/558] w-full min-h-[260px] sm:min-h-[300px] rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-top"
@@ -1230,7 +1231,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

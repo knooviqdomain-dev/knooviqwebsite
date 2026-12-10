@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -446,8 +447,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
         {/* Full-Bleed Panoramic Background Image — Spans 100% of Screen */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-photos/equipment-testing.webp"
+            alt="A technician performing pre-installation tests on a server chassis at a data-center workbench, equipment visibly real and accurately proportioned"
             className="w-full h-full object-cover object-center lg:object-[65%_center] filter brightness-105 contrast-105"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -492,8 +493,8 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-photos/equipment-testing.webp"
+                alt="A technician performing pre-installation tests on a server chassis at a data-center workbench, equipment visibly real and accurately proportioned"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -681,7 +682,7 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
             <div
               className="w-full h-[260px] sm:h-[300px] relative bg-slate-950"
             >
-              <img
+              <ModuleImage
                 src="/images/module-sections/cloud-architecture.webp"
                 alt="Cloud architects reviewing plans next to server equipment"
                 className="w-full h-full object-cover"
@@ -765,9 +766,9 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 <div
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
-                  <img
-                    src="/images/module-sections/cloud-migration.webp"
-                    alt="Engineers working with server hardware during a migration"
+                  <ModuleImage
+                    src="/images/migration_conversion_clean.jpg"
+                    alt="An aisle in a server facility"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />
@@ -819,7 +820,7 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 <div
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/cyber-monitoring.webp"
                     alt="Security analysts working at an operations center"
                     className="w-full h-full object-cover"
@@ -1019,9 +1020,9 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 <div
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
-                  <img
-                    src="/images/module-sections/enterprise-machine-learning.webp"
-                    alt="An engineer and an analyst reviewing model results at a computer"
+                  <ModuleImage
+                    src="/images/module-photos/database-review.webp"
+                    alt="Two systems engineers reading ordinary spreadsheet and terminal windows at a large office desk with normal monitors"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />
@@ -1147,9 +1148,9 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
               <div
                 className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg aspect-video lg:aspect-square bg-slate-950"
               >
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-card-photos/database-team.webp"
+                  alt="Two systems staff working at standard monitors with modest office lighting and ordinary desk equipment"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
@@ -1285,9 +1286,9 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
                 <div
                   className="relative rounded-2xl overflow-hidden w-full h-[400px] sm:h-[460px]"
                 >
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                    alt="data workflow"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent pointer-events-none" />

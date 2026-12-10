@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -539,8 +540,8 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Process Monitoring & Execution Radar */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-photos/desk-ticket-review.webp"
+            alt="A support analyst reviewing information on a desktop computer"
             className="w-full h-full object-cover object-[82%_center] sm:object-[82%_center] lg:object-[85%_center] select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast', objectPosition: '85% center' }}
           />
@@ -575,8 +576,8 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/it-operations.webp"
-                alt="IT staff monitoring systems at an operations desk"
+                src="/images/module-photos/desk-ticket-review.webp"
+                alt="A support analyst reviewing information on a desktop computer"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -677,9 +678,9 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next architecture step"
               >
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-photos/operations-roundtable.webp"
+                  alt="Three company staff sitting in a plain office reviewing plans on paper at the start of a workday"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute top-3 left-3 px-3 py-1.5 rounded-lg bg-slate-900/90 backdrop-blur-md border border-cyan-400/50 text-xs font-mono font-bold text-cyan-300 shadow-sm flex items-center gap-2">
@@ -1118,9 +1119,9 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
           {/* Architectural Telemetry Mesh Graphic Showcase (Image 3 - Compact & Well-Balanced) */}
           <div className="mb-10 max-w-3xl mx-auto rounded-2xl overflow-hidden border-2 border-slate-200 bg-slate-950 relative shadow-xl group">
             <div className="relative w-full h-56 sm:h-72 md:h-80 overflow-hidden">
-              <img
-                src="/images/module-sections/factory-inspection.webp"
-                alt="A quality engineer inspecting factory machinery"
+              <ModuleImage
+                src="/images/module-heroes/industrial-manufacturing.webp"
+                alt="Engineers inspecting a factory assembly line"
                 className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-[1.02]"
               />
 
@@ -1441,9 +1442,9 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
 
               {/* Left Column: Visual Process Monitoring Scan (Image 4) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-photos/advisory-workshop.webp"
+                  alt="A small team laying out process notes at a bright conference table during an enterprise advisory workshop"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
 

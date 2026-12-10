@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -148,7 +149,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
       tag: 'DISC-04',
       title: 'Inline Machine Vision & Defect Containment',
       description: 'AI vision camera integration verifying dimensional tolerances and surface finishes, triggering immediate automated rework routing.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-heroes/mining.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['AI Vision Defect Inspection', 'Automated Rework Routing', 'Statistical Process Control']
     },
@@ -170,7 +171,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
       tag: 'DISC-06',
       title: 'Real-Time OEE & Plant Command Cockpit',
       description: 'Consolidated plant dashboard tracking Availability, Performance, and Quality metrics with automatic micro-stoppage categorization.',
-      image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/flexible-factory-floor.webp',
       highlights: ['Real-Time OEE Calculation', 'Micro-Stoppage Pareto Analysis', 'Plant Shift Benchmarking']
     }
   ];
@@ -599,12 +600,10 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
                   >
                     {/* 1. Top Image Portion */}
                     <div className={`relative h-56 sm:h-60 w-full overflow-hidden shrink-0 flex items-center justify-center border-b border-slate-100 ${isDiagram ? 'bg-white p-3' : 'bg-slate-900'}`}>
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
-                        onError={(e) => {
-                          e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                        }}
+                        fallbackSrc="/images/module-heroes/oil-gas.webp"
                         className={`w-full h-full transition-transform duration-500 ${
                           isDiagram 
                             ? 'object-contain object-center group-hover:scale-102' 

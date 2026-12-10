@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -242,7 +243,7 @@ export const EInvoicePage: React.FC<EInvoicePageProps> = ({ onOpenContact }) => 
       title: 'Record',
       label: 'STATUTORY RECONCILIATION',
       summary: 'Auto-reconciles GSTR-1, generates E-Way Bill, and updates SAP General Ledger.',
-      image: '/images/module-sections/document-review.webp',
+      image: '/images/module-card-photos/data-entry-check.webp',
       tcode: 'Reconciliation: GSTR-1 & ACDOCA Universal Journal',
       technicalDesc: 'IRP automatically syncs e-invoice data into GSTN GSTR-1 Table 4A/4B and enables parallel Part-A/Part-B E-Way Bill generation with vehicle number assignment without re-entering consignment details.',
       checkpoints: [
@@ -496,7 +497,7 @@ export const EInvoicePage: React.FC<EInvoicePageProps> = ({ onOpenContact }) => 
 
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] lg:max-w-[560px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.14)] dark:shadow-[0_16px_45px_rgba(0,0,0,0.65)] border border-slate-200/90 dark:border-cyan-500/30 bg-white/95 dark:bg-[#071324] hover:border-cyan-400/50 hover:shadow-[0_16px_48px_rgba(0,163,224,0.3)] transition-all duration-300 enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/finance.webp"
+                  src="/images/module-details/financial-review.webp"
                   alt="Finance staff reviewing invoices and spreadsheets"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
@@ -575,7 +576,7 @@ export const EInvoicePage: React.FC<EInvoicePageProps> = ({ onOpenContact }) => 
               
               {/* Left Column: Stage Photo (5 Cols) */}
               <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 aspect-[16/9] sm:aspect-auto sm:h-80 shadow-lg bg-slate-900 group">
-                <img
+                <ModuleImage
                   src={journeyStages[activeJourneyIndex].image}
                   alt={journeyStages[activeJourneyIndex].title}
                   className="w-full h-full object-cover brightness-[1.03] contrast-[1.02] group-hover:scale-105 transition-transform duration-500"
@@ -1128,9 +1129,9 @@ export const EInvoicePage: React.FC<EInvoicePageProps> = ({ onOpenContact }) => 
                   <div className="p-3.5 sm:p-4 bg-slate-100/60 dark:bg-slate-950/60 border-b border-slate-200/80 dark:border-white/10">
                     <div className="relative rounded-2xl overflow-hidden border border-slate-300/90 dark:border-slate-700/80 shadow-[0_8px_30px_rgb(0,0,0,0.12)] flex items-center justify-center bg-[#397FB8]">
                       
-                      <img
-                        src="/images/module-sections/document-review.webp"
-                        alt="An employee scanning paperwork at a desk"
+                      <ModuleImage
+                        src="/images/module-card-photos/document-scan-desk.webp"
+                        alt="An operations employee feeding documents into a physical desk scanner, a standard computer nearby"
                         className="w-full h-auto max-h-[340px] sm:max-h-[380px] object-contain hover:scale-[1.02] transition-transform duration-500"
                       />
                       

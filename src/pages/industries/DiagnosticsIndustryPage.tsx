@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -56,7 +57,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       description: 'Direct IoT telemetry monitoring test throughput, fluidic pressure, laser optical alignment, and preventative consumable depletion on automated lines.',
       tag: 'ANALYTICAL AUTOMATION',
       icon: Microscope,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-photos/retail-floor.webp'
     },
     {
       label: 'Specimen Cold Logistics',
@@ -64,7 +65,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       description: 'End-to-end GPS and thermal logger telemetry tracking diagnostic specimen pickup routes from regional clinics to centralized core reference laboratories.',
       tag: 'POST-ANALYTICAL LOGISTICS',
       icon: ThermometerSnowflake,
-      image: '/images/module-sections/clinical-workflow.webp'
+      image: '/images/module-sections/urban-facilities.webp'
     }
   ];
 
@@ -160,7 +161,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
       category: 'LOGISTICS',
       categoryLabel: 'Courier Logistics',
       description: 'Integrated GPS courier tracking with connected Bluetooth temperature loggers monitoring specimen transit boxes from outpatient clinics.',
-      image: '/images/module-details/clinical-logistics.webp',
+      image: '/images/module-localized/fashion-returns-station.webp',
       imagePosition: 'object-top',
       highlights: ['Live Specimen Route Telemetry', 'Thermal Excursion Alerts', 'Automated Accessioning Scan'],
       icon: Truck
@@ -429,7 +430,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
 
             <div className="lg:col-span-6 space-y-3">
               <div className="relative h-72 sm:h-80 lg:h-96 w-full rounded-2xl overflow-hidden border border-slate-300 shadow-xl bg-slate-900">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover object-center"
@@ -683,12 +684,10 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
                 >
                   {/* 1. Top Image Portion */}
                   <div className="relative h-56 sm:h-60 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
-                      onError={(e) => {
-                        e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                      }}
+                      fallbackSrc="/images/module-localized/retail-service-desk.webp"
                       className={`w-full h-full object-cover ${(sol as any).imagePosition || 'object-top'} transition-transform duration-500 group-hover:scale-105`}
                     />
                     <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

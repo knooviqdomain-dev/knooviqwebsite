@@ -280,8 +280,8 @@ export const AutomationStudioPage: React.FC<AutomationStudioPageProps> = ({ onOp
                   
                   {/* User-Provided AI Workflow Automation Image */}
                   <img
-                    src="/images/module-heroes/software-engineering.webp"
-                    alt="Software engineers collaborating at their workstations"
+                    src="/images/module-photos/support-mentoring.webp"
+                    alt="A support specialist showing a colleague a desktop application"
                     className="w-full h-full object-cover object-top select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />
 

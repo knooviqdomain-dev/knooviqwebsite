@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -435,9 +436,9 @@ export const SapBasisPage: React.FC<SapBasisPageProps> = ({ onOpenContact }) => 
             {/* Right 4 Cols: Compact Operations Visual Card */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
-                  src="/images/module-details/cloud-operations-center.webp"
-                  alt="Engineers reviewing system status at an operations center"
+                <ModuleImage
+                  src="/images/module-card-photos/monitoring-review.webp"
+                  alt="Two operations specialists reviewing standard service alerts on normal monitors at a real network operations desk"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
@@ -950,9 +951,9 @@ export const SapBasisPage: React.FC<SapBasisPageProps> = ({ onOpenContact }) => 
             {/* Right 4 Cols: Compact HA/DR Image Card */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
-                  src="/images/module-sections/cloud-migration.webp"
-                  alt="Engineers working with server hardware during a migration"
+                <ModuleImage
+                  src="/images/module-card-photos/service-restoration.webp"
+                  alt="A service engineer testing a routine recovery procedure on a physical server console in a practical technical room"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

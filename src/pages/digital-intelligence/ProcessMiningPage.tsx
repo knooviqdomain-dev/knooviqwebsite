@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -542,8 +543,8 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
         {/* Full-Bleed Panoramic Image - 100% Uncut Process Mining Operations */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/data-analytics.webp"
-            alt="Analysts reviewing business data together"
+            src="/images/module-photos/bench-collaboration.webp"
+            alt="Colleagues working together at a technical workbench"
             className="w-full h-full object-cover object-right select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -578,8 +579,8 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-analytics.webp"
-                alt="Analysts reviewing business data together"
+                src="/images/module-photos/bench-collaboration.webp"
+                alt="Colleagues working together at a technical workbench"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -680,9 +681,9 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
                 onClick={() => setActiveJourneyStep((activeJourneyStep + 1) % journeySteps.length)}
                 title="Click image to advance to next architecture step"
               >
-                <img
-                  src="/images/module-sections/workplace-collaboration.webp"
-                  alt="Colleagues reviewing an operational process at a desk"
+                <ModuleImage
+                  src="/images/module-photos/staff-training-desk.webp"
+                  alt="Coworkers learning a process at a laptop"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1156,7 +1157,7 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
 
             {/* Visual Image - Scaled down neatly in width & height, 100% uncut and clear */}
             <div className="relative w-full bg-slate-950 flex items-center justify-center p-2 sm:p-2.5">
-              <img
+              <ModuleImage
                 src="/images/module-sections/data-controls.webp"
                 alt="Analysts checking a data report against a printed checklist"
                 className="w-full h-auto max-h-[360px] sm:max-h-[400px] object-contain rounded-xl transition-transform duration-500 group-hover:scale-[1.01] filter brightness-105 contrast-105"
@@ -1478,9 +1479,9 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
               
               {/* Left Column: Visual Process Mining Scan (Image 4) */}
               <div className="lg:col-span-5 relative rounded-xl overflow-hidden border border-cyan-400/40 shadow-lg group min-h-[260px] sm:min-h-[300px] lg:min-h-full">
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-photos/team-briefing.webp"
+                  alt="An operations manager briefing colleagues around a small physical whiteboard and paper floor plan in a manufacturing office"
                   className="absolute inset-0 w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />

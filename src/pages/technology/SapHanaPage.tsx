@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -40,8 +41,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/module-heroes/data-analytics.webp"
-            alt="Analysts reviewing business data together"
+            src="/images/module-photos/handheld-testing.webp"
+            alt="Colleagues checking a tablet against a paper checklist"
             className="w-full h-full object-cover object-center select-none"
           />
         </div>
@@ -110,8 +111,8 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/data-analytics.webp"
-                  alt="Analysts reviewing business data together"
+                  src="/images/module-photos/handheld-testing.webp"
+                  alt="Colleagues checking a tablet against a paper checklist"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -188,7 +189,7 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-64">
-                <img
+                <ModuleImage
                   src="/images/module-heroes/data-analytics.webp"
                   alt="Analysts reviewing business data together"
                   className="w-full h-full object-cover"
@@ -251,7 +252,7 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col justify-between">
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/data-controls.webp"
                     alt="Analysts checking a data report against a printed checklist"
                     className="w-full h-full object-cover"
@@ -283,9 +284,9 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col justify-between">
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
-                  <img
-                    src="/images/module-details/construction-planning.webp"
-                    alt="Civil engineers surveying a highway construction site"
+                  <ModuleImage
+                    src="/images/module-heroes/construction.webp"
+                    alt="Civil engineers reviewing plans at a construction site"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -315,9 +316,9 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col justify-between">
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
-                  <img
-                    src="/images/module-details/financial-review.webp"
-                    alt="A treasury specialist reviewing financial statements at a workstation"
+                  <ModuleImage
+                    src="/images/module-localized/order-billing-review.webp"
+                    alt="A specialist checking an invoice and a standard tax document on an uncluttered desk with natural daylight"
                     className="w-full h-full object-cover"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -347,9 +348,9 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:shadow-md transition-all overflow-hidden flex flex-col justify-between">
               <div>
                 <div className="h-44 w-full relative overflow-hidden bg-slate-950">
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-card-photos/spreadsheet-review.webp"
+                    alt="A data specialist comparing a printed chart to an ordinary spreadsheet on a laptop"
                     className="w-full h-full object-cover object-center"
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded bg-blue-900 text-[10px] font-mono text-white font-bold uppercase">
@@ -403,9 +404,9 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md aspect-[16/9] w-full bg-slate-900">
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-photos/access-controls-workstation.webp"
+                  alt="An analyst reviewing settings at a desktop workstation"
                   className="w-full h-full object-cover object-center select-none"
                 />
               </div>
@@ -484,9 +485,9 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-60">
-                <img
-                  src="/images/module-sections/finance-operations.webp"
-                  alt="Finance staff reconciling invoices and records"
+                <ModuleImage
+                  src="/images/module-card-photos/billing-records.webp"
+                  alt="A billing analyst reviewing a small stack of invoices in a practical finance office"
                   className="w-full h-full object-cover"
                 />
               </div>

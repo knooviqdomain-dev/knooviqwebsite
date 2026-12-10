@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -179,7 +180,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Photovoltaic Assets',
       desc: 'Real-time string combiner monitoring, soiling ratio calculations, and automated tracker pitch adjustments maximizing solar yield.',
       tech: 'IoT Edge & SCADA Integration',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-localized/plant-controls-check.webp',
       icon: Activity
     },
     {
@@ -188,7 +189,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Onshore & Offshore Wind',
       desc: 'Predictive main bearing temperature analysis, blade pitch vibration monitoring, and automated offshore technician vessel dispatch.',
       tech: 'SAP APM & Digital Twin',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-heroes/chemicals.webp',
       icon: RefreshCw
     },
     {
@@ -215,7 +216,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Energy Commercialization',
       desc: 'Nodal price reconciliation, day-ahead dispatch balancing, and multi-buyer virtual PPA settlement calculation with zero billing discrepancies.',
       tech: 'SAP S/4HANA Financial Settlement',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-sections/factory-inspection.webp',
       icon: FileText
     },
     {
@@ -224,7 +225,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Sustainability Ledger',
       desc: 'Tamper-proof generation timestamp certification and seamless issuance into international renewable energy attribute tracking systems.',
       tech: 'SAP Sustainability Control Tower',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-localized/flexible-factory-floor.webp',
       icon: ShieldCheck
     }
   ];
@@ -306,7 +307,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-01',
       title: 'Solar String & Central Inverter Predictive APM',
       description: 'Continuous string combiner box telemetry, automated soiling loss estimation, and automated tracker recalibration for maximum solar output.',
-      image: '/images/module-heroes/construction.webp',
+      image: '/images/module-localized/grocery-replenishment.webp',
       highlights: ['Automated String Fault Isolation', 'Solar Irradiance Degradation Curves', 'Tracker Calibration Work Orders']
     },
     {
@@ -316,7 +317,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-02',
       title: 'Wind Turbine Drivetrain Digital Twin & APM',
       description: 'High-frequency vibration monitoring, main bearing oil particle detection, and offshore technician crew vessel dispatching.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-photos/clinical-reception.webp',
       highlights: ['Gearbox Vibration Telemetry', 'Blade Pitch Fatigue Analytics', 'Offshore Vessel Scheduling']
     },
     {
@@ -326,7 +327,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-03',
       title: 'BESS State-of-Health & Warranty Protection',
       description: 'Module-level thermal runaway monitoring, cycle depth tracking, and automated capacity degradation documentation for EPC warranties.',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-sections/clinical-workflow.webp',
       highlights: ['Cell-Level State-of-Health', 'Thermal Runaway Early Warning', 'Warranty Dispute Audit Trail']
     },
     {
@@ -346,7 +347,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-05',
       title: 'Automated PPA & Nodal Market Settlements',
       description: 'Automated settlement billing for physical, synthetic, and sleeved power purchase agreements with real-time ISO/RTO nodal price feeds.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-photos/banking-consultation.webp',
       highlights: ['Virtual & Physical PPA Billing', 'Nodal LMP Price Sync', 'Negative Pricing Auto-Curtailment']
     },
     {
@@ -356,7 +357,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'REN-06',
       title: 'REC Provenance & Sustainability Control Tower',
       description: 'Granular hourly renewable energy certificate generation, automated Scope 2 reporting, and retirement governance on international registries.',
-      image: '/images/module-details/construction-planning.webp',
+      image: '/images/module-heroes/aerospace.webp',
       highlights: ['24/7 Carbon-Free Energy Matching', 'Automated Registry Submission', 'Auditor-Ready Carbon Ledgers']
     }
   ];
@@ -698,7 +699,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
             <div className="lg:col-span-6 space-y-3.5">
               <div className="rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950">
                 <div className="relative aspect-[16/9] w-full bg-slate-950">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-contain object-top"
@@ -1234,7 +1235,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-contain object-top"

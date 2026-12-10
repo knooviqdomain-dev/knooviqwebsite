@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -300,8 +301,8 @@ export const SapAmsPage: React.FC<SapAmsPageProps> = ({ onOpenContact }) => {
         {/* Desktop-Only Full-Bleed Background Visual (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-photos/enterprise-analysis-desk.webp"
+            alt="Two systems staff checking reports at a desk"
             className="w-full h-full object-cover object-top lg:object-[82%_top] brightness-105 contrast-105 select-none"
           />
         </div>
@@ -342,8 +343,8 @@ export const SapAmsPage: React.FC<SapAmsPageProps> = ({ onOpenContact }) => {
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/it-operations.webp"
-                  alt="IT staff monitoring systems at an operations desk"
+                  src="/images/module-photos/enterprise-analysis-desk.webp"
+                  alt="Two systems staff checking reports at a desk"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -606,7 +607,7 @@ export const SapAmsPage: React.FC<SapAmsPageProps> = ({ onOpenContact }) => {
             {/* Right 4 Cols: Compact OCC Monitoring Image */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
+                <ModuleImage
                   src="/images/module-details/cloud-operations-center.webp"
                   alt="Engineers reviewing system status at an operations center"
                   className="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-500"
@@ -892,9 +893,9 @@ export const SapAmsPage: React.FC<SapAmsPageProps> = ({ onOpenContact }) => {
             {/* Right 4 Cols: Compact Image Card */}
             <div className="lg:col-span-4 rounded-3xl overflow-hidden border border-slate-200 shadow-sm bg-white flex flex-col justify-between">
               <div className="h-52 sm:h-56 relative overflow-hidden group">
-                <img
-                  src="/images/module-sections/field-dispatch.webp"
-                  alt="A dispatch team coordinating work beside a fleet yard"
+                <ModuleImage
+                  src="/images/module-card-photos/yard-loading.webp"
+                  alt="An ordinary outdoor cargo yard where workers prepare wrapped pallets for collection"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -131,7 +132,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
       title: 'Ingest',
       label: 'TRANSACTION CAPTURE',
       summary: 'Directly ingest sales, purchase, and debit/credit notes from native SAP SD, MM, and FI tables.',
-      image: '/images/einvoice-stage1-create.jpg',
+      image: '/images/module-localized/order-billing-review.webp',
       tcode: 'SAP VF01 / FB70 / MIRO / VL02N',
       technicalDesc: 'Event-driven background listeners capture confirmed billing documents and vendor purchase registers in real time. Extracts invoice line items, tax conditions (JOIG, JOCG, JOSG), and 15-digit counterparty GSTINs without intermediate manual file exports.',
       checkpoints: [
@@ -145,7 +146,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
       title: 'Validate',
       label: 'TAX RULES & MASTER CHECKS',
       summary: 'Pre-screen transactions against 140+ real-time tax logic rules and central GSTIN master records.',
-      image: '/images/einvoice-stage2-validate.jpg',
+      image: '/images/module-card-photos/enterprise-planning.webp',
       tcode: 'Rules Engine: J_1BTAXCOD & GSTIN Master',
       technicalDesc: 'Verifies active counterparty registration status via government API, enforces Place of Supply (POS) state codes, checks Reverse Charge Mechanism (RCM) eligibility, and flags rate mismatches before records move downstream.',
       checkpoints: [
@@ -159,7 +160,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
       title: 'Reconcile',
       label: 'SMART PURCHASE MATCHING',
       summary: 'Continuously reconcile internal purchase registers against GSTN auto-drafted GSTR-2B datasets.',
-      image: '/images/journey/fresh_s1_finance_planning.jpg',
+      image: '/images/module-card-photos/project-notes.webp',
       tcode: 'Reconciliation: PR vs GSTR-2B / 2A',
       technicalDesc: 'Multi-dimensional matching engine aligns vendor records across invoice numbers, tax values, and dates. Applies configurable rounding tolerances and invoice fuzzy normalization to isolate exact matches, variances, and missing vendor filings.',
       checkpoints: [
@@ -201,7 +202,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
       title: 'File & Settle',
       label: 'SETTLEMENT & REPORTING',
       summary: 'Synchronize electronic cash & credit ledgers, complete filing, and post financial settlements into SAP.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-card-photos/billing-records.webp',
       tcode: 'SAP FI-CO • ACDOCA Universal Journal',
       technicalDesc: 'Validates cash/credit utilization against statutory liability, executes return submission, retrieves official Acknowledgement Reference Numbers (ARN), and posts reconciled settlement entries directly into SAP general ledgers.',
       checkpoints: [
@@ -457,7 +458,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
 
               <div className="relative w-full max-w-[620px] aspect-[16/9] sm:aspect-auto sm:h-[480px] lg:h-[530px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-cyan-500/30 bg-[#020817] group">
                 <img
-                  src="/images/module-heroes/finance.webp"
+                  src="/images/module-sections/finance-operations.webp"
                   alt="Finance staff reviewing invoices and spreadsheets"
                   className="w-full h-full object-cover object-center rounded-3xl group-hover:scale-105 transition-transform duration-700"
                 />
@@ -535,7 +536,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
               
               {/* Left Column: Stage Photo (5 Cols) */}
               <div className="lg:col-span-5 relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 aspect-[16/9] sm:aspect-auto sm:h-80 shadow-lg bg-slate-900 group">
-                <img
+                <ModuleImage
                   src={journeyStages[activeJourneyIndex].image}
                   alt={journeyStages[activeJourneyIndex].title}
                   className="w-full h-full object-cover brightness-[1.03] contrast-[1.02] group-hover:scale-105 transition-transform duration-500"

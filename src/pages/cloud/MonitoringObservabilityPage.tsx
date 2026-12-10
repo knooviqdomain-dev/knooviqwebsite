@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -120,7 +121,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'CODE-LEVEL TELEMETRY',
       subtitle:
         'Continuous bytecode diagnostics, call stack execution analysis, and end-to-end transaction latency tracking across all major application runtimes.',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-card-photos/software-validation.webp',
       features: [
         'In-depth method-level execution profiling for Java, .NET, Node.js, Python, and Go runtimes',
         'Automated database query analysis and slow SQL execution plan detection',
@@ -135,7 +136,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'OPENTELEMETRY NATIVE',
       subtitle:
         'Unified transaction propagation that follows every API request across microservices, asynchronous message queues, and cloud boundaries.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-card-photos/automation-workbench.webp',
       features: [
         'OpenTelemetry (OTel) standard context propagation across HTTP, gRPC, and messaging brokers',
         'Live topology maps revealing synchronous and asynchronous inter-service dependencies',
@@ -150,7 +151,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'STRUCTURED LOG PIPELINES',
       subtitle:
         'High-throughput ingestion, structured JSON parsing, real-time error clustering, and bidirectional linking between logs and distributed traces.',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-localized/enterprise-ai-standup.webp',
       features: [
         'Petabyte-scale log ingestion from Kubernetes pods, cloud services, and bare-metal nodes',
         'Automated log pattern recognition and anomaly clustering to detect novel failure modes',
@@ -165,7 +166,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
       badge: 'ACTIONABLE SRE INTELLIGENCE',
       subtitle:
         'Machine-learning-driven alert deduplication, dynamic anomaly baselining, and automated fault isolation that accelerates incident remediation.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-card-photos/incident-review-room.webp',
       features: [
         'Dynamic thresholding that adapts automatically to seasonal, weekday, and diurnal traffic curves',
         'Intelligent alert storm suppression grouping related downstream alerts into a single incident',
@@ -267,8 +268,8 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-sections/service-desk.webp"
+            alt="IT support staff working at a service desk"
             className="w-full h-full object-cover object-top lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -307,8 +308,8 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/it-operations.webp"
-                alt="IT staff monitoring systems at an operations desk"
+                src="/images/module-sections/service-desk.webp"
+                alt="IT support staff working at a service desk"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -488,7 +489,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                     >
                       {/* Image Stage: Full Box Fit, Zero Black Bars, Zero Crop */}
                       <div className="relative w-full aspect-[16/9] overflow-hidden">
-                        <img
+                        <ModuleImage
                           src={cap.image}
                           alt={cap.title}
                           className="w-full h-full object-cover"
@@ -707,7 +708,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
               </button>
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
-              <img
+              <ModuleImage
                 src={fullscreenImage.src}
                 alt={fullscreenImage.title}
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"

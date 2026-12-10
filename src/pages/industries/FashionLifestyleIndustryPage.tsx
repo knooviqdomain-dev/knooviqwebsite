@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -332,7 +333,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'COMMERCE',
       categoryLabel: 'Merchandise & Range',
       description: 'Predictive price elasticity models scheduling staged markdown cadences to maximize full-price gross margins.',
-      image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/clinical-reception.webp',
       highlights: ['Sell-Through Velocity Tracking', 'Stage Markdown Curves', 'Terminal Stock Liquidation'],
       icon: Sliders
     },
@@ -342,7 +343,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'Dedicated reverse logistics grading station for garment quality inspection, steam refurbishment, and instant restock.',
-      image: 'https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/fashion-returns-station.webp',
       highlights: ['Grading & Refurbish Logs', 'Rapid Steam Line Routing', 'Instant Web Re-Listing'],
       icon: RefreshCw
     },
@@ -352,7 +353,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'Collaborative specification sheets, digital fabric swatch libraries, and sample approval cycles linking design to mills.',
-      image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-heroes/retail.webp',
       highlights: ['Digital Tech Pack Builder', 'Fabric Swatch Libraries', 'Vendor Sampling Workflows'],
       icon: Clock
     },
@@ -383,7 +384,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'CUSTOMER',
       categoryLabel: 'Customer & Analytics',
       description: 'Dedicated portal for department store shop-in-shops and franchise partners with automated EDI consignment settlement.',
-      image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-details/clinical-logistics.webp',
       highlights: ['Shop-in-Shop Accounting', 'Consignment Reconciliation', 'Franchise Order Booking'],
       icon: Users
     },
@@ -393,7 +394,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
       category: 'CUSTOMER',
       categoryLabel: 'Customer & Analytics',
       description: 'Machine learning models analyzing sell-through curves, social style sentiment, and localized weather impacts.',
-      image: '/images/module-heroes/retail-fashion.webp',
+      image: '/images/module-photos/retail-floor.webp',
       imagePosition: 'center 15%',
       highlights: ['Sell-Through Forecasting', 'Color Shift Prediction', 'Localized Assortment AI'],
       icon: Sparkles
@@ -693,7 +694,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1260,7 +1261,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
                   >
                     {/* Top Image Banner - 50% Height */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         style={{ objectPosition: (sol as any).imagePosition || 'center center' }}

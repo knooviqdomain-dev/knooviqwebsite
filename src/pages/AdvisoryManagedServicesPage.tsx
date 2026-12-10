@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -141,8 +142,8 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
 
                 <div className="p-2.5 bg-[#071324]">
                   <img
-                    src="/images/module-heroes/business-advisory.webp"
-                    alt="Advisors working with a client around a meeting table"
+                    src="/images/module-photos/team-briefing.webp"
+                    alt="An operations manager briefing colleagues around a small physical whiteboard and paper floor plan in a manufacturing office"
                     className="w-full h-[280px] sm:h-[340px] object-cover rounded-xl transition-transform duration-700 group-hover:scale-102"
                   />
                   <div className="mt-3 p-3 rounded-lg bg-slate-900/80 border border-slate-800 text-xs text-slate-300 flex items-center justify-between">
@@ -486,9 +487,9 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
-                  <img
-                    src="/images/module-sections/cloud-networking.webp"
-                    alt="Technicians checking fiber connections in a server rack"
+                  <ModuleImage
+                    src="/images/module-photos/server-network-inspection.webp"
+                    alt="A technician checking connections on a server rack"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>
@@ -683,9 +684,9 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
             <div className="lg:col-span-6">
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-white dark:bg-[#0A1424] group">
                 <div className="p-2">
-                  <img
-                    src="/images/billing_architecture_workflow.jpg"
-                    alt="SAP at the center connected visually with CRM, HR, Finance, Cloud, and Supply Chain systems"
+                  <ModuleImage
+                    src="/images/module-details/payment-terminal.webp"
+                    alt="payment terminal"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>
@@ -753,9 +754,9 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
-                  <img
-                    src="/images/module-sections/workplace-collaboration.webp"
-                    alt="Colleagues reviewing an operational process at a desk"
+                  <ModuleImage
+                    src="/images/module-photos/department-review.webp"
+                    alt="Two Indian department leads reviewing plain printed reports at an ordinary office table"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>
@@ -1028,9 +1029,9 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-xl bg-slate-50 dark:bg-[#0A1424] group">
                 <div className="p-2">
-                  <img
-                    src="/images/module-sections/cloud-migration.webp"
-                    alt="Engineers working with server hardware during a migration"
+                  <ModuleImage
+                    src="/images/module-photos/private-rack-aisle.webp"
+                    alt="An engineer walking through a server aisle"
                     className="w-full h-72 sm:h-84 lg:h-96 object-cover rounded-xl transition-transform duration-500 group-hover:scale-101"
                   />
                 </div>

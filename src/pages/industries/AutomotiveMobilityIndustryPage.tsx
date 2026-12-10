@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -118,7 +119,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-01',
       title: 'Tier-1 JIT / JIS Broadcast Sequencing',
       description: 'End-to-end EDI 862 processing with automated line-side broadcast sequencing for zero-stop delivery to automotive OEM assembly plants.',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-card-photos/project-notes.webp',
       highlights: ['JIT / JIS Broadcast Sync', 'EDI 850/862 Automation', 'Line-Side Sequencing']
     },
     {
@@ -128,7 +129,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-02',
       title: 'Connected EV Battery Pack Assembly & Passports',
       description: 'High-voltage safety testing, cell-level traceability, thermal paste dispensing inspection, and automated EU Battery Passport logging.',
-      image: '/images/module-heroes/automotive.webp',
+      image: '/images/module-photos/assembly-inspection.webp',
       highlights: ['Cell-Level Serialization', 'Battery Passport Compliance', 'Thermal Testing Logs']
     },
     {
@@ -138,7 +139,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-03',
       title: 'Smart Chassis & Powertrain MES Cockpit',
       description: 'Touchscreen operator terminals with interactive 3D assembly models, automated tool calibration, and inline machine vision QA checks.',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/module-sections/renewable-maintenance.webp',
       highlights: ['Digital Work Instructions', 'Torque Gun Telemetry', 'Inline Vision Inspection']
     },
     {
@@ -148,7 +149,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
       tag: 'AUTO-04',
       title: 'Automotive Multi-Tier Supplier EDI Hub',
       description: 'Consolidating Tier-2 supplier release schedules, kanban triggers, and electronic advanced shipping notices (ASN 856).',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-photos/plant-supervision.webp',
       highlights: ['ASN 856 Ingestion', 'Dynamic Supplier Kanban', 'Shortage Early-Warning']
     },
     {
@@ -415,7 +416,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
             </div>
 
             <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-300 shadow-md bg-slate-900 min-h-[320px]">
-              <img 
+              <ModuleImage
                 src="/images/module-sections/warehouse-controls.webp"
                 alt="Warehouse staff using a handheld scanner to check a shipment"
                 className="w-full h-full object-cover"
@@ -596,12 +597,10 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
                   >
                     {/* 1. Top Image Portion */}
                     <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
-                        onError={(e) => {
-                          e.currentTarget.src = 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80';
-                        }}
+                        fallbackSrc="/images/module-details/training-workshop.webp"
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 
                       />
                       <div className="absolute inset-0 bg-slate-950/10 group-hover:bg-transparent transition-colors pointer-events-none" />

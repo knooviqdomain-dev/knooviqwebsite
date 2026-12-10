@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -1295,9 +1296,9 @@ export const ContinuousImprovementPage: React.FC<ContinuousImprovementPageProps>
               {/* Left Column: Visual Diagnostic Chamber (Image 4) */}
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-xl overflow-hidden border border-slate-700 bg-slate-950 group">
-                  <img
-                    src="/images/module-sections/factory-inspection.webp"
-                    alt="A quality engineer inspecting factory machinery"
+                  <ModuleImage
+                    src="/images/module-localized/manufacturing-inspection-bench.webp"
+                    alt="A worker inspecting a metal component using calipers on a busy but tidy factory workbench"
                     className="w-full h-[240px] sm:h-[280px] object-cover object-center transform group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />

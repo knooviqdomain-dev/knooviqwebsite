@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -505,8 +506,8 @@ export const DataGovernancePage: React.FC<DataGovernancePageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping on Data Governance & Active Policy Fabric */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/data-governance.webp"
-            alt="A team reviewing audit records at a meeting table"
+            src="/images/module-photos/department-review.webp"
+            alt="Two Indian department leads reviewing plain printed reports at an ordinary office table"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -541,8 +542,8 @@ export const DataGovernancePage: React.FC<DataGovernancePageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-governance.webp"
-                alt="A team reviewing audit records at a meeting table"
+                src="/images/module-photos/department-review.webp"
+                alt="Two Indian department leads reviewing plain printed reports at an ordinary office table"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -653,9 +654,9 @@ export const DataGovernancePage: React.FC<DataGovernancePageProps> = ({
                 className="relative rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-96 sm:h-[440px] lg:h-[490px] w-full cursor-pointer"
               >
                 {/* IMAGE 3: Full box fit, no frame */}
-                <img
-                  src="/images/module-sections/cyber-governance.webp"
-                  alt="Colleagues reviewing security and access controls"
+                <ModuleImage
+                  src="/images/module-heroes/data-governance.webp"
+                  alt="A team reviewing audit records at a meeting table"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 
@@ -1096,9 +1097,9 @@ export const DataGovernancePage: React.FC<DataGovernancePageProps> = ({
                 
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
-                  <img
-                    src="/images/module-sections/cyber-governance.webp"
-                    alt="Colleagues reviewing security and access controls"
+                  <ModuleImage
+                    src="/images/module-photos/blueprint-markup.webp"
+                    alt="Colleagues reviewing a printed plan on a meeting table"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

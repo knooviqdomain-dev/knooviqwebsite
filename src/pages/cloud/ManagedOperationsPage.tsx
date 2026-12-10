@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -55,7 +56,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Infrastructure Operations & 24/7 NOC',
       badge: '24×7×365 NOC',
       subtitle: 'Proactive round-the-clock infrastructure monitoring, automated OS patching, and hardware capacity management.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-localized/managed-support-work.webp',
       subParts: [
         {
           name: '24x7x365 Global Network Operations Center (NOC)',
@@ -84,7 +85,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'IT Service Management (ITSM ITIL v4)',
       badge: 'ITIL v4 ALIGNED',
       subtitle: 'Enterprise service desk, ServiceNow integration, automated service catalog, and SLA compliance.',
-      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-photos/service-coordination.webp',
       subParts: [
         {
           name: 'Enterprise Service Desk (Tier-1 to Tier-3)',
@@ -113,7 +114,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Incident Management & War-Room Orchestration',
       badge: '15-MIN MTTR',
       subtitle: 'Rapid incident triage, automated P1/P2 executive war-rooms, and real-time stakeholder communication.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-photos/customer-roundtable.webp',
       subParts: [
         {
           name: 'Automated P1/P2 War-Room Mobilization',
@@ -142,7 +143,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Problem Management & Root Cause Analysis (RCA)',
       badge: 'ZERO RECURRENCE',
       subtitle: 'Eliminating recurring incidents through systematic 5-Whys, Ishikawa fishbone diagrams, and preventive actions.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80',
+      image: '/images/module-photos/department-review.webp',
       subParts: [
         {
           name: 'Systematic Root Cause Analysis (RCA) Methodology',
@@ -171,7 +172,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Change Advisory Board (CAB) & Change Management',
       badge: 'CHANGE RISK CONTROL',
       subtitle: 'Minimizing change-related incidents with risk scoring, impact simulation, and automated standard change approvals.',
-      image: '/images/module-heroes/software-engineering.webp',
+      image: '/images/module-photos/operations-report-review.webp',
       subParts: [
         {
           name: 'Automated Change Risk Scoring & Simulation',
@@ -321,7 +322,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
         secondaryCtaText="Consult Operations Lead"
         secondaryCtaAction={() => onOpenContact && onOpenContact('Managed Operations & ITSM')}
         currentPage="IT Operations & Managed Operations"
-        heroImage="/images/module-heroes/it-operations.webp"
+        heroImage="/images/module-photos/desktop-customer-support.webp"
         stats={[
           { label: "NOC Coverage", value: "24x7x365", subtext: "Follow-The-Sun Ops" },
           { label: "Target MTTR", value: "<15 Mins", subtext: "P1 Incident Resolution" },
@@ -389,7 +390,7 @@ export const ManagedOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact 
               </div>
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-lg aspect-video">
-                  <img
+                  <ModuleImage
                     src={managedOpsPillars[activeTab].image}
                     alt={managedOpsPillars[activeTab].title}
                     className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"

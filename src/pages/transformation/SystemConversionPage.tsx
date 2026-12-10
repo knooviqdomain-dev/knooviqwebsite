@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -412,8 +413,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-photos/systems-laptop.webp"
+            alt="A systems engineer working on a laptop beside technical equipment"
             className="w-full h-full object-cover object-top lg:object-[80%_top] brightness-105 contrast-105 select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -479,8 +480,8 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/it-operations.webp"
-                  alt="IT staff monitoring systems at an operations desk"
+                  src="/images/module-photos/systems-laptop.webp"
+                  alt="A systems engineer working on a laptop beside technical equipment"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -580,9 +581,9 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
                 </div>
 
                 <div className="relative p-2.5 bg-[#060D1A]">
-                  <img
-                    src="/images/module-sections/cloud-migration.webp"
-                    alt="Engineers working with server hardware during a migration"
+                  <ModuleImage
+                    src="/images/module-localized/hybrid-architecture-work.webp"
+                    alt="An engineer with a laptop in a real small enterprise server room, checking a rack and physical network patch panel"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none rounded-2xl" />
@@ -952,9 +953,9 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
                 </div>
 
                 <div className="p-2.5 bg-[#060D1A]">
-                  <img
-                    src="/images/module-sections/cloud-migration.webp"
-                    alt="Engineers working with server hardware during a migration"
+                  <ModuleImage
+                    src="/images/module-card-photos/backup-team.webp"
+                    alt="An infrastructure team verifying storage and backup equipment in a standard data center, one colleague holding a printed checklist"
                     className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
@@ -1036,9 +1037,9 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
             </div>
 
             <div className="relative p-2.5 bg-[#060D1A]">
-              <img
-                src="/images/module-sections/cloud-migration.webp"
-                alt="Engineers working with server hardware during a migration"
+              <ModuleImage
+                src="/images/migration_conversion_clean.jpg"
+                alt="An aisle in a server facility"
                 className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[420px] object-contain sm:object-cover rounded-2xl border border-slate-800 bg-slate-950 transition-transform duration-700 group-hover:scale-102"
               />
             </div>

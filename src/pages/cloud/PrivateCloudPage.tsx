@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -128,9 +129,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Dynamic resource allocation and reservation policies',
         'Co-location and enterprise datacenter capacity planning'
       ],
-      image: '/images/module-sections/cloud-provisioning.webp',
+      image: '/images/module-photos/rack-operations-review.webp',
       imageAlt:
-        'A technician moving server hardware into position',
+        'Two technicians reviewing a laptop in a server aisle',
       badge: 'DEDICATED HARDWARE FABRIC',
       imageLeft: true
     },
@@ -180,9 +181,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Non-disruptive disaster recovery testing and validation',
         'Data lifecycle management and retention compliance'
       ],
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-card-photos/backup-team.webp',
       imageAlt:
-        'A technician checking equipment inside a data center',
+        'An infrastructure team verifying storage and backup equipment in a standard data center, one colleague holding a printed checklist',
       badge: 'CONTINUOUS REPLICATION & DR',
       imageLeft: true
     },
@@ -206,9 +207,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Live workload migration and host maintenance without downtime',
         'Automated catalog provisioning and multi-tenant self-service'
       ],
-      image: '/images/module-sections/cloud-migration.webp',
+      image: '/images/module-card-photos/service-restoration.webp',
       imageAlt:
-        'Engineers working with server hardware during a migration',
+        'A service engineer testing a routine recovery procedure on a physical server console in a practical technical room',
       badge: 'VIRTUALIZATION & ORCHESTRATION',
       imageLeft: false
     },
@@ -232,9 +233,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Declarative GitOps and Terraform configuration synchronization',
         'Workload portability assessment and burst capacity governance'
       ],
-      image: '/images/module-sections/cloud-architecture.webp',
+      image: '/images/module-card-photos/monitoring-review.webp',
       imageAlt:
-        'Cloud architects reviewing plans next to server equipment',
+        'Two operations specialists reviewing standard service alerts on normal monitors at a real network operations desk',
       badge: 'HYBRID CLOUD ORCHESTRATION',
       imageLeft: true
     },
@@ -258,9 +259,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Capacity trend forecasting and hardware refresh planning',
         'Platform modernization and hyperconverged infrastructure migration'
       ],
-      image: '/images/module-sections/cloud-capacity.webp',
+      image: '/images/module-card-photos/rack-inspection.webp',
       imageAlt:
-        'A technician checking equipment inside a data center',
+        'A technician inspecting equipment in an ordinary bright server aisle, wide documentary composition',
       badge: 'DAY-2 SRE OPERATIONS',
       imageLeft: false
     }
@@ -442,8 +443,8 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         {/* Full-Bleed Enterprise Background Image */}
         <div className="absolute inset-0 z-0 group/hero pointer-events-none">
           <img 
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-photos/server-controls.webp"
+            alt="Close detailed shot of ordinary rack-mounted console with a technicians hand adjusting a connection, neutral white-blue ambient light"
             className="w-full h-full object-cover object-center md:object-[82%_center] transition-transform duration-1000 ease-out group-hover/hero:scale-102 filter brightness-[0.9] contrast-105"
             loading="eager"
           />
@@ -477,8 +478,8 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img 
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-photos/server-controls.webp"
+                alt="Close detailed shot of ordinary rack-mounted console with a technicians hand adjusting a connection, neutral white-blue ambient light"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -650,7 +651,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
                   <div className="group relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 transition-all">
                     {/* Fixed High-DPI Aspect Ratio Container */}
                     <div className="relative aspect-auto lg:aspect-[16/10] w-full overflow-hidden bg-slate-950 flex items-center justify-center">
-                      <img
+                      <ModuleImage
                         src={service.image}
                         alt={service.imageAlt}
                         className="w-full h-auto lg:h-full object-contain lg:object-cover transform group-hover:scale-105 transition-transform duration-700 filter brightness-95 contrast-105 block"
@@ -1014,7 +1015,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
 
             {/* Modal Image */}
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-3 sm:p-6 min-h-[350px]">
-              <img
+              <ModuleImage
                 src={lightboxImage.url}
                 alt={lightboxImage.title}
                 className="max-w-full max-h-[76vh] object-contain rounded-xl shadow-2xl border border-white/5"

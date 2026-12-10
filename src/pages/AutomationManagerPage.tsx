@@ -294,8 +294,8 @@ export const AutomationManagerPage: React.FC<AutomationManagerPageProps> = ({ on
                   
                   {/* High-Resolution Dedicated Hero Visual */}
                   <img
-                    src="/images/module-heroes/it-operations.webp"
-                    alt="IT staff monitoring systems at an operations desk"
+                    src="/images/module-photos/spreadsheets-and-notes.webp"
+                    alt="An analyst checking a spreadsheet and printed notes"
                     className="w-full h-full object-cover object-center select-none group-hover:scale-[1.02] transition-transform duration-700"
                   />
 

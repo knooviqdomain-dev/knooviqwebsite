@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -437,8 +438,8 @@ export const DataArchitecturePage: React.FC<DataArchitecturePageProps> = ({
         {/* Dynamic Background Image with subtle Ken Burns breathing animation (IMAGE 1 OF 3) */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <motion.img
-            src="/images/module-heroes/cloud-infrastructure.webp"
-            alt="A technician inspecting server racks in a data center"
+            src="/images/module-sections/cloud-architecture.webp"
+            alt="Cloud architects reviewing plans next to server equipment"
             className="w-full h-full object-cover object-bottom select-none contrast-[1.02]"
             style={{ transformOrigin: 'bottom center', imageRendering: '-webkit-optimize-contrast' }}
             initial={{ scale: 1 }}
@@ -484,8 +485,8 @@ export const DataArchitecturePage: React.FC<DataArchitecturePageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/cloud-infrastructure.webp"
-                alt="A technician inspecting server racks in a data center"
+                src="/images/module-sections/cloud-architecture.webp"
+                alt="Cloud architects reviewing plans next to server equipment"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -614,9 +615,9 @@ export const DataArchitecturePage: React.FC<DataArchitecturePageProps> = ({
                 title="Click image to advance to next architecture step"
               >
                 {/* IMAGE 2 */}
-                <img
-                  src="/images/module-sections/data-workflow.webp"
-                  alt="Data engineers reviewing a workflow at their workstations"
+                <ModuleImage
+                  src="/images/module-heroes/automation.webp"
+                  alt="Operations staff reviewing paperwork beside a document scanner"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1047,9 +1048,9 @@ export const DataArchitecturePage: React.FC<DataArchitecturePageProps> = ({
 
                 {/* Blueprint Image (IMAGE 3) */}
                 <div className="lg:col-span-8 overflow-hidden rounded-2xl border-2 border-slate-300 relative group shadow-lg bg-slate-900 h-[380px] sm:h-[460px] lg:h-[500px] w-full">
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-photos/engineer-pairing.webp"
+                    alt="Two engineers reviewing code at a desk"
                     className="w-full h-full object-cover object-center rounded-2xl transform transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />

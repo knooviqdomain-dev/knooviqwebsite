@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -269,8 +270,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/software-testing-session.webp"
+            alt="Two coworkers reviewing an application on a monitor"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -309,8 +310,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/software-testing-session.webp"
+                alt="Two coworkers reviewing an application on a monitor"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -503,9 +504,9 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               {/* Right Column: Architectural Image Showcase */}
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-square group">
-                  <img
-                    src="/images/module-sections/service-desk.webp"
-                    alt="IT support staff working at a service desk"
+                  <ModuleImage
+                    src="/images/module-card-photos/support-ticket-check.webp"
+                    alt="An IT employee with a headset discussing a support ticket with a colleague by a normal display"
                     className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -531,9 +532,9 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               {/* Left Column: Technical Observability Image */}
               <div className="lg:col-span-5 order-2 lg:order-1 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] sm:aspect-video lg:aspect-[4/3] group">
-                  <img
-                    src="/images/module-sections/cyber-monitoring.webp"
-                    alt="Security analysts working at an operations center"
+                  <ModuleImage
+                    src="/images/module-sections/access-management.webp"
+                    alt="An employee tapping an ID card at an office entrance"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -622,7 +623,7 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               {/* Infrastructure Visual */}
               <div className="lg:col-span-5">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] sm:aspect-video lg:aspect-[4/3] group">
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/cloud-capacity.webp"
                     alt="A technician checking equipment inside a data center"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -756,9 +757,9 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               {/* Right Column: High-Availability Visual */}
               <div className="lg:col-span-5 space-y-4">
                 <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-square group">
-                  <img
-                    src="/images/module-sections/cloud-capacity.webp"
-                    alt="A technician checking equipment inside a data center"
+                  <ModuleImage
+                    src="/images/module-card-photos/server-room-check.webp"
+                    alt="A technician with a clipboard inspecting server racks in an evenly lit enterprise data center"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -953,9 +954,9 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
 
           {/* Refined Architectural Illustration Showcase */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[16/9] group">
-            <img
-              src="/images/module-sections/cloud-architecture.webp"
-              alt="Cloud architects reviewing plans next to server equipment"
+            <ModuleImage
+              src="/images/module-card-photos/cloud-capacity-review.webp"
+              alt="Engineers planning equipment expansion with real floor plans on a worktable beside server racks"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-102"
               loading="lazy"
             />
@@ -1147,8 +1148,8 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/software-testing-session.webp"
+                alt="Two coworkers reviewing an application on a monitor"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

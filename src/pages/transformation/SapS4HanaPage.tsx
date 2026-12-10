@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useSearchParams, Link } from 'react-router-dom';
@@ -128,9 +129,9 @@ interface TransformationContent {
 
 const DEFAULT_JOURNEY_IMAGES = [
   'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80',
-  'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80',
-  'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80',
-  'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
+  '/images/module-card-photos/document-scan-desk.webp',
+  '/images/module-card-photos/network-cabinet.webp',
+  '/images/module-localized/enterprise-ai-standup.webp'
 ];
 
 const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent> = {
@@ -140,7 +141,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'BUSINESS TRANSFORMATION',
     heroTitle: 'SAP S/4HANA Enterprise Transformation',
     heroSubtitle: 'Transform your business with intelligent, scalable and future-ready SAP solutions.',
-    heroImage: '/images/module-heroes/enterprise-erp.webp',
+    heroImage: '/images/module-photos/incident-workshop.webp',
     ctaText: 'Talk to an Expert',
 
     overviewHeading: 'Transform Your Enterprise',
@@ -258,7 +259,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'SAP PLATINUM PARTNER ECOSYSTEM • RISE & GROW METHODOLOGY',
     heroTitle: 'Next-Generation ERP Transformation',
     heroSubtitle: 'Modernize to an agile, clean-core digital backbone across modern deployment editions with pre-built industry accelerators, zero core modifications, and One Piece Flow delivery.',
-    heroImage: '/images/module-heroes/enterprise-erp.webp',
+    heroImage: '/images/module-photos/performance-conversation.webp',
     ctaText: 'Talk to an SAP Expert',
 
     overviewHeading: 'Modernize to an Autonomous, Clean-Core ERP Architecture',
@@ -404,21 +405,21 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
         title: 'Fit-to-Standard Blueprint',
         description: 'Interactive workshops mapping business requirements to standard cloud scopes and BTP extensions.',
         highlight: 'Standard Scope Mapping',
-        image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80'
+        image: '/images/module-card-photos/support-ticket-check.webp'
       },
       {
         num: '03',
         title: 'Execution & Cutover',
         description: 'Agile sprints, automated data migration, dual-run validation, and near-zero downtime cutover.',
         highlight: 'Dual-Run Sync & Cutover',
-        image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80'
+        image: '/images/module-card-photos/network-readiness.webp'
       },
       {
         num: '04',
         title: 'Hypercare & Scaling',
         description: '24/7 post-go-live stabilization, ongoing release governance, and continuous value realization.',
         highlight: 'Hypercare & Continuous AMS',
-        image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
+        image: '/images/module-sections/incident-response.webp'
       }
     ],
 
@@ -463,7 +464,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'ENTERPRISE DIGITAL TRANSFORMATION • BTP & AUTONOMOUS AI ECOSYSTEM',
     heroTitle: 'Enterprise Digital Transformation',
     heroSubtitle: 'Reimagine enterprise operations with autonomous AI agents, cloud-native SAP BTP architectures, and connected edge portals, transforming fragmented workflows into an agile, predictive digital enterprise.',
-    heroImage: '/images/module-heroes/business-planning.webp',
+    heroImage: '/images/module-photos/quick-huddle.webp',
     ctaText: 'Talk to a Digital Expert',
 
     overviewHeading: 'Power the Intelligent Enterprise',
@@ -581,7 +582,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     categoryTag: 'SAP PLATINUM PARTNER ECOSYSTEM • BUSINESS TRANSFORMATION AS A SERVICE',
     heroTitle: 'RISE with SAP Transformation',
     heroSubtitle: 'A comprehensive, single-contract journey to the intelligent cloud, combining SAP S/4HANA Cloud, enterprise hyperscaler infrastructure, business process intelligence, and 24/7 managed services under one unified SLA.',
-    heroImage: '/images/module-heroes/cloud-infrastructure.webp',
+    heroImage: '/images/module-sections/cloud-provisioning.webp',
     ctaText: 'Talk to a RISE Expert',
 
     overviewHeading: 'Accelerate Cloud Agility with RISE',
@@ -836,8 +837,8 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
 
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
-          <img
-            src={currentData.heroImage || '/images/module-heroes/enterprise-erp.webp'}
+          <ModuleImage
+            src={currentData.heroImage || '/images/module-photos/resource-review.webp'}
             alt={currentData.heroTitle}
             className={`w-full h-full object-cover select-none brightness-105 contrast-[1.02] ${
               activeDomain === 'rise' 
@@ -898,8 +899,8 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
             {/* Mobile-Only Showcase Card (Hidden on Desktop, Visible on Phone/Tablet) */}
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
-                <img
-                  src={currentData.heroImage || '/images/module-heroes/enterprise-erp.webp'}
+                <ModuleImage
+                  src={currentData.heroImage || '/images/module-photos/resource-review.webp'}
                   alt={currentData.heroTitle}
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"

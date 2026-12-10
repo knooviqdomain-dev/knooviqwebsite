@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -187,7 +188,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Contract Ingestion',
       desc: 'Digital capture of complex rights matrices defining territory, language, platform exclusivity, and holdback restrictions in S/4HANA Rights.',
       tech: 'S/4HANA Rights & Royalty',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-photos/consultants-review.webp',
       icon: Film
     },
     {
@@ -205,7 +206,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'High-Volume Rating',
       desc: 'Scalable cloud ingestion of billions of pay-per-view, SVOD play events, and ad impressions into high-speed SAP BRIM rating queues.',
       tech: 'SAP BRIM Convergent Mediation',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-photos/enterprise-analysis-desk.webp',
       icon: Tv
     },
     {
@@ -214,7 +215,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Algorithmic Precision',
       desc: 'Automated tiered participant payout calculations complying with SAG-AFTRA, WGA, and international rights collection societies.',
       tech: 'SAP BRIM Convergent Invoicing',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/planning-conversation.webp',
       icon: Receipt
     },
     {
@@ -223,7 +224,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'IFRS 15 Recognition',
       desc: 'Programmatic ad impression matching against advertiser insertion orders with automated revenue recognition and agency rebates.',
       tech: 'S/4HANA Revenue Accounting',
-      image: '/images/module-heroes/business-planning.webp',
+      image: '/images/module-photos/process-discovery.webp',
       icon: DollarSign
     },
     {
@@ -232,7 +233,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       sublabel: 'Transparent Reporting',
       desc: 'Automated self-service digital portal delivery of transparent net profit statements to creators, actors, and financial co-producers.',
       tech: 'SAP BTP Portal Services',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/helpdesk-collaboration.webp',
       icon: FileText
     }
   ];
@@ -267,7 +268,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Model complex territorial rights, platform exclusivity, language holdbacks, and distribution windows with automated availability checks.',
-      image: '/images/module-sections/cyber-governance.webp',
+      image: '/images/module-photos/planning-briefing.webp',
       highlights: ['Territory Matrix', 'Exclusivity Windows', 'Holdback Logic'],
       icon: Film
     },
@@ -277,7 +278,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Real-time catalog exploitation queries allowing international sales agents to instantly identify and license unexploited content titles.',
-      image: '/images/module-heroes/media.webp',
+      image: '/images/module-heroes/field-sales.webp',
       highlights: ['Instant Avails Query', 'Unexploited Windows', 'Contract Modeling'],
       icon: Video
     },
@@ -287,7 +288,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'RIGHTS',
       categoryLabel: 'Rights & Licensing',
       description: 'Secure, audit-proof digital statement distribution for talent, directors, and financial investors with detailed accounting breakdown.',
-      image: '/images/module-sections/workplace-collaboration.webp',
+      image: '/images/module-photos/vendor-review.webp',
       highlights: ['Net Profit Statements', 'Audit Transparency', 'Talent Self-Service'],
       icon: FileText
     },
@@ -307,7 +308,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'PRODUCTION',
       categoryLabel: 'Production & Studios',
       description: 'Manage crew timesheets, location catering purchase orders, equipment rentals, and state tax credit expenditure tracking.',
-      image: '/images/module-heroes/media.webp',
+      image: '/images/module-heroes/medical-lab.webp',
       highlights: ['Location Spend', 'State Tax Credits', 'Crew Timecards'],
       icon: Building2
     },
@@ -317,7 +318,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'PRODUCTION',
       categoryLabel: 'Production & Studios',
       description: 'Harmonize digital master video files, localized subtitles, and promotional artwork directly with enterprise rights availability windows.',
-      image: '/images/module-heroes/media.webp',
+      image: '/images/module-heroes/construction.webp',
       highlights: ['DAM Integration', 'Metadata Catalog', 'Delivery Tracking'],
       icon: PackageCheck
     },
@@ -327,7 +328,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Ingest and rate billions of subscriber play sessions, SVOD recurring cycles, and transaction-based video on demand (TVOD) events.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-photos/handheld-testing.webp',
       highlights: ['BRIM Rating Engine', 'SVOD Subscriptions', 'Billion-Event Scale'],
       icon: Tv
     },
@@ -337,7 +338,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Complex calculation rules for SAG-AFTRA, DGA, WGA, and international guild residuals with automated electronic payment dispatch.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-heroes/finance.webp',
       highlights: ['SAG/WGA Rule Engine', 'Residual Waterfall', 'Audit Defense'],
       icon: Receipt
     },
@@ -347,7 +348,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
       category: 'REVENUE',
       categoryLabel: 'Revenue & Royalties',
       description: 'Reconcile broadcast logs and programmatic ad impressions with advertiser contracts, managing make-goods and multi-currency billing.',
-      image: '/images/module-heroes/media.webp',
+      image: '/images/journey/fresh_s2_warehouse_boxes.jpg',
       highlights: ['Ad Impression Match', 'Agency Rebates', 'IFRS 15 Compliance'],
       icon: DollarSign
     }
@@ -693,7 +694,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   key={journeySteps[activeJourneyStep].id}
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
@@ -1259,7 +1260,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
                   >
                     {/* 1. Top Image Banner - 50% Pure Photo (Covers Full Box, 100% Uncut) */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

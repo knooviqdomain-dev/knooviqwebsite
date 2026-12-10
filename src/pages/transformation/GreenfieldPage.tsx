@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -97,8 +98,8 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img
-            src="/images/module-heroes/business-planning.webp"
-            alt="Colleagues reviewing demand charts in a planning meeting"
+            src="/images/module-photos/office-knowledge-transfer.webp"
+            alt="Two colleagues comparing notes beside a laptop"
             className="w-full h-full object-cover object-top lg:object-[80%_top] brightness-105 contrast-105 select-none"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -164,8 +165,8 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/business-planning.webp"
-                  alt="Colleagues reviewing demand charts in a planning meeting"
+                  src="/images/module-photos/office-knowledge-transfer.webp"
+                  alt="Two colleagues comparing notes beside a laptop"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -237,9 +238,9 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
 
                 <div className="relative p-2.5 bg-slate-950">
                   <div className="relative overflow-hidden rounded-2xl border border-slate-800 bg-[#06101E] flex items-center justify-center">
-                    <img
-                      src="/images/module-heroes/enterprise-erp.webp"
-                      alt="An implementation team reviewing a workflow in an office"
+                    <ModuleImage
+                      src="/images/module-photos/planning-briefing.webp"
+                      alt="A consultant reviewing a printed implementation plan with two colleagues in an Indian office with a large window"
                       className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-96 lg:h-[400px] object-contain transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
@@ -507,13 +508,21 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
                   <span className="text-cyan-400 font-mono text-[11px]">SAP BTP Integrated</span>
                 </div>
 
-                <div className="p-3 bg-[#060D1A]">
-                  <img
-                    src="/images/rise_sap_architecture.png"
-                    alt="SAP Greenfield Cloud ERP Architecture"
-                    className="w-full h-auto aspect-[16/10] sm:aspect-auto sm:h-80 object-contain rounded-2xl border border-slate-800 bg-slate-950"
-                  />
-                </div>
+                <ol aria-label="Greenfield Cloud ERP architecture" className="space-y-3 bg-[#060D1A] p-4 sm:p-6">
+                  {[
+                    { icon: Database, name: 'Data migration and setup', tools: 'Migration Cockpit and Central Business Configuration' },
+                    { icon: Cloud, name: 'SAP S/4HANA Cloud', tools: 'Standard processes and the ERP core' },
+                    { icon: Network, name: 'Extensions and operations', tools: 'SAP BTP and SAP Cloud ALM' },
+                  ].map(({ icon: Icon, name, tools }) => (
+                    <li key={name} className="flex items-center gap-3 rounded-xl border border-slate-700 bg-slate-900/80 px-3 py-3 sm:px-4">
+                      <Icon aria-hidden="true" className="h-5 w-5 shrink-0 text-cyan-300" />
+                      <div>
+                        <p className="text-sm font-semibold text-white">{name}</p>
+                        <p className="mt-0.5 text-xs text-slate-300">{tools}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
 
                 <div className="px-5 py-3 bg-[#081220] border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
                   <span>Standard Cloud Editions</span>

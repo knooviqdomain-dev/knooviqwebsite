@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -189,7 +190,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Subsurface Assets',
       desc: 'Serial number level tracking of rotary steerable systems and MWD pulser units, calculating cumulative rotating hours and downhole shock degradation.',
       tech: 'SAP EAM Equipment Serialization',
-      image: '/images/module-sections/factory-inspection.webp',
+      image: '/images/journey/fresh_s4_freight_transit.jpg',
       icon: Gauge
     },
     {
@@ -225,7 +226,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Revenue Recognition',
       desc: 'Instant translation of signed wellsite e-tickets into approved customer invoices based on complex Master Services Agreement (MSA) pricing schedules.',
       tech: 'SAP S/4HANA Sales & Billing',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/planning-table.webp',
       icon: RefreshCw
     }
   ];
@@ -317,7 +318,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'OFS-02',
       title: 'Downhole Motor & MWD Serialization Tracker',
       description: 'End-to-end serialized life tracking for mud motors, rotary steerables, and drill bits, tracking downhole rotating hours and shock telemetry.',
-      image: '/images/module-heroes/oil-gas.webp',
+      image: '/images/exim-operations-jnpt.jpg',
       highlights: ['Rotating Hour Accumulation Logs', 'Magnetic Particle NDT Inspection', 'Fatigue-Based Workshop Teardowns']
     },
     {
@@ -347,7 +348,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'OFS-05',
       title: 'Master Service Agreement (MSA) Price Books',
       description: 'Multi-customer price book engine managing rig day-rates, directional drilling hourly charges, mud chemical markups, and standby fees.',
-      image: '/images/module-details/financial-review.webp',
+      image: '/images/module-sections/finance-operations.webp',
       highlights: ['Customer-Specific Contract Rates', 'Automated Standby & NPT Billing', 'Universal Ledger Reconciliation']
     },
     {
@@ -699,7 +700,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             <div className="lg:col-span-6 space-y-3.5">
               <div className="rounded-2xl overflow-hidden shadow-md bg-slate-950 border border-slate-800/80">
                 <div className="relative aspect-[16/9] w-full bg-slate-950 overflow-hidden">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover object-center"
@@ -1235,7 +1236,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover object-center"

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -218,8 +219,8 @@ export const ForecastingAndPlanningPage: React.FC<ForecastingAndPlanningPageProp
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/business-planning.webp"
-            alt="Colleagues reviewing demand charts in a planning meeting"
+            src="/images/module-photos/planning-table.webp"
+            alt="Operations planners reviewing sticky notes and index cards on a real wood table, overhead editorial view"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center select-none contrast-[1.02]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -260,8 +261,8 @@ export const ForecastingAndPlanningPage: React.FC<ForecastingAndPlanningPageProp
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/business-planning.webp"
-                alt="Colleagues reviewing demand charts in a planning meeting"
+                src="/images/module-photos/planning-table.webp"
+                alt="Operations planners reviewing sticky notes and index cards on a real wood table, overhead editorial view"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -393,9 +394,9 @@ export const ForecastingAndPlanningPage: React.FC<ForecastingAndPlanningPageProp
             {/* Right Column: Visual Dashboard Screen */}
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl border border-slate-200 shadow-xl overflow-hidden group aspect-[16/10] sm:aspect-none h-auto sm:h-[440px] w-full bg-slate-900 flex items-center justify-center">
-                <img
-                  src="/images/module-sections/cloud-networking.webp"
-                  alt="Technicians checking fiber connections in a server rack"
+                <ModuleImage
+                  src="/images/module-photos/server-controls.webp"
+                  alt="Close detailed shot of ordinary rack-mounted console with a technicians hand adjusting a connection, neutral white-blue ambient light"
                   className="w-full h-auto sm:h-full object-contain sm:object-cover sm:object-center transition-transform duration-700 group-hover:scale-105 block"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
@@ -634,9 +635,9 @@ export const ForecastingAndPlanningPage: React.FC<ForecastingAndPlanningPageProp
           {activeTab === 'architecture' && (
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
-                <img
-                  src="/images/module-sections/data-workflow.webp"
-                  alt="Data engineers reviewing a workflow at their workstations"
+                <ModuleImage
+                  src="/images/module-photos/engineer-pairing.webp"
+                  alt="Two engineers reviewing code at a desk"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"
                 />
               </div>
@@ -781,8 +782,8 @@ export const ForecastingAndPlanningPage: React.FC<ForecastingAndPlanningPageProp
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/business-planning.webp"
-                alt="Colleagues reviewing demand charts in a planning meeting"
+                src="/images/module-photos/planning-table.webp"
+                alt="Operations planners reviewing sticky notes and index cards on a real wood table, overhead editorial view"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

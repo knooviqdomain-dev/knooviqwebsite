@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -709,9 +710,9 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
             {/* Right Column: Deep-Dive Visual Card (2nd Image) + Step Switcher */}
             <div className="lg:col-span-6 space-y-3.5">
               <div className="relative h-80 sm:h-96 lg:h-[430px] w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group">
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-localized/planning-analytics-table.webp"
+                  alt="An analyst with a printed chart next to a conventional monitor in a bright office, shown at a natural angle"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent pointer-events-none" />
@@ -1049,9 +1050,9 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
           <div className="rounded-3xl overflow-hidden border-2 border-slate-200 bg-slate-950 shadow-xl relative group">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
               <div className="lg:col-span-7 relative w-full aspect-[16/9] sm:aspect-auto sm:h-80 lg:h-96 overflow-hidden bg-slate-950 flex items-center justify-center">
-                <img
-                  src="/images/module-sections/enterprise-machine-learning.webp"
-                  alt="An engineer and an analyst reviewing model results at a computer"
+                <ModuleImage
+                  src="/images/module-localized/integration-lab-team.webp"
+                  alt="Two software engineers examining a real integration test device at an ordinary computer station"
                   className="w-full h-full object-contain sm:object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-slate-950/90 hidden lg:block pointer-events-none" />
@@ -1311,9 +1312,9 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
               {/* Left Column: Visual AI Document Scan (Single Fixed 3rd Image - Compact & Balanced Height) */}
               <div className="lg:col-span-4 relative rounded-xl overflow-hidden border border-cyan-400/40 bg-[#061124] shadow-xl group flex flex-col items-center justify-center p-2.5 sm:p-3 min-h-[240px] sm:min-h-[280px] lg:min-h-[320px]">
                 <div className="relative w-full h-full flex items-center justify-center overflow-hidden rounded-lg">
-                  <img
-                    src="/images/module-sections/enterprise-machine-learning.webp"
-                    alt="An engineer and an analyst reviewing model results at a computer"
+                  <ModuleImage
+                    src="/images/module-photos/data-validation.webp"
+                    alt="A quality analyst in a white shirt checking a physical printout against a computer near an ordinary office window"
                     className="w-full h-auto max-h-[280px] sm:max-h-[310px] object-contain rounded-lg drop-shadow-md transform transition-transform duration-700 group-hover:scale-[1.02] filter brightness-105 contrast-105"
                   />
                   <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-slate-950/85 backdrop-blur-md border border-cyan-400/50 text-[10px] font-mono font-bold text-cyan-300 flex items-center gap-1.5 z-10 shadow-sm pointer-events-none">

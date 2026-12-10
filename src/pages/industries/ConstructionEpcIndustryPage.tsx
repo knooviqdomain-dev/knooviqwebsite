@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -204,7 +205,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Work Award & Scope',
       tech: 'SAP Sourcing & Contracts',
       desc: 'Tendering and awarding specialized trade work packages with automated bill-of-quantities (BOQ) limits and retention withholding terms.',
-      image: '/images/module-heroes/business-advisory.webp',
+      image: '/images/module-photos/planning-notes.webp',
       icon: Workflow
     },
     {
@@ -213,7 +214,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Progress & Labor Muster',
       tech: 'BTP Mobile Field App',
       desc: 'Superintendents log daily work progress, concrete pour quantities, subcontractor manpower headcount, and plant hours from mobile devices.',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-photos/outbound-loading.webp',
       icon: HardHat
     },
     {
@@ -231,7 +232,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Client Progress Claim',
       tech: 'SAP Billing & Revenue (RAR)',
       desc: 'Generating certified AIA G702 / G703 contractor applications with automated retention deductions and percentage-of-completion ledger entries.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-details/billing-operations.webp',
       icon: BarChart3
     },
     {
@@ -240,7 +241,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       sublabel: 'Defect Liability Release',
       tech: 'SAP Financials Escrow',
       desc: 'Punchlist clearing, as-built drawing verification, and automated staged release of retention monies across the defect liability period.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-photos/close-review.webp',
       icon: Scale
     }
   ];
@@ -328,7 +329,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'SAP PS & RAR',
       title: 'Progressive AIA G702 / G703 Billing Suite',
       description: 'Automates customer progress applications, schedule of values (SOV) tracking, retention withholding, and IFRS 15 revenue recognition.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-card-photos/billing-records.webp',
       icon: FileCheck,
       highlights: ['Automated Schedule of Values (SOV)', 'Retention deduction calculation', 'IFRS 15 percentage-of-completion']
     },
@@ -338,7 +339,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'EVM INTELLIGENCE',
       title: 'Earned Value Management (EVM) Console',
       description: 'Live Cost Performance Index (CPI) and Schedule Performance Index (SPI) monitoring with predictive Estimate-at-Completion (EAC) forecasting.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-sections/change-management.webp',
       icon: TrendingUp,
       highlights: ['WBS baseline variance alerts', 'Estimate-at-Completion (EAC) models', 'Real-time project cash curve sync']
     },
@@ -368,7 +369,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       tag: 'PLANT HIRE',
       title: 'Heavy Equipment Telematics & Chargeouts',
       description: 'Streams live operating hours, idle time, and fuel telematics directly from excavators and cranes to calculate internal project plant charges.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-photos/electronics-bench-review.webp',
       icon: Truck,
       highlights: ['Automated equipment rate chargeout', 'Predictive maintenance dispatch', 'Fleet idle time minimization']
     },
@@ -665,7 +666,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               
               <div className="rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-lg relative overflow-hidden">
                 <div className="relative h-64 sm:h-72 rounded-xl overflow-hidden mb-4">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover"
@@ -1227,7 +1228,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

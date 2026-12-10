@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -342,7 +343,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Cold Chain & Logistics',
       description: 'Integrated IoT sensor monitoring logging temperature and humidity variations across warehouses and trucks.',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/cold-room-inventory.webp',
       highlights: ['Live Thermal Telemetry', 'Automatic Excursion Alerts', 'Proof-of-Temp Delivery'],
       icon: Thermometer
     },
@@ -352,7 +353,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Cold Chain & Logistics',
       description: 'High-density cold warehouse automation managing pallet flow, dock door staging, and blast chilling cycles.',
-      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-details/warehouse-distribution.webp',
       highlights: ['Blast Chiller Timing', 'Cross-Dock Refrigeration', 'Automated Pallet Shuttles'],
       icon: PackageCheck
     },
@@ -362,7 +363,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Cold Chain & Logistics',
       description: 'Grower portal managing seasonal harvest contracts, field weighbridge intake, and crop quality payouts.',
-      image: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80',
+      image: '/images/journey/stage2_staging.jpg',
       highlights: ['Weighbridge Direct Sync', 'Quality Deduction Matrices', 'Contract Grower Settlement'],
       icon: Truck
     },
@@ -372,7 +373,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'B2B order portal for restaurant chains and institutional caterers with contract pricing and standing orders.',
-      image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/account-review.webp',
       highlights: ['Recurring Order Automation', 'Tiered Foodservice Tariffs', 'Fill-Rate SLA Monitoring'],
       icon: Users
     },
@@ -382,7 +383,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Synchronized order booking across supermarkets with automated EDI advance ship notices.',
-      image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/grocery-replenishment.webp',
       highlights: ['Electronic ASN Generation', 'Pallet Barcode Harmonization', 'Direct Store Delivery (DSD)'],
       icon: Zap
     },
@@ -392,7 +393,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Predictive analytics balancing remaining shelf-life days against dynamic discount curves to maximize yield.',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-card-photos/database-team.webp',
       highlights: ['Yield Loss Prediction', 'Dynamic Markdown Triggers', 'SKU Freshness Analytics'],
       icon: Sparkles
     }
@@ -691,7 +692,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-64 sm:h-76 lg:h-80 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   style={{ objectPosition: (journeySteps[activeJourneyStep] as any).imagePosition || 'center' }}
@@ -1258,7 +1259,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
                   >
                     {/* Top Image Banner - 50% Height */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

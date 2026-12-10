@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -207,7 +208,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       sublabel: 'Pyrometallurgy',
       desc: 'Heat-by-heat ladling chemistry tracking, submerged arc furnace electrode consumption, and finished slab/billet serialization.',
       tech: 'SAP Digital Manufacturing (DMC)',
-      image: '/images/module-heroes/industrial-manufacturing.webp',
+      image: '/images/module-details/industrial-safety.webp',
       icon: Factory
     },
     {
@@ -216,7 +217,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       sublabel: 'Commercial Contracts',
       desc: 'Provisional invoicing based on discharge port dry weight certificates, LME quotation periods, and automated penalty deductions.',
       tech: 'SAP Commodity Management',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-localized/order-billing-review.webp',
       icon: FileText
     },
     {
@@ -337,7 +338,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       tag: 'MINE-04',
       title: 'Heavy Haul Truck & Shovel Predictive APM',
       description: 'Telematics integration analyzing engine oil pressure, suspension strut pressure, and wheel hub temperatures for ultra-class haul fleets.',
-      image: '/images/mining-metals/heavy_haul_truck_shovel_predictive_apm.jpg',
+      image: '/images/module-photos/consultants-review.webp',
       highlights: ['Wheel Motor Vibration Telemetry', 'Tire Pressure & Heat Analytics', 'Dynamic Shift Dispatch Integration']
     },
     {
@@ -347,7 +348,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       tag: 'MINE-05',
       title: 'Mineral Commodity Management & LME Pricing',
       description: 'Automates complex multi-month provisional pricing, assay penalty adjustments, and final commercial settlement invoicing for concentrates.',
-      image: '/images/module-heroes/mining.webp',
+      image: '/images/module-localized/manufacturing-inspection-bench.webp',
       highlights: ['LME & Shanghai Metal Pricing Feeds', 'Penalty Moisture & Deleterious Element Deductions', 'Automated Letters of Credit Sync']
     },
     {
@@ -699,7 +700,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
             <div className="lg:col-span-6 space-y-3.5">
               <div className="rounded-2xl overflow-hidden shadow-md bg-slate-950 border border-slate-800/80">
                 <div className="relative aspect-[16/9] w-full bg-slate-950 overflow-hidden">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover object-center"
@@ -1235,7 +1236,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover object-center"

@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -173,7 +174,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Review incident histories, identify repeated symptoms, recognize patterns, and group related incidents.',
       description:
         'Knooviq helps organizations analyze operational incident records across extended time windows. By aggregating error signatures, stack traces, and component tags, our approach identifies recurring failure modes that might otherwise be dismissed as isolated events, grouping them into prioritized problem investigations.',
-      image: '/images/module-sections/data-controls.webp',
+      image: '/images/module-card-photos/enterprise-planning.webp',
       points: [
         'Historical incident telemetry analysis to detect recurring error signatures and intermittent anomalies',
         'Clustering of related disruptions based on shared configuration items, infrastructure hosts, and software versions',
@@ -188,7 +189,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Examine technical evidence, application dependencies, configuration changes, and validate hypotheses.',
       description:
         'Effective problem investigation moves beyond assumption and intuition to follow empirical evidence. We guide teams through structured causal analysis, reviewing deployment diffs, database query executions, system resource saturation, and network latency to formulate and rigorously test hypotheses until the definitive cause is validated.',
-      image: '/images/module-sections/cyber-monitoring.webp',
+      image: '/images/module-card-photos/technical-shift.webp',
       points: [
         'Detailed timeline correlation matching incident symptoms against recent releases, patches, and configuration updates',
         'Dependency path inspection isolating upstream triggers from downstream cascading effects in distributed services',
@@ -203,7 +204,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Document confirmed findings, known errors, temporary workarounds, and diagnostic guidance.',
       description:
         'When an underlying defect requires an extensive code rewrite or third-party vendor patch, immediate permanent fix may not be possible. We help organizations establish a structured Known Error Database (KEDB) that documents proven workarounds and diagnostic shortcuts, enabling front-line support to resolve future occurrences swiftly.',
-      image: '/images/module-sections/data-workflow.webp',
+      image: '/images/module-card-photos/database-team.webp',
       points: [
         'Standardized Known Error Database (KEDB) entries linking symptoms, affected services, and verified workarounds',
         'Documented step-by-step relief procedures that first-response teams can execute safely without escalation',
@@ -218,7 +219,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Translate findings into configuration updates, code fixes, dependency improvements, and process changes.',
       description:
         'A root-cause finding is only as valuable as the corrective action it inspires. We work alongside development, infrastructure, and change enablement teams to translate problem insights into formal engineering tasks—such as code refactoring, database indexing, infrastructure scaling, or automated health probes.',
-      image: '/images/module-sections/enterprise-machine-learning.webp',
+      image: '/images/module-card-photos/document-scan-desk.webp',
       points: [
         'Translation of technical root causes into actionable engineering tickets, backlog items, and architectural requests',
         'Coordination with Change Management (CAB) to assess implementation risk and schedule non-disruptive deployments',
@@ -233,7 +234,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Record outcomes, review action status, validate results, and share lessons to improve future decisions.',
       description:
         'The final phase of problem management ensures that operational lessons are permanently embedded into organizational practices. We facilitate post-resolution reviews, track post-implementation stability, retire outdated temporary workarounds, and update enterprise architecture runbooks to ensure past failures are never repeated.',
-      image: '/images/module-sections/incident-response.webp',
+      image: '/images/module-photos/account-review.webp',
       points: [
         'Post-resolution monitoring to confirm that recurring incidents have ceased following corrective action deployment',
         'Formal problem closure reviews verifying that all associated incident records, tasks, and documentation are reconciled',
@@ -471,8 +472,8 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/software-engineering.webp"
-            alt="Software engineers collaborating at their workstations"
+            src="/images/module-photos/paired-debugging.webp"
+            alt="Two Indian software developers solving an issue together at a normal widescreen monitor, one pointing to the screen, desk photographed from behind"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -514,8 +515,8 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/paired-debugging.webp"
+                alt="Two Indian software developers solving an issue together at a normal widescreen monitor, one pointing to the screen, desk photographed from behind"
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -770,7 +771,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[0].image}
                         alt="Technical analysis visual showing recurring incident patterns and log clustering"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -794,7 +795,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[1].image}
                         alt="Sophisticated diagnostic illustration showing interconnected system components and causal fault path analysis"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -880,7 +881,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[2].image}
                         alt="Technical knowledge visualization showing documented known errors and support workarounds"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -904,7 +905,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 <div className="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[3].image}
                         alt="Engineering illustration showing corrective adjustments and component improvements within connected technical systems"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -990,7 +991,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 <div className="lg:col-span-6 flex flex-col justify-center">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-950 group flex flex-col">
                     <div className="w-full overflow-hidden bg-slate-950">
-                      <img
+                      <ModuleImage
                         src={capabilities[4].image}
                         alt="Technical review environment focused on engineering findings, documented actions, and operational learning"
                         className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.01]"
@@ -1174,9 +1175,9 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             {/* Left Column: Visual Architecture Illustration */}
             <div className="lg:col-span-5 space-y-6">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[4/3] group">
-                <img
-                  src="/images/module-sections/incident-response.webp"
-                  alt="An operations team coordinating an incident response"
+                <ModuleImage
+                  src="/images/module-localized/office-integration-planning.webp"
+                  alt="A small implementation team discussing an ordinary printed plan in a modern meeting room"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#070E1E] via-[#070E1E]/40 to-transparent pointer-events-none" />
@@ -1404,7 +1405,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
+          <ModuleImage
             src="/images/module-sections/incident-response.webp"
             alt="An operations team coordinating an incident response"
             className="w-full h-full object-cover"
@@ -1479,8 +1480,8 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/module-heroes/software-engineering.webp"
-                alt="Software engineers collaborating at their workstations"
+                src="/images/module-photos/paired-debugging.webp"
+                alt="Two Indian software developers solving an issue together at a normal widescreen monitor, one pointing to the screen, desk photographed from behind"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

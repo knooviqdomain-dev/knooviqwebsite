@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -543,8 +544,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/automation.webp"
-            alt="Operations staff reviewing paperwork beside a document scanner"
+            src="/images/module-photos/desktop-support-lead.webp"
+            alt="Two technical support staff discussing a routine request at a real office workstation"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-[1.08] contrast-[1.05]"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -585,8 +586,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full aspect-[16/10] rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/automation.webp"
-                alt="Operations staff reviewing paperwork beside a document scanner"
+                src="/images/module-photos/desktop-support-lead.webp"
+                alt="Two technical support staff discussing a routine request at a real office workstation"
                 className="w-full h-full object-cover object-right"
               />
             </div>
@@ -699,7 +700,7 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
               
               <div className="relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-[440px] sm:h-[540px] lg:h-[620px] w-full">
                 {/* IMAGE 2 */}
-                <img
+                <ModuleImage
                   src="/images/module-sections/workplace-collaboration.webp"
                   alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
@@ -1128,29 +1129,33 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
               transition={{ duration: 0.3 }}
               className="space-y-8"
             >
-              <div className="relative rounded-3xl overflow-hidden border-2 border-slate-300 shadow-xl bg-slate-900 group h-[400px] sm:h-[480px] lg:h-[520px] w-full">
-                {/* IMAGE 3 */}
-                <img
-                  src="/images/workflow-automation/orchestration_mesh.jpg"
-                  alt="Enterprise Workflow Hyperautomation Architecture Blueprint and Process Mesh"
-                  className="w-full h-full object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent pointer-events-none" />
-
-                <div className="absolute top-4 left-4 px-4 py-2 rounded-xl bg-slate-900/90 backdrop-blur-md border border-cyan-400/50 text-xs sm:text-sm font-mono font-bold text-cyan-300 flex items-center gap-2">
-                  <Workflow className="w-4 h-4 text-cyan-400" />
-                  <span>ARCHITECTURE: DISTRIBUTED WORKFLOW HYPERAUTOMATION MESH</span>
-                </div>
-
-                <div className="absolute bottom-6 left-6 right-6 text-white space-y-2 p-4 rounded-2xl bg-slate-900/85 backdrop-blur-md border border-slate-700/80">
+              <figure className="space-y-5 rounded-3xl border border-slate-700 bg-slate-950 p-5 text-white shadow-xl sm:p-8">
+                <h3 className="flex items-center gap-2 text-sm font-semibold text-cyan-300">
+                  <Workflow aria-hidden="true" className="h-5 w-5" />
+                  Distributed workflow architecture
+                </h3>
+                <ol className="grid gap-3 md:grid-cols-3">
+                  {[
+                    { icon: Zap, title: 'Event intake', detail: 'Receive business events and extractor results' },
+                    { icon: Workflow, title: 'Workflow state', detail: 'Coordinate steps, exceptions, and recovery' },
+                    { icon: Network, title: 'ERP connectors', detail: 'Carry out transactions in connected systems' },
+                  ].map(({ icon: Icon, title, detail }) => (
+                    <li key={title} className="rounded-xl border border-slate-700 bg-slate-900 p-4">
+                      <Icon aria-hidden="true" className="mb-2 h-5 w-5 text-cyan-300" />
+                      <p className="text-sm font-semibold">{title}</p>
+                      <p className="mt-1 text-xs leading-relaxed text-slate-300">{detail}</p>
+                    </li>
+                  ))}
+                </ol>
+                <figcaption className="space-y-2 rounded-xl border border-slate-700 bg-slate-900 p-4">
                   <div className="text-sm sm:text-base font-mono font-bold text-cyan-300">
                     Unified Event Induction, Distributed State Machine &amp; Clean Core ERP Connectors
                   </div>
                   <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 font-normal leading-[1.6]">
                     Decoupled orchestration engine coordinating API transactions across SAP S/4HANA, Salesforce, and cognitive AI extractors with automated two-phase compensations and sub-second SLA monitoring.
                   </p>
-                </div>
-              </div>
+                </figcaption>
+              </figure>
 
               {/* Architectural Highlights */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
@@ -1500,8 +1505,8 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
             </div>
             <div className="relative flex-1 overflow-auto bg-slate-950 flex items-center justify-center p-2 sm:p-4">
               <img
-                src="/images/module-heroes/automation.webp"
-                alt="Operations staff reviewing paperwork beside a document scanner"
+                src="/images/module-photos/desktop-support-lead.webp"
+                alt="Two technical support staff discussing a routine request at a real office workstation"
                 className="w-full h-auto max-h-[78vh] object-contain rounded-lg"
               />
             </div>

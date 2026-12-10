@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -38,8 +39,8 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
         {/* Desktop-Only Full-Bleed 16:9 Background Image (Zero changes to desktop) */}
         <div className="hidden lg:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/module-heroes/customer-experience.webp"
-            alt="A service specialist assisting a customer"
+            src="/images/module-photos/service-plan-review.webp"
+            alt="Two colleagues comparing a printed project plan"
             className="w-full h-full object-cover object-[70%_top] select-none"
           />
         </div>
@@ -91,8 +92,8 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
             <div className="lg:hidden relative flex items-center justify-center pt-4 w-full">
               <div className="relative z-10 w-full max-w-[360px] xs:max-w-[400px] sm:max-w-[480px] mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-[0_12px_40px_rgba(0,112,192,0.2)] border border-slate-200/20 dark:border-cyan-500/30 bg-[#0B1528] dark:bg-[#071324] enterprise-showcase-card">
                 <img
-                  src="/images/module-heroes/customer-experience.webp"
-                  alt="A service specialist assisting a customer"
+                  src="/images/module-photos/service-plan-review.webp"
+                  alt="Two colleagues comparing a printed project plan"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl enterprise-showcase-img"
                   loading="eager"
                 />
@@ -128,9 +129,9 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:border-blue-300 hover:shadow-md transition-all overflow-hidden flex flex-col justify-between group">
               <div>
                 <div className="h-44 w-full relative overflow-hidden bg-slate-950">
-                  <img
-                    src="/images/module-sections/data-workflow.webp"
-                    alt="Data engineers reviewing a workflow at their workstations"
+                  <ModuleImage
+                    src="/images/module-photos/data-checklist.webp"
+                    alt="An employee reviewing a checklist and computer records"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-950/20 via-transparent to-transparent pointer-events-none" />
@@ -192,7 +193,7 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
             <div className="rounded-2xl bg-white border border-blue-100 shadow-sm hover:border-blue-300 hover:shadow-md transition-all overflow-hidden flex flex-col justify-between group">
               <div>
                 <div className="h-44 w-full relative overflow-hidden bg-slate-950">
-                  <img
+                  <ModuleImage
                     src="/images/module-sections/workplace-collaboration.webp"
                     alt="Colleagues reviewing an operational process at a desk"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -225,8 +226,8 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
               <div>
                 <div className="h-44 w-full relative overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
-                    alt="Worklist Page Floorplan"
+                    src="/images/module-localized/fiori-worklist-session.webp"
+                    alt="An operations employee reading a normal business queue on a tablet at a bright work counter"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-950/20 via-transparent to-transparent pointer-events-none" />
@@ -280,7 +281,7 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
-                <img
+                <ModuleImage
                   src="/images/module-heroes/software-engineering.webp"
                   alt="Software engineers collaborating at their workstations"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -458,9 +459,9 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
-                <img
-                  src="/images/module-sections/cloud-networking.webp"
-                  alt="Technicians checking fiber connections in a server rack"
+                <ModuleImage
+                  src="/images/module-photos/server-network-inspection.webp"
+                  alt="A technician checking connections on a server rack"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-950/85 via-transparent to-transparent flex items-end p-5">
@@ -586,7 +587,7 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-200 shadow-xl relative h-64 sm:h-72 bg-slate-950 group">
-                <img
+                <ModuleImage
                   src="/images/module-sections/retail-checkout.webp"
                   alt="A store associate helping a customer at checkout"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

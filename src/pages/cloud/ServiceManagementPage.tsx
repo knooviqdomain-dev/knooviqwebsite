@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -161,7 +162,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Structured request intake, categorization, approval workflows, and status tracking.',
       description:
         'We help organizations implement structured request management workflows that eliminate lost requests. From initial multi-channel intake and automated categorization to approval routing and resolution verification, requests are handled with consistent precision.',
-      image: '/images/module-sections/service-desk.webp',
+      image: '/images/module-localized/integration-lab-team.webp',
       points: [
         'Centralized request portal aggregating inquiries across business units and communication tools',
         'Standardized categorization and severity tagging aligned with pre-agreed service expectations',
@@ -176,7 +177,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service definitions, request options, service ownership, and clear information.',
       description:
         'A comprehensive service catalogue defines the full spectrum of IT services available across the enterprise. We assist teams in cataloguing offerings, documenting service dependencies, defining ownership, and articulating clear fulfillment procedures for end users.',
-      image: '/images/module-sections/service-desk.webp',
+      image: '/images/module-card-photos/spreadsheet-review.webp',
       points: [
         'Clearly structured service listings outlining request prerequisites, options, and estimated fulfillment times',
         'Explicit ownership assignment connecting every catalog item with responsible technical teams',
@@ -191,7 +192,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service expectations, responsibility alignment, and cross-team communication.',
       description:
         'Effective service delivery requires mutual clarity between technology teams and business units. We help establish realistic service expectations, define communication protocols, and structure regular service review meetings to maintain cross-functional alignment.',
-      image: '/images/module-sections/service-desk.webp',
+      image: '/images/module-details/electronics-testing.webp',
       points: [
         'Defined service expectations and operational guidelines tailored to business criticality',
         'Documented communication protocols for scheduled maintenance, service changes, and major events',
@@ -206,7 +207,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Knowledge article organization, documented procedures, and reusable operational guidance.',
       description:
         'Knowledge management transforms individual troubleshooting experience into institutional capability. We structure searchable knowledge repositories, standardize article authoring templates, and maintain verified workarounds to accelerate request fulfillment.',
-      image: '/images/module-sections/service-desk.webp',
+      image: '/images/module-photos/governance-notes.webp',
       points: [
         'Centralized, searchable knowledge base organizing technical runbooks and user self-help guides',
         'Standardized article curation workflows ensuring documentation is validated, versioned, and current',
@@ -221,7 +222,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       tagline: 'Service reviews, process documentation, ownership models, and continuous refinement.',
       description:
         'Service management is an evolving discipline. We guide organizations in establishing continuous service improvement (CSI) frameworks, conducting blameless operational retrospectives, analyzing service trends, and refining workflows to sustain operational excellence.',
-      image: '/images/module-sections/service-desk.webp',
+      image: '/images/module-localized/planning-analytics-table.webp',
       points: [
         'Structured service review framework evaluating fulfillment consistency and process bottlenecks',
         'Periodic operational governance reviews ensuring runbooks, ownership matrices, and tools remain aligned',
@@ -380,8 +381,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
         {/* FULL-SCREEN HERO BACKGROUND IMAGE (16:9 Widescreen Crystal Clear HD Visual) */}
         <div className="absolute inset-0 w-full h-full pointer-events-none select-none overflow-hidden">
           <img
-            src="/images/module-heroes/it-operations.webp"
-            alt="IT staff monitoring systems at an operations desk"
+            src="/images/module-photos/data-at-desk.webp"
+            alt="An analyst comparing details on a laptop and a paper report"
             className="w-full h-full object-cover object-right lg:object-center brightness-[1.05] contrast-[1.05]"
           />
           {/* Mobile dark scrim overlay so content is 100% visible and readable with zero glare */}
@@ -423,8 +424,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/it-operations.webp"
-                alt="IT staff monitoring systems at an operations desk"
+                src="/images/module-photos/data-at-desk.webp"
+                alt="An analyst comparing details on a laptop and a paper report"
                 className="w-full h-auto object-contain block"
               />
             </div>
@@ -680,7 +681,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[0].image}
                       alt="Professional IT service desk environment focused on request coordination and service workflows"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -702,7 +703,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[1].image}
                       alt="Refined enterprise service catalogue concept with connected service categories"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -786,7 +787,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[2].image}
                       alt="Professional business and technology collaboration environment"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -808,7 +809,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 
                 <div className="lg:col-span-6 order-2 lg:order-1">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[3].image}
                       alt="Knowledge management environment showing organized technical documentation"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -892,7 +893,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
                 <div className="lg:col-span-6">
                   <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/10] group">
-                    <img
+                    <ModuleImage
                       src={capabilities[4].image}
                       alt="Professional service-process planning environment with workflow diagrams"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -1054,9 +1055,9 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
           {/* Wide Relationship Visual */}
           <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl bg-slate-900 aspect-[4/5] sm:aspect-[16/7] group">
-            <img
-              src="/images/module-sections/service-desk.webp"
-              alt="IT support staff working at a service desk"
+            <ModuleImage
+              src="/images/module-photos/desktop-support-lead.webp"
+              alt="Two technical support staff discussing a routine request at a real office workstation"
               className="w-full h-full object-cover object-top sm:object-center group-hover:scale-102 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#050B17]/95 via-[#050B17]/40 to-transparent pointer-events-none" />
@@ -1170,7 +1171,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       <section className="relative py-20 overflow-hidden bg-gradient-to-b from-[#070E1E] via-[#050B17] to-slate-950 text-white">
         {/* Subtle background graphic overlay */}
         <div className="absolute inset-0 opacity-15 pointer-events-none">
-          <img
+          <ModuleImage
             src="/images/module-sections/workplace-collaboration.webp"
             alt="Colleagues reviewing an operational process at a desk"
             className="w-full h-full object-cover"
@@ -1245,8 +1246,8 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
             </div>
             <div className="relative flex-1 flex items-center justify-center p-2 sm:p-4 overflow-auto bg-black">
               <img
-                src="/images/module-heroes/it-operations.webp"
-                alt="IT staff monitoring systems at an operations desk"
+                src="/images/module-photos/data-at-desk.webp"
+                alt="An analyst comparing details on a laptop and a paper report"
                 className="max-h-[82vh] w-auto max-w-full object-contain rounded-lg"
               />
             </div>

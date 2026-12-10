@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -232,7 +233,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       sublabel: 'Commercial Delivery',
       desc: 'Dynamic multi-compartment fuel tanker dispatch, electronic bill of lading processing, and real-time underground tank wet-stock monitoring.',
       tech: 'SAP SDM & RFNO',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/module-details/payment-terminal.webp',
       imagePosition: 'object-[center_top]',
       icon: Truck
     },
@@ -242,7 +243,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       sublabel: 'Compliance Shield',
       desc: 'Continuous flare stack metering, optical leak detection repair tracking, and automated Scope 1 & 2 carbon ledgers for regulatory reporting.',
       tech: 'SAP Sustainability Control Tower',
-      image: '/images/module-heroes/process-improvement.webp',
+      image: '/images/module-photos/utility-inspection.webp',
       icon: ShieldCheck
     }
   ];
@@ -324,7 +325,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       tag: 'OIL-01',
       title: 'Automated Wellhead Allocation & Production Accounting',
       description: 'End-to-end SAP Production and Revenue Accounting (PRA) automating complex division of interest (DOI) calculations, severance tax, and royalty disbursements.',
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-heroes/automotive.webp',
       imagePosition: 'object-[center_top]',
       highlights: ['SAP PRA Volumetric Balancing', 'Automated DOI Royalty Calculations', 'Severance Tax Compliance']
     },
@@ -529,8 +530,8 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
         {/* Full-Bleed 16:9 Panoramic Image - Zero Cropping (Aligned with AI Agents Reference) */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/oil-gas.webp"
-            alt="A refinery technician inspecting plant equipment"
+            src="/images/module-photos/shopfloor-checklist.webp"
+            alt="A worker checking a pressure gauge on real equipment beside control valves and documented safety notices in a tidy workshop"
             className="w-full h-full object-cover object-right sm:object-[78%_center] lg:object-center brightness-105 contrast-[1.02]"
           />
           <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00A3E0]/80 to-transparent" />
@@ -577,8 +578,8 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/oil-gas.webp"
-                alt="A refinery technician inspecting plant equipment"
+                src="/images/module-photos/shopfloor-checklist.webp"
+                alt="A worker checking a pressure gauge on real equipment beside control valves and documented safety notices in a tidy workshop"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -725,7 +726,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
             <div className="lg:col-span-6 space-y-3.5">
               <div className="rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-950">
                 <div className="relative aspect-[16/9] w-full bg-slate-950">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className="w-full h-full object-cover object-top"
@@ -1276,7 +1277,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-52 sm:h-56 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover object-top"

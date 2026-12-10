@@ -1,3 +1,4 @@
+import { ModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -217,8 +218,8 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
             <div className="lg:col-span-5 relative">
               <div className="relative aspect-[16/9] sm:aspect-auto sm:h-[460px] lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 group">
                 <img
-                  src="/images/module-heroes/retail.webp"
-                  alt="A store employee checking shelf inventory"
+                  src="/images/module-sections/retail-checkout.webp"
+                  alt="A store associate helping a customer at checkout"
                   className="w-full h-full object-cover object-center select-none group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
@@ -374,7 +375,7 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
             {/* Left Column (7 cols): Customer Experience & Omnichannel Visualization */}
             <div className="lg:col-span-7">
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-950 group">
-                <img
+                <ModuleImage
                   src="/images/module-sections/workplace-collaboration.webp"
                   alt="Colleagues reviewing an operational process at a desk"
                   className="w-full h-auto object-cover object-center select-none group-hover:scale-102 transition-transform duration-700"
@@ -991,8 +992,8 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
 
             <div className="relative aspect-[16/9] lg:aspect-auto">
               <img
-                src="/images/module-details/store-inventory.webp"
-                alt="A store employee checking stock with a barcode scanner"
+                src="/images/journey/fresh_s2_warehouse_boxes.jpg"
+                alt="A wheelchair user traveling along a walkway"
                 className="absolute inset-0 w-full h-full object-cover"
                 loading="lazy"
               />

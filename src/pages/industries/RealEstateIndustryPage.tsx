@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -196,7 +197,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Unit Floorplan Management',
       tech: 'SAP RE-FX Space Hub',
       desc: 'Managing commercial office suites, retail units, and logistics bays with dynamic demising walls and leasable area calculations.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-localized/retail-service-desk.webp',
       icon: Building2
     },
     {
@@ -214,7 +215,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Utility Meter Onboarding',
       tech: 'BTP Smart Submetering',
       desc: 'Coordinating architectural fit-out inspections, security deposit collection, and smart electrical/water submeter onboarding.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-photos/retail-floor.webp',
       imagePosition: 'object-[center_top]',
       icon: Key
     },
@@ -224,7 +225,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Common Area Apportionment',
       tech: 'SAP Settlement Engine',
       desc: 'Aggregating security, janitorial, and HVAC costs into expense pools and calculating monthly pro-rata tenant recovery invoices.',
-      image: '/images/module-heroes/data-analytics.webp',
+      image: '/images/module-photos/helpdesk-headset.webp',
       icon: FileSpreadsheet
     },
     {
@@ -233,7 +234,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'POS Sales Certification',
       tech: 'SAP Billing & Revenue (RAR)',
       desc: 'Auditing retail tenant gross sales certificates and computing tiered percentage rent charges exceeding the natural break-even point.',
-      image: '/images/module-sections/retail-checkout.webp',
+      image: '/images/module-sections/urban-facilities.webp',
       icon: Coins
     },
     {
@@ -242,7 +243,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       sublabel: 'Portfolio Yield Optimization',
       tech: 'SAP REIT Intelligence Hub',
       desc: 'Simulating rent indexation step-ups, issuing digital renewal offers, and reconciling final security deposits upon space handover.',
-      image: '/images/module-heroes/property.webp',
+      image: '/images/module-localized/fashion-returns-station.webp',
       icon: TrendingUp
     }
   ];
@@ -330,7 +331,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'SAP RE-FX CORE',
       title: 'IFRS 16 / ASC 842 Automated Valuation Engine',
       description: 'Calculates present value, discount rates, Right-of-Use asset amortization schedules, and automated monthly balance sheet postings.',
-      image: '/images/module-sections/finance-operations.webp',
+      image: '/images/journey/fresh_s1_male_exec.jpg',
       icon: Receipt,
       highlights: ['Automated RoU asset schedule generator', 'Contract remeasurement workflows', 'Universal Journal posting sync']
     },
@@ -350,7 +351,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'TURNOVER RENT',
       title: 'Retail Mall Percentage & Turnover Rent Engine',
       description: 'Integrates digital POS feeds and certified gross sales logs to automatically calculate base-versus-percentage rent billing.',
-      image: '/images/module-sections/urban-facilities.webp',
+      image: '/images/module-heroes/retail.webp',
       icon: Coins,
       highlights: ['Tiered turnover rent threshold logic', 'Automated sales audit variance alerts', 'Natural break-point calculation']
     },
@@ -370,7 +371,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       tag: 'REIT INTELLIGENCE',
       title: 'Real-Time REIT NOI & Portfolio Intelligence',
       description: 'Provides fund managers real-time dashboards for Net Operating Income (NOI), Funds From Operations (FFO), and weighted average lease expiry (WALE).',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-localized/trade-paperwork-desk.webp',
       icon: BarChart3,
       highlights: ['Live NOI & FFO calculations', 'Weighted average lease expiry (WALE)', 'Property yield & cap rate tracking']
     },
@@ -668,7 +669,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
               
               <div className="rounded-2xl border-2 border-slate-200 bg-white p-5 shadow-lg relative overflow-hidden">
                 <div className="relative h-64 sm:h-72 rounded-xl overflow-hidden mb-4">
-                  <img 
+                  <ModuleImage
                     src={journeySteps[activeJourneyStep].image} 
                     alt={journeySteps[activeJourneyStep].label} 
                     className={`w-full h-full object-cover ${(journeySteps[activeJourneyStep] as any).imagePosition || 'object-center'}`}
@@ -1230,7 +1231,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                   className="rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col group h-full"
                 >
                   <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100 shrink-0">
-                    <img 
+                    <ModuleImage
                       src={sol.image} 
                       alt={sol.title} 
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

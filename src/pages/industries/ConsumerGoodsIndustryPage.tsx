@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion } from 'framer-motion';
@@ -194,7 +195,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       sublabel: 'Factory Production',
       tech: 'SAP S/4HANA PP',
       desc: 'Automating high-velocity factory packaging runs aligned directly with channel demand spikes and promotions.',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80',
+      image: '/images/module-sections/urban-facilities.webp',
       icon: PackageCheck
     },
     {
@@ -203,7 +204,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       sublabel: 'Primary Logistics',
       tech: 'SAP TM Line-Haul',
       desc: 'Coordinating palletized full-truckload dispatches to master distributors and regional redistribution centers.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/module-card-photos/dispatch-dock.webp',
       icon: Truck
     },
     {
@@ -212,7 +213,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       sublabel: 'Secondary Stock Pool',
       tech: 'SAP DMS Portal',
       desc: 'Harmonizing inventory positions and electronic advance ship notice validation across stockists without latency.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/module-card-photos/yard-loading.webp',
       icon: Building2
     },
     {
@@ -311,7 +312,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'COMMERCE',
       categoryLabel: 'Trade & Commercial',
       description: 'End-to-end promotional budgeting, scheme formulation, bill-back validation, and rebate clearing on ERP.',
-      image: '/images/module-heroes/warehouse-logistics.webp',
+      image: '/images/journey/fresh_s5_dock_doors.jpg',
       highlights: ['Scheme Rule Engine', 'Automated Claim Settlement', 'Trade Spend ROI Tracking'],
       icon: Sliders
     },
@@ -321,7 +322,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'COMMERCE',
       categoryLabel: 'Trade & Commercial',
       description: 'Centralized distributor portal managing stock receipts, localized reorders, and direct dealer invoicing.',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/hospitality-service-counter.webp',
       highlights: ['Stock Pool Harmonization', 'Dealer Credit Limit Control', 'Instant Invoice Matching'],
       icon: Building2
     },
@@ -331,7 +332,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'COMMERCE',
       categoryLabel: 'Trade & Commercial',
       description: 'Field rep order booking, GPS beat execution, offline punch, and planogram visual merchandising validation.',
-      image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-photos/aircraft-maintenance.webp',
       highlights: ['Beat Route Optimization', 'Mobile Order Booking', 'Planogram Visual Auditing'],
       icon: Share2
     },
@@ -341,7 +342,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'Unified sales, operations, and inventory planning aligning plant packaging lines with field demand signals.',
-      image: '/images/module-sections/cloud-networking.webp',
+      image: '/images/module-sections/access-management.webp',
       highlights: ['Multi-Echelon Balancing', 'Demand Consensus Modeling', 'Dynamic MRP Live Sync'],
       icon: Workflow
     },
@@ -351,7 +352,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'High-density automated pallet shuttles, cross-dock flow sortation, and serialized pallet tagging on EWM.',
-      image: '/images/module-sections/warehouse-controls.webp',
+      image: '/images/food_beverage_cold_dispatch_extended.jpg',
       highlights: ['Cross-Dock Staging', 'Dynamic Wave Allocation', 'Pallet Barcode Harmonization'],
       icon: PackageCheck
     },
@@ -361,7 +362,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Supply Chain & SCM',
       description: 'Multi-stop line-haul truck optimization, carrier rate contract bidding, and live milestone track-and-trace.',
-      image: 'https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/farm-supply-inspection.webp',
       highlights: ['Full-Truckload Consolidation', 'Carrier Contract Bidding', 'Automated Freight Audit'],
       icon: Truck
     },
@@ -371,7 +372,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Direct EDI electronic order ingestion, automatic fill-rate SLA monitoring, and penalty deduction dispute clearing.',
-      image: '/images/module-details/warehouse-distribution.webp',
+      image: '/images/exim-operations-jnpt.jpg',
       highlights: ['EDI Advance Ship Notices', 'Fill-Rate SLA Tracking', 'Deduction Dispute Engine'],
       icon: Users
     },
@@ -381,7 +382,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Cluster-based store profiling, pack-size velocity analytics, and automated seasonal range resets.',
-      image: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/consumer-shelf-dispatch.webp',
       highlights: ['Cluster Store Profiling', 'SKU Rationalization', 'Pack Velocity Analytics'],
       icon: Zap
     },
@@ -690,7 +691,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
               
               {/* Pure High-Resolution Photography Showcase with Defined Dark Border */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-md bg-slate-100">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].label} 
                   className="w-full h-full object-cover object-center transition-all duration-500"
@@ -1257,7 +1258,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
                   >
                     {/* Top Image Banner - 50% Height */}
                     <div className="relative h-1/2 w-full overflow-hidden bg-slate-100 shrink-0">
-                      <img 
+                      <ModuleImage
                         src={sol.image} 
                         alt={sol.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" 

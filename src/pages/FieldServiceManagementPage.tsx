@@ -1,3 +1,4 @@
+import { ModuleImage, MotionModuleImage } from '../components/ModuleImage';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -153,8 +154,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'SAP Maintenance Order (IW31)',
       role: 'SAP S/4HANA Asset Ops',
       icon: FileText,
-      image: '/images/journey/stage2_warehouse_inventory_tablet.jpg',
-      imageAlt: 'SAP Work Order preparation with bill of materials on rugged tablet',
+      image: '/images/module-card-photos/support-ticket-check.webp',
+      imageAlt: 'An IT employee with a headset discussing a support ticket with a colleague by a normal display',
       summary: 'Generate standardized maintenance packages pre-populated with required safety gear, step-by-step schematics, and auto-reserved spare parts.',
       telemetryLog: 'CREATE: [10:14:45] WO-9841 PRIO_1 BOM_RESERVED item=SR-902 qty=1 [COMMITTED]',
       checkpoint: 'Automated BOM stock reservation in regional warehouse',
@@ -168,8 +169,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'SAP FSM Dispatch Board',
       role: 'Autonomous AI Dispatcher',
       icon: Compass,
-      image: '/images/module-sections/field-dispatch.webp',
-      imageAlt: 'A dispatch team coordinating work beside a fleet yard',
+      image: '/images/module-card-photos/warehouse-count.webp',
+      imageAlt: 'A warehouse worker checking stock with a handheld scanner in a real racking aisle',
       summary: 'Evaluate technician certifications, real-time geofence proximity, open shift availability, and truck consignment inventory to pick the best engineer.',
       telemetryLog: 'MATCH: [10:15:10] tech_id=MV_881 cert=TURBINE_L4 dist=2.4km score=0.98 [DISPATCHED]',
       checkpoint: 'Multi-skill matrix prevents assigning unqualified technicians',
@@ -183,8 +184,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'FSM Mobile & Live GPS',
       role: 'Unit GFS-2024 • Marcus Vance',
       icon: Truck,
-      image: '/images/module-sections/field-dispatch.webp',
-      imageAlt: 'A dispatch team coordinating work beside a fleet yard',
+      image: '/images/module-heroes/warehouse-dispatch.webp',
+      imageAlt: 'Field technicians reviewing a work order beside a service van',
       summary: 'Equip service vans with industrial turn-by-turn routing and provide customers with automated live tracking links and dynamic arrival notifications.',
       telemetryLog: 'ROUTE: [10:16:30] unit=GFS-2024 lat=37.7749 long=-122.4194 speed=48kmh [ETA_14M]',
       checkpoint: 'Customer arrival alert triggered automatically via geofencing',
@@ -198,8 +199,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       sapContext: 'SAP FSM Rugged Mobile App',
       role: 'Senior Field Specialist',
       icon: Wrench,
-      image: '/images/module-sections/factory-inspection.webp',
-      imageAlt: 'A quality engineer inspecting factory machinery',
+      image: '/images/module-card-photos/assembly-line-review.webp',
+      imageAlt: 'An operations supervisor and a worker walking together along a real assembly line',
       summary: 'Technicians execute precision repairs using rugged tablets: accessing 3D schematics, verifying torque specs, scanning part barcodes, and capturing photo logs.',
       telemetryLog: 'SERVICE: [10:32:00] lock_tag_out=VERIFIED torque=145Nm part_scan=OK [EXECUTING]',
       checkpoint: '100% offline-first sync guarantees zero field disruption',
@@ -305,7 +306,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       reqSkill: 'Heavy Mechanical & Turbines (L4)',
       requiredParts: 'Seal Kit #SR-902 (In Truck)',
       zone: 'North-West Industrial Sector',
-      image: '/images/module-sections/field-dispatch.webp',
+      image: '/images/module-card-photos/dispatch-dock.webp',
       optimalTech: {
         name: 'Marcus Vance',
         callsign: 'UNIT 04-MV',
@@ -364,7 +365,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       reqSkill: 'High-Voltage Switchgear & Electrical (L4)',
       requiredParts: 'Vacuum Interrupter Cartridge',
       zone: 'East Industrial Sector',
-      image: '/images/energy_utilities_industry.png',
+      image: '/images/module-card-photos/monitoring-review.webp',
       optimalTech: {
         name: 'David Chen',
         callsign: 'UNIT 14-DC',
@@ -423,7 +424,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       reqSkill: 'Industrial HVAC & Cryogenics (L3)',
       requiredParts: 'Shaft Seal & Solenoid Valve',
       zone: 'Central Urban Sector',
-      image: '/images/distribution_design_story.png',
+      image: '/images/module-card-photos/service-restoration.webp',
       optimalTech: {
         name: 'Elena Rostova',
         callsign: 'UNIT 09-ER',
@@ -563,7 +564,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       badge: 'BIOMETRIC PASS ACTIVE',
       badgeColor: 'text-emerald-400 bg-emerald-500/20 border-emerald-500/40',
       icon: MapPin,
-      image: '/images/module-details/industrial-safety.webp',
+      image: '/images/module-card-photos/access-audit.webp',
       headline: 'Gate 4 Industrial Clearance & Protocol',
       subline: 'Aero Systems Security Facility • North Gate Entrance',
       primaryStat: { label: 'DOCK ACCESS CODE', val: '#8819 (Active 4h)' },
@@ -617,7 +618,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       badge: '100% BARCODE MATCH',
       badgeColor: 'text-cyan-400 bg-cyan-500/20 border-cyan-500/40',
       icon: QrCode,
-      image: '/images/module-heroes/warehouse-dispatch.webp',
+      image: '/images/journey/stage5_truck_dock.jpg',
       headline: 'Truck Consignment Inventory Verification',
       subline: 'Service Van 04 Bin B3 • SAP MM Material #MAT-009821',
       primaryStat: { label: 'BIN LOCATION', val: 'Van 04 - Bin B3' },
@@ -780,8 +781,8 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                 </div>
 
                 <img
-                  src="/images/module-heroes/warehouse-dispatch.webp"
-                  alt="A field technician reviewing a work order beside a service van"
+                  src="/images/module-sections/field-dispatch.webp"
+                  alt="Field technicians reviewing a work order beside a service van"
                   className="block w-full aspect-[16/9] object-cover"
                 />
 
@@ -1003,7 +1004,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                 title="Click image to advance to next stage (pauses 5s)"
               >
                 <AnimatePresence mode="wait">
-                  <motion.img
+                  <MotionModuleImage
                     key={currentJourneyStage.image}
                     src={currentJourneyStage.image}
                     alt={currentJourneyStage.imageAlt}
@@ -1297,7 +1298,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
             >
               {/* Dynamic Image with Natural Lighting */}
               <AnimatePresence mode="wait">
-                <motion.img
+                <MotionModuleImage
                   key={currentTicket.image}
                   src={currentTicket.image}
                   alt={currentTicket.issue}
@@ -1672,7 +1673,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                     
                     {/* Dynamic Image tailored to currently active part */}
                     <AnimatePresence mode="wait">
-                      <motion.img
+                      <MotionModuleImage
                         key={toolkitParts[activeToolkitIndex].image}
                         src={toolkitParts[activeToolkitIndex].image}
                         alt={toolkitParts[activeToolkitIndex].label}
@@ -1952,9 +1953,9 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                 </div>
 
                 <div className="relative overflow-hidden flex-1 flex items-center bg-slate-950">
-                  <img 
-                    src="/images/module-sections/field-dispatch.webp"
-                    alt="A dispatch team coordinating work beside a fleet yard"
+                  <ModuleImage
+                    src="/images/module-card-photos/yard-loading.webp"
+                    alt="An ordinary outdoor cargo yard where workers prepare wrapped pallets for collection"
                     className="w-full h-full object-cover max-h-[380px]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />

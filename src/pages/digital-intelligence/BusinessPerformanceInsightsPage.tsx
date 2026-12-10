@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -217,8 +218,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
         {/* Full-Bleed 16:9 Panoramic Image - AI Agents Style */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/module-heroes/data-analytics.webp"
-            alt="Analysts reviewing business data together"
+            src="/images/module-photos/analyst-review.webp"
+            alt="A data analyst with a normal monitor comparing a genuine paper chart with an on-screen spreadsheet"
             className="w-full h-full object-cover object-right select-none"
             style={{ imageRendering: '-webkit-optimize-contrast' }}
           />
@@ -259,8 +260,8 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
             {/* Mobile Dedicated Hero Visual Card (Ensures the image is 100% visible and uncropped on mobile without any watermark or overlay) */}
             <div className="sm:hidden relative w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-slate-900 my-3">
               <img
-                src="/images/module-heroes/data-analytics.webp"
-                alt="Analysts reviewing business data together"
+                src="/images/module-photos/analyst-review.webp"
+                alt="A data analyst with a normal monitor comparing a genuine paper chart with an on-screen spreadsheet"
                 className="w-full h-auto block select-none"
               />
             </div>
@@ -392,9 +393,9 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
             {/* Right Column: Visual Dashboard Screen (2nd Image: Connect Frontline Operational Work to Boardroom Performance) */}
             <div className="lg:col-span-6 flex justify-center items-center w-full">
               <div className="relative w-full rounded-3xl border border-slate-200 shadow-xl overflow-hidden group h-[380px] sm:h-[440px] bg-slate-900">
-                <img
-                  src="/images/module-sections/workplace-collaboration.webp"
-                  alt="Colleagues reviewing an operational process at a desk"
+                <ModuleImage
+                  src="/images/module-heroes/business-planning.webp"
+                  alt="Colleagues reviewing demand charts in a planning meeting"
                   className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
@@ -616,7 +617,7 @@ export const BusinessPerformanceInsightsPage: React.FC<BusinessPerformanceInsigh
           {activeTab === 'architecture' && (
             <div className="space-y-8">
               <div className="rounded-2xl border border-slate-200 bg-slate-950 p-3 shadow-xl overflow-hidden">
-                <img
+                <ModuleImage
                   src="/images/module-details/cloud-operations-center.webp"
                   alt="Engineers reviewing system status at an operations center"
                   className="w-full h-[400px] sm:h-[480px] object-cover rounded-xl"

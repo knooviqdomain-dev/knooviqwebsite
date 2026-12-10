@@ -1,3 +1,4 @@
+import { ModuleImage } from '../../components/ModuleImage';
 import React, { useState, useEffect } from 'react';
 import { useAutoRotate } from '../../hooks/useAutoRotate';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -352,7 +353,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
       category: 'COMMERCE',
       categoryLabel: 'Mill Operations',
       description: 'Real-time loom machine scheduling balancing warp beam availability, weaver assignments, and fabric orders.',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: '/images/module-localized/plant-controls-check.webp',
       highlights: ['Loom Machine OEE Tracking', 'Beam Change Timing', 'Warp Break Telemetry'],
       icon: Factory
     },
@@ -406,7 +407,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Export',
       description: 'Automated generation of certified packing lists, country of origin documents, and bill of lading reconciliation.',
-      image: '/images/module-details/billing-operations.webp',
+      image: '/images/module-localized/order-billing-review.webp',
       imagePosition: 'center 40%',
       highlights: ['Electronic Phytosanitary Logs', 'Automated Commercial Invoices', 'Letter of Credit Matching'],
       icon: Globe2
@@ -428,7 +429,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Export',
       description: 'IoT telemetry measuring steam, power, and water consumption per fabric yard for sustainability reporting.',
-      image: '/images/module-sections/renewable-maintenance.webp',
+      image: '/images/module-heroes/energy.webp',
       imagePosition: 'center 45%',
       highlights: ['Water & Steam Consumption', 'Carbon Footprint per Yard', 'Effluent Plant Monitoring'],
       icon: Sparkles
@@ -755,7 +756,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
               
               {/* Photo Display Card with Live State */}
               <div className="relative h-60 sm:h-72 w-full rounded-2xl overflow-hidden border-2 border-slate-300 shadow-xl group">
-                <img 
+                <ModuleImage
                   src={journeySteps[activeJourneyStep].image} 
                   alt={journeySteps[activeJourneyStep].title} 
                   className="w-full h-full object-cover object-center"
@@ -1208,7 +1209,7 @@ export const TextileIndustryPage: React.FC<TextileIndustryPageProps> = ({
                 >
                   {/* Image Header - 50% Height */}
                   <div className="relative h-1/2 w-full overflow-hidden shrink-0">
-                    <img 
+                    <ModuleImage
                       src={item.image} 
                       alt={item.title} 
                       className="w-full h-full object-cover transform transition-transform duration-500 group-hover:scale-105"
