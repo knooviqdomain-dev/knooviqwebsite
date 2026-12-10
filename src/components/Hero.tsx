@@ -140,21 +140,20 @@ export const Hero: React.FC<HeroProps> = () => {
           className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none"
           style={{
             willChange: 'transform',
-            imageRendering: '-webkit-optimize-contrast',
-            filter: 'contrast(1.03) brightness(1.07)',
+            filter: 'contrast(1.06) saturate(1.12) brightness(1.04)',
           }}
         >
+          <source src="/videos/hero-4k-uhd.mp4" type="video/mp4" />
           <source src="/videos/hero-video.webm" type="video/webm" />
           <source src="/videos/hero-video-web.mp4" type="video/mp4" />
           <source src="/videos/hero-video.mp4" type="video/mp4" />
-          <source src="/videos/hero-4k-uhd.mp4" type="video/mp4" />
           <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       )}
 
-      {/* Clean Subtle Contrast Shade: Preserves 100% Video Clarity Without Any Fog or Grid Distortion */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#020617]/40 via-[#020617]/15 to-[#020617]/20 z-10 pointer-events-none" />
+      {/* Clean Subtle Sapphire Contrast Shade: Preserves Video Clarity & Text Legibility */}
+      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/55 via-[#061530]/15 to-transparent z-10 pointer-events-none" />
 
       {/* Hero Foreground Content: Dynamic Heading, Subtitle & Interactive Telemetry Highlights */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8 sm:py-10 lg:py-16 flex flex-col justify-center items-start text-left">
@@ -201,7 +200,7 @@ export const Hero: React.FC<HeroProps> = () => {
 
         {/* Mobile & Tablet Dedicated Showcase Video: Only mounted on mobile/tablet screens */}
         {!isDesktop && (
-          <div className="w-full max-w-4xl mx-auto my-6 sm:my-8 rounded-2xl sm:rounded-3xl overflow-hidden border border-cyan-500/35 shadow-[0_0_35px_rgba(0,163,224,0.22)] bg-slate-950 relative aspect-video">
+          <div className="w-full max-w-4xl mx-auto my-6 sm:my-8 rounded-2xl sm:rounded-3xl overflow-hidden border border-sky-400/40 shadow-[0_0_40px_rgba(0,163,224,0.28)] bg-[#04122B] relative aspect-video">
             <video
               ref={mobileVideoRef}
               autoPlay
@@ -211,16 +210,15 @@ export const Hero: React.FC<HeroProps> = () => {
               preload="auto"
               disablePictureInPicture
               disableRemotePlayback
-              className="w-full h-full object-contain bg-slate-950"
+              className="w-full h-full object-cover bg-[#04122B]"
               style={{
                 willChange: 'transform',
-                imageRendering: '-webkit-optimize-contrast',
-                filter: 'contrast(1.03) brightness(1.07)',
+                filter: 'contrast(1.06) saturate(1.12) brightness(1.04)',
               }}
             >
-              <source src="/videos/hero-mobile.mp4" type="video/mp4" />
               <source src="/videos/hero-video-web.mp4" type="video/mp4" />
               <source src="/videos/hero-video.mp4" type="video/mp4" />
+              <source src="/videos/hero-mobile.mp4" type="video/mp4" />
               <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
