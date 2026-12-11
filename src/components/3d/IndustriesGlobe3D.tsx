@@ -1,25 +1,10 @@
-import React, { Suspense, useRef, useState, useMemo, useEffect } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
-import { Html } from '@react-three/drei';
-import * as THREE from 'three';
-import { 
-  Building2, 
-  Factory, 
-  HeartPulse, 
-  Truck, 
-  Store, 
-  Flame, 
-  Cpu, 
-  Plane, 
-  Coins, 
-  Sparkles,
-  ExternalLink,
-  Pointer,
-  X,
-  ChevronLeft,
-  ChevronRight
-} from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
+import { Html, OrbitControls } from '@react-three/drei';
+import { useReducedMotion } from 'framer-motion';
+import { ArrowUpRight, ChevronLeft, ChevronRight, Move3d, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import * as THREE from 'three';
 
 export interface IndustryNode {
   id: string;
@@ -33,479 +18,447 @@ export interface IndustryNode {
 
 export const CTA_INDUSTRIES: IndustryNode[] = [
   { id: 'manufacturing', name: 'Industrial & Auto', tagline: 'Smart Industry 4.0 MES', lat: 48.7758, lon: 9.1829, color: '#38BDF8', link: '/industries/industrial-manufacturing' },
-  { id: 'logistics', name: 'Supply Chain & TM', tagline: 'Autonomous Yard & TM', lat: 51.9244, lon: 4.4777, color: '#00D2FF', link: '/industries/distribution' },
-  { id: 'healthcare', name: 'Healthcare & Pharma', tagline: 'FDA & Track-and-Trace', lat: 42.3601, lon: -71.0589, color: '#34D399', link: '/industries/healthcare' },
-  { id: 'energy', name: 'Energy & Utilities', tagline: 'Smart Grid & HSE Safety', lat: 24.7136, lon: 46.6753, color: '#FBBF24', link: '/industries/energy-services' },
-  { id: 'retail', name: 'Retail & Commerce', tagline: 'Omnichannel POS Sync', lat: 35.6762, lon: 139.6503, color: '#F472B6', link: '/industries/consumer-goods' },
-  { id: 'banking', name: 'Banking & FinTech', tagline: 'ISO 20022 Core Rail', lat: 40.7128, lon: -74.0060, color: '#818CF8', link: '/industries/banking' },
-  { id: 'aerospace', name: 'Aerospace & Defense', tagline: 'Mission MRO Avionics', lat: 43.6047, lon: 1.4442, color: '#60A5FA', link: '/industries/aerospace-defense' },
-  { id: 'hightech', name: 'High-Tech & SaaS', tagline: 'Semiconductor Cleanroom', lat: 12.9716, lon: 77.5946, color: '#A78BFA', link: '/industries/high-tech' },
-  { id: 'infra', name: 'Real Estate & Infra', tagline: 'Capital Project EVM', lat: 25.2048, lon: 55.2708, color: '#FB923C', link: '/industries/real-estate' },
+  { id: 'logistics', name: 'Supply Chain & TM', tagline: 'Autonomous Yard & TM', lat: 51.9244, lon: 4.4777, color: '#FBBF77', link: '/industries/distribution' },
+  { id: 'healthcare', name: 'Healthcare & Pharma', tagline: 'FDA & Track-and-Trace', lat: 42.3601, lon: -71.0589, color: '#F9A8D4', link: '/industries/healthcare' },
+  { id: 'energy', name: 'Energy & Utilities', tagline: 'Smart Grid & HSE Safety', lat: 24.7136, lon: 46.6753, color: '#5EEAD4', link: '/industries/energy-services' },
+  { id: 'retail', name: 'Retail & Commerce', tagline: 'Omnichannel POS Sync', lat: 35.6762, lon: 139.6503, color: '#FDBA9B', link: '/industries/consumer-goods' },
+  { id: 'banking', name: 'Banking & FinTech', tagline: 'ISO 20022 Core Rail', lat: 40.7128, lon: -74.0060, color: '#A5B4FC', link: '/industries/banking' },
+  { id: 'aerospace', name: 'Aerospace & Defense', tagline: 'Mission MRO Avionics', lat: 43.6047, lon: 1.4442, color: '#93C5FD', link: '/industries/aerospace-defense' },
+  { id: 'hightech', name: 'High-Tech & SaaS', tagline: 'Semiconductor Cleanroom', lat: 12.9716, lon: 77.5946, color: '#C4A8FF', link: '/industries/high-tech' },
+  { id: 'infra', name: 'Real Estate & Infra', tagline: 'Capital Project EVM', lat: 25.2048, lon: 55.2708, color: '#FDE68A', link: '/industries/real-estate' },
 ];
 
-// Helper: Convert Lat & Lon to 3D Cartesian Vector3
-const latLonToVector3 = (lat: number, lon: number, radius: number): THREE.Vector3 => {
-  const phi = (90 - lat) * (Math.PI / 180);
-  const theta = (lon + 180) * (Math.PI / 180);
-  const x = -(radius * Math.sin(phi) * Math.cos(theta));
-  const z = radius * Math.sin(phi) * Math.sin(theta);
-  const y = radius * Math.cos(phi);
-  return new THREE.Vector3(x, y, z);
-};
+const GLOBE_RADIUS = 2.15;
+const CAMERA_POSITION: [number, number, number] = [8, 4.5, -5];
+const ROUTE_PAIRS = [[0, 1], [1, 2], [2, 5], [5, 4], [4, 7], [7, 3], [3, 8], [8, 6], [6, 0]];
 
-// 1. Holographic 3D Globe with Industries
-const HolographicIndustriesGlobe: React.FC<{
+function industryPosition({ lat, lon }: IndustryNode, radius: number) {
+  const latitude = THREE.MathUtils.degToRad(lat);
+  const longitude = THREE.MathUtils.degToRad(lon);
+  return new THREE.Vector3(
+    radius * Math.cos(latitude) * Math.cos(longitude),
+    radius * Math.sin(latitude),
+    -radius * Math.cos(latitude) * Math.sin(longitude),
+  );
+}
+
+function createRoute(from: IndustryNode, to: IndustryNode) {
+  const start = industryPosition(from, 1);
+  const end = industryPosition(to, 1);
+  const angle = start.angleTo(end);
+  const rotation = new THREE.Quaternion();
+  const axis = new THREE.Vector3().crossVectors(start, end).normalize();
+
+  // Follow the globe's curvature so even long routes stay above the surface.
+  const points = Array.from({ length: 33 }, (_, index) => {
+    const t = index / 32;
+    const lift = Math.sin(Math.PI * t) * Math.min(0.56, angle * 0.28);
+    rotation.setFromAxisAngle(axis, angle * t);
+    return start.clone().applyQuaternion(rotation).multiplyScalar(GLOBE_RADIUS + 0.04 + lift);
+  });
+  return new THREE.CatmullRomCurve3(points);
+}
+
+const globeVertexShader = /* glsl */ `
+  varying vec3 surfaceNormal;
+  varying vec3 viewNormal;
+  varying vec3 viewPosition;
+
+  void main() {
+    surfaceNormal = normal;
+    viewNormal = normalMatrix * normal;
+    vec4 positionInView = modelViewMatrix * vec4(position, 1.0);
+    viewPosition = -positionInView.xyz;
+    gl_Position = projectionMatrix * positionInView;
+  }
+`;
+
+const globeFragmentShader = /* glsl */ `
+  varying vec3 surfaceNormal;
+  varying vec3 viewNormal;
+  varying vec3 viewPosition;
+
+  float gridLine(float coordinate) {
+    float distanceToLine = abs(fract(coordinate + 0.5) - 0.5);
+    return 1.0 - smoothstep(0.018, 0.018 + fwidth(coordinate), distanceToLine);
+  }
+
+  void main() {
+    vec3 surface = normalize(surfaceNormal);
+    vec3 normal = normalize(viewNormal);
+    float facing = max(dot(normal, normalize(viewPosition)), 0.0);
+    float rim = pow(1.0 - facing, 3.2);
+    float light = max(dot(normal, normalize(vec3(-0.65, 0.85, 0.65))), 0.0);
+    float violetLight = max(dot(normal, normalize(vec3(0.9, -0.45, 0.55))), 0.0);
+    float highlight = pow(max(dot(normal, normalize(vec3(-0.40, 0.58, 1.0))), 0.0), 16.0);
+    float latitude = asin(clamp(surface.y, -1.0, 1.0));
+    float longitude = atan(surface.z, surface.x);
+    float parallels = gridLine(latitude * 3.81972);
+    float meridians = gridLine(longitude * 3.81972) * smoothstep(0.05, 0.30, cos(latitude));
+
+    vec3 color = vec3(0.006, 0.012, 0.058);
+    color += vec3(0.014, 0.15, 0.32) * pow(light, 2.0);
+    color += vec3(0.14, 0.045, 0.33) * pow(violetLight, 2.5);
+    color += vec3(0.035, 0.12, 0.20) * highlight;
+    color += mix(vec3(0.095, 0.065, 0.23), vec3(0.028, 0.22, 0.24), light) * max(parallels, meridians) * facing;
+    color += mix(vec3(0.23, 0.10, 0.72), vec3(0.035, 0.54, 0.60), smoothstep(-0.62, 0.48, -normal.x)) * rim;
+    gl_FragColor = vec4(color, 1.0);
+    #include <colorspace_fragment>
+  }
+`;
+
+const atmosphereFragmentShader = /* glsl */ `
+  varying vec3 viewNormal;
+  varying vec3 viewPosition;
+
+  void main() {
+    vec3 normal = normalize(viewNormal);
+    float facing = abs(dot(normal, normalize(viewPosition)));
+    float glow = smoothstep(0.0, 0.39, facing);
+    vec3 color = mix(vec3(0.33, 0.12, 0.84), vec3(0.034, 0.50, 0.56), smoothstep(-0.65, 0.5, -normal.x));
+    gl_FragColor = vec4(color, 0.26 * glow);
+    #include <colorspace_fragment>
+  }
+`;
+
+function IndustryScene({
+  selectedIndustry,
+  onSelect,
+  animate,
+  autoRotate,
+  onContextLost,
+}: {
   selectedIndustry: IndustryNode | null;
-  onSelectIndustry: (ind: IndustryNode | null) => void;
-}> = ({ selectedIndustry, onSelectIndustry }) => {
-  const globeGroupRef = useRef<THREE.Group>(null);
-  const atmosphereRef = useRef<THREE.Mesh>(null);
-  const ring1Ref = useRef<THREE.Mesh>(null);
-  const ring2Ref = useRef<THREE.Mesh>(null);
+  onSelect: (industry: IndustryNode | null) => void;
+  animate: boolean;
+  autoRotate: boolean;
+  onContextLost: () => void;
+}) {
+  const { camera, gl, size, invalidate } = useThree();
+  const [hoveredIndustry, setHoveredIndustry] = useState<IndustryNode | null>(null);
+  const cameraAngle = useRef(new THREE.Spherical());
+  const focusAngle = useRef<THREE.Spherical | null>(null);
+  const surface = useRef<THREE.Mesh>(null!);
+  const pulses = useRef<THREE.Group>(null);
+  const elapsed = useRef(0);
+  const routes = useMemo(() => ROUTE_PAIRS.map(([from, to]) => ({
+    from: CTA_INDUSTRIES[from],
+    to: CTA_INDUSTRIES[to],
+    curve: createRoute(CTA_INDUSTRIES[from], CTA_INDUSTRIES[to]),
+  })), []);
 
-  const radius = 2.15;
+  useEffect(() => {
+    const canvas = gl.domElement;
+    canvas.addEventListener('webglcontextlost', onContextLost);
+    return () => canvas.removeEventListener('webglcontextlost', onContextLost);
+  }, [gl, onContextLost]);
 
-  // Fibonacci Spherical Point Lattice
-  const { positions, colors } = useMemo(() => {
-    const count = 1100;
-    const pos = new Float32Array(count * 3);
-    const cols = new Float32Array(count * 3);
-    const baseColor = new THREE.Color('#00D2FF');
-    const midColor = new THREE.Color('#38BDF8');
-    const deepColor = new THREE.Color('#003B73');
+  useEffect(() => {
+    gl.domElement.style.cursor = hoveredIndustry ? 'pointer' : '';
+    return () => { gl.domElement.style.cursor = ''; };
+  }, [gl, hoveredIndustry]);
 
-    for (let i = 0; i < count; i++) {
-      const phi = Math.acos(1 - 2 * (i + 0.5) / count);
-      const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+  useEffect(() => {
+    if (!size.width || !size.height) return;
+    const halfVerticalFov = THREE.MathUtils.degToRad(45 / 2);
+    const halfHorizontalFov = Math.atan(Math.tan(halfVerticalFov) * size.width / size.height);
+    const distance = 3.1 / Math.sin(Math.min(halfVerticalFov, halfHorizontalFov));
+    camera.position.setLength(distance);
+    invalidate();
+  }, [camera, size.width, size.height, invalidate]);
 
-      const x = radius * Math.sin(phi) * Math.cos(theta);
-      const y = radius * Math.cos(phi);
-      const z = radius * Math.sin(phi) * Math.sin(theta);
+  useEffect(() => {
+    focusAngle.current = selectedIndustry
+      ? new THREE.Spherical().setFromVector3(industryPosition(selectedIndustry, 1))
+      : null;
+    invalidate();
+  }, [selectedIndustry, invalidate]);
 
-      pos[i * 3] = x;
-      pos[i * 3 + 1] = y;
-      pos[i * 3 + 2] = z;
-
-      // Gradient color mapping
-      const factor = Math.abs(y) / radius;
-      const mixed = baseColor.clone().lerp(midColor, factor * 0.5).lerp(deepColor, factor * 0.7);
-      cols[i * 3] = mixed.r;
-      cols[i * 3 + 1] = mixed.g;
-      cols[i * 3 + 2] = mixed.b;
-    }
-
-    return { positions: pos, colors: cols };
-  }, [radius]);
-
-  // Dynamic Flight Arcs interconnecting industries
-  const industryArcs = useMemo(() => {
-    const arcs: { geometry: THREE.TubeGeometry; color: string }[] = [];
-    // Connect selected pairs
-    const pairs: [number, number][] = [
-      [0, 1], // Manufacturing -> Logistics
-      [1, 2], // Logistics -> Healthcare
-      [2, 5], // Healthcare -> Banking
-      [5, 4], // Banking -> Retail
-      [4, 7], // Retail -> High-Tech
-      [7, 3], // High-Tech -> Energy
-      [3, 8], // Energy -> Infra
-      [8, 6], // Infra -> Aerospace
-      [6, 0], // Aerospace -> Manufacturing
-    ];
-
-    pairs.forEach(([i, j]) => {
-      const start = latLonToVector3(CTA_INDUSTRIES[i].lat, CTA_INDUSTRIES[i].lon, radius);
-      const end = latLonToVector3(CTA_INDUSTRIES[j].lat, CTA_INDUSTRIES[j].lon, radius);
-
-      const mid = start.clone().add(end).multiplyScalar(0.5);
-      const distance = start.distanceTo(end);
-      mid.normalize().multiplyScalar(radius + distance * 0.3);
-
-      const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
-      const geometry = new THREE.TubeGeometry(curve, 28, 0.016, 6, false);
-      arcs.push({ geometry, color: CTA_INDUSTRIES[i].color });
-    });
-
-    return arcs;
-  }, [radius]);
-
-  // Frame Animation: continuous smooth rotation
   useFrame((_, delta) => {
-    if (globeGroupRef.current) {
-      globeGroupRef.current.rotation.y += delta * 0.09;
+    const step = Math.min(delta, 0.05);
+    const target = focusAngle.current;
+    if (target) {
+      const angle = cameraAngle.current.setFromVector3(camera.position);
+      const turn = THREE.MathUtils.euclideanModulo(target.theta - angle.theta + Math.PI, 2 * Math.PI) - Math.PI;
+      const finished = !animate || Math.max(Math.abs(turn), Math.abs(target.phi - angle.phi)) < 0.003;
+      angle.theta += finished ? turn : turn * (1 - Math.exp(-6 * step));
+      angle.phi = finished ? target.phi : THREE.MathUtils.damp(angle.phi, target.phi, 6, step);
+      camera.position.setFromSpherical(angle);
+      camera.lookAt(0, 0, 0);
+      if (finished) focusAngle.current = null;
+    } else if (autoRotate) {
+      const angle = cameraAngle.current.setFromVector3(camera.position);
+      angle.theta += step * 0.15;
+      camera.position.setFromSpherical(angle);
+      camera.lookAt(0, 0, 0);
     }
-    if (atmosphereRef.current) {
-      atmosphereRef.current.rotation.y -= delta * 0.05;
-    }
-    if (ring1Ref.current) {
-      ring1Ref.current.rotation.z += delta * 0.06;
-    }
-    if (ring2Ref.current) {
-      ring2Ref.current.rotation.x -= delta * 0.07;
+
+    if (animate && pulses.current) {
+      elapsed.current += step;
+      pulses.current.children.forEach((pulse, index) => {
+        routes[index].curve.getPoint((elapsed.current * 0.28 + index / routes.length) % 1, pulse.position);
+      });
     }
   });
 
-  return (
-    <group ref={globeGroupRef}>
-      {/* 1. Fibonacci Point Lattice */}
-      <points>
-        <bufferGeometry>
-          <bufferAttribute attach="attributes-position" count={positions.length / 3} array={positions} itemSize={3} />
-          <bufferAttribute attach="attributes-color" count={colors.length / 3} array={colors} itemSize={3} />
-        </bufferGeometry>
-        <pointsMaterial size={0.06} vertexColors transparent opacity={0.88} blending={THREE.AdditiveBlending} />
-      </points>
+  const labeledIndustry = hoveredIndustry ?? selectedIndustry;
 
-      {/* 2. Inner Translucent Wireframe Core */}
-      <mesh>
-        <sphereGeometry args={[radius * 0.98, 26, 26]} />
-        <meshBasicMaterial color="#0284C7" wireframe transparent opacity={0.2} />
+  return (
+    <>
+      <OrbitControls
+        enableZoom={false}
+        enablePan={false}
+        enableDamping={animate}
+        dampingFactor={0.09}
+        rotateSpeed={0.65}
+        onStart={() => { focusAngle.current = null; }}
+      />
+
+      <mesh ref={surface} onPointerOver={(event) => event.stopPropagation()} onClick={(event) => {
+        event.stopPropagation();
+        onSelect(null);
+      }}>
+        <sphereGeometry args={[GLOBE_RADIUS, 64, 48]} />
+        <shaderMaterial vertexShader={globeVertexShader} fragmentShader={globeFragmentShader} />
       </mesh>
 
-      {/* 3. Glowing Atmospheric Halo */}
-      <mesh ref={atmosphereRef}>
-        <sphereGeometry args={[radius * 1.08, 30, 30]} />
-        <meshStandardMaterial
-          color="#00A3E0"
-          emissive="#0055AA"
-          emissiveIntensity={0.8}
-          transparent
-          opacity={0.15}
+      <mesh>
+        <sphereGeometry args={[GLOBE_RADIUS * 1.13, 48, 32]} />
+        <shaderMaterial
+          vertexShader={globeVertexShader}
+          fragmentShader={atmosphereFragmentShader}
           side={THREE.BackSide}
+          blending={THREE.AdditiveBlending}
+          transparent
+          depthWrite={false}
         />
       </mesh>
 
-      {/* 4. Cybernetic Orbital Rings */}
-      <mesh ref={ring1Ref} rotation={[Math.PI / 2.3, 0.25, 0]}>
-        <torusGeometry args={[radius * 1.42, 0.014, 16, 80]} />
-        <meshBasicMaterial color="#00D2FF" transparent opacity={0.4} />
+      <mesh rotation={[1.15, 0.30, -0.42]}>
+        <torusGeometry args={[2.66, 0.012, 6, 96]} />
+        <meshBasicMaterial color="#5EEAD4" transparent opacity={0.47} depthWrite={false} />
+      </mesh>
+      <mesh rotation={[-1.05, -0.16, 0.48]}>
+        <torusGeometry args={[2.94, 0.009, 6, 96]} />
+        <meshBasicMaterial color="#C4A8FF" transparent opacity={0.36} depthWrite={false} />
       </mesh>
 
-      <mesh ref={ring2Ref} rotation={[-Math.PI / 3.2, 0.35, 0]}>
-        <torusGeometry args={[radius * 1.58, 0.012, 16, 80]} />
-        <meshBasicMaterial color="#818CF8" transparent opacity={0.3} />
-      </mesh>
-
-      {/* 5. 3D Interconnecting Flight Arcs */}
-      {industryArcs.map((arc, idx) => (
-        <mesh key={idx} geometry={arc.geometry}>
-          <meshBasicMaterial color={arc.color} transparent opacity={0.4} />
-        </mesh>
-      ))}
-
-      {/* 6. Industry Markers with Labels */}
-      {CTA_INDUSTRIES.map((ind, idx) => {
-        const pinPos = latLonToVector3(ind.lat, ind.lon, radius);
-        const isSelected = selectedIndustry?.id === ind.id;
-
+      {routes.map(({ from, to, curve }) => {
+        const highlighted = selectedIndustry === from || selectedIndustry === to;
         return (
-          <group key={idx} position={pinPos}>
-            {/* 3D Pin Beacon */}
-            <mesh
-              onClick={(e) => {
-                e.stopPropagation();
-                onSelectIndustry(isSelected ? null : ind);
-              }}
-              onPointerOver={(e) => {
-                e.stopPropagation();
-                document.body.style.cursor = 'pointer';
-              }}
-              onPointerOut={() => {
-                document.body.style.cursor = 'auto';
-              }}
-              scale={isSelected ? 1.8 : 1.1}
-            >
-              <sphereGeometry args={[0.075, 16, 16]} />
-              <meshStandardMaterial
-                color={ind.color}
-                emissive={ind.color}
-                emissiveIntensity={isSelected ? 4 : 2}
-              />
+          <mesh key={from.id}>
+            <tubeGeometry args={[curve, 36, highlighted ? 0.018 : 0.009, 6, false]} />
+            <meshBasicMaterial
+              color={highlighted ? selectedIndustry.color : from.color}
+              transparent
+              opacity={highlighted ? 0.94 : selectedIndustry ? 0.30 : 0.62}
+              depthWrite={false}
+            />
+          </mesh>
+        );
+      })}
+      {animate && (
+        <group ref={pulses}>
+          {routes.map(({ from }) => (
+            <mesh key={from.id}>
+              <sphereGeometry args={[0.028, 8, 8]} />
+              <meshBasicMaterial color={from.color} />
             </mesh>
+          ))}
+        </group>
+      )}
 
-            {/* Pulsing Ripple */}
+      {CTA_INDUSTRIES.map((industry) => {
+        const selected = selectedIndustry === industry;
+        const position = industryPosition(industry, GLOBE_RADIUS + 0.085);
+        return (
+          <group key={industry.id} position={position} quaternion={new THREE.Quaternion().setFromUnitVectors(
+            new THREE.Vector3(0, 0, 1), position.clone().normalize(),
+          )}>
             <mesh>
-              <ringGeometry args={[0.09, 0.17, 24]} />
-              <meshBasicMaterial color={ind.color} transparent opacity={0.6} side={THREE.DoubleSide} />
+              <sphereGeometry args={[selected ? 0.075 : 0.049, 12, 12]} />
+              <meshBasicMaterial color={selected ? '#FFFFFF' : industry.color} />
             </mesh>
-
-            {/* 3D Floating Industry Badge */}
-            <Html distanceFactor={7.8} center position={[0, 0.22, 0]} style={{ pointerEvents: 'auto' }}>
-              <div
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onSelectIndustry(isSelected ? null : ind);
-                }}
-                onMouseEnter={() => {
-                  document.body.style.cursor = 'pointer';
-                }}
-                onMouseLeave={() => {
-                  document.body.style.cursor = 'auto';
-                }}
-                style={{ cursor: 'pointer' }}
-                className={`group cursor-pointer transition-all duration-300 rounded-lg px-2.5 py-1.5 border text-[10px] font-bold tracking-wide whitespace-nowrap shadow-xl flex items-center gap-1.5 select-none ${
-                  isSelected
-                    ? 'bg-slate-950/95 border-cyan-400 text-white shadow-[0_0_20px_rgba(0,210,255,0.7)] scale-110 z-50 ring-2 ring-cyan-400/50'
-                    : 'bg-[#071329]/90 hover:bg-[#0A1931] border-sky-400/40 text-sky-200 hover:text-white hover:border-cyan-300 hover:scale-105 backdrop-blur-md shadow-lg shadow-sky-950/60'
-                }`}
-              >
-                <span className="h-2 w-2 rounded-full animate-ping flex-shrink-0" style={{ backgroundColor: ind.color }} />
-                <span>{ind.name}</span>
-              </div>
-            </Html>
+            <mesh>
+              <ringGeometry args={[selected ? 0.10 : 0.068, selected ? 0.15 : 0.087, 24]} />
+              <meshBasicMaterial color={industry.color} side={THREE.DoubleSide} transparent opacity={selected ? 0.85 : 0.6} depthWrite={false} />
+            </mesh>
+            <mesh
+              onPointerOver={(event) => {
+                event.stopPropagation();
+                setHoveredIndustry(industry);
+              }}
+              onPointerOut={() => setHoveredIndustry(null)}
+              onClick={(event) => {
+                event.stopPropagation();
+                onSelect(selected ? null : industry);
+              }}
+            >
+              <sphereGeometry args={[0.125, 10, 10]} />
+              <meshBasicMaterial visible={false} />
+            </mesh>
           </group>
         );
       })}
-    </group>
+
+      {labeledIndustry && (
+        <Html
+          position={industryPosition(labeledIndustry, GLOBE_RADIUS + 0.14)}
+          occlude={[surface]}
+          center
+          zIndexRange={[10, 0]}
+          wrapperClass="pointer-events-none"
+        >
+          <span aria-hidden="true" className="relative -top-6 block whitespace-nowrap rounded-full border border-sky-300/40 bg-[#061838]/95 px-2.5 py-1 text-xs font-semibold text-white shadow-lg">
+            {labeledIndustry.name}
+          </span>
+        </Html>
+      )}
+    </>
   );
-};
+}
 
-// 2. High-Tech 2D Fallback for older browsers
-const IndustriesGlobe2DFallback: React.FC<{
-  selectedIndustry?: IndustryNode | null;
-  onSelectIndustry?: (ind: IndustryNode | null) => void;
-}> = ({ selectedIndustry, onSelectIndustry }) => {
+function GlobeFallback() {
   return (
-    <div className="relative w-full h-full flex items-center justify-center p-4 select-none">
-      <div className="relative w-[300px] h-[300px] sm:w-[340px] sm:h-[340px] flex items-center justify-center rounded-full border border-sky-400/25 bg-[#061224]/80 shadow-[0_0_50px_rgba(0,163,224,0.25)]">
-        {/* Animated Rings */}
-        <div className="absolute inset-0 rounded-full border border-dashed border-sky-400/30 animate-spin" style={{ animationDuration: '35s' }} />
-        <div className="absolute inset-5 rounded-full border border-cyan-400/20" />
-        <div className="absolute inset-10 rounded-full border border-indigo-400/20 animate-spin" style={{ animationDuration: '45s', animationDirection: 'reverse' }} />
-
-        {/* Central Glowing Globe */}
-        <div className="w-32 h-32 rounded-full bg-gradient-to-tr from-[#00A3E0] via-[#0070C0] to-[#0A1931] p-1 shadow-[0_0_30px_rgba(0,210,255,0.4)] flex flex-col items-center justify-center text-center">
-          <Sparkles className="w-7 h-7 text-cyan-200 animate-pulse" />
-          <span className="text-[11px] font-extrabold uppercase tracking-wider text-white mt-1">Enterprise</span>
-          <span className="text-[9px] font-bold text-cyan-300">3D Globe</span>
-        </div>
-
-        {/* Floating Clean Industry Pills */}
-        {[
-          { ind: CTA_INDUSTRIES[0], pos: '-top-2' },
-          { ind: CTA_INDUSTRIES[1], pos: 'top-14 -left-3' },
-          { ind: CTA_INDUSTRIES[2], pos: 'bottom-14 -left-3' },
-          { ind: CTA_INDUSTRIES[3], pos: '-bottom-2' },
-          { ind: CTA_INDUSTRIES[4], pos: 'bottom-14 -right-3' },
-          { ind: CTA_INDUSTRIES[5], pos: 'top-14 -right-3' }
-        ].map(({ ind, pos }) => {
-          const isSelected = selectedIndustry?.id === ind.id;
-          return (
-            <button
-              key={ind.id}
-              onClick={() => onSelectIndustry && onSelectIndustry(isSelected ? null : ind)}
-              style={{ cursor: 'pointer' }}
-              className={`absolute ${pos} px-2.5 py-1 rounded-full border text-[10px] font-bold shadow-md flex items-center gap-1.5 transition-transform hover:scale-105 cursor-pointer ${
-                isSelected
-                  ? 'bg-slate-950 border-cyan-400 text-white shadow-cyan-500/50'
-                  : 'bg-[#071329] border-sky-400/40 text-sky-200 hover:text-white hover:border-cyan-300'
-              }`}
-            >
-              <span className="h-2 w-2 rounded-full" style={{ backgroundColor: ind.color }} />
-              <span>{ind.name}</span>
-            </button>
-          );
-        })}
+    <div aria-hidden="true" className="grid h-full place-items-center">
+      <div
+        className="relative aspect-square h-[74%] max-w-[72%] rounded-full border border-sky-300/50 shadow-[0_0_32px_rgba(56,189,248,0.3)]"
+        style={{ backgroundImage: 'radial-gradient(ellipse at 30% 20%, #4dd9df80, transparent 65%), radial-gradient(ellipse at 78% 68%, #936aff90, transparent 65%), repeating-linear-gradient(0deg, transparent 0 13px, #7dd3fc50 14px 15px), repeating-linear-gradient(90deg, #182851 0 13px, #a5b4fc50 14px 15px)' }}
+      >
+        <div className="absolute -inset-x-7 inset-y-[32%] -rotate-[28deg] rounded-[50%] border border-sky-300/55" />
+        <div className="absolute -inset-x-7 inset-y-[28%] rotate-[32deg] rounded-[50%] border border-violet-200/50" />
       </div>
     </div>
   );
-};
+}
 
-// 3. Main Exported IndustriesGlobe3D Component
+class GlobeRenderBoundary extends React.Component<{ children: React.ReactNode; onError: () => void }, { failed: boolean }> {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  componentDidCatch() {
+    this.props.onError();
+  }
+
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
+
 export const IndustriesGlobe3D: React.FC = () => {
-  const [hasWebGL, setHasWebGL] = useState(true);
+  const container = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
+  const [hasWebGL, setHasWebGL] = useState<boolean | null>(null);
+  const [canvasReady, setCanvasReady] = useState(false);
   const [selectedIndustry, setSelectedIndustry] = useState<IndustryNode | null>(null);
-  const [isGlobeHovered, setIsGlobeHovered] = useState(false);
-
-  const handleSelectIndustry = (ind: IndustryNode | null) => {
-    setSelectedIndustry(ind);
-  };
-
-  const handleCycleIndustry = (direction: 'next' | 'prev') => {
-    const currentIndex = selectedIndustry
-      ? CTA_INDUSTRIES.findIndex((i) => i.id === selectedIndustry.id)
-      : -1;
-    let nextIndex: number;
-    if (direction === 'next') {
-      nextIndex = (currentIndex + 1) % CTA_INDUSTRIES.length;
-    } else {
-      nextIndex = currentIndex <= 0 ? CTA_INDUSTRIES.length - 1 : currentIndex - 1;
-    }
-    setSelectedIndustry(CTA_INDUSTRIES[nextIndex]);
-  };
+  const [interacting, setInteracting] = useState(false);
+  const reducedMotion = useReducedMotion();
+  const animate = visible && !reducedMotion;
 
   useEffect(() => {
+    if (!container.current || typeof IntersectionObserver === 'undefined') {
+      setVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(container.current);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!visible || hasWebGL !== null) return;
     try {
-      const canvas = document.createElement('canvas');
-      const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
-      if (!gl) setHasWebGL(false);
+      const context = document.createElement('canvas').getContext('webgl2');
+      setHasWebGL(Boolean(context));
+      context?.getExtension('WEBGL_lose_context')?.loseContext();
     } catch {
       setHasWebGL(false);
     }
-  }, []);
+  }, [visible, hasWebGL]);
 
-  if (!hasWebGL) {
-    return (
-      <IndustriesGlobe2DFallback
-        selectedIndustry={selectedIndustry}
-        onSelectIndustry={handleSelectIndustry}
-      />
-    );
+  function cycleIndustry(step: -1 | 1) {
+    setSelectedIndustry((current) => {
+      const index = current ? CTA_INDUSTRIES.indexOf(current) : step === 1 ? -1 : 0;
+      return CTA_INDUSTRIES[(index + step + CTA_INDUSTRIES.length) % CTA_INDUSTRIES.length];
+    });
   }
 
+  const controlClass = 'grid h-9 w-9 shrink-0 place-items-center rounded-full text-sky-100 transition-colors hover:bg-sky-400/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300';
+  const showFallback = !hasWebGL || !canvasReady;
+
   return (
-    <div
-      style={{ cursor: 'pointer' }}
-      onMouseEnter={() => setIsGlobeHovered(true)}
-      onMouseLeave={() => setIsGlobeHovered(false)}
-      className="relative w-full h-full min-h-[350px] sm:min-h-[400px] flex items-center justify-center select-none cursor-pointer"
-    >
-      {/* 3D WebGL Canvas */}
-      <Suspense fallback={
-        <IndustriesGlobe2DFallback
-          selectedIndustry={selectedIndustry}
-          onSelectIndustry={handleSelectIndustry}
-        />
-      }>
-        <Canvas
-          camera={{ position: [0, 0, 7.2], fov: 46 }}
-          dpr={[1, 1.8]}
-          gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
-          className="w-full h-full cursor-pointer"
-          style={{ cursor: 'pointer', touchAction: 'pan-y' }}
-          onPointerDown={() => setSelectedIndustry(null)}
-        >
-          {/* Lighting */}
-          <ambientLight intensity={0.9} />
-          <directionalLight position={[8, 10, 8]} intensity={2.0} color="#FFFFFF" />
-          <directionalLight position={[-8, -8, -6]} intensity={1.2} color="#00D2FF" />
-          <pointLight position={[0, 4, 4]} intensity={2.2} color="#00A3E0" distance={12} />
-          <pointLight position={[0, -4, -4]} intensity={1.5} color="#818CF8" distance={12} />
-
-          {/* 3D Rotating Globe with Industry Hubs */}
-          <HolographicIndustriesGlobe
-            selectedIndustry={selectedIndustry}
-            onSelectIndustry={handleSelectIndustry}
-          />
-        </Canvas>
-      </Suspense>
-
-      {/* ============================================================ */}
-      {/* Creative LEFT "Click Me" Interactive Holographic Guide       */}
-      {/* ============================================================ */}
-      {/* Creative LEFT "Click Me" Interactive Guide                   */}
-      {/* ============================================================ */}
-      <div 
-        onClick={(e) => {
-          e.stopPropagation();
-          handleCycleIndustry('prev');
-        }}
-        title="Click to explore industries on the globe"
-        aria-label="Click to explore industries on the globe"
-        className={`group absolute left-1 sm:left-3 lg:left-0 top-1/2 -translate-y-1/2 z-30 cursor-pointer select-none transition-all duration-300 ${
-          isGlobeHovered ? 'scale-105' : 'scale-100'
-        }`}
+    <div ref={container} role="group" aria-label="Explore industries" className="relative h-full w-full min-h-[260px] select-none">
+      <div
+        className="absolute inset-x-0 bottom-16 top-0"
+        onPointerEnter={() => setInteracting(true)}
+        onPointerLeave={() => setInteracting(false)}
       >
-        <div className="relative flex items-center gap-2 bg-transparent p-1 transition-all">
-          
-          {/* Large Glowing Hand Pointer Icon */}
-          <div className="relative flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
-            <Pointer className="w-8 h-8 sm:w-10 sm:h-10 text-cyan-300 group-hover:text-cyan-200 drop-shadow-[0_0_14px_rgba(0,210,255,0.95)] rotate-45 group-hover:rotate-12 transition-all animate-pulse" />
-          </div>
-
-          {/* Typographic Cue */}
-          <div className="flex flex-col text-left leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">
-            <div className="flex items-center gap-1.5">
-              <span className="text-xs sm:text-sm font-black tracking-wider text-white group-hover:text-cyan-200 transition-colors whitespace-nowrap drop-shadow-[0_0_8px_rgba(0,210,255,0.6)]">
-                Click Me
-              </span>
-              <span className="inline-block w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
-            </div>
-            <span className="hidden sm:inline-flex items-center gap-0.5 text-[10px] text-cyan-300 font-semibold tracking-wide whitespace-nowrap">
-              Explore Hubs <ChevronRight className="w-3 h-3 text-cyan-400 group-hover:translate-x-1 transition-transform" />
-            </span>
-          </div>
-        </div>
+        {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback /></div>}
+        {hasWebGL && (
+          <GlobeRenderBoundary onError={() => setHasWebGL(false)}>
+            <Canvas
+              camera={{ position: CAMERA_POSITION, fov: 45 }}
+              dpr={[1, 1.5]}
+              frameloop={animate ? 'always' : 'demand'}
+              gl={{ alpha: true, antialias: true }}
+              className="!touch-pan-y cursor-grab active:cursor-grabbing"
+              onCreated={() => setCanvasReady(true)}
+              onPointerMissed={() => setSelectedIndustry(null)}
+            >
+              <IndustryScene
+                selectedIndustry={selectedIndustry}
+                onSelect={setSelectedIndustry}
+                animate={animate}
+                autoRotate={animate && !interacting && !selectedIndustry}
+                onContextLost={() => setHasWebGL(false)}
+              />
+            </Canvas>
+          </GlobeRenderBoundary>
+        )}
       </div>
 
-      {/* ============================================================ */}
-      {/* Creative RIGHT "Click Me" Interactive Guide                  */}
-      {/* ============================================================ */}
-      <div 
-        onClick={(e) => {
-          e.stopPropagation();
-          handleCycleIndustry('next');
-        }}
-        title="Click to explore industries on the globe"
-        aria-label="Click to explore industries on the globe"
-        className={`group absolute right-1 sm:right-3 lg:right-0 top-1/2 -translate-y-1/2 z-30 cursor-pointer select-none transition-all duration-300 ${
-          isGlobeHovered ? 'scale-105' : 'scale-100'
-        }`}
-      >
-        <div className="relative flex items-center gap-2 bg-transparent p-1 transition-all">
-          
-          {/* Typographic Cue */}
-          <div className="flex flex-col text-right leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">
-            <div className="flex items-center justify-end gap-1.5">
-              <span className="inline-block w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
-              <span className="text-xs sm:text-sm font-black tracking-wider text-white group-hover:text-cyan-200 transition-colors whitespace-nowrap drop-shadow-[0_0_8px_rgba(0,210,255,0.6)]">
-                Click Me
-              </span>
-            </div>
-            <span className="hidden sm:inline-flex items-center justify-end gap-0.5 text-[10px] text-cyan-300 font-semibold tracking-wide whitespace-nowrap">
-              <ChevronLeft className="w-3 h-3 text-cyan-400 group-hover:-translate-x-1 transition-transform" /> Tap Industry
-            </span>
-          </div>
-
-          {/* Large Glowing Hand Pointer Icon */}
-          <div className="relative flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
-            <Pointer className="w-8 h-8 sm:w-10 sm:h-10 text-cyan-300 group-hover:text-cyan-200 drop-shadow-[0_0_14px_rgba(0,210,255,0.95)] -rotate-45 group-hover:-rotate-12 transition-all animate-pulse" />
-          </div>
-
+      <div className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50">
+        <button type="button" aria-label="Previous industry" className={controlClass} onClick={() => cycleIndustry(-1)}>
+          <ChevronLeft aria-hidden="true" className="h-4 w-4" />
+        </button>
+        <div className="min-w-0 flex-1" aria-live="polite">
+          {selectedIndustry ? (
+            <>
+              <p className="flex items-center gap-1.5 text-xs font-bold leading-tight text-white">
+                <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ backgroundColor: selectedIndustry.color }} />
+                {selectedIndustry.name}
+              </p>
+              <p className="mt-0.5 text-[11px] leading-tight text-sky-200">{selectedIndustry.tagline}</p>
+            </>
+          ) : (
+            <p className="flex items-center justify-center gap-1.5 text-center text-xs font-semibold text-sky-100">
+              {!showFallback && <Move3d aria-hidden="true" className="h-4 w-4 shrink-0 text-sky-300" />}
+              {showFallback ? 'Browse industries' : 'Drag to explore industries'}
+            </p>
+          )}
         </div>
+        {selectedIndustry && (
+          <>
+            <Link
+              to={selectedIndustry.link}
+              aria-label={`Explore ${selectedIndustry.name}`}
+              className="flex h-9 shrink-0 items-center gap-1 rounded-full bg-[#0070C0] px-2.5 text-xs font-semibold text-white hover:bg-[#0065AE] focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
+            >
+              <span className="hidden min-[420px]:inline">Explore</span>
+              <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+            </Link>
+            <button type="button" aria-label="Close industry details" className={controlClass} onClick={() => setSelectedIndustry(null)}>
+              <X aria-hidden="true" className="h-4 w-4" />
+            </button>
+          </>
+        )}
+        <button type="button" aria-label="Next industry" className={controlClass} onClick={() => cycleIndustry(1)}>
+          <ChevronRight aria-hidden="true" className="h-4 w-4" />
+        </button>
       </div>
-
-      {/* Floating Selected Industry Detail Card (Pop-up upon interaction) */}
-      {selectedIndustry && (
-        <div className="absolute bottom-2 left-1/2 -translate-x-1/2 w-[92%] max-w-[340px] bg-slate-950/95 border border-cyan-400/80 rounded-xl p-3 shadow-2xl shadow-cyan-950/90 backdrop-blur-xl z-30 animate-in fade-in slide-in-from-bottom-2 duration-200">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2 min-w-0">
-              <span className="w-2.5 h-2.5 rounded-full flex-shrink-0 animate-ping" style={{ backgroundColor: selectedIndustry.color }} />
-              <h5 className="font-display text-xs font-bold text-white truncate">{selectedIndustry.name}</h5>
-            </div>
-            <div className="flex items-center gap-1.5 flex-shrink-0">
-              <Link
-                to={selectedIndustry.link}
-                className="inline-flex items-center gap-1 text-[10px] font-bold text-cyan-300 hover:text-cyan-100 uppercase tracking-wider bg-cyan-500/20 hover:bg-cyan-500/30 px-2 py-0.5 rounded border border-cyan-400/30 transition-colors"
-              >
-                <span>Explore</span>
-                <ExternalLink className="w-2.5 h-2.5" />
-              </Link>
-              <button
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setSelectedIndustry(null);
-                }}
-                className="text-slate-400 hover:text-white p-1 rounded-full hover:bg-white/10 transition-colors"
-                aria-label="Close"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
-            </div>
-          </div>
-          <p className="text-[10.5px] text-slate-300 mt-1 leading-snug">{selectedIndustry.tagline}</p>
-        </div>
-      )}
-
-      {/* Top Right 3D Globe Pill */}
-      <div className="absolute top-2 right-2 pointer-events-none">
-        <span className="text-[9px] font-mono uppercase tracking-wider text-cyan-300/80 bg-sky-950/70 border border-sky-400/25 px-2.5 py-0.5 rounded-full backdrop-blur-sm">
-          Interactive 3D Globe
-        </span>
-      </div>
-
     </div>
   );
 };
-
-export default IndustriesGlobe3D;

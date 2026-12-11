@@ -102,7 +102,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
   return (
     <section
       id="industries"
-      className="relative py-16 sm:py-20 lg:py-24 bg-[#F8FAFC] text-slate-900 overflow-hidden select-none border-b border-slate-200"
+      className="site-section-tint relative py-16 sm:py-20 lg:py-24 bg-[#F8FAFC] text-slate-900 overflow-hidden select-none border-b border-slate-200"
     >
       {/* Background Soft Gradients */}
       <div className="absolute top-1/3 left-10 w-96 h-96 bg-sky-100/40 rounded-full blur-[140px] pointer-events-none" />
@@ -146,7 +146,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.06 }}
-                className="min-h-[410px] h-full rounded-xl bg-white border-2 border-slate-300 shadow-xs hover:border-[#0070C0] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col group"
+                className="site-card min-h-[410px] h-full rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0070C0] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col group"
               >
                 {/* 1. TOP IMAGE BANNER (Full Uncropped Image) */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-gradient-to-br from-sky-50 via-white to-blue-50/70 shrink-0 flex items-center justify-center">

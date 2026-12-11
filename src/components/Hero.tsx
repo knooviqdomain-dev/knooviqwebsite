@@ -1,262 +1,68 @@
-import React, { useRef, useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Zap, Layers, Brain, Globe2, Sparkles } from 'lucide-react';
+import React from 'react';
+import { ArrowDown, ArrowUpRight, Brain, Globe2, Layers, Zap } from 'lucide-react';
+import { IndustriesGlobe3D } from './3d/IndustriesGlobe3D';
 
 interface HeroProps {
-  onOpenContact?: (service?: string) => void;
-  onExploreServices?: () => void;
+  onOpenContact: (service?: string) => void;
 }
 
-const dynamicPhrases = [
-  { text: 'Intelligent Technology', gradient: 'from-[#BAE6FD] via-[#38BDF8] to-[#00D2FF]' },
-  { text: 'Clean Core SAP Systems', gradient: 'from-[#E0F2FE] via-[#00F0FF] to-[#38BDF8]' },
-  { text: 'Autonomous AI Ecosystems', gradient: 'from-[#BAE6FD] via-[#00D2FF] to-[#60A5FA]' },
-  { text: 'Next-Gen Cloud Architecture', gradient: 'from-[#E0F2FE] via-[#38BDF8] to-[#00F0FF]' },
-];
-
 const highlights = [
-  {
-    icon: Zap,
-    title: 'Near-Zero Cutover',
-    desc: 'Risk-Resilient Deployment',
-    color: 'text-[#38BDF8]',
-    border: 'hover:border-[#38BDF8]/50',
-  },
-  {
-    icon: Layers,
-    title: 'Clean Core Architecture',
-    desc: 'SAP S/4HANA & BTP Governance',
-    color: 'text-[#00D2FF]',
-    border: 'hover:border-[#00D2FF]/50',
-  },
-  {
-    icon: Brain,
-    title: 'Autonomous AI Workflows',
-    desc: 'Intelligent Enterprise Automation',
-    color: 'text-[#60A5FA]',
-    border: 'hover:border-[#60A5FA]/50',
-  },
-  {
-    icon: Globe2,
-    title: 'Global Delivery Mesh',
-    desc: 'High-Availability Cloud Scaling',
-    color: 'text-[#BAE6FD]',
-    border: 'hover:border-[#BAE6FD]/50',
-  },
+  { icon: Zap, title: 'Near-Zero Cutover', description: 'Risk-resilient deployment', accent: 'text-sky-300 bg-sky-400/10' },
+  { icon: Layers, title: 'Clean Core Architecture', description: 'SAP S/4HANA & BTP governance', accent: 'text-teal-300 bg-teal-400/10' },
+  { icon: Brain, title: 'Autonomous AI Workflows', description: 'Intelligent enterprise automation', accent: 'text-violet-300 bg-violet-400/10' },
+  { icon: Globe2, title: 'Global Delivery Mesh', description: 'High-availability cloud scaling', accent: 'text-amber-300 bg-amber-400/10' },
 ];
 
-export const Hero: React.FC<HeroProps> = () => {
-  const desktopVideoRef = useRef<HTMLVideoElement>(null);
-  const mobileVideoRef = useRef<HTMLVideoElement>(null);
-  const [phraseIndex, setPhraseIndex] = useState(0);
-  const [isDesktop, setIsDesktop] = useState(() => typeof window !== 'undefined' ? window.innerWidth >= 1024 : true);
-
-  useEffect(() => {
-    const handleResize = () => {
-      setIsDesktop(window.innerWidth >= 1024);
-    };
-    handleResize();
-    window.addEventListener('resize', handleResize, { passive: true });
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
-
-  // Rotating dynamic heading timer (changes smoothly every 3.2s)
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setPhraseIndex((prev) => (prev + 1) % dynamicPhrases.length);
-    }, 3200);
-    return () => clearInterval(timer);
-  }, []);
-
-  // Video autoplay for both desktop background and mobile/tablet showcase
-  useEffect(() => {
-    const videos = [desktopVideoRef.current, mobileVideoRef.current].filter(Boolean) as HTMLVideoElement[];
-    const cleanupFns: Array<() => void> = [];
-
-    videos.forEach((video) => {
-      video.muted = true;
-      video.defaultMuted = true;
-      video.playsInline = true;
-
-      const attemptPlay = () => {
-        const promise = video.play();
-        if (promise !== undefined) {
-          promise.catch((err) => {
-            console.warn('Autoplay waiting for buffer or user gesture:', err);
-            const handleCanPlay = () => {
-              video.play().catch(() => { });
-              video.removeEventListener('canplay', handleCanPlay);
-            };
-            video.addEventListener('canplay', handleCanPlay);
-          });
-        }
-      };
-
-      const handleWaiting = () => {
-        const resumePlay = () => {
-          video.play().catch(() => { });
-          video.removeEventListener('canplaythrough', resumePlay);
-        };
-        video.addEventListener('canplaythrough', resumePlay, { once: true });
-      };
-
-      video.addEventListener('waiting', handleWaiting);
-      cleanupFns.push(() => video.removeEventListener('waiting', handleWaiting));
-
-      if (video.readyState >= 3) {
-        attemptPlay();
-      } else {
-        const handleReady = () => {
-          attemptPlay();
-          video.removeEventListener('canplay', handleReady);
-        };
-        video.addEventListener('canplay', handleReady, { once: true });
-        // Fallback if canplay already fired
-        attemptPlay();
-      }
-    });
-
-    return () => {
-      cleanupFns.forEach((fn) => fn());
-    };
-  }, [isDesktop]);
-
-  return (
-    <section
-      id="hero"
-      className="relative w-full overflow-hidden bg-[#020617] flex items-center justify-center select-none pt-[72px] sm:pt-[80px] lg:pt-[84px] min-h-[540px] sm:min-h-[640px] lg:h-[100dvh] lg:min-h-[680px] lg:max-h-[1080px]"
-    >
-      {/* 100% Screen Cover Background Video for Laptops & Desktops - Only mounted on desktop to eliminate duplicate mobile payload */}
-      {isDesktop && (
-        <video
-          ref={desktopVideoRef}
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          disablePictureInPicture
-          disableRemotePlayback
-          className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none"
-          style={{
-            willChange: 'transform',
-          }}
-        >
-          <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
-          <source src="/videos/hero-4k-ultra.mp4" type="video/mp4" />
-          <source src="/videos/hero-4k-uhd.mp4" type="video/mp4" />
-          <source src="/videos/hero-video.webm" type="video/webm" />
-          <source src="/videos/hero-video-web.mp4" type="video/mp4" />
-          <source src="/videos/hero-video.mp4" type="video/mp4" />
-          <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      )}
-
-      {/* Ultra-Light Bottom Sapphire Contrast Shade: Zero Fog or Blur Over Video */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/35 via-transparent to-transparent z-10 pointer-events-none" />
-
-      {/* Hero Foreground Content: Dynamic Heading, Subtitle & Interactive Telemetry Highlights */}
-      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8 sm:py-10 lg:py-16 flex flex-col justify-center items-start text-left">
-
-        {/* Live Status Pill with Pulsing Indicator */}
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/70 border border-[#48C8F5]/35 text-[#48C8F5] text-xs font-semibold tracking-wide backdrop-blur-md mb-4 sm:mb-6 shadow-[0_0_20px_rgba(72,200,245,0.25)]">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#48C8F5] opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#48C8F5]" />
-          </span>
-          <span className="font-mono uppercase tracking-wider text-[10px] sm:text-[11px] text-[#48C8F5]">
-            Active Enterprise Platform
-          </span>
-          <span className="text-[#B8C7D9]">•</span>
-          <Sparkles className="w-3 h-3 text-[#48C8F5]" />
-          <span className="font-mono text-[10px] sm:text-[11px] text-[#B8C7D9] hidden sm:inline">
-            Real-Time Intelligence
-          </span>
-        </div>
-
-        {/* Dynamic Changing Headline: Transforms Smoothly Between Core Domains */}
-        <h1 className="text-[26px] min-[375px]:text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-display tracking-tight text-[#FFFFFF] leading-[1.22] sm:leading-[1.18] pb-1 sm:pb-2 max-w-5xl drop-shadow-[0_4px_24px_rgba(0,0,0,0.95)] overflow-visible">
-          Transforming Enterprises Through{' '}
-          <span className="inline-block relative min-h-[1.25em] overflow-visible pb-1">
-            <AnimatePresence mode="wait">
-              <motion.span
-                key={phraseIndex}
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -14 }}
-                transition={{ duration: 0.4, ease: 'easeInOut' }}
-                className={`inline-block pb-2.5 sm:pb-3.5 -mb-2.5 sm:-mb-3.5 pr-2 overflow-visible bg-gradient-to-r ${dynamicPhrases[phraseIndex].gradient} bg-clip-text text-transparent drop-shadow-[0_4px_24px_rgba(0,0,0,0.98)] drop-shadow-[0_0_35px_rgba(0,210,255,0.75)]`}
-              >
-                {dynamicPhrases[phraseIndex].text}
-              </motion.span>
-            </AnimatePresence>
-          </span>
-        </h1>
-
-        {/* Supporting Subheading */}
-        <p className="mt-4 sm:mt-6 text-sm sm:text-base md:text-lg lg:text-xl text-[#E2EAF4] max-w-3xl font-normal leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)]">
-          Empowering global businesses through SAP solutions, enterprise transformation, intelligent automation and next-generation digital technologies to accelerate innovation and sustainable growth.
-        </p>
-
-        {/* Mobile & Tablet Dedicated Showcase Video: Only mounted on mobile/tablet screens */}
-        {!isDesktop && (
-          <div className="w-full max-w-4xl mx-auto my-6 sm:my-8 rounded-2xl sm:rounded-3xl overflow-hidden border border-sky-400/40 shadow-[0_0_40px_rgba(0,163,224,0.28)] bg-[#04122B] relative aspect-video">
-            <video
-              ref={mobileVideoRef}
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="auto"
-              disablePictureInPicture
-              disableRemotePlayback
-              className="w-full h-full object-cover bg-[#04122B]"
-              style={{
-                willChange: 'transform',
-              }}
+export const Hero: React.FC<HeroProps> = ({ onOpenContact }) => (
+  <section id="hero" className="home-hero relative isolate overflow-hidden bg-[#080e24] pt-24 text-white sm:pt-32">
+    <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="grid items-center gap-5 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
+        <div className="min-w-0 pt-3 lg:pb-6">
+          <h1 className="font-display text-[clamp(2.5rem,5.5vw,5rem)] font-bold leading-[1.04] tracking-[-0.045em] text-white">
+            Transform your enterprise <span className="home-hero-accent block">with intelligent technology</span>
+          </h1>
+          <p className="mt-5 max-w-lg text-sm leading-relaxed text-[#cad6ec] sm:text-base lg:mt-6 lg:text-lg">
+            Modernize SAP, scale across clouds, and automate work with AI built for enterprise operations.
+          </p>
+          <div className="mt-6 flex flex-wrap items-center gap-3 lg:mt-8">
+            <button
+              type="button"
+              onClick={() => onOpenContact('Enterprise Consultation')}
+              className="btn-primary-gradient inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 py-2.5 text-xs font-semibold text-white sm:gap-2 sm:px-6 sm:text-sm"
             >
-              <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
-              <source src="/videos/hero-video-web.mp4" type="video/mp4" />
-              <source src="/videos/hero-video.mp4" type="video/mp4" />
-              <source src="/videos/hero-mobile.mp4" type="video/mp4" />
-              <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+              Book a consultation <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+            </button>
+            <a
+              href="#what-knooviq-does"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/25 bg-white/5 px-3.5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-white/15 sm:gap-2 sm:px-5 sm:text-sm"
+            >
+              Explore services <ArrowDown aria-hidden="true" className="h-4 w-4 text-teal-200" />
+            </a>
           </div>
-        )}
-
-        {/* Floating Enterprise Telemetry Highlights Strip (Fills Space with High-Credibility Architecture Metrics) */}
-        <div className="mt-2 sm:mt-4 lg:mt-8 xl:mt-12 w-full grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 pointer-events-auto">
-          {highlights.map((item, idx) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={idx}
-                className={`group flex items-center gap-3 p-2.5 sm:p-3.5 rounded-2xl bg-[#061530]/65 hover:bg-[#0A224A]/80 backdrop-blur-md border border-sky-300/20 ${item.border} transition-all duration-300 shadow-xl hover:shadow-sky-500/20 hover:-translate-y-0.5 cursor-default`}
-              >
-                <div className={`p-2 rounded-xl bg-white/5 border border-white/10 ${item.color} group-hover:scale-110 transition-transform duration-300`}>
-                  <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
-                </div>
-                <div className="min-w-0">
-                  <h4 className="text-xs sm:text-sm font-bold text-white tracking-tight truncate font-display">
-                    {item.title}
-                  </h4>
-                  <p className="text-[10px] sm:text-xs text-[#B8C7D9] truncate font-mono">
-                    {item.desc}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
         </div>
 
+        <div className="relative isolate h-[330px] min-w-0 min-[450px]:h-[400px] lg:h-[480px] xl:h-[520px]">
+          <div aria-hidden="true" className="home-hero-grid" />
+          <IndustriesGlobe3D />
+        </div>
       </div>
 
-      {/* Subtle bottom edge gradient so video flows cleanly into page */}
-      <div className="absolute inset-x-0 bottom-0 h-10 sm:h-16 pointer-events-none bg-gradient-to-t from-[#020617] to-transparent z-10" />
-    </section>
-  );
-};
+      <ul className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/15 bg-[#a5b5f4]/20 lg:mt-10 lg:grid-cols-4">
+        {highlights.map(({ icon: Icon, title, description, accent }) => (
+          <li key={title} className="flex items-start gap-2.5 bg-[#111b35] p-3 sm:items-center sm:gap-3 sm:p-4">
+            <span className={`mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-lg sm:mt-0 sm:h-10 sm:w-10 ${accent}`}>
+              <Icon aria-hidden="true" className="h-3.5 w-3.5 sm:h-5 sm:w-5" />
+            </span>
+            <div className="min-w-0">
+              <h2 className="text-xs font-semibold leading-snug text-white sm:text-sm">{title}</h2>
+              <p className="mt-0.5 text-[11px] leading-snug text-slate-300 sm:text-xs">{description}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div aria-hidden="true" className="mt-9 h-px bg-gradient-to-r from-transparent via-indigo-300/60 to-transparent sm:mt-12" />
+  </section>
+);
 
 export default Hero;

@@ -19,7 +19,7 @@ export const WhatKnooviqDoesSection: React.FC<WhatKnooviqDoesSectionProps> = ({ 
   return (
     <section
       id="what-knooviq-does"
-      className="relative py-20 sm:py-28 lg:py-32 bg-white text-slate-900 overflow-hidden select-none border-b border-slate-200/80"
+      className="site-section-tint scroll-mt-20 relative py-16 sm:py-24 lg:py-28 bg-white text-slate-900 overflow-hidden select-none border-b border-slate-200/80"
     >
       {/* Background Subtle Atmospheric Radiance */}
       <div className="absolute top-1/3 -left-32 w-96 h-96 bg-sky-100/40 rounded-full blur-[140px] pointer-events-none" />
@@ -89,7 +89,7 @@ export const WhatKnooviqDoesSection: React.FC<WhatKnooviqDoesSectionProps> = ({ 
             <div className="absolute -inset-2 bg-gradient-to-tr from-sky-400/20 via-blue-500/15 to-[#0070C0]/10 rounded-3xl blur-2xl -z-10 opacity-70" />
 
             {/* Main Showcase Image Frame - Fully responsive natural aspect ratio without distortion */}
-            <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xl bg-white w-full">
+            <div className="site-card relative rounded-2xl lg:rounded-3xl overflow-hidden border border-slate-200/90 bg-white w-full">
               <img
                 src="/images/what_we_do_strategic_partner.jpg?v=photo"
                 alt="Consultants reviewing a printed workflow together"

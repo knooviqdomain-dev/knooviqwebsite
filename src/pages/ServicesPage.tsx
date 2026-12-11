@@ -81,7 +81,7 @@ export const ServicesPage: React.FC<{ onOpenContact: (topic?: string) => void }>
   ];
 
   return (
-    <div className="pt-28 pb-20 bg-slate-50 dark:bg-[#050B17] text-slate-900 dark:text-white transition-colors duration-300">
+    <div className="site-section-tint pt-28 pb-20 bg-slate-50 dark:bg-[#050B17] text-slate-900 dark:text-white transition-colors duration-300">
       
       {/* Header - EXACT structure as IndustriesPage */}
       <section className="py-16 text-center max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -109,6 +109,7 @@ export const ServicesPage: React.FC<{ onOpenContact: (topic?: string) => void }>
             <button
               key={cat.id}
               onClick={() => setSelectedCategory(cat.id)}
+              aria-pressed={selectedCategory === cat.id}
               className={`industry-category-tab flex items-center justify-center px-4 py-2.5 rounded-2xl transition-all shadow-sm ${
                 selectedCategory === cat.id
                   ? 'bg-[#00A3E0]/15 dark:bg-sky-500/20 text-[#00A3E0] dark:text-cyan-300 border border-[#00A3E0] dark:border-sky-400/50 shadow-md'
@@ -128,7 +129,7 @@ export const ServicesPage: React.FC<{ onOpenContact: (topic?: string) => void }>
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
-          className="rounded-3xl border border-slate-200 dark:border-sky-500/25 bg-white dark:bg-[#0B1528]/95 p-8 sm:p-12 shadow-xl dark:shadow-2xl backdrop-blur-2xl"
+          className="site-card rounded-3xl border border-slate-200 dark:border-sky-500/25 bg-white dark:bg-[#0B1528]/95 p-8 sm:p-12 shadow-xl dark:shadow-2xl backdrop-blur-2xl"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             

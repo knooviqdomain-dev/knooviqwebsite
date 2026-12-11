@@ -55,11 +55,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Asset Tracking',
       subtitle: 'End-to-End IoT & Sensory Visibility',
       tag: 'RFID & BLE MESH',
-      tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
+      tagColor: 'bg-teal-50 border-teal-200 text-teal-700',
       icon: <Boxes className="h-5 w-5" />,
-      iconColor: 'bg-sky-50 border-sky-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
-      accentGradient: 'from-sky-400 via-[#00A3E0] to-[#0070C0]',
-      borderColor: 'hover:border-[#00A3E0]',
+      iconColor: 'bg-teal-50 border-teal-200 text-teal-700 group-hover:bg-teal-700 group-hover:text-white',
+      accentGradient: 'from-teal-400 to-teal-600',
+      borderColor: 'hover:border-teal-400',
       description: 'Continuous RFID and sensor-based asset localization across warehouses, factories, and global logistics routes.',
       points: [
         'Continuous indoor & yard geo-positioning telemetry',
@@ -67,7 +67,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Sensory Accuracy',
       statusValue: 'High-Precision Mesh',
-      statusColor: 'text-[#00A3E0]',
+      statusColor: 'text-teal-700',
       widgetType: 'tracking'
     },
     {
@@ -75,11 +75,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Predictive Maintenance',
       subtitle: 'Condition-Based Health & Telemetry',
       tag: 'ISO 55001 READY',
-      tagColor: 'bg-sky-50 border-sky-300 text-[#0070C0]',
+      tagColor: 'bg-violet-50 border-violet-200 text-violet-700',
       icon: <Wrench className="h-5 w-5" />,
-      iconColor: 'bg-sky-50 border-sky-200 text-[#0070C0] group-hover:bg-[#0070C0] group-hover:text-white',
-      accentGradient: 'from-[#00A3E0] to-[#0070C0]',
-      borderColor: 'hover:border-[#0070C0]',
+      iconColor: 'bg-violet-50 border-violet-200 text-violet-700 group-hover:bg-violet-700 group-hover:text-white',
+      accentGradient: 'from-violet-400 to-violet-600',
+      borderColor: 'hover:border-violet-400',
       description: 'Shift from reactive firefighting to predictive maintenance using vibration analysis and automated SAP PM orders.',
       points: [
         'Predictive failure alerts generated well in advance',
@@ -87,7 +87,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Reliability Status',
       statusValue: 'Autonomous Prevention Active',
-      statusColor: 'text-[#0070C0]',
+      statusColor: 'text-violet-700',
       widgetType: 'maintenance'
     },
     {
@@ -95,11 +95,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Workforce Management',
       subtitle: 'Intelligent Field Dispatch & Matching',
       tag: 'FIORI OFFLINE-FIRST',
-      tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
+      tagColor: 'bg-amber-50 border-amber-200 text-amber-800',
       icon: <Users2 className="h-5 w-5" />,
-      iconColor: 'bg-blue-50 border-blue-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
-      accentGradient: 'from-sky-400 to-[#0070C0]',
-      borderColor: 'hover:border-[#00A3E0]',
+      iconColor: 'bg-amber-50 border-amber-200 text-amber-800 group-hover:bg-amber-800 group-hover:text-white',
+      accentGradient: 'from-amber-400 to-amber-600',
+      borderColor: 'hover:border-amber-400',
       description: 'AI-assisted technician assignment, dynamic SLA route dispatching, and mobile digital work-order sign-offs in real time.',
       points: [
         'Algorithmic technician dispatch based on live proximity',
@@ -107,7 +107,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Dispatch Protocol',
       statusValue: 'Automated Proximity Routing',
-      statusColor: 'text-[#00A3E0]',
+      statusColor: 'text-amber-800',
       widgetType: 'workforce'
     },
     {
@@ -115,11 +115,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Executive Analytics',
       subtitle: 'Decision Cockpits & CapEx Models',
       tag: 'SAP DATASPHERE',
-      tagColor: 'bg-sky-50 border-sky-300 text-[#0070C0]',
+      tagColor: 'bg-indigo-50 border-indigo-200 text-indigo-700',
       icon: <BarChart3 className="h-5 w-5" />,
-      iconColor: 'bg-sky-50 border-sky-200 text-[#0070C0] group-hover:bg-[#0070C0] group-hover:text-white',
-      accentGradient: 'from-cyan-400 to-[#0070C0]',
-      borderColor: 'hover:border-[#0070C0]',
+      iconColor: 'bg-indigo-50 border-indigo-200 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white',
+      accentGradient: 'from-indigo-400 to-indigo-600',
+      borderColor: 'hover:border-indigo-400',
       description: 'Unified cross-facility dashboards with real-time scorecards, depreciation tracking, and predictive CapEx planning.',
       points: [
         'Executive decision cockpits powered by SAP Datasphere',
@@ -127,7 +127,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Intelligence Hub',
       statusValue: 'Cross-Facility Live Telemetry',
-      statusColor: 'text-[#0070C0]',
+      statusColor: 'text-indigo-700',
       widgetType: 'analytics'
     },
     {
@@ -135,11 +135,11 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       name: 'Energy & ESG Sustainability',
       subtitle: 'Carbon Footprint & Net-Zero Operations',
       tag: 'ESG NET-ZERO READY',
-      tagColor: 'bg-blue-50 border-blue-300 text-[#0070C0]',
+      tagColor: 'bg-emerald-50 border-emerald-200 text-emerald-700',
       icon: <Leaf className="h-5 w-5" />,
-      iconColor: 'bg-sky-50 border-sky-200 text-[#00A3E0] group-hover:bg-[#00A3E0] group-hover:text-white',
-      accentGradient: 'from-[#38BDF8] via-[#00A3E0] to-[#0070C0]',
-      borderColor: 'hover:border-[#00A3E0]',
+      iconColor: 'bg-emerald-50 border-emerald-200 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white',
+      accentGradient: 'from-emerald-400 to-emerald-600',
+      borderColor: 'hover:border-emerald-400',
       description: 'Automated carbon emission accounting, intelligent grid peak-load shaving, and continuous environmental compliance.',
       points: [
         'Carbon tracking linked to SAP Sustainability Control Tower',
@@ -147,7 +147,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
       ],
       statusLabel: 'Net-Zero Standard',
       statusValue: 'Continuous Green Compliance',
-      statusColor: 'text-[#00A3E0]',
+      statusColor: 'text-emerald-700',
       widgetType: 'sustainability'
     }
   ];
@@ -155,7 +155,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
   return (
     <section 
       id="intelligent-erp" 
-      className="relative py-20 sm:py-28 bg-slate-50/70 text-slate-900 overflow-hidden select-none border-b border-slate-200/80"
+      className="site-section-tint relative py-20 sm:py-28 bg-slate-50/70 text-slate-900 overflow-hidden select-none border-b border-slate-200/80"
     >
       {/* Ambient Cyber Radiance & Geometric Dot Grid */}
       <div className="absolute top-1/4 right-0 w-[550px] h-[550px] bg-sky-100/60 rounded-full blur-[160px] pointer-events-none" />
@@ -201,7 +201,7 @@ export const IntelligentErpSection: React.FC<IntelligentErpSectionProps> = () =>
               whileHover={{ y: -5, transition: { duration: 0.2 } }}
               onMouseEnter={() => setHoveredBox(item.id)}
               onMouseLeave={() => setHoveredBox(null)}
-              className={`rounded-2xl bg-white border-2 border-slate-300 ${item.borderColor} p-4 sm:p-5 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden group`}
+              className={`site-card rounded-2xl bg-white border border-slate-200 ${item.borderColor} p-4 sm:p-5 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between relative overflow-hidden group`}
             >
               {/* Animated Top Accent Gradient Line with continuous gentle shimmer */}
               <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${item.accentGradient} opacity-90 group-hover:opacity-100 transition-opacity`} />

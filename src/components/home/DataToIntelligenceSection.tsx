@@ -93,9 +93,9 @@ export const DataToIntelligenceSection: React.FC = () => {
       step: '02',
       name: 'Collect',
       tagline: 'Unified Fabric & Real-Time Streams',
-      color: '#00A3E0',
-      glowColor: 'rgba(0, 163, 224, 0.35)',
-      titleColorClass: 'text-[#00A3E0]',
+      color: '#5EEAD4',
+      glowColor: 'rgba(94, 234, 212, 0.35)',
+      titleColorClass: 'text-[#5EEAD4]',
       description: 'Unified Data Fabrics & Real-Time Streaming Integration',
       narrative: 'Harmonizes heterogeneous ERP tables, enterprise CRM events, third-party APIs, and streaming message queues into a unified semantic business data fabric with zero-copy virtualization.',
       metric: 'Unified Data Fabric',
@@ -106,20 +106,20 @@ export const DataToIntelligenceSection: React.FC = () => {
       image: '/images/data-to-intelligence/unified_data_fabric_realtime_streaming.jpg?v=2',
       renderIcon: () => (
         <g>
-          <line x1="70" y1="36" x2="46" y2="55" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="70" y1="36" x2="94" y2="50" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="70" y1="36" x2="68" y2="55" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="46" y1="55" x2="68" y2="55" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="94" y1="50" x2="68" y2="55" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="46" y1="55" x2="48" y2="76" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="48" y1="76" x2="68" y2="82" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="68" y1="82" x2="89" y2="74" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="89" y1="74" x2="94" y2="50" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="68" y1="55" x2="48" y2="76" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="68" y1="55" x2="68" y2="82" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="68" y1="55" x2="89" y2="74" stroke="#00A3E0" strokeWidth="2.2" strokeLinecap="round" />
-          <line x1="46" y1="55" x2="89" y2="74" stroke="#00A3E0" strokeWidth="1.6" strokeLinecap="round" />
-          <line x1="94" y1="50" x2="48" y2="76" stroke="#00A3E0" strokeWidth="1.6" strokeLinecap="round" />
+          <line x1="70" y1="36" x2="46" y2="55" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="70" y1="36" x2="94" y2="50" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="70" y1="36" x2="68" y2="55" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="46" y1="55" x2="68" y2="55" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="94" y1="50" x2="68" y2="55" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="46" y1="55" x2="48" y2="76" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="48" y1="76" x2="68" y2="82" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="68" y1="82" x2="89" y2="74" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="89" y1="74" x2="94" y2="50" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="68" y1="55" x2="48" y2="76" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="68" y1="55" x2="68" y2="82" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="68" y1="55" x2="89" y2="74" stroke="#5EEAD4" strokeWidth="2.2" strokeLinecap="round" />
+          <line x1="46" y1="55" x2="89" y2="74" stroke="#5EEAD4" strokeWidth="1.6" strokeLinecap="round" />
+          <line x1="94" y1="50" x2="48" y2="76" stroke="#5EEAD4" strokeWidth="1.6" strokeLinecap="round" />
           {[
             [70, 36],
             [46, 55],
@@ -129,7 +129,7 @@ export const DataToIntelligenceSection: React.FC = () => {
             [89, 74],
             [68, 82]
           ].map(([x, y], i) => (
-            <circle key={i} cx={x} cy={y} r="2.8" stroke="#00A3E0" strokeWidth="2.2" fill="#061530" />
+            <circle key={i} cx={x} cy={y} r="2.8" stroke="#5EEAD4" strokeWidth="2.2" fill="#061530" />
           ))}
         </g>
       )
@@ -138,9 +138,9 @@ export const DataToIntelligenceSection: React.FC = () => {
       step: '03',
       name: 'Analyze',
       tagline: 'Cognitive Reasoning & Machine Foresight',
-      color: '#60A5FA',
-      glowColor: 'rgba(96, 165, 250, 0.35)',
-      titleColorClass: 'text-[#60A5FA]',
+      color: '#C4B5FD',
+      glowColor: 'rgba(196, 181, 253, 0.35)',
+      titleColorClass: 'text-[#C4B5FD]',
       description: 'Cognitive Analytics & Predictive Algorithmic Intelligence',
       narrative: 'Executes in-memory algorithmic reasoning, multivariate demand sensing, and enterprise LLM vector synthesis to identify variances, operational anomalies, and opportunities before they impact the bottom line.',
       metric: 'Cognitive & Predictive AI',
@@ -153,7 +153,7 @@ export const DataToIntelligenceSection: React.FC = () => {
         <g>
           <path
             d="M 68 40 C 58 39, 46 46, 47 57 C 42 62, 43 71, 51 76 C 56 81, 64 80, 68 78"
-            stroke="#60A5FA"
+            stroke="#C4B5FD"
             strokeWidth="2.6"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -161,25 +161,25 @@ export const DataToIntelligenceSection: React.FC = () => {
           />
           <path
             d="M 72 40 C 82 39, 94 46, 93 57 C 98 62, 97 71, 89 76 C 84 81, 76 80, 72 78"
-            stroke="#60A5FA"
+            stroke="#C4B5FD"
             strokeWidth="2.6"
             strokeLinecap="round"
             strokeLinejoin="round"
             fill="none"
           />
-          <line x1="70" y1="41" x2="70" y2="77" stroke="#60A5FA" strokeWidth="2" strokeLinecap="round" strokeDasharray="3.5 2.5" />
-          <path d="M 52 50 C 57 52, 61 48, 65 49" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="52" cy="50" r="2" fill="#60A5FA" />
-          <path d="M 49 61 C 56 59, 58 65, 65 64" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="49" cy="61" r="2" fill="#60A5FA" />
-          <path d="M 53 72 C 58 70, 61 73, 65 72" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="53" cy="72" r="2" fill="#60A5FA" />
-          <path d="M 88 50 C 83 52, 79 48, 75 49" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="88" cy="50" r="2" fill="#60A5FA" />
-          <path d="M 91 61 C 84 59, 82 65, 75 64" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="91" cy="61" r="2" fill="#60A5FA" />
-          <path d="M 87 72 C 82 70, 79 73, 75 72" stroke="#60A5FA" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <circle cx="87" cy="72" r="2" fill="#60A5FA" />
+          <line x1="70" y1="41" x2="70" y2="77" stroke="#C4B5FD" strokeWidth="2" strokeLinecap="round" strokeDasharray="3.5 2.5" />
+          <path d="M 52 50 C 57 52, 61 48, 65 49" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="52" cy="50" r="2" fill="#C4B5FD" />
+          <path d="M 49 61 C 56 59, 58 65, 65 64" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="49" cy="61" r="2" fill="#C4B5FD" />
+          <path d="M 53 72 C 58 70, 61 73, 65 72" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="53" cy="72" r="2" fill="#C4B5FD" />
+          <path d="M 88 50 C 83 52, 79 48, 75 49" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="88" cy="50" r="2" fill="#C4B5FD" />
+          <path d="M 91 61 C 84 59, 82 65, 75 64" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="91" cy="61" r="2" fill="#C4B5FD" />
+          <path d="M 87 72 C 82 70, 79 73, 75 72" stroke="#C4B5FD" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <circle cx="87" cy="72" r="2" fill="#C4B5FD" />
         </g>
       )
     },
@@ -187,9 +187,9 @@ export const DataToIntelligenceSection: React.FC = () => {
       step: '04',
       name: 'Automate',
       tagline: 'Autonomous Swarms & Zero-Touch Execution',
-      color: '#00D2FF',
-      glowColor: 'rgba(0, 210, 255, 0.35)',
-      titleColorClass: 'text-[#00D2FF]',
+      color: '#F9A8D4',
+      glowColor: 'rgba(249, 168, 212, 0.35)',
+      titleColorClass: 'text-[#F9A8D4]',
       description: 'Autonomous Orchestration & Zero-Touch Workflow Execution',
       narrative: 'Orchestrates multi-agent AI swarms and SAP BTP event listeners to trigger automated core ERP transactions, match purchase orders, resolve logistics exceptions, and eliminate human latency.',
       metric: 'Agentic RPA Execution',
@@ -200,15 +200,15 @@ export const DataToIntelligenceSection: React.FC = () => {
       image: '/images/data-to-intelligence/autonomous_orchestration_zerotouch_execution.jpg?v=2',
       renderIcon: () => (
         <g>
-          <line x1="44" y1="82" x2="96" y2="82" stroke="#00D2FF" strokeWidth="2.8" strokeLinecap="round" />
-          <path d="M 54 82 L 57 75 L 67 75 L 70 82 Z" stroke="#00D2FF" strokeWidth="2.5" strokeLinejoin="round" fill="none" />
-          <line x1="62" y1="75" x2="77" y2="57" stroke="#00D2FF" strokeWidth="2.8" strokeLinecap="round" />
-          <circle cx="77" cy="57" r="4" stroke="#00D2FF" strokeWidth="2.5" fill="#061530" />
-          <line x1="77" y1="57" x2="86" y2="62" stroke="#00D2FF" strokeWidth="2.8" strokeLinecap="round" />
-          <path d="M 86 60 C 90 56, 95 56, 97 58" stroke="#00D2FF" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-          <path d="M 86 64 C 90 68, 95 68, 97 66" stroke="#00D2FF" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-          <path d="M 67 47 A 9 9 0 0 1 79 47" stroke="#00D2FF" strokeWidth="2.2" strokeLinecap="round" fill="none" />
-          <path d="M 62 41 A 16 16 0 0 1 84 41" stroke="#00D2FF" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <line x1="44" y1="82" x2="96" y2="82" stroke="#F9A8D4" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M 54 82 L 57 75 L 67 75 L 70 82 Z" stroke="#F9A8D4" strokeWidth="2.5" strokeLinejoin="round" fill="none" />
+          <line x1="62" y1="75" x2="77" y2="57" stroke="#F9A8D4" strokeWidth="2.8" strokeLinecap="round" />
+          <circle cx="77" cy="57" r="4" stroke="#F9A8D4" strokeWidth="2.5" fill="#061530" />
+          <line x1="77" y1="57" x2="86" y2="62" stroke="#F9A8D4" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M 86 60 C 90 56, 95 56, 97 58" stroke="#F9A8D4" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          <path d="M 86 64 C 90 68, 95 68, 97 66" stroke="#F9A8D4" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          <path d="M 67 47 A 9 9 0 0 1 79 47" stroke="#F9A8D4" strokeWidth="2.2" strokeLinecap="round" fill="none" />
+          <path d="M 62 41 A 16 16 0 0 1 84 41" stroke="#F9A8D4" strokeWidth="2.2" strokeLinecap="round" fill="none" />
         </g>
       )
     },
@@ -216,9 +216,9 @@ export const DataToIntelligenceSection: React.FC = () => {
       step: '05',
       name: 'Optimize',
       tagline: 'Continuous Kaizen & Adaptive Tuning',
-      color: '#93C5FD',
-      glowColor: 'rgba(147, 197, 253, 0.35)',
-      titleColorClass: 'text-[#93C5FD]',
+      color: '#FCD38D',
+      glowColor: 'rgba(252, 211, 141, 0.35)',
+      titleColorClass: 'text-[#FCD38D]',
       description: 'Continuous Tuning & Closed-Loop Performance Optimization',
       narrative: 'Feeds live operational outcomes back into the digital twin, continuously refining algorithms, adjusting inventory safety stocks, and fine-tuning business logic in a continuous, self-optimizing feedback loop.',
       metric: 'Closed-Loop Agility',
@@ -229,18 +229,18 @@ export const DataToIntelligenceSection: React.FC = () => {
       image: '/images/data-to-intelligence/continuous_tuning_closedloop_optimization.jpg?v=2',
       renderIcon: () => (
         <g>
-          <circle cx="70" cy="60" r="5" stroke="#93C5FD" strokeWidth="2.5" fill="none" />
+          <circle cx="70" cy="60" r="5" stroke="#FCD38D" strokeWidth="2.5" fill="none" />
           <path
             d="M 66 48 L 74 48 L 75 52 L 80 53 L 83 49 L 88 54 L 85 58 L 88 61 L 91 63 L 91 69 L 88 70 L 87 74 L 89 77 L 84 81 L 81 78 L 77 81 L 74 84 L 66 84 L 65 80 L 60 79 L 57 83 L 52 78 L 55 75 L 52 71 L 49 70 L 49 64 L 52 63 L 54 59 L 51 56 L 56 52 L 60 55 L 64 52 Z"
-            stroke="#93C5FD"
+            stroke="#FCD38D"
             strokeWidth="2.2"
             strokeLinejoin="round"
             fill="none"
           />
-          <path d="M 50 58 A 21 21 0 0 1 89 53" stroke="#93C5FD" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-          <path d="M 84 48 L 89 53 L 85 58" stroke="#93C5FD" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <path d="M 90 63 A 21 21 0 0 1 51 68" stroke="#93C5FD" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-          <path d="M 56 73 L 51 68 L 55 63" stroke="#93C5FD" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <path d="M 50 58 A 21 21 0 0 1 89 53" stroke="#FCD38D" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          <path d="M 84 48 L 89 53 L 85 58" stroke="#FCD38D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <path d="M 90 63 A 21 21 0 0 1 51 68" stroke="#FCD38D" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          <path d="M 56 73 L 51 68 L 55 63" stroke="#FCD38D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         </g>
       )
     }
@@ -273,7 +273,7 @@ export const DataToIntelligenceSection: React.FC = () => {
   return (
     <section
       id="data-to-intelligence"
-      className="relative py-24 sm:py-32 bg-[#061530] text-white overflow-hidden select-none border-y border-sky-400/15"
+      className="relative py-24 sm:py-32 bg-gradient-to-b from-[#061838] via-[#071E46] to-[#05132C] text-white overflow-hidden select-none border-y border-sky-400/20"
 
 
     >
@@ -323,7 +323,7 @@ export const DataToIntelligenceSection: React.FC = () => {
             </div>
 
             <h2 className="font-display text-3xl sm:text-4xl lg:text-[46px] font-extrabold text-[#FFFFFF] tracking-tight leading-tight">
-              From <span className="bg-gradient-to-r from-[#38BDF8] via-[#00A3E0] to-[#0070C0] bg-clip-text text-transparent">Data to Intelligence</span>
+              From <span className="bg-gradient-to-r from-[#BAE6FD] via-[#38BDF8] to-[#00D2FF] bg-clip-text text-transparent">Data to Intelligence</span>
             </h2>
 
             <p className="mt-3.5 text-sm sm:text-base text-[#E2EAF4] leading-relaxed max-w-2xl mx-auto font-normal">
@@ -462,7 +462,7 @@ export const DataToIntelligenceSection: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activeOrbitalRing"
-                        className="absolute w-24 h-24 rounded-full border-2 border-dashed pointer-events-none animate-spin"
+                        className="absolute w-[104px] h-[104px] rounded-full border-2 border-dashed pointer-events-none animate-spin"
                         style={{ borderColor: stage.color, animationDuration: '12s' }}
                         transition={{ type: 'spring', stiffness: 260, damping: 25 }}
                       />
@@ -470,33 +470,33 @@ export const DataToIntelligenceSection: React.FC = () => {
 
                     {/* Ambient Glow Aura */}
                     <div
-                      className={`absolute w-20 h-20 rounded-full blur-xl transition-all duration-500 pointer-events-none ${isActive ? 'opacity-80 scale-125' : 'opacity-20 group-hover:opacity-50 scale-90'
+                      className={`absolute w-24 h-24 rounded-full blur-xl transition-all duration-500 pointer-events-none ${isActive ? 'opacity-85 scale-125' : 'opacity-25 group-hover:opacity-55 scale-95'
                         }`}
                       style={{ backgroundColor: stage.color }}
                     />
 
                     {/* Central Glowing Orb Node */}
                     <div
-                      className={`w-[88px] h-[88px] rounded-full flex items-center justify-center transition-all duration-500 relative z-10 backdrop-blur-xl ${isActive
-                          ? 'bg-slate-900 shadow-2xl scale-110'
-                          : 'bg-slate-900/60 border border-slate-800 hover:border-slate-700 hover:scale-105'
+                      className={`w-[90px] h-[90px] rounded-full flex items-center justify-center transition-all duration-500 relative z-10 backdrop-blur-xl ${isActive
+                          ? 'bg-[#0E2F63] shadow-2xl scale-110'
+                          : 'bg-[#0B2248]/90 border border-sky-400/35 hover:border-sky-300/75 hover:scale-105 shadow-[0_0_20px_rgba(0,163,224,0.18)]'
                         }`}
                       style={{
                         borderWidth: isActive ? '2px' : '1px',
                         borderColor: isActive ? stage.color : undefined,
-                        boxShadow: isActive ? `0 0 30px ${stage.glowColor}` : undefined
+                        boxShadow: isActive ? `0 0 36px ${stage.glowColor}` : undefined
                       }}
                     >
                       {/* SVG Icon Graphic */}
-                      <svg className="w-14 h-14" viewBox="0 0 140 140" fill="none">
+                      <svg className="w-16 h-16" viewBox="0 0 140 140" fill="none">
                         {stage.renderIcon()}
                       </svg>
 
                       {/* Phase Number Badge Attached to Node */}
                       <span
-                        className={`absolute -bottom-2 px-2 py-0.5 rounded-full text-[9px] font-mono font-bold tracking-wider transition-colors ${isActive
-                            ? 'bg-white text-slate-950 shadow-md font-extrabold'
-                            : 'bg-slate-800/90 text-slate-400 border border-slate-700/60 group-hover:text-slate-200'
+                        className={`absolute -bottom-2 px-2.5 py-0.5 rounded-full text-[9.5px] font-mono font-bold tracking-wider transition-colors ${isActive
+                            ? 'bg-white text-[#061838] shadow-[0_0_12px_rgba(255,255,255,0.65)] font-extrabold'
+                            : 'bg-[#081A3A] text-sky-200 border border-sky-400/40 group-hover:text-white'
                           }`}
                       >
                         {stage.step}
@@ -505,14 +505,14 @@ export const DataToIntelligenceSection: React.FC = () => {
                   </div>
 
                   {/* Stage Typography (Floating Free in Space) */}
-                  <div className="mt-2 space-y-1">
+                  <div className="mt-2.5 space-y-1">
                     <h3
-                      className={`text-base sm:text-lg font-bold tracking-tight transition-colors duration-300 ${isActive ? stage.titleColorClass : 'text-slate-300 group-hover:text-white'
+                      className={`text-base sm:text-lg font-bold tracking-tight transition-colors duration-300 ${isActive ? stage.titleColorClass : 'text-white/90 group-hover:text-white'
                         }`}
                     >
                       {stage.name}
                     </h3>
-                    <p className="text-[11px] text-slate-400 font-medium line-clamp-1 max-w-[170px] leading-snug">
+                    <p className={`text-[11px] font-medium max-w-[200px] leading-snug transition-colors ${isActive ? 'text-sky-100' : 'text-sky-200/70'}`}>
                       {stage.tagline}
                     </p>
                   </div>

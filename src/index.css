@@ -1059,3 +1059,190 @@ body {
 .goog-te-gadget {
   display: none !important;
 }
+/* Public page accents */
+[data-site-area] {
+  --site-accent: #165cb8;
+  --site-secondary: #5140ad;
+  --site-wash: #dcecff;
+  --site-highlight: #d9d1ff;
+}
+
+[data-site-area="products"], [data-site-area="solutions"] {
+  --site-accent: #6240bb;
+  --site-secondary: #3b4ec4;
+  --site-wash: #e8e0ff;
+  --site-highlight: #f4dded;
+}
+
+[data-site-area="cloud"], [data-site-area="cloud-operations"] {
+  --site-accent: #006c68;
+  --site-secondary: #1556ae;
+  --site-wash: #d3f0ec;
+  --site-highlight: #d8e8ff;
+}
+
+[data-site-area="digital-intelligence"], [data-site-area="digital-experience"], [data-site-area="services"] {
+  --site-accent: #2858ae;
+  --site-secondary: #6240bb;
+  --site-wash: #d9ebfc;
+  --site-highlight: #ecdfff;
+}
+
+[data-site-area="industries"] {
+  --site-accent: #804916;
+  --site-secondary: #69409c;
+  --site-wash: #f8e6d2;
+  --site-highlight: #eae0fb;
+}
+
+.site-header {
+  box-shadow: inset 0 1px 0 var(--site-wash), 0 9px 30px -18px rgb(23 35 78 / 36%);
+}
+
+.site-footer {
+  background-image:
+    radial-gradient(ellipse at 90% 0%, var(--site-highlight), transparent 52%),
+    radial-gradient(ellipse at 4% 18%, var(--site-wash), transparent 62%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 80%);
+}
+
+.site-content :where(section:has(h1)):not(#hero) {
+  position: relative;
+}
+
+.site-content :where(section:has(h1)):not(#hero)::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 4%, var(--site-accent), var(--site-secondary), transparent 96%);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.site-content .text-gradient-cyan {
+  background-image: linear-gradient(115deg, var(--site-accent), var(--site-secondary));
+}
+
+[data-site-area] .btn-primary-gradient {
+  background: linear-gradient(120deg, var(--site-accent), var(--site-secondary));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 28%), 0 10px 25px -8px var(--site-accent);
+}
+
+[data-site-area] .btn-primary-gradient:hover {
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 36%), 0 14px 28px -8px var(--site-secondary);
+}
+
+[data-site-area] :where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+.home-hero :where(button, a):focus-visible,
+.home-consultation :where(button, a):focus-visible {
+  outline-color: #a5f3fc;
+}
+
+.site-section-tint {
+  background-image:
+    radial-gradient(ellipse at 100% 2%, color-mix(in srgb, var(--site-highlight) 55%, transparent), transparent 52%),
+    radial-gradient(ellipse at 0% 72%, color-mix(in srgb, var(--site-wash) 72%, transparent), transparent 57%);
+}
+
+.site-card {
+  background-image: linear-gradient(148deg, rgb(255 255 255 / 0%) 47%, color-mix(in srgb, var(--site-wash) 33%, transparent));
+  box-shadow: 0 1px 2px rgb(20 34 72 / 7%), 0 18px 38px -22px rgb(35 52 103 / 36%), inset 0 1px 0 rgb(255 255 255 / 90%);
+}
+
+.site-card:focus-within {
+  box-shadow: 0 1px 2px rgb(20 34 72 / 7%), 0 20px 40px -20px rgb(44 56 128 / 44%);
+}
+
+@media (hover: hover) {
+  .site-card:hover {
+    box-shadow: 0 1px 2px rgb(20 34 72 / 7%), 0 22px 40px -20px rgb(44 56 128 / 42%);
+  }
+
+  .site-content .glass-panel-hover:hover {
+    border-color: color-mix(in srgb, var(--site-accent) 45%, white);
+    box-shadow: 0 20px 36px -18px color-mix(in srgb, var(--site-secondary) 43%, transparent);
+  }
+}
+
+.site-content .industry-category-tab[aria-pressed='true'] {
+  color: var(--site-accent);
+  border-color: color-mix(in srgb, var(--site-accent) 52%, white);
+  background: linear-gradient(150deg, white, var(--site-wash));
+  box-shadow: inset 0 1px 0 white, 0 7px 16px -11px var(--site-accent);
+}
+
+.home-hero {
+  --site-accent: #2254bf;
+  --site-secondary: #633bc7;
+  background-image:
+    radial-gradient(ellipse at 77% 43%, rgb(84 60 189 / 44%), transparent 42%),
+    radial-gradient(ellipse at 87% 18%, rgb(21 128 152 / 28%), transparent 36%),
+    radial-gradient(ellipse at 4% 100%, rgb(39 74 143 / 32%), transparent 51%);
+}
+
+.home-hero-accent {
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+  color: #b0d8ff;
+  background: linear-gradient(108deg, #70e4db 5%, #a9cdff 53%, #c6adff 93%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.home-hero-grid {
+  position: absolute;
+  inset: 37% -6% 9%;
+  transform: perspective(460px) rotateX(56deg);
+  background-image:
+    linear-gradient(rgb(153 183 255 / 22%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(153 183 255 / 22%) 1px, transparent 1px);
+  background-size: 29px 29px;
+  mask-image: radial-gradient(ellipse, black 3%, transparent 68%);
+  pointer-events: none;
+}
+
+.home-consultation {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 89% 90%, #2658a0, transparent 53%),
+    linear-gradient(125deg, #111b38 15%, #242957 61%, #402f70);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 25%), 0 24px 48px -24px rgb(44 47 121 / 57%);
+}
+
+.home-consultation::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-radial-gradient(ellipse at 84% 112%, transparent 0 28px, rgb(170 200 255 / 18%) 29px 30px);
+  mask-image: linear-gradient(90deg, transparent 15%, black 80%);
+  pointer-events: none;
+}
+
+@media (max-width: 1023px) {
+  .home-hero {
+    background-image:
+      radial-gradient(ellipse at 80% 63%, rgb(79 59 179 / 43%), transparent 48%),
+      radial-gradient(ellipse at 3% 52%, rgb(15 116 143 / 30%), transparent 46%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-site-area] .btn-primary-gradient {
+    transition: none;
+  }
+
+  [data-site-area] .btn-primary-gradient:hover {
+    transform: none;
+  }
+}

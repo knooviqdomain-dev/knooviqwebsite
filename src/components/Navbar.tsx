@@ -952,7 +952,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 w-full max-w-full overflow-x-clip ${
           isTransparent
             ? 'bg-transparent border-b border-transparent py-3.5'
-            : 'bg-white/90 dark:bg-[#030712]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-cyan-500/20 shadow-md py-3'
+            : 'site-header bg-white/90 dark:bg-[#030712]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-cyan-500/20 py-3'
         }`}
       >
         <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-3 xl:px-6 2xl:px-8">
@@ -1349,6 +1349,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
                     : 'border-slate-300 dark:border-sky-500/20 bg-slate-100 dark:bg-[#0B1528] text-slate-800 dark:text-slate-200'
                 }`}
                 aria-label="Toggle navigation menu"
+                aria-expanded={mobileMenuOpen}
               >
                 {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>

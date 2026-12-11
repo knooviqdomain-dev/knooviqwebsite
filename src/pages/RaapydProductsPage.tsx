@@ -413,7 +413,7 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.7, delay: 0.2 }}
-                className="relative rounded-3xl overflow-hidden border-2 border-slate-300 dark:border-cyan-500/35 bg-white dark:bg-[#070E1C] shadow-2xl p-3"
+                className="site-card relative rounded-3xl overflow-hidden border border-slate-200 dark:border-cyan-500/35 bg-white dark:bg-[#070E1C] shadow-2xl p-3"
               >
                 {/* Visual Frame */}
                 <div className="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-900">
@@ -536,7 +536,7 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
                     exit={{ opacity: 0, scale: 0.95 }}
                     whileHover={{ y: -6, scale: 1.015 }}
                     transition={{ duration: 0.3 }}
-                    className="flex flex-col h-full rounded-3xl p-6 sm:p-7 bg-white dark:bg-[#070E1C] border-2 border-slate-300 dark:border-cyan-500/35 hover:border-[#00A3E0] dark:hover:border-cyan-400 transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-[#00A3E0]/15 group"
+                    className="site-card flex flex-col h-full rounded-3xl p-6 sm:p-7 bg-white dark:bg-[#070E1C] border-2 border-slate-300 dark:border-cyan-500/35 hover:border-[#00A3E0] dark:hover:border-cyan-400 transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-[#00A3E0]/15 group"
                   >
                     {/* Header Row: Icon + Category Badge */}
                     <div className="flex items-start justify-between gap-4 mb-5">

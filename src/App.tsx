@@ -202,6 +202,7 @@ const AppContent: React.FC = () => {
   const [selectedServiceForModal, setSelectedServiceForModal] = useState<string | undefined>(undefined);
 
   const isAdminRoute = location.pathname.startsWith('/admin');
+  const siteArea = location.pathname.split('/')[1] || 'home';
 
   // Always scroll to top immediately whenever route changes
   React.useEffect(() => {
@@ -219,14 +220,14 @@ const AppContent: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#050B17] text-slate-900 dark:text-slate-100 flex flex-col selection:bg-cyan-500 selection:text-white transition-colors duration-300 w-full max-w-full overflow-x-hidden overflow-x-clip">
+    <div data-site-area={isAdminRoute ? undefined : siteArea} className="min-h-screen bg-[#F8FAFC] dark:bg-[#050B17] text-slate-900 dark:text-slate-100 flex flex-col selection:bg-cyan-500 selection:text-white transition-colors duration-300 w-full max-w-full overflow-x-hidden overflow-x-clip">
       {/* Public Navigation */}
       {!isAdminRoute && (
         <Navbar onOpenContact={handleOpenContactModal} />
       )}
 
       {/* Main Routed Content */}
-      <main className="flex-1 w-full max-w-full min-w-0 overflow-x-hidden overflow-x-clip">
+      <main className={`flex-1 w-full max-w-full min-w-0 overflow-x-hidden overflow-x-clip ${isAdminRoute ? '' : 'site-content'}`}>
         <Routes>
           <Route path="/" element={<HomePage onOpenContact={handleOpenContactModal} />} />
 
