@@ -45,15 +45,26 @@ const highlights = [
   },
 ];
 
+function getHeroViewport() {
+  const width = typeof window === 'undefined' ? 1024 : window.innerWidth;
+  if (width >= 1920) return 'wide';
+  if (width >= 1024) return 'desktop';
+  return width >= 640 ? 'tablet' : 'phone';
+}
+
 export const Hero: React.FC<HeroProps> = () => {
   const desktopVideoRef = useRef<HTMLVideoElement>(null);
   const mobileVideoRef = useRef<HTMLVideoElement>(null);
   const [phraseIndex, setPhraseIndex] = useState(0);
-  const [isDesktop, setIsDesktop] = useState(() => typeof window !== 'undefined' ? window.innerWidth >= 1024 : true);
+  const [viewport, setViewport] = useState(getHeroViewport);
+  const isDesktop = viewport === 'desktop' || viewport === 'wide';
+  const videoVariant = viewport === 'wide' ? '4k' : viewport === 'phone' ? 'mobile' : 'web';
+  const videoSource = `/videos/knooviq-ai-hero-15s-${videoVariant}.mp4`;
+  const videoPoster = `/videos/knooviq-neural-hero-poster-${viewport === 'phone' ? 'mobile' : 'wide'}.webp`;
 
   useEffect(() => {
     const handleResize = () => {
-      setIsDesktop(window.innerWidth >= 1024);
+      setViewport(getHeroViewport());
     };
     handleResize();
     window.addEventListener('resize', handleResize, { passive: true });
@@ -119,7 +130,7 @@ export const Hero: React.FC<HeroProps> = () => {
     return () => {
       cleanupFns.forEach((fn) => fn());
     };
-  }, [isDesktop]);
+  }, [isDesktop, videoSource]);
 
   return (
     <section
@@ -129,7 +140,11 @@ export const Hero: React.FC<HeroProps> = () => {
       {/* 100% Screen Cover Background Video for Laptops & Desktops - Only mounted on desktop to eliminate duplicate mobile payload */}
       {isDesktop && (
         <video
+          key={videoSource}
           ref={desktopVideoRef}
+          src={videoSource}
+          poster={videoPoster}
+          aria-hidden="true"
           autoPlay
           loop
           muted
@@ -142,13 +157,6 @@ export const Hero: React.FC<HeroProps> = () => {
             willChange: 'transform',
           }}
         >
-          <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
-          <source src="/videos/hero-4k-ultra.mp4" type="video/mp4" />
-          <source src="/videos/hero-4k-uhd.mp4" type="video/mp4" />
-          <source src="/videos/hero-video.webm" type="video/webm" />
-          <source src="/videos/hero-video-web.mp4" type="video/mp4" />
-          <source src="/videos/hero-video.mp4" type="video/mp4" />
-          <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       )}
@@ -201,9 +209,13 @@ export const Hero: React.FC<HeroProps> = () => {
 
         {/* Mobile & Tablet Dedicated Showcase Video: Only mounted on mobile/tablet screens */}
         {!isDesktop && (
-          <div className="w-full max-w-4xl mx-auto my-6 sm:my-8 rounded-2xl sm:rounded-3xl overflow-hidden border border-sky-400/40 shadow-[0_0_40px_rgba(0,163,224,0.28)] bg-[#04122B] relative aspect-video">
+          <div className="w-full max-w-4xl mx-auto my-6 sm:my-8 rounded-2xl sm:rounded-3xl overflow-hidden border border-sky-400/40 shadow-[0_0_40px_rgba(0,163,224,0.28)] bg-[#04122B] relative aspect-[3/4] sm:aspect-video">
             <video
+              key={videoSource}
               ref={mobileVideoRef}
+              src={videoSource}
+              poster={videoPoster}
+              aria-hidden="true"
               autoPlay
               loop
               muted
@@ -216,11 +228,6 @@ export const Hero: React.FC<HeroProps> = () => {
                 willChange: 'transform',
               }}
             >
-              <source src="/videos/hero-1080p-ultra.mp4" type="video/mp4" />
-              <source src="/videos/hero-video-web.mp4" type="video/mp4" />
-              <source src="/videos/hero-video.mp4" type="video/mp4" />
-              <source src="/videos/hero-mobile.mp4" type="video/mp4" />
-              <source src="/videos/gemini_generated_video_eb43d9cd.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </div>
