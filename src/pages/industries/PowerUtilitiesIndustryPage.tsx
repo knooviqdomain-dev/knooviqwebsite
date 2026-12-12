@@ -336,7 +336,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       tag: 'UTIL-04',
       title: 'Storm Restoration & Mobile Workforce Cockpit',
       description: 'Intelligent dispatch algorithm routing high-voltage line crews based on skills, truck inventory, and live traffic during major weather events.',
-      image: '/images/journey/fresh_s5_dock_doors.jpg',
+      image: '/images/module-photos/outbound-loading.webp',
       highlights: ['Automated Storm Dispatching', 'Truck Spares Inventory Sync', 'Mobile Offline Work Execution']
     },
     {

@@ -322,7 +322,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
       tag: 'CHEM-01',
       title: 'Chemicals & Hazmat Compliance Suite',
       description: 'Automating multi-national Safety Data Sheets (SDS), GHS hazardous container labeling, REACH substance registration, and dangerous goods transport.',
-      image: '/images/journey/fresh_s4_freight_transit.jpg',
+      image: '/images/journey/unbranded-freight-in-transit.webp',
       highlights: ['Automated SDS Generation', 'GHS Hazard Labeling', 'REACH & Hazmat Manifests']
     }
   ];

@@ -609,7 +609,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
           Requirement: Identify opportunities to refactor, replatform, containerize,
           or redesign applications to make them suitable for cloud-native environments.
           Image: Modern enterprise application architecture with containers, APIs,
-          and cloud-native services (/images/cloud/cloud_adoption_modernization.jpg)
+          and cloud-native services (/images/module-localized/integration-lab-team.webp)
           ========================================================================= */}
       <section id="modernization" className="py-12 sm:py-16 lg:py-24 bg-white dark:bg-[#060D1A] transition-colors border-b border-slate-100 dark:border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10 lg:space-y-14">
@@ -635,7 +635,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 shadow-xl group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/cloud_adoption_modernization.jpg"
+                    src="/images/module-localized/integration-lab-team.webp"
                     alt="Modern enterprise application architecture with containers, APIs, and cloud-native services"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"

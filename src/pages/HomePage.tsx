@@ -12,9 +12,22 @@ interface HomePageProps {
 }
 
 export const HomePage: React.FC<HomePageProps> = ({ onOpenContact }) => {
+  const handleExploreServices = () => {
+    const el = document.getElementById('what-knooviq-does');
+    if (el) {
+      const offset = 80;
+      const elementPosition = el.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+    }
+  };
+
   return (
     <div className="space-y-0 min-h-screen">
-      <Hero onOpenContact={onOpenContact} />
+      <Hero
+        onOpenContact={onOpenContact}
+        onExploreServices={handleExploreServices}
+      />
 
       {/* 2. What KNOOVIQ Does: 6 Premium Service Cards */}
       <WhatKnooviqDoesSection onOpenContact={onOpenContact} />

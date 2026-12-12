@@ -1595,7 +1595,7 @@ const HERO_VISUALS_CONFIG: Record<BusinessAppKey, HeroVisualItem> = {
 const PILLAR_FALLBACK_IMAGES = [
   '/images/module-localized/trade-paperwork-desk.webp',
   '/images/module-heroes/business-planning.webp',
-  '/images/journey/stage5_truck_dock.jpg',
+  '/images/module-localized/distribution-cross-dock.webp',
   '/images/module-localized/fiori-worklist-session.webp'
 ];
 

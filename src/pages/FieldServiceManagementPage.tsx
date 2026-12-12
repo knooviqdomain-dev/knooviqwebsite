@@ -618,7 +618,7 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       badge: '100% BARCODE MATCH',
       badgeColor: 'text-cyan-400 bg-cyan-500/20 border-cyan-500/40',
       icon: QrCode,
-      image: '/images/journey/stage5_truck_dock.jpg',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       headline: 'Truck Consignment Inventory Verification',
       subline: 'Service Van 04 Bin B3 • SAP MM Material #MAT-009821',
       primaryStat: { label: 'BIN LOCATION', val: 'Van 04 - Bin B3' },

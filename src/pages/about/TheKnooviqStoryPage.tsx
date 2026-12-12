@@ -300,7 +300,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               {
                 sector: 'Discrete & Process Manufacturing',
                 desc: 'Shop floor MES-to-ERP telemetry, advanced production scheduling (PP/DS), material ledger cost variance, and quality audit trails.',
-                image: '/images/process_manufacturing_story.png',
+                image: '/images/module-heroes/industrial-manufacturing.webp',
                 tag: 'Production Planning (PP)'
               },
               {

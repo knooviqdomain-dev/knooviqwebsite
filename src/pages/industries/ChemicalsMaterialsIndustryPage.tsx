@@ -140,7 +140,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       tag: 'CHEM-03',
       title: 'Dangerous Goods Transport & Segregation Suite',
       description: 'Enforces ADR, IMDG, and DOT dangerous goods rules, verifying vehicle placards, mixed loading segregations, and driver certifications.',
-      image: '/images/journey/fresh_s4_freight_transit.jpg',
+      image: '/images/journey/unbranded-freight-in-transit.webp',
       highlights: ['Dangerous Goods Shipping Papers', 'Tanker Co-Loading Validation', 'Automated Port Placards']
     },
     {

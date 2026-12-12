@@ -103,9 +103,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Virtualization hypervisor evaluation and clustering',
         'High-availability clustering and fault-domain planning'
       ],
-      image: '/images/cloud/private_cloud_arch_design.jpg',
+      image: '/images/cloud/private-cloud-architecture-neutral.webp',
       imageAlt:
-        'Private Cloud Architecture & Design - Secure On-Premise Cloud Infrastructure blueprint with Spine-Leaf Networking, Compute & Storage Layers, WAF, and Datacenter Operations',
+        'Private cloud architecture diagram showing access controls, compute and storage, private networking, and shared operations',
       badge: 'SECURE ON-PREMISE BLUEPRINT',
       imageLeft: false
     },
@@ -155,9 +155,9 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
         'Hardware Security Module (HSM) and key management integration',
         'Automated configuration baselines and compliance auditing'
       ],
-      image: '/images/cloud/private_cloud_security_gov.jpg',
+      image: '/images/cloud/private-cloud-security-neutral.webp',
       imageAlt:
-        'Security, Identity & Governance - Integrated Framework for Secure Enterprise with Identity Orchestration, IAM, SIEM & SOAR Platforms, Compliance, and Networking/Integration Layers',
+        'Private cloud security diagram showing identity and access controls, security monitoring, governance, and integration',
       badge: 'ZERO-TRUST IAM & COMPLIANCE',
       imageLeft: false
     },

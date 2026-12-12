@@ -88,7 +88,7 @@ const journeyStages = [
     title: 'E-Way Bill Generated',
     subtitle: '12-Digit EWB & QR Code Stamped',
     description: 'Single-click or automated background trigger transmits invoice and transporter payload to the NIC portal. A government-signed 12-digit E-Way Bill with 2D barcode is retrieved in < 200ms.',
-    image: '/images/journey/stage3_ewaybill_generated.jpg',
+    image: '/images/journey/eway-bill-document-neutral.webp',
     telemetry: {
       tcode: 'API Gateway v1.03',
       status: 'EWB #9182-4410-2819',
@@ -105,7 +105,7 @@ const journeyStages = [
     title: 'Goods in Transit',
     subtitle: 'Live Validity & Route Tracking',
     description: 'The commercial truck departs the distribution facility. Validity countdown activates, RFID FASTag toll checkpoints log automated pass-throughs, and Part-B vehicle records remain live.',
-    image: '/images/journey/stage4_goods_in_transit.jpg',
+    image: '/images/journey/unbranded-freight-in-transit.webp',
     telemetry: {
       tcode: 'Part-B Active (MH-04-GP-8192)',
       status: 'On NH-48 (Highway)',
@@ -721,8 +721,8 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
               >
                 {/* Commercial Cargo Logistics Hero Visual */}
                 <img
-                  src="/images/module-heroes/eway-bill-highway.webp"
-                  alt="An orange cargo truck carrying goods on an Indian highway"
+                  src="/images/module-heroes/eway-bill-unbranded-freight.webp"
+                  alt="A teal freight truck with a gray cargo box on an Indian expressway"
                   className="w-full h-[390px] sm:h-[450px] lg:h-[490px] object-cover rounded-3xl group-hover:scale-104 transition-transform duration-700"
                 />
 

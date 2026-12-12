@@ -291,8 +291,8 @@ export const DigitalSapExcellencePage: React.FC<{ onOpenContact: (topic?: string
               {/* Showcase Container: High-tech framing, completely contained, zero cropping */}
               <div className="w-full max-w-md sm:max-w-lg md:max-w-none rounded-2xl sm:rounded-3xl border border-cyan-400/30 bg-[#040C1A]/95 p-2 sm:p-2.5 lg:p-3 shadow-2xl backdrop-blur-xl group flex items-center justify-center">
                 <img 
-                  src="/images/digital_sap_excellence_hero.jpg" 
-                  alt="Digital and SAP Excellence Enterprise Network"
+                  src="/images/data-platforms/enterprise_data_platforms_multicloud_lakehouse.jpg"
+                  alt="Three cloud environments connected to a central data platform"
                   className="w-full h-auto max-h-[280px] sm:max-h-[340px] md:max-h-[380px] lg:max-h-[460px] xl:max-h-[500px] object-contain rounded-xl select-none transition-transform duration-700 group-hover:scale-[1.01]"
                 />
               </div>

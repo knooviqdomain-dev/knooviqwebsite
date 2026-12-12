@@ -312,7 +312,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'COMMERCE',
       categoryLabel: 'Trade & Commercial',
       description: 'End-to-end promotional budgeting, scheme formulation, bill-back validation, and rebate clearing on ERP.',
-      image: '/images/journey/fresh_s5_dock_doors.jpg',
+      image: '/images/module-photos/outbound-loading.webp',
       highlights: ['Scheme Rule Engine', 'Automated Claim Settlement', 'Trade Spend ROI Tracking'],
       icon: Sliders
     },
@@ -392,7 +392,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
       category: 'CUSTOMER',
       categoryLabel: 'Commercial & Analytics',
       description: 'Deep learning models sensing localized sell-through patterns, weather impacts, and promotional lift curves.',
-      image: '/images/consumer_demand_sensing_ai.jpg',
+      image: '/images/module-localized/grocery-replenishment.webp',
       highlights: ['POS Takeaway Ingestion', 'Lift Decomposition Models', 'Regional Demand Sensing'],
       icon: Sparkles
     }

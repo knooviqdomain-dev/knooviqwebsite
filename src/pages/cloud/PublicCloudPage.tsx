@@ -133,9 +133,9 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
         'Application dependency mapping',
         'High availability and resilience planning'
       ],
-      image: '/images/cloud/public_cloud_arch_design.jpg',
+      image: '/images/cloud/public-cloud-landing-zone.webp',
       imageAlt:
-        'Public Cloud Architecture and Design - Multi-AZ landing zone architecture on AWS, Azure, and Google Cloud with CDN, Load Balancing, Compute, Database, and IaC Automation',
+        'Public cloud landing zone diagram. User traffic passes through a CDN, load balancer, firewall, and virtual network to compute, databases, and storage in three availability zones. Shared services provide monitoring, identity, backups, and infrastructure as code.',
       badge: 'MULTI-AZ HYPERSCALER ARCHITECTURE',
       imageLeft: false
     },

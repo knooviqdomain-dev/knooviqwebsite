@@ -220,7 +220,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
       sublabel: 'Electronic Sign-Off',
       desc: 'Mobile glass signatures, photographic cargo condition captures, and instant geostamped delivery confirmations.',
       tech: 'SAP Fiori Logistics Mobile Apps',
-      image: '/images/journey/stage5_truck_dock.jpg',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       icon: QrCode
     },
     {

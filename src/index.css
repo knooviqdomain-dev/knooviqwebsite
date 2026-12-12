@@ -1138,7 +1138,6 @@ body {
   outline-offset: 3px;
 }
 
-.home-hero :where(button, a):focus-visible,
 .home-consultation :where(button, a):focus-visible {
   outline-color: #a5f3fc;
 }
@@ -1176,25 +1175,7 @@ body {
   box-shadow: inset 0 1px 0 white, 0 7px 16px -11px var(--site-accent);
 }
 
-.home-hero {
-  --site-accent: #2254bf;
-  --site-secondary: #633bc7;
-  background-image:
-    radial-gradient(ellipse at 77% 43%, rgb(84 60 189 / 44%), transparent 42%),
-    radial-gradient(ellipse at 87% 18%, rgb(21 128 152 / 28%), transparent 36%),
-    radial-gradient(ellipse at 4% 100%, rgb(39 74 143 / 32%), transparent 51%);
-}
-
-.home-hero-accent {
-  padding-bottom: 0.1em;
-  margin-bottom: -0.1em;
-  color: #b0d8ff;
-  background: linear-gradient(108deg, #70e4db 5%, #a9cdff 53%, #c6adff 93%);
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.home-hero-grid {
+.industry-globe-grid {
   position: absolute;
   inset: 37% -6% 9%;
   transform: perspective(460px) rotateX(56deg);
@@ -1223,14 +1204,6 @@ body {
   background: repeating-radial-gradient(ellipse at 84% 112%, transparent 0 28px, rgb(170 200 255 / 18%) 29px 30px);
   mask-image: linear-gradient(90deg, transparent 15%, black 80%);
   pointer-events: none;
-}
-
-@media (max-width: 1023px) {
-  .home-hero {
-    background-image:
-      radial-gradient(ellipse at 80% 63%, rgb(79 59 179 / 43%), transparent 48%),
-      radial-gradient(ellipse at 3% 52%, rgb(15 116 143 / 30%), transparent 46%);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

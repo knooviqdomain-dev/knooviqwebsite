@@ -283,7 +283,7 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
       desc: 'Generate dynamic on-screen payment QR codes for instant digital clearing, or record cash collections with instant SMS e-receipts sent to the retailer.',
       tag: 'Instant Settlement',
       icon: QrCode,
-      image: '/images/journey/fresh_s3_contactless_screen.jpg',
+      image: '/images/module-details/payment-terminal.webp',
       highlight: 'Same-Day Bank Reconciliation'
     },
     {

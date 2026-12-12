@@ -215,7 +215,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       sublabel: 'PLC Telegram Interlock',
       desc: 'Orchestrate automated storage cranes (AS/RS), autonomous mobile robots (AMRs), and conveyor networks with sub-second direct PLC telegrams.',
       tech: 'SAP EWM-MFS Native',
-      image: '/images/journey/fresh_s4_freight_transit.jpg',
+      image: '/images/journey/unbranded-freight-in-transit.webp',
       icon: Cpu
     },
     {
@@ -356,7 +356,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
       icon: Clock,
       title: 'Yard Logistics & Dock Booking',
       description: 'Eliminate trailer gate congestion through collaborative carrier appointment booking, automated driver kiosks, and digital shunter moves.',
-      image: '/images/journey/fresh_s5_dock_doors.jpg',
+      image: '/images/module-photos/outbound-loading.webp',
       highlights: ['Carrier Self-Booking', 'Driver Mobile Kiosks', 'Shunter Dispatch Console', 'Zero Detention Fees']
     },
     {

@@ -476,8 +476,8 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               <div className="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-[#0B1528] shadow-lg group">
                 <div className="relative h-80 sm:h-96 w-full overflow-hidden">
                   <img
-                    src="/images/cloud/strategy_matters.jpg"
-                    alt="Enterprise Technology Professionals Analyzing Cloud Infrastructure and System Dependencies in Conference Room"
+                    src="/images/module-photos/architecture-planning.webp"
+                    alt="A team reviewing architectural plans at a conference table"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     loading="lazy"
                   />

@@ -355,7 +355,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
       category: 'CORE',
       categoryLabel: 'Core ERP & Operations',
       description: 'Edge vibration and thermal telemetry analytics predicting industrial equipment failure and auto-reserving spare parts in SAP PM.',
-      image: '/images/journey/fresh_s4_freight_transit.jpg',
+      image: '/images/journey/unbranded-freight-in-transit.webp',
       highlights: ['Acoustic & Thermal ML', 'Auto-Work Orders', 'Zero Unplanned Downtime'],
       icon: Activity
     },

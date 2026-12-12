@@ -124,7 +124,7 @@ const CHANNEL_STEPS: ChannelStep[] = [
     dealerAction: 'Dock Inspector scans serial barcodes via rugged mobile app to verify and sign digital goods receipts.',
     sapIntegration: 'SAP Materials Management (MM) Real-Time Ledger Posting',
     badge: 'Touchless Goods Receipt',
-    image: '/images/journey/fresh_s5_dock_doors.jpg',
+    image: '/images/module-photos/outbound-loading.webp',
     metrics: [
       { label: 'Dock Verification', value: '12 Mins', trend: 'Sub-Hour Turnaround' },
       { label: 'Dispute Resolution', value: 'Sub-Day', trend: 'Direct Claim Ticket' },

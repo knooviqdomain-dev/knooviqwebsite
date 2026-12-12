@@ -130,7 +130,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       tag: 'PROD-02',
       title: 'Interactive 3D Exploded Spares Portal',
       description: 'Customer self-service portal featuring interactive 3D exploded machinery assemblies linked directly to SAP S/4HANA spare parts inventory.',
-      image: '/images/journey/stage5_truck_dock.jpg',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       highlights: ['3D Visual Assemblies', 'One-Click Spares Ordering', 'Serial-Specific Catalogs']
     },
     {

@@ -592,7 +592,7 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
 
       {/* =========================================================================
           SECTION 2: EXECUTIVE PERSPECTIVE (Clean Light Corporate Theme - Large Legible Text)
-          IMAGE 2 OF 3: /images/data-platforms/platform_infrastructure.jpg
+          IMAGE 2 OF 3: Server rack connectivity
           ========================================================================= */}
       <section id="platform-evolution" className="py-24 bg-gradient-to-b from-white via-[#F8FBFE] to-white border-b border-slate-200 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

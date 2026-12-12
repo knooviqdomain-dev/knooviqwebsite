@@ -156,7 +156,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
       tagline: 'Verify identities with frictionless Single Sign-On and risk-aware Multi-Factor Authentication.',
       description:
         'Modern authentication verifies user identity before access is evaluated. We help organizations deploy enterprise Single Sign-On (SSO) backed by Multi-Factor Authentication (MFA), SAML 2.0, and OpenID Connect (OIDC) protocols. While SSO simplifies user access across supported systems, it operates hand-in-hand with fine-grained authorization to ensure security is never compromised.',
-      image: '/images/cloud/iam_authentication.jpg?v=20',
+      image: '/images/cloud/identity-verification-neutral.webp',
       points: [
         'Enterprise Single Sign-On (SSO) unifying access across cloud SaaS, on-premises ERP, and internal tools',
         'Adaptive Multi-Factor Authentication (MFA) with FIDO2 WebAuthn hardware tokens and authenticator apps',

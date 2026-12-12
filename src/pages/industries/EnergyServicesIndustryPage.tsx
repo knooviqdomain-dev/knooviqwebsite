@@ -190,7 +190,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       sublabel: 'Subsurface Assets',
       desc: 'Serial number level tracking of rotary steerable systems and MWD pulser units, calculating cumulative rotating hours and downhole shock degradation.',
       tech: 'SAP EAM Equipment Serialization',
-      image: '/images/journey/fresh_s4_freight_transit.jpg',
+      image: '/images/journey/unbranded-freight-in-transit.webp',
       icon: Gauge
     },
     {

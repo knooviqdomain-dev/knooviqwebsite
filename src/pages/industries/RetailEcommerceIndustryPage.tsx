@@ -296,7 +296,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
       category: 'SUPPLY_CHAIN',
       categoryLabel: 'Inventory & SCM',
       description: 'Real-time inventory pooling across regional distribution centers, in-transit shipments, and store backrooms.',
-      image: '/images/journey/stage5_truck_dock.jpg',
+      image: '/images/module-localized/distribution-cross-dock.webp',
       highlights: ['Unified Stock Pool', 'Safety Stock Control', 'Cross-Channel Allocation'],
       icon: Boxes
     },

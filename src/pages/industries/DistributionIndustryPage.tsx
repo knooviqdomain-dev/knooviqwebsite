@@ -414,7 +414,7 @@ export const DistributionIndustryPage: React.FC<DistributionIndustryPageProps> =
       category: 'CUSTOMER',
       categoryLabel: 'Channel Commerce',
       description: 'Accelerated reverse logistics inspection, automated restock categorization, and vendor warranty return routing.',
-      image: '/images/journey/fresh_s5_dock_doors.jpg',
+      image: '/images/module-photos/outbound-loading.webp',
       highlights: ['RMA Barcode Intake', 'Restock Quality Grading', 'Automated Credit Memos'],
       icon: RefreshCw
     },

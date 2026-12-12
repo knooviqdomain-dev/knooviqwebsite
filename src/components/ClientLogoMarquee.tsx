@@ -4,41 +4,35 @@ export interface ClientLogoItem {
   id: string;
   name: string;
   category: string;
-  logoSrc: string;
 }
 
-// 40 Authentic enterprise clients using exact original logo assets from reference image
+// Client names and industry categories
 export const ALL_CLIENTS: ClientLogoItem[] = [
   // ── ROW 1 ──
   {
     id: 'mahindra',
     name: 'Mahindra',
     category: 'Automotive & Farm Equipment',
-    logoSrc: '/images/clients/mahindra.png',
   },
   {
     id: 'mcgm',
     name: 'Municipal Corporation of Greater Mumbai',
     category: 'Public Administration & Smart City',
-    logoSrc: '/images/clients/mcgm.png',
   },
   {
     id: 'intermec-honeywell',
     name: 'Intermec by Honeywell',
     category: 'Barcode & RFID Automation',
-    logoSrc: '/images/clients/intermec-honeywell.png',
   },
   {
     id: 'godrej',
     name: 'Godrej',
     category: 'Diversified Conglomerate',
-    logoSrc: '/images/clients/godrej.png',
   },
   {
     id: 'mimah',
     name: 'mimah Technology Systems',
     category: 'Enterprise Technology Solutions',
-    logoSrc: '/images/clients/mimah.png',
   },
 
   // ── ROW 2 ──
@@ -46,31 +40,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'provogue',
     name: 'Provogue',
     category: 'Fashion & Retail',
-    logoSrc: '/images/clients/provogue.png',
   },
   {
     id: 'prozone',
     name: 'Prozone',
     category: 'Retail & Commercial Real Estate',
-    logoSrc: '/images/clients/prozone.png',
   },
   {
     id: 'solar',
     name: 'Solar',
     category: 'Industrial & Energy Solutions',
-    logoSrc: '/images/clients/solar.png',
   },
   {
     id: 'sterlite',
     name: 'Sterlite Industries',
     category: 'Metals & Mining Infrastructure',
-    logoSrc: '/images/clients/sterlite.png',
   },
   {
     id: 'tata-communications',
     name: 'Tata Communications',
     category: 'Global Telecom & Digital Core',
-    logoSrc: '/images/clients/tata-communications.png',
   },
 
   // ── ROW 3 ──
@@ -78,31 +67,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'total',
     name: 'TotalEnergies',
     category: 'Global Multi-Energy & Oil',
-    logoSrc: '/images/clients/total.png',
   },
   {
     id: 'viraj',
     name: 'Viraj Profiles Limited',
     category: 'Stainless Steel Manufacturing',
-    logoSrc: '/images/clients/viraj.png',
   },
   {
     id: 'welspun',
     name: 'Welspun',
     category: 'Steel, Pipes & Home Textiles',
-    logoSrc: '/images/clients/welspun.png',
   },
   {
     id: 'loha',
     name: 'Loha',
     category: 'Steel & Construction Materials',
-    logoSrc: '/images/clients/loha.png',
   },
   {
     id: 'adani',
     name: 'Adani',
     category: 'Energy & Infrastructure',
-    logoSrc: '/images/clients/adani.png',
   },
 
   // ── ROW 4 ──
@@ -110,31 +94,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'alkem',
     name: 'Alkem Laboratories',
     category: 'Pharmaceuticals & Formulations',
-    logoSrc: '/images/clients/alkem.png',
   },
   {
     id: 'berger',
     name: 'Berger Paints',
     category: 'Paints & Specialty Coatings',
-    logoSrc: '/images/clients/berger.png',
   },
   {
     id: 'astec',
     name: 'Astec LifeSciences',
     category: 'Agrochemicals & Intermediates',
-    logoSrc: '/images/clients/astec.png',
   },
   {
     id: 'ceat',
     name: 'CEAT',
     category: 'Automotive Tyres',
-    logoSrc: '/images/clients/ceat.png',
   },
   {
     id: 'bajaj',
     name: 'Bajaj',
     category: 'Automotive & Manufacturing',
-    logoSrc: '/images/clients/bajaj.png',
   },
 
   // ── ROW 5 ──
@@ -142,31 +121,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'oriental',
     name: 'Oriental Insurance',
     category: 'General Insurance & Protection',
-    logoSrc: '/images/clients/oriental.png',
   },
   {
     id: 'fujitsu',
     name: 'Fujitsu',
     category: 'Enterprise IT Solutions',
-    logoSrc: '/images/clients/fujitsu.png',
   },
   {
     id: 'ibm',
     name: 'IBM',
     category: 'Enterprise Cloud & Cognitive AI',
-    logoSrc: '/images/clients/ibm.png',
   },
   {
     id: 'pidilite',
     name: 'Pidilite',
     category: 'Adhesives & Consumer Chemicals',
-    logoSrc: '/images/clients/pidilite.png',
   },
   {
     id: 'jyoti',
     name: 'Jyoti',
     category: 'Engineering & Power Equipment',
-    logoSrc: '/images/clients/jyoti.png',
   },
 
   // ── ROW 6 ──
@@ -174,31 +148,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'kama-schachter',
     name: 'Kama Schachter',
     category: 'Diamond Jewellery Manufacturing',
-    logoSrc: '/images/clients/kama-schachter.png',
   },
   {
     id: 'lodha',
     name: 'Lodha Group',
     category: 'Real Estate & Smart Communities',
-    logoSrc: '/images/clients/lodha.png',
   },
   {
     id: 'lupin',
     name: 'Lupin',
     category: 'Global Healthcare & Bio-pharma',
-    logoSrc: '/images/clients/lupin.png',
   },
   {
     id: 'nilkamal',
     name: 'Nilkamal',
     category: 'Moulded Furniture & Logistics',
-    logoSrc: '/images/clients/nilkamal.png',
   },
   {
     id: 'pepsi',
     name: 'PepsiCo',
     category: 'Global Food & Beverages',
-    logoSrc: '/images/clients/pepsi.png',
   },
 
   // ── ROW 7 ──
@@ -206,31 +175,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'pfizer',
     name: 'Pfizer',
     category: 'Global Biopharmaceuticals',
-    logoSrc: '/images/clients/pfizer.png',
   },
   {
     id: 'premier',
     name: 'Premier',
     category: 'Automotive & Heavy Engineering',
-    logoSrc: '/images/clients/premier.png',
   },
   {
     id: 'promart',
     name: 'Promart',
     category: 'Retail & Value Supermarkets',
-    logoSrc: '/images/clients/promart.png',
   },
   {
     id: 'rashi-peripherals',
     name: 'Rashi Peripherals',
     category: 'ICT Distribution & Devices',
-    logoSrc: '/images/clients/rashi-peripherals.png',
   },
   {
     id: 'reliance-power',
     name: 'Reliance Power',
     category: 'Power Generation & Utilities',
-    logoSrc: '/images/clients/reliance-power.png',
   },
 
   // ── ROW 8 ──
@@ -238,31 +202,26 @@ export const ALL_CLIENTS: ClientLogoItem[] = [
     id: 'sanathan',
     name: 'Sanathan Textiles',
     category: 'Yarn & Global Textiles',
-    logoSrc: '/images/clients/sanathan.png',
   },
   {
     id: 'savera',
     name: 'Savera Hotels',
     category: 'Hospitality & Leisure Services',
-    logoSrc: '/images/clients/savera.png',
   },
   {
     id: 'hindustan-unilever',
     name: 'Hindustan Unilever',
     category: 'Consumer FMCG & Personal Care',
-    logoSrc: '/images/clients/hindustan-unilever.png',
   },
   {
     id: 'tata',
     name: 'TATA Communications',
     category: 'Enterprise Telecom & Connectivity',
-    logoSrc: '/images/clients/tata.png',
   },
   {
     id: 'blue-star',
     name: 'Blue Star',
     category: 'Air Conditioning & Refrigeration',
-    logoSrc: '/images/clients/blue-star.png',
   },
 ];
 
@@ -445,21 +404,10 @@ export const ClientLogoMarquee: React.FC<{
           </div>
         )}
 
-        {/* Exact Authentic Logo Image - Uses Full Box Size with Ultra-Crisp Rendering */}
-        <div className="flex-1 w-full flex items-center justify-center px-1 py-0.5 pointer-events-none overflow-hidden">
-          <img
-            src={`${client.logoSrc}?v=20261125_ultra_hd_v4`}
-            alt={client.name}
-            draggable={false}
-            className="w-full h-full max-h-[92px] sm:max-h-[96px] max-w-[250px] sm:max-w-[265px] object-contain select-none pointer-events-none"
-            style={{
-              imageRendering: 'auto',
-              WebkitBackfaceVisibility: 'hidden',
-              transform: 'translateZ(0)',
-            }}
-            loading="eager"
-            decoding="sync"
-          />
+        <div className="flex flex-1 items-center justify-center px-2 text-center pointer-events-none">
+          <span className="font-display text-base sm:text-lg font-bold leading-snug text-slate-900">
+            {client.name}
+          </span>
         </div>
 
         {/* Crisp, Highly Readable Category Label */}
@@ -515,10 +463,10 @@ export const ClientLogoMarquee: React.FC<{
         }}
       >
         <div className="flex items-center gap-6 px-4 w-max">
-          {/* Primary Track with all 40 authentic clients */}
+          {/* Primary Track with all clients */}
           {ALL_CLIENTS.map((client, idx) => renderClientCard(client, `primary-${client.id}-${idx}`))}
 
-          {/* Seamless Infinite Loop Duplicate Track with all 40 authentic clients */}
+          {/* Seamless Infinite Loop Duplicate Track with all clients */}
           {ALL_CLIENTS.map((client, idx) => renderClientCard(client, `duplicate-${client.id}-${idx}`, true))}
         </div>
       </div>

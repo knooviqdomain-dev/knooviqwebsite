@@ -99,9 +99,7 @@
     <rect x="0" y="0" width="480" height="40" rx="14" fill="url(#excelHeaderGrad)" />
     <rect x="0" y="26" width="480" height="14" fill="#107C41" />
     
-    <!-- Excel Icon Badge -->
-    <rect x="14" y="9" width="22" height="22" rx="4" fill="#FFFFFF" />
-    <text x="20" y="25" fill="#107C41" font-family="sans-serif" font-size="14" font-weight="black">X</text>
+    <path d="M15 10h19v19H15zm0 6h19m-19 6h19m-13-12v19m6-19v19" fill="none" stroke="#FFF" stroke-width="1.2" />
     <text x="46" y="25" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">
       Microsoft Excel • Automation Studio Add-In
     </text>

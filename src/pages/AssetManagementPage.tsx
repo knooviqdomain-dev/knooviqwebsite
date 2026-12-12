@@ -64,7 +64,7 @@ const ASSET_STAGES: AssetStage[] = [
     sensorProtocol: 'Enterprise OPC-UA & MQTT Telemetry Framework',
     sapTrigger: 'SAP S/4HANA Equipment & Functional Location Master Sync',
     badge: 'Full Asset Traceability',
-    image: '/images/journey/fresh_s4_freight_transit.jpg',
+    image: '/images/journey/unbranded-freight-in-transit.webp',
     metrics: [
       { label: 'Asset Taxonomy', value: 'ISO 14224', note: 'Standardized hierarchy' },
       { label: 'Onboarding Speed', value: '<5 Mins', note: 'Automated CAD ingestion' },

@@ -261,8 +261,8 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-blue-100 shadow-md h-64">
                 <img
-                  src="/images/sap_btp_architectural_decision_guide.jpg"
-                  alt="Architectural Decision Guide: Where Does Your Custom Logic Belong?"
+                  src="/images/module-photos/blueprint-markup.webp"
+                  alt="Colleagues marking up an architectural blueprint"
                   className="w-full h-full object-cover"
                 />
               </div>

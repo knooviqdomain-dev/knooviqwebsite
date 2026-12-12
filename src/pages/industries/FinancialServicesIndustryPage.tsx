@@ -305,7 +305,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
       tag: 'UNIVERSAL SUB-LEDGER',
       title: 'SAP S/4HANA Finance Universal Journal',
       description: 'Single financial core uniting general ledger, profitability analysis, and asset accounting with instant line-item visibility.',
-      image: '/images/financial-services/sol_universal_journal.png',
+      image: '/images/module-photos/cashbook.webp',
       icon: Scale,
       highlights: ['In-Memory Universal Journal', 'Multi-GAAP Parallel Ledgers', 'Real-Time Intercompany Matching']
     },
