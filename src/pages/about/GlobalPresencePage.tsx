@@ -425,8 +425,8 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
         {/* Full-Screen Ambient Image Glow & Soft Neutral Scrim */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img
-            src="/images/global_presence_hero.jpg"
-            alt="Worldwide Presence and Global Office Hubs Ambient Backdrop"
+            src="/images/about/presence-hero.webp"
+            alt=""
             className="w-full h-full object-cover blur-3xl opacity-20 scale-110"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/60 to-transparent" />
@@ -436,8 +436,8 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
         <div className="hidden lg:block absolute inset-0 z-[1] pointer-events-none overflow-hidden">
           <div className="absolute inset-y-0 right-0 w-[58%] xl:w-[52%] h-full flex items-center justify-end">
             <img
-              src="/images/global_presence_hero_hd.jpg"
-              alt="Worldwide Presence and Global Office Hubs Network - International Footprint"
+              src="/images/about/presence-hero.webp"
+              alt="View of an aircraft gate from inside an airport terminal"
               className="w-full h-full object-contain object-right select-none"
             />
           </div>
@@ -506,8 +506,8 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
             >
               <div className="relative w-full max-w-lg aspect-[16/9] rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60">
                 <img
-                  src="/images/global_presence_hero.jpg"
-                  alt="KNOOVIQ Global Presence - Worldwide Cloud Network & Connected Footprint"
+                  src="/images/about/presence-hero.webp"
+                  alt="View of an aircraft gate from inside an airport terminal"
                   className="w-full h-full object-cover object-center select-none"
                 />
               </div>

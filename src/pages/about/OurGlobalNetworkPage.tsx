@@ -205,18 +205,17 @@ export const OurGlobalNetworkPage: React.FC<{ onOpenContact: (topic?: string) =>
       <div className="aurora-sphere-2 top-96 right-10 bg-[#6366F1]/15 dark:bg-[#8B5CF6]/20 pointer-events-none" />
 
       {/* =========================================================================
-          1. HERO SECTION — EXACT SAME LAYOUT, ONLY HERO IMAGE REPLACED
-          Image: 3D Global Digital Business Network visual (3D globe, network nodes)
+          1. HERO SECTION
           ========================================================================= */}
       <section className="relative pt-32 pb-20 lg:pt-36 lg:pb-20 min-h-[540px] lg:h-[580px] lg:min-h-[580px] flex items-center overflow-hidden">
         {/* Clean Background Image with Mild Left Contrast Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/global_network_hero.jpg" 
-            alt="3D Global Digital Business Network"
+            src="/images/about/network-hero.webp"
+            alt=""
             className="w-full h-full object-cover object-center"
           />
-          {/* Mild Contrast Scrim: Interconnected globe clearly visible with soft text shading */}
+          {/* Contrast scrim for the hero headline */}
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/60 via-slate-950/35 to-transparent pointer-events-none" />
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent pointer-events-none" />
         </div>

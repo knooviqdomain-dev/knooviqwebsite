@@ -82,7 +82,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Exploring smarter technologies and innovative approaches.',
     icon: Cpu,
     tag: 'Next-Gen Core',
-    image: '/images/technology_innovation_leadership.jpg',
+    image: '/images/leadership/technology-innovation.webp',
     capabilities: ['SAP BTP Microservices', 'Autonomous AI Joule Workflows', 'Clean-Core Extensibility']
   },
   {
@@ -90,7 +90,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Creating opportunities and building strong connections across markets.',
     icon: Globe2,
     tag: 'Cross-Border Reach',
-    image: '/images/global_growth_leadership.jpg',
+    image: '/images/leadership/global-growth.webp',
     capabilities: ['Multi-Entity Operations', 'Follow-The-Sun 24/7 AMS', 'Cross-Border Regulatory Alignment']
   },
   {
@@ -98,7 +98,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Focusing on responsible and long-term growth.',
     icon: Layers,
     tag: 'Long-Term Value',
-    image: '/images/sustainable_progress_leadership.png',
+    image: '/images/leadership/sustainable-progress.webp',
     capabilities: ['Zero-Debt Clean Architecture', 'Greenfield Upgrade Lifecycles', 'Optimized Total Cost of Ownership']
   },
   {
@@ -106,7 +106,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Encouraging learning, collaboration, and continuous development.',
     icon: Users,
     tag: 'Continuous Enablement',
-    image: '/images/future_ready_people_leadership.jpg',
+    image: '/images/leadership/team-mentoring.webp',
     capabilities: ['Role-Based Enablement', 'SAP Co-Innovation Labs', 'Autonomous Enterprise Culture']
   }
 ];
@@ -127,8 +127,8 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
         {/* Full-Screen Ambient Image Glow & Soft Neutral Scrim */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <img 
-            src="/images/visionary_leadership_hero.jpg" 
-            alt="Visionary Leadership Ambient Backdrop"
+            src="/images/about/leadership-hero.webp"
+            alt=""
             className="w-full h-full object-cover blur-3xl opacity-15 scale-110"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/60 to-transparent" />
@@ -138,8 +138,8 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
         <div className="hidden lg:block absolute inset-0 z-[1] pointer-events-none overflow-hidden">
           <div className="absolute inset-y-0 right-0 w-[55%] xl:w-[50%] h-full flex items-center justify-end">
             <img 
-              src="/images/visionary_leadership_hero_hd.jpg" 
-              alt="Visionary Leadership - Executive Collaborative Strategy & Modern Governance"
+              src="/images/about/leadership-hero.webp"
+              alt="A conference room overlooking a business district"
               className="w-full h-full object-contain object-right select-none"
             />
           </div>
@@ -208,8 +208,8 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
             >
               <div className="relative w-full max-w-lg aspect-square sm:aspect-[4/3] rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60">
                 <img 
-                  src="/images/visionary_leadership_hero.jpg" 
-                  alt="Visionary Leadership - Executive Collaborative Strategy & Modern Governance"
+                  src="/images/about/leadership-hero.webp"
+                  alt="A conference room overlooking a business district"
                   className="w-full h-full object-cover object-center select-none"
                 />
               </div>
@@ -544,8 +544,7 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
                         alt={item.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       />
-                      {/* Dark Scrim overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F] via-[#0A192F]/40 to-transparent pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0A192F]/80 via-[#0A192F]/15 to-transparent pointer-events-none" />
 
                       {/* Floating Icon Badge over Image */}
                       <div className="absolute bottom-3 left-3 h-9 w-9 rounded-lg bg-[#0052CC]/85 border border-white/30 text-white flex items-center justify-center shadow-md backdrop-blur-md">

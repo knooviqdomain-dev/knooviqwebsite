@@ -101,8 +101,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
         {/* Clean Background Image with Directional Left Contrast Scrim */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=2070&auto=format&fit=crop"
-            alt="About KNOOVIQ Enterprise Architecture"
+            src="/images/about/overview-hero.webp"
+            alt=""
             className="w-full h-full object-cover object-center"
           />
           {/* Directional left scrim to guarantee 100% text visibility while keeping photo crystal-clear */}
@@ -447,8 +447,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
               <div className="lg:col-span-5">
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 group">
                   <img
-                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop"
-                    alt="Knooviq Dedicated Professionals Team"
+                    src="/images/about/overview-team.webp"
+                    loading="lazy"
+                    alt="Colleagues reviewing architecture plans at a workshop table"
                     className="w-full h-[400px] object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
                   {/* Distinct Executive KNOOVIQ Brand Banner */}
