@@ -611,9 +611,9 @@ export const SalesForceAutomationPage: React.FC<SalesForceAutomationPageProps> =
                     key={currentRouteStage.image}
                     src={currentRouteStage.image}
                     alt={currentRouteStage.imageAlt}
-                    initial={{ opacity: 0, scale: 1.04 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.98 }}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
                     transition={{ duration: 0.4 }}
                     className="w-full h-full object-cover select-none group-hover:scale-105 transition-transform duration-700"
                   />

@@ -565,8 +565,8 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
                       key={activeHeroMode}
                       src={heroModeData[activeHeroMode].image}
                       alt={heroModeData[activeHeroMode].title}
-                      initial={{ opacity: 0, scale: 1.05 }}
-                      animate={{ opacity: 1, scale: 1 }}
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
                       exit={{ opacity: 0 }}
                       transition={{ duration: 0.35 }}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

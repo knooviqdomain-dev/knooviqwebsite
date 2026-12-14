@@ -1008,9 +1008,9 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                     key={currentJourneyStage.image}
                     src={currentJourneyStage.image}
                     alt={currentJourneyStage.imageAlt}
-                    initial={{ opacity: 0, scale: 1.03 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.98 }}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
                     transition={{ duration: 0.35 }}
                     className="w-full h-full object-cover select-none group-hover:scale-[1.02] transition-transform duration-500"
                   />
@@ -1302,9 +1302,9 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                   key={currentTicket.image}
                   src={currentTicket.image}
                   alt={currentTicket.issue}
-                  initial={{ opacity: 0, scale: 1.04 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.98 }}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
                   transition={{ duration: 0.35 }}
                   className="w-full h-full object-cover select-none group-hover:scale-[1.02] transition-transform duration-500"
                 />
@@ -1677,9 +1677,9 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
                         key={toolkitParts[activeToolkitIndex].image}
                         src={toolkitParts[activeToolkitIndex].image}
                         alt={toolkitParts[activeToolkitIndex].label}
-                        initial={{ opacity: 0, scale: 1.08 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.96 }}
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
                         transition={{ duration: 0.35 }}
                         className="w-full h-full object-cover object-center select-none"
                       />

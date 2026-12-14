@@ -476,22 +476,24 @@ export const SapFinanceSolutionView: React.FC<SapFinanceSolutionViewProps> = ({ 
         </div>
 
         {/* Universal Journal Architecture Visual Banner */}
-        <div className="rounded-2xl overflow-hidden relative border border-[#00A3E0]/30 shadow-xl group h-auto aspect-[16/9] sm:aspect-auto sm:h-72 lg:h-80 bg-slate-950">
+        <figure className="mx-auto max-w-5xl overflow-hidden rounded-2xl border border-[#00A3E0]/30 bg-slate-950 shadow-xl">
+          <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3 text-xs font-mono font-bold text-cyan-300 sm:px-5">
+            <Layers className="h-4 w-4 shrink-0 text-cyan-400" aria-hidden="true" />
+            <span>UNIVERSAL JOURNAL ACDOCA • SINGLE TRUTH RECORD</span>
+          </div>
           <ModuleImage
             src="/images/module-sections/data-controls.webp"
             alt="Analysts checking a data report against a printed checklist"
-            className="w-full h-full object-contain sm:object-cover object-center filter brightness-105 contrast-105 group-hover:scale-102 transition-transform duration-700"
+            width={1586}
+            height={992}
+            loading="lazy"
+            className="block h-auto w-full object-contain"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#040C1A]/90 via-transparent to-transparent pointer-events-none" />
-          <div className="absolute top-4 left-4 flex items-center gap-2 px-3 py-1.5 rounded-lg bg-black/70 backdrop-blur-md border border-[#00A3E0]/40 text-xs font-mono font-bold text-cyan-300">
-            <Layers className="w-3.5 h-3.5 text-cyan-400" />
-            <span>UNIVERSAL JOURNAL ACDOCA • SINGLE TRUTH RECORD</span>
-          </div>
-          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-cyan-200 bg-black/60 backdrop-blur-md p-3 rounded-xl border border-white/10">
+          <figcaption className="flex flex-wrap justify-between gap-x-4 gap-y-2 border-t border-white/10 px-4 py-3 text-xs font-mono text-cyan-200 sm:px-5">
             <span>High-Density Columnar Ledger // Multi-GAAP Continuous Financial Close</span>
             <span className="text-emerald-400 font-bold">Sub-Second Reconciliation</span>
-          </div>
-        </div>
+          </figcaption>
+        </figure>
 
         {/* Stream Selector Tabs */}
         <div className="flex flex-wrap items-center gap-2 pb-2 border-b border-slate-200 dark:border-white/10">

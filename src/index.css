@@ -1120,6 +1120,13 @@ body {
   pointer-events: none;
 }
 
+/* Keep content images in frame at every breakpoint, including on hover. */
+.site-content img:where(:not([alt=""], [aria-hidden="true"], #hero img, section:has(h1) > .absolute.inset-0 img)) {
+  object-fit: contain;
+  --tw-scale-x: 1 !important;
+  --tw-scale-y: 1 !important;
+}
+
 .site-content .text-gradient-cyan {
   background-image: linear-gradient(115deg, var(--site-accent), var(--site-secondary));
 }
