@@ -1070,12 +1070,13 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
             </p>
           </div>
 
-          {/* Wide Architecture Graphic */}
-          <div className="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl bg-slate-900 aspect-[16/7] sm:aspect-[16/6] group">
+          <div className="overflow-hidden rounded-2xl border border-slate-200 shadow-xl dark:border-white/10">
             <ModuleImage
-              src="/images/module-photos/enterprise-analysis-desk.webp"
-              alt="Two systems staff checking reports at a desk"
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              src="/images/cloud/iam-access-verification.webp"
+              alt="Identity verification on a laptop, monitor, and phone beside a hardware security key"
+              width={1760}
+              height={660}
+              className="block h-auto w-full object-contain"
               loading="lazy"
             />
           </div>

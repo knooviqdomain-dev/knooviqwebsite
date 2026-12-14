@@ -1120,9 +1120,9 @@ body {
   pointer-events: none;
 }
 
-/* Keep content images in frame at every breakpoint, including on hover. */
-.site-content img:where(:not([alt=""], [aria-hidden="true"], #hero img, section:has(h1) > .absolute.inset-0 img)) {
-  object-fit: contain;
+/* Fill inline image frames without stretching or adding hover zoom. */
+.site-content img:where(:not([alt=""], [aria-hidden="true"], [data-client-logo], #hero img, section:has(h1) > .absolute.inset-0 img, [role="dialog"] img)) {
+  object-fit: cover;
   --tw-scale-x: 1 !important;
   --tw-scale-y: 1 !important;
 }

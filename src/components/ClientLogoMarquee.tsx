@@ -450,8 +450,11 @@ export const ClientLogoMarquee: React.FC<{
           <img
             src={`${client.logoSrc}?v=20261125_ultra_hd_v4`}
             alt={client.name}
+            data-client-logo=""
             draggable={false}
-            className="w-full h-full max-h-[92px] sm:max-h-[96px] max-w-[250px] sm:max-w-[265px] object-contain select-none pointer-events-none"
+            className={`w-full object-contain select-none pointer-events-none ${client.id === 'tata-communications'
+              ? 'h-auto max-w-[176px] sm:max-w-[184px] mix-blend-multiply [clip-path:inset(0_0_8%_0)]'
+              : 'h-full max-h-[92px] sm:max-h-[96px] max-w-[250px] sm:max-w-[265px]'}`}
             style={{
               imageRendering: 'auto',
               WebkitBackfaceVisibility: 'hidden',
