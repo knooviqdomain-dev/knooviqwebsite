@@ -59,8 +59,8 @@ export const Hero: React.FC<HeroProps> = () => {
   const [viewport, setViewport] = useState(getHeroViewport);
   const isDesktop = viewport === 'desktop' || viewport === 'wide';
   const videoVariant = viewport === 'wide' ? '4k' : viewport === 'phone' ? 'mobile' : 'web';
-  const videoSource = `/videos/knooviq-ai-hero-15s-${videoVariant}.mp4`;
-  const videoPoster = `/videos/knooviq-neural-hero-poster-${viewport === 'phone' ? 'mobile' : 'wide'}.webp`;
+  const videoSource = `/videos/knooviq-wide-future-hero-15s-${videoVariant}.mp4`;
+  const videoPoster = `/videos/knooviq-wide-future-hero-poster-${viewport === 'phone' ? 'mobile' : 'wide'}.webp`;
 
   useEffect(() => {
     const handleResize = () => {

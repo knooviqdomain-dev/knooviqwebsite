@@ -82,7 +82,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Exploring smarter technologies and innovative approaches.',
     icon: Cpu,
     tag: 'Next-Gen Core',
-    image: '/images/technology_innovation_leadership.jpg',
+    image: '/images/leadership/technology-innovation.webp',
     capabilities: ['SAP BTP Microservices', 'Autonomous AI Joule Workflows', 'Clean-Core Extensibility']
   },
   {
@@ -90,7 +90,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Creating opportunities and building strong connections across markets.',
     icon: Globe2,
     tag: 'Cross-Border Reach',
-    image: '/images/global_growth_leadership.jpg',
+    image: '/images/leadership/global-growth.webp',
     capabilities: ['Multi-Entity Operations', 'Follow-The-Sun 24/7 AMS', 'Cross-Border Regulatory Alignment']
   },
   {
@@ -98,7 +98,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Focusing on responsible and long-term growth.',
     icon: Layers,
     tag: 'Long-Term Value',
-    image: '/images/sustainable_progress_leadership.png',
+    image: '/images/leadership/sustainable-progress.webp',
     capabilities: ['Zero-Debt Clean Architecture', 'Greenfield Upgrade Lifecycles', 'Optimized Total Cost of Ownership']
   },
   {
@@ -106,7 +106,7 @@ const FUTURE_FOCUS_AREAS = [
     desc: 'Encouraging learning, collaboration, and continuous development.',
     icon: Users,
     tag: 'Continuous Enablement',
-    image: '/images/future_ready_people_leadership.jpg',
+    image: '/images/leadership/team-mentoring.webp',
     capabilities: ['Role-Based Enablement', 'SAP Co-Innovation Labs', 'Autonomous Enterprise Culture']
   }
 ];
