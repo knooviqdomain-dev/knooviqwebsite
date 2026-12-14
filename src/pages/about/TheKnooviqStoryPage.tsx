@@ -40,8 +40,8 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
         {/* Clean Background Image with Mild Left Contrast Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop" 
-            alt="The Knooviq Story Enterprise Architectural Heritage"
+            src="/images/about/story-hero.webp"
+            alt=""
             className="w-full h-full object-cover object-center"
           />
           {/* Mild Contrast Scrim: Building architecture clearly visible with pleasant soft shading */}
@@ -155,8 +155,9 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
             <div className="lg:col-span-5 space-y-6">
               <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 group">
                 <img 
-                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1200&auto=format&fit=crop" 
-                  alt="Knooviq Senior Enterprise Leadership & Consultants"
+                  src="/images/about/story-origins.webp"
+                  loading="lazy"
+                  alt="Notebooks and technical plans on a consulting workspace desk"
                   className="w-full h-auto block object-contain group-hover:scale-[1.02] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent pointer-events-none" />
@@ -282,37 +283,37 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               {
                 sector: 'Retail & Consumer Goods',
                 desc: 'Real-time inventory visibility, omnichannel POS integration, markdown optimization, and high-velocity supply replenishment.',
-                image: '/images/retail_consumer_goods.png',
+                image: '/images/about/industry-retail.webp',
                 tag: 'Omnichannel ERP'
               },
               {
                 sector: 'Metals & Mining',
                 desc: 'Heavy machinery asset management, grade-wise batch tracking, environmental regulatory compliance, and mine-to-port logistics.',
-                image: '/images/metals_mining.png',
+                image: '/images/about/industry-mining.webp',
                 tag: 'Plant Maintenance (PM)'
               },
               {
                 sector: 'Oil & Gas',
                 desc: 'Joint venture accounting (JVA), refinery maintenance workflows, supply contract reconciliation, and hazardous materials governance.',
-                image: '/images/oil_gas.jpg?v=photo',
+                image: '/images/about/industry-oil-gas.webp',
                 tag: 'Mission-Critical Ops'
               },
               {
                 sector: 'Discrete & Process Manufacturing',
                 desc: 'Shop floor MES-to-ERP telemetry, advanced production scheduling (PP/DS), material ledger cost variance, and quality audit trails.',
-                image: '/images/module-heroes/industrial-manufacturing.webp',
+                image: '/images/about/industry-manufacturing.webp',
                 tag: 'Production Planning (PP)'
               },
               {
                 sector: 'Automotive & Trading',
                 desc: 'Just-in-Time (JIT) supplier sequencing, OEM EDI integration, global aftermarket distribution, and warranty claims tracking.',
-                image: '/images/automotive_trading_story.jpg',
+                image: '/images/about/industry-automotive.webp',
                 tag: 'JIT & Supplier Sync'
               },
               {
                 sector: 'Distribution & Design',
                 desc: 'Extended Warehouse Management (EWM), multi-modal freight billing, 3D CAD to SAP BOM synchronizer, and product lifecycle management.',
-                image: '/images/distribution_design_story.png',
+                image: '/images/about/industry-distribution.webp',
                 tag: 'EWM & Freight Logistics'
               },
             ].map((ind, idx) => (
@@ -324,6 +325,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               >
                 <img 
                   src={ind.image} 
+                  loading="lazy"
                   alt={ind.sector}
                   className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -357,8 +359,9 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 group">
                 <img 
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop" 
-                  alt="Knooviq Dedicated Professionals Team"
+                  src="/images/about/story-team.webp"
+                  loading="lazy"
+                  alt="Colleagues mapping a project plan on a whiteboard"
                   className="w-full h-auto block object-contain group-hover:scale-[1.02] transition-transform duration-500"
                 />
                 {/* Distinct Executive KNOOVIQ Brand Banner */}

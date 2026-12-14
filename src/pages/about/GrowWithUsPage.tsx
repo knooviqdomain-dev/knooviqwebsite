@@ -626,15 +626,15 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
       {/* =========================================================================
           HERO SECTION — EXACT SAME LAYOUT, ONLY HERO IMAGE REPLACED
           Concept: CAREER GROWTH + PEOPLE + LEARNING + OPPORTUNITY
-          Desktop: Full-screen background image untouched
+          Desktop: Full-width hero photo
           Mobile: Clean atmosphere with dedicated showcase card (No text clash)
           ========================================================================= */}
       <section className="relative pt-32 pb-20 lg:pt-36 lg:pb-20 min-h-[540px] lg:h-[580px] lg:min-h-[580px] flex items-center overflow-hidden bg-[#080D20] text-white">
-        {/* Desktop-Only Full Background Visual (100% Untouched on Desktop) */}
+        {/* Desktop background photo */}
         <div className="hidden lg:block absolute inset-0 z-0 pointer-events-none">
           <img 
-            src="/images/grow_with_us_hero.jpg" 
-            alt="Careers and Professional Growth at KNOOVIQ"
+            src="/images/about/careers-hero.webp"
+            alt=""
             className="w-full h-full object-cover object-[center_28%]"
           />
           {/* Mild Contrast Scrim: Clear professional culture visual with soft text shading */}
@@ -706,8 +706,8 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
             >
               <div className="relative w-full max-w-lg rounded-2xl sm:rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-[0_12px_40px_rgba(0,112,192,0.2)]">
                 <img 
-                  src="/images/grow_with_us_hero.jpg" 
-                  alt="KNOOVIQ Careers and Architectural Growth Culture"
+                  src="/images/about/careers-hero.webp"
+                  alt="A bright engineering training space with desks and workbenches"
                   className="w-full h-auto object-contain block rounded-2xl sm:rounded-3xl select-none"
                   loading="eager"
                 />

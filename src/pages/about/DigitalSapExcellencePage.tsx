@@ -124,37 +124,37 @@ const INDUSTRIES_LIST = [
     title: 'Manufacturing',
     description: 'Technology solutions designed to support complex manufacturing operations and processes.',
     icon: Factory,
-    image: '/images/manufacturing_industry.jpg'
+    image: '/images/about/industry-manufacturing.webp'
   },
   {
     title: 'Oil & Gas',
     description: 'Enterprise technology capabilities supporting operational efficiency and business processes.',
     icon: Fuel,
-    image: '/images/sap_oil_gas_industry.jpg'
+    image: '/images/about/industry-oil-gas.webp'
   },
   {
     title: 'Automotive',
     description: 'Digital and SAP solutions aligned with the needs of automotive businesses.',
     icon: Car,
-    image: '/images/automotive_industry.jpg'
+    image: '/images/about/industry-automotive.webp'
   },
   {
     title: 'Retail',
     description: 'Solutions focused on streamlining business processes and improving operational efficiency.',
     icon: ShoppingBag,
-    image: '/images/retail_industry.jpg'
+    image: '/images/about/industry-retail.webp'
   },
   {
     title: 'Healthcare',
     description: 'Technology solutions supporting connected and efficient business operations.',
     icon: HeartPulse,
-    image: '/images/healthcare_industry.jpg'
+    image: '/images/about/industry-healthcare.webp'
   },
   {
     title: 'Energy & Utilities',
     description: 'Enterprise solutions designed for complex and evolving operational environments.',
     icon: Zap,
-    image: '/images/energy_utilities_industry.png'
+    image: '/images/about/industry-utilities.webp'
   }
 ];
 
@@ -291,8 +291,8 @@ export const DigitalSapExcellencePage: React.FC<{ onOpenContact: (topic?: string
               {/* Showcase Container: High-tech framing, completely contained, zero cropping */}
               <div className="w-full max-w-md sm:max-w-lg md:max-w-none rounded-2xl sm:rounded-3xl border border-cyan-400/30 bg-[#040C1A]/95 p-2 sm:p-2.5 lg:p-3 shadow-2xl backdrop-blur-xl group flex items-center justify-center">
                 <img 
-                  src="/images/data-platforms/enterprise_data_platforms_multicloud_lakehouse.jpg"
-                  alt="Three cloud environments connected to a central data platform"
+                  src="/images/about/erp-hero.webp"
+                  alt="An operations workstation overlooking a production floor"
                   className="w-full h-auto max-h-[280px] sm:max-h-[340px] md:max-h-[380px] lg:max-h-[460px] xl:max-h-[500px] object-contain rounded-xl select-none transition-transform duration-700 group-hover:scale-[1.01]"
                 />
               </div>
@@ -648,6 +648,7 @@ export const DigitalSapExcellencePage: React.FC<{ onOpenContact: (topic?: string
                     <div className="h-36 w-full rounded-xl overflow-hidden relative mb-4 border border-slate-100 dark:border-white/10">
                       <img 
                         src={ind.image} 
+                        loading="lazy"
                         alt={ind.title} 
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       />

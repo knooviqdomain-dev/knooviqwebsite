@@ -44,8 +44,8 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
         {/* Clean Background Image with Directional Left Contrast Scrim */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=2070&auto=format&fit=crop" 
-            alt="Knooviq Connect Executive Communication"
+            src="/images/about/connect-hero.webp"
+            alt=""
             className="w-full h-full object-cover object-center"
           />
           {/* Mild Contrast Scrim: Clear modern workspace photo with soft text shading */}
@@ -342,7 +342,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 desc: 'Long-term co-innovation, joint market expansion, and combined advisory capability.',
                 icon: Handshake,
                 accent: '#00A3E0',
-                image: '/images/strategic_partnerships_connect.png',
+                image: '/images/about/connect-partnerships.webp',
                 imgPosition: 'object-center'
               },
               {
@@ -351,7 +351,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 desc: 'Cross-platform cloud integration, SAP BTP extensions, and API interoperability.',
                 icon: Cpu,
                 accent: '#6366F1',
-                image: '/images/technology_collaboration_connect.jpg',
+                image: '/images/about/connect-technology.webp',
                 imgPosition: 'object-center'
               },
               {
@@ -360,7 +360,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 desc: 'End-to-end enterprise software, certified connectors, and automated workflow solutions.',
                 icon: Layers,
                 accent: '#10B981',
-                image: '/images/solution_ecosystem_connect.jpg',
+                image: '/images/about/connect-ecosystem.webp',
                 imgPosition: 'object-center'
               },
               {
@@ -369,7 +369,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 desc: 'Scalable enterprise ventures, joint cutover scheduling, and collaborative bids.',
                 icon: TrendingUp,
                 accent: '#F59E0B',
-                image: '/images/business_opportunities_connect.png',
+                image: '/images/about/connect-opportunities.webp',
                 imgPosition: 'object-top sm:object-center'
               }
             ].map((node, idx) => {
@@ -389,6 +389,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                     <div className="relative h-44 sm:h-36 w-full overflow-hidden">
                       <img 
                         src={node.image} 
+                        loading="lazy"
                         alt={node.title}
                         className={`w-full h-full object-cover ${node.imgPosition || 'object-center'} group-hover:scale-108 transition-transform duration-500`}
                       />
@@ -607,7 +608,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-cyan-400',
                 border: 'hover:border-cyan-400',
                 desc: 'Deep functional and technical mastery across S/4HANA finance, supply chain, and cloud extensibility.',
-                image: '/images/sap_solutions_connect.jpg'
+                image: '/images/about/connect-sap.webp'
               },
               {
                 domain: 'Digital Transformation',
@@ -616,7 +617,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-sky-400',
                 border: 'hover:border-sky-400',
                 desc: 'Accelerating digital agility, modernizing legacy enterprise systems, and orchestrating cloud operations.',
-                image: '/images/digital_transformation_connect.jpg'
+                image: '/images/about/connect-modernization.webp'
               },
               {
                 domain: 'Enterprise Technology',
@@ -625,7 +626,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-violet-400',
                 border: 'hover:border-violet-400',
                 desc: 'High-availability software architectures, secure enterprise integrations, and data platform engineering.',
-                image: '/images/enterprise_technology_connect.png'
+                image: '/images/about/connect-enterprise.webp'
               },
               {
                 domain: 'Architecture Advisory',
@@ -634,7 +635,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-emerald-400',
                 border: 'hover:border-emerald-400',
                 desc: 'Independent architectural evaluations ensuring audit resilience, low maintenance debt, and rapid ROI.',
-                image: '/images/architecture_advisory_connect.jpg'
+                image: '/images/about/connect-advisory.webp'
               },
               {
                 domain: 'Business Solutions',
@@ -643,7 +644,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-amber-400',
                 border: 'hover:border-amber-400',
                 desc: 'Aligning enterprise business processes with advanced ERP configurations and strategic growth goals.',
-                image: '/images/business_solutions_connect.png'
+                image: '/images/about/connect-business.webp'
               },
               {
                 domain: 'Executive Advisory',
@@ -652,7 +653,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                 color: 'text-rose-400',
                 border: 'hover:border-rose-400',
                 desc: 'Direct consultation for executive leadership on digital roadmaps, technology risk, and commercial models.',
-                image: '/images/executive_advisory_connect.jpg'
+                image: '/images/about/connect-executive.webp'
               }
             ].map((item, idx) => {
               const IconComp = item.icon;
@@ -671,6 +672,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
                     <div className="relative h-32 w-full overflow-hidden">
                       <img 
                         src={item.image} 
+                        loading="lazy"
                         alt={item.domain}
                         className="w-full h-full object-cover object-center group-hover:scale-106 transition-transform duration-500"
                       />

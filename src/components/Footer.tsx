@@ -1,17 +1,42 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, ArrowUp, ArrowUpRight, Loader2, CheckCircle2 } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUp, ArrowUpRight, Loader2, CheckCircle2, Camera, UsersRound, Play, BriefcaseBusiness, AtSign } from 'lucide-react';
 import { COMPANY_INFO } from '../data/knooviqData';
 import { KnooviqLogo } from './KnooviqLogo';
 import { subscribeNewsletter } from '../lib/supabase';
 import { sanitizeInput, validateEmail } from '../lib/validation';
 
 const SOCIAL_PROFILES = [
-  { label: 'Instagram', href: 'https://www.instagram.com/knooviq_industries_pvt.ltd?exln=YWMza3g1eGlhMTJi&utm_source=qr' },
-  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61596080467082' },
-  { label: 'YouTube', href: 'https://www.youtube.com/@KnooviqConnect' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/knooviq-industries/' },
-  { label: 'X', href: 'https://x.com/Knooviqindust' },
+  {
+    label: 'Instagram',
+    href: 'https://www.instagram.com/knooviq_industries_pvt.ltd?exln=YWMza3g1eGlhMTJi&utm_source=qr',
+    icon: Camera,
+    accent: 'bg-fuchsia-100 text-fuchsia-800 dark:bg-fuchsia-400/15 dark:text-fuchsia-200',
+  },
+  {
+    label: 'Facebook',
+    href: 'https://www.facebook.com/profile.php?id=61596080467082',
+    icon: UsersRound,
+    accent: 'bg-blue-100 text-blue-800 dark:bg-blue-400/15 dark:text-blue-200',
+  },
+  {
+    label: 'YouTube',
+    href: 'https://www.youtube.com/@KnooviqConnect',
+    icon: Play,
+    accent: 'bg-rose-100 text-rose-800 dark:bg-rose-400/15 dark:text-rose-200',
+  },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/company/knooviq-industries/',
+    icon: BriefcaseBusiness,
+    accent: 'bg-sky-100 text-sky-800 dark:bg-sky-400/15 dark:text-sky-200',
+  },
+  {
+    label: 'X',
+    href: 'https://x.com/Knooviqindust',
+    icon: AtSign,
+    accent: 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-100',
+  },
 ];
 
 export const Footer: React.FC = () => {
@@ -63,20 +88,29 @@ export const Footer: React.FC = () => {
             Enterprise Core Modernization, Cloud Operations &amp; Digital Intelligence
           </p>
 
-          <div className="flex flex-wrap gap-2" aria-label="Official social media profiles">
-            {SOCIAL_PROFILES.map(({ label, href }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white/75 px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
-              >
-                {label}
-                <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-              </a>
-            ))}
-          </div>
+          <nav aria-label="Official social media profiles" className="w-full max-w-[28rem] lg:w-[25.5rem] lg:shrink-0">
+            <p className="mb-2.5 text-xs font-semibold tracking-wide text-slate-700 dark:text-slate-200">
+              Follow KNOOVIQ
+            </p>
+            <ul className="grid grid-cols-2 gap-2 min-[440px]:grid-cols-3">
+              {SOCIAL_PROFILES.map(({ label, href, icon: Icon, accent }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex min-h-12 items-center gap-1.5 rounded-xl border border-slate-300/80 bg-white/90 px-2 py-1.5 text-xs font-semibold text-slate-900 shadow-sm motion-safe:transition-colors hover:border-sky-400 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-sky-400"
+                  >
+                    <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg ${accent}`}>
+                      <Icon className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    {label}
+                    <ArrowUpRight className="ml-auto h-3 w-3 shrink-0 text-slate-500 group-hover:text-sky-700 dark:text-slate-300 dark:group-hover:text-sky-200" aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
 
         {/* Navigation Columns: Exact Match to Header Dropdowns (6 Columns) */}
