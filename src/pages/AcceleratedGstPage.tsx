@@ -1007,7 +1007,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
 
           {/* Final Call to Action Banner */}
           <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-r from-blue-700 via-indigo-700 to-cyan-600 text-white shadow-2xl relative overflow-hidden text-center sm:text-left">
-            <div className="relative z-10 flex flex-col sm:flex-row items-center justify-between gap-8">
+            <div className="relative z-10 flex flex-col items-start lg:flex-row lg:items-center lg:justify-between gap-8">
               <div className="space-y-3 max-w-2xl">
                 <span className="font-mono text-xs uppercase tracking-widest text-cyan-200 font-bold block">
                   READY FOR ENTERPRISE GST AUTOMATION?
@@ -1020,7 +1020,7 @@ export const AcceleratedGstPage: React.FC<AcceleratedGstPageProps> = ({ onOpenCo
                 </p>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-center gap-3.5 shrink-0">
+              <div className="flex w-full flex-wrap items-center justify-center gap-3.5 sm:justify-start lg:w-auto lg:shrink-0">
                 <button
                   onClick={() => onOpenContact('Accelerated GST Enterprise Implementation')}
                   className="px-8 py-4 rounded-2xl bg-white text-blue-800 hover:bg-slate-100 font-display text-xs font-bold uppercase tracking-wider shadow-xl flex items-center gap-2 cursor-pointer transition-all"

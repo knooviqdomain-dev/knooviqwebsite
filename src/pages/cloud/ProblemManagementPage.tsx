@@ -1046,7 +1046,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 </h3>
               </div>
               <div className="flex items-center gap-2">
-                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold shrink-0">
+                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold">
                   Hypothesis Testing &bull; Empirical Proof &bull; Auditable
                 </span>
               </div>
@@ -1300,7 +1300,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                   className="p-7 rounded-2xl bg-white dark:bg-[#0B1528] border border-slate-200/80 dark:border-white/10 hover:border-[#00A3E0]/40 transition-all shadow-sm space-y-4 flex flex-col justify-between"
                 >
                   <div className="space-y-4">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 dark:border-white/5 pb-3">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 dark:border-white/5 pb-3">
                       <div className="flex items-center gap-3">
                         <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] flex items-center justify-center">
                           <Icon className="w-5 h-5" />
@@ -1314,7 +1314,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                           </span>
                         </div>
                       </div>
-                      <span className="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-white/5 text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 shrink-0">
+                      <span className="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-white/5 text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                         {collab.tag}
                       </span>
                     </div>

@@ -928,7 +928,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
                 </h3>
               </div>
               <div className="flex items-center gap-2">
-                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold shrink-0">
+                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold">
                   Restore Service First &bull; Then Transition to Problem RCA
                 </span>
               </div>

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import {
@@ -192,6 +192,8 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
   const [activeInquiry, setActiveInquiry] = useState<InquiryCase>(INQUIRY_CASES[0]);
   const [activeDomain, setActiveDomain] = useState<EnterpriseDomain>(ENTERPRISE_DOMAINS[0]);
   const [activeTransformationStage, setActiveTransformationStage] = useState<number>(0);
+  const comparisonTrack = useRef<HTMLDivElement>(null);
+  const [activeComparison, setActiveComparison] = useState(0);
 
   const transformationStages = [
     {
@@ -503,7 +505,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
                     </span>
                   </div>
 
-                  <p className="text-sm text-slate-100 leading-relaxed font-semibold">
+                  <p className="text-sm text-slate-200 leading-relaxed font-semibold">
                     {transformationStages[activeTransformationStage].status}
                   </p>
 
@@ -863,7 +865,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
       {/* =========================================================================
           BEFORE VS AFTER COMPARISON TABLE: DECISION INTELLIGENCE (COMPACT)
           ========================================================================= */}
-      <section className="py-12 sm:py-16 bg-slate-100/70 dark:bg-[#060D1D] border-t-2 border-slate-300 dark:border-cyan-500/25 relative overflow-hidden">
+      <section id="decision-intelligence-comparison" className="py-12 sm:py-16 bg-slate-100/70 dark:bg-[#060D1D] border-t-2 border-slate-300 dark:border-cyan-500/25 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
           {/* Section Header */}
@@ -887,13 +889,38 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
             </p>
           </div>
 
-          {/* Comparison Grid (Side-by-Side) */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-stretch">
+          <div role="group" aria-label="Choose a comparison slide" className="mb-3 grid grid-cols-2 gap-1 rounded-xl border border-slate-200 bg-white/80 p-1 dark:border-white/15 dark:bg-slate-900 lg:hidden">
+            {['Before', 'After'].map((label, index) => (
+              <button
+                key={label}
+                type="button"
+                aria-controls="decision-comparison-slides"
+                aria-pressed={activeComparison === index}
+                onClick={() => {
+                  const track = comparisonTrack.current;
+                  if (track) track.scrollTo({ left: index * (track.scrollWidth - track.clientWidth) });
+                }}
+                className="min-h-11 rounded-lg px-3 text-sm font-semibold text-slate-600 transition-colors aria-pressed:bg-slate-900 aria-pressed:text-white dark:text-slate-300 dark:aria-pressed:bg-cyan-300 dark:aria-pressed:text-slate-950"
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div
+            id="decision-comparison-slides"
+            ref={comparisonTrack}
+            onScroll={({ currentTarget }) => {
+              const scrollRange = currentTarget.scrollWidth - currentTarget.clientWidth;
+              setActiveComparison(currentTarget.scrollLeft > scrollRange / 2 ? 1 : 0);
+            }}
+            className="no-scrollbar grid grid-flow-col auto-cols-[100%] snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain pb-3 motion-safe:scroll-smooth lg:grid-flow-row lg:grid-cols-2 lg:gap-5 lg:overflow-visible lg:pb-0"
+          >
 
             {/* Card 1: BEFORE — Traditional Reporting & Siloed BI */}
-            <div className="rounded-2xl p-5 sm:p-6 bg-white dark:bg-[#070E1C] border-2 border-rose-300 dark:border-rose-900/50 shadow-md flex flex-col justify-between space-y-4">
+            <div className="min-w-0 snap-start rounded-2xl p-4 sm:p-6 bg-white dark:bg-[#070E1C] border-2 border-rose-300 dark:border-rose-900/50 shadow-md flex flex-col justify-between space-y-4">
               <div className="space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-white/10">
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pb-3 border-b border-slate-200 dark:border-white/10">
                   <span className="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-400 border border-rose-300 dark:border-rose-800">
                     Before • Siloed BI & Disconnected Data
                   </span>
@@ -936,9 +963,9 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5 p-2 sm:p-2.5 rounded-xl bg-rose-50/60 dark:bg-rose-950/20 border border-rose-200/60 dark:border-rose-900/30">
                       <XCircle className="w-4 h-4 text-rose-500 shrink-0 mt-0.5" />
-                      <div className="leading-snug">
-                        <span className="text-xs font-bold text-slate-900 dark:text-white">{item.title}: </span>
-                        <span className="text-xs text-slate-700 dark:text-slate-300">{item.desc}</span>
+                      <div className="min-w-0 text-[13px] leading-relaxed lg:text-xs lg:leading-snug">
+                        <span className="block font-bold text-slate-900 dark:text-white lg:inline">{item.title}<span className="hidden lg:inline">: </span></span>
+                        <span className="mt-0.5 block text-slate-700 dark:text-slate-300 lg:mt-0 lg:inline">{item.desc}</span>
                       </div>
                     </div>
                   ))}
@@ -951,9 +978,9 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
             </div>
 
             {/* Card 2: AFTER — With Knooviq AI Insights */}
-            <div className="rounded-2xl p-5 sm:p-6 bg-white dark:bg-[#070E1C] border-2 border-cyan-400 dark:border-cyan-400/60 shadow-lg shadow-cyan-500/10 flex flex-col justify-between space-y-4 relative overflow-hidden">
+            <div className="min-w-0 snap-start rounded-2xl p-4 sm:p-6 bg-white dark:bg-[#070E1C] border-2 border-cyan-400 dark:border-cyan-400/60 shadow-lg shadow-cyan-500/10 flex flex-col justify-between space-y-4 relative overflow-hidden">
               <div className="space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-white/10">
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pb-3 border-b border-slate-200 dark:border-white/10">
                   <span className="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-cyan-100/90 dark:bg-cyan-950 text-[#0077B6] dark:text-cyan-300 border border-cyan-300 dark:border-cyan-400/50">
                     After • With Knooviq AI Insights
                   </span>
@@ -996,9 +1023,9 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5 p-2 sm:p-2.5 rounded-xl bg-cyan-50/50 dark:bg-cyan-950/20 border border-cyan-400/30">
                       <CheckCircle2 className="w-4 h-4 text-[#00A3E0] dark:text-cyan-400 shrink-0 mt-0.5" />
-                      <div className="leading-snug">
-                        <span className="text-xs font-bold text-slate-900 dark:text-white">{item.title}: </span>
-                        <span className="text-xs text-slate-700 dark:text-slate-200">{item.desc}</span>
+                      <div className="min-w-0 text-[13px] leading-relaxed lg:text-xs lg:leading-snug">
+                        <span className="block font-bold text-slate-900 dark:text-white lg:inline">{item.title}<span className="hidden lg:inline">: </span></span>
+                        <span className="mt-0.5 block text-slate-700 dark:text-slate-200 lg:mt-0 lg:inline">{item.desc}</span>
                       </div>
                     </div>
                   ))}

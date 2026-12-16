@@ -126,7 +126,6 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
   // STATE: Section 2 - The Spatial Service Journey (Panoramic Landscape Explorer)
   // =========================================================================
   const [activeJourneyIndex, setActiveJourneyIndex] = useState<number>(0);
-  const [isJourneyPaused, setIsJourneyPaused] = useState<boolean>(false);
   const journeyIntervalRef = useRef<NodeJS.Timeout | null>(null);
   const journeyPauseTimerRef = useRef<NodeJS.Timeout | null>(null);
 
@@ -254,7 +253,6 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
 
   const handleJourneyStageClick = (index: number) => {
     setActiveJourneyIndex(index);
-    setIsJourneyPaused(true);
     stopJourneyAutoCycle();
 
     if (journeyPauseTimerRef.current) {
@@ -262,7 +260,6 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
     }
 
     journeyPauseTimerRef.current = setTimeout(() => {
-      setIsJourneyPaused(false);
       startJourneyAutoCycle();
     }, 5000);
   };
@@ -862,49 +859,22 @@ export const FieldServiceManagementPage: React.FC<FieldServiceManagementPageProp
       <section id="journey" className="py-14 sm:py-16 bg-white dark:bg-[#030712] border-b border-slate-200/80 dark:border-white/10 transition-colors relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           
-          {/* Header & Status Indicator */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div className="max-w-3xl space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-cyan-500/10 border border-blue-200 dark:border-cyan-400/25 text-xs font-mono text-blue-700 dark:text-cyan-300 font-semibold">
-                <Workflow className="h-3.5 w-3.5 text-blue-600 dark:text-cyan-400" />
-                <span>THE CONNECTED OPERATIONAL LIFECYCLE</span>
-              </div>
-
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-slate-900 dark:text-white font-display">
-                From Service Request to{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500">
-                  Resolution.
-                </span>
-              </h2>
-
-              <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-normal leading-relaxed">
-                Coordinate every stage of field service through one connected operational journey. Follow real-world execution across customer intake, dispatch, vehicle transit, on-site diagnostics, and financial closing.
-              </p>
+          <div className="max-w-3xl space-y-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-cyan-500/10 border border-blue-200 dark:border-cyan-400/25 text-xs font-mono text-blue-700 dark:text-cyan-300 font-semibold">
+              <Workflow className="h-3.5 w-3.5 text-blue-600 dark:text-cyan-400" />
+              <span>THE CONNECTED OPERATIONAL LIFECYCLE</span>
             </div>
 
-            {/* Live Playback / Pause Indicator */}
-            <div className="flex items-center gap-3 self-start md:self-end">
-              <div className={`flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-mono transition-all ${
-                isJourneyPaused
-                  ? 'bg-amber-50 dark:bg-amber-500/10 border-amber-300 dark:border-amber-500/40 text-amber-800 dark:text-amber-300 shadow-sm'
-                  : 'bg-blue-50 dark:bg-cyan-500/10 border-blue-200 dark:border-cyan-500/30 text-blue-700 dark:text-cyan-300'
-              }`}>
-                {isJourneyPaused ? (
-                  <>
-                    <Pause className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400 animate-pulse" />
-                    <span>PAUSED ON STAGE {currentJourneyStage.step} • RESUMES IN 5s</span>
-                  </>
-                ) : (
-                  <>
-                    <span className="relative flex h-2 w-2">
-                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-500 dark:bg-cyan-400 opacity-75"></span>
-                      <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600 dark:bg-cyan-500"></span>
-                    </span>
-                    <span>AUTO-STAGE PLAYBACK (3.2s)</span>
-                  </>
-                )}
-              </div>
-            </div>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-slate-900 dark:text-white font-display">
+              From Service Request to{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500">
+                Resolution.
+              </span>
+            </h2>
+
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-normal leading-relaxed">
+              Coordinate every stage of field service through one connected operational journey. Follow real-world execution across customer intake, dispatch, vehicle transit, on-site diagnostics, and financial closing.
+            </p>
           </div>
 
           {/* =================================================================

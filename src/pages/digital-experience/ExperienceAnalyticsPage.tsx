@@ -1071,7 +1071,7 @@ export const ExperienceAnalyticsPage: React.FC<ExperienceAnalyticsPageProps> = (
             </p>
 
             {/* Sandbox View Mode Tabs */}
-            <div className="mt-8 inline-flex p-1.5 rounded-xl bg-slate-100 border border-slate-200">
+            <div className="mt-8 inline-flex max-w-full flex-col gap-1 p-1.5 rounded-xl bg-slate-100 border border-slate-200 sm:flex-row sm:flex-wrap sm:justify-center">
               <button
                 type="button"
                 onClick={() => setActiveSandboxTab('comparison')}

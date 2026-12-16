@@ -1399,8 +1399,8 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
                       key={fIdx}
                       className="p-2 sm:p-2.5 rounded-lg bg-slate-900/90 border border-slate-800 hover:border-cyan-400/40 transition-colors text-left space-y-0.5"
                     >
-                      <div className="flex items-center justify-between gap-2">
-                        <div className="flex items-center gap-1.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-1.5">
                           <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-cyan-950 text-cyan-300 border border-cyan-800/60 uppercase">
                             {finding.tag}
                           </span>

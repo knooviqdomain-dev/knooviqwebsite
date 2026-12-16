@@ -489,7 +489,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
           </div>
 
           {/* Active Channel Live Conversation Simulator */}
-          <div className="p-6 sm:p-10 rounded-3xl bg-white dark:bg-[#050B17] border-2 border-slate-300 dark:border-cyan-500/40 shadow-2xl">
+          <div className="p-4 sm:p-10 rounded-3xl bg-white dark:bg-[#050B17] border-2 border-slate-300 dark:border-cyan-500/40 shadow-2xl">
             <div className="space-y-6">
               
               {/* Channel Status Header */}
@@ -515,11 +515,11 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               </div>
 
               {/* User Prompt Message Bubble */}
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-xl bg-slate-100 dark:bg-white/15 flex items-center justify-center text-slate-900 dark:text-white font-extrabold text-xs shrink-0 border border-slate-300 dark:border-white/20 shadow-xs">
+              <div className="flex items-start gap-2.5 sm:gap-4">
+                <div className="size-9 sm:size-12 rounded-xl bg-slate-100 dark:bg-white/15 flex items-center justify-center text-slate-900 dark:text-white font-extrabold text-xs shrink-0 border border-slate-300 dark:border-white/20 shadow-xs">
                   USER
                 </div>
-                <div className="p-5 rounded-2xl rounded-tl-none bg-slate-100 dark:bg-slate-900 border-2 border-slate-300 dark:border-white/15 text-slate-900 dark:text-white max-w-2xl shadow-xs">
+                <div className="min-w-0 p-3 sm:p-5 rounded-2xl rounded-tl-none bg-slate-100 dark:bg-slate-900 border-2 border-slate-300 dark:border-white/15 text-slate-900 dark:text-white max-w-2xl shadow-xs">
                   <p className="text-base font-bold">
                     {activeChannel.userPrompt}
                   </p>
@@ -527,15 +527,15 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               </div>
 
               {/* AI Natural Contextual Response Bubble */}
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-xl bg-[#0077B6] text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-lg border border-sky-300">
+              <div className="flex items-start gap-2.5 sm:gap-4">
+                <div className="size-9 sm:size-12 rounded-xl bg-[#0077B6] text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-lg border border-sky-300">
                   <Sparkles className="w-6 h-6" />
                 </div>
-                <div className="space-y-4 flex-1">
-                  <div className="p-6 sm:p-7 rounded-2xl rounded-tl-none bg-gradient-to-br from-cyan-50/70 via-white to-sky-50/40 dark:from-cyan-950/50 dark:via-[#0B1528] dark:to-slate-900 border-2 border-cyan-300 dark:border-cyan-500/40 text-slate-900 dark:text-slate-100 shadow-md space-y-3">
-                    <div className="flex items-center justify-between border-b border-cyan-200 dark:border-white/15 pb-2.5">
+                <div className="min-w-0 space-y-4 flex-1">
+                  <div className="p-3 sm:p-7 rounded-2xl rounded-tl-none bg-gradient-to-br from-cyan-50/70 via-white to-sky-50/40 dark:from-cyan-950/50 dark:via-[#0B1528] dark:to-slate-900 border-2 border-cyan-300 dark:border-cyan-500/40 text-slate-900 dark:text-slate-100 shadow-md space-y-3">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-200 dark:border-white/15 pb-2.5">
                       <span className="text-xs font-extrabold uppercase tracking-wider text-[#0077B6] dark:text-cyan-300 flex items-center gap-1.5">
-                        <Bot className="w-4 h-4 text-[#00A3E0]" />
+                        <Bot className="w-4 h-4 shrink-0 text-[#00A3E0]" />
                         Knooviq AI Engagement Response
                       </span>
                       <span className="text-xs font-bold text-slate-700 dark:text-slate-300 bg-white dark:bg-white/10 px-2.5 py-0.5 rounded-full border border-slate-300 dark:border-white/10">
@@ -564,7 +564,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
                   </div>
 
                   {/* Contextual Memory Note */}
-                  <div className="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border-2 border-slate-300 dark:border-white/15 flex items-center justify-between text-xs text-slate-700 dark:text-slate-200">
+                  <div className="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border-2 border-slate-300 dark:border-white/15 flex flex-col gap-1.5 sm:flex-row sm:items-baseline sm:gap-3 text-xs text-slate-700 dark:text-slate-200">
                     <span className="font-extrabold text-slate-900 dark:text-white uppercase tracking-wider">Contextual Advantage:</span>
                     <span className="font-semibold text-sm italic text-[#0077B6] dark:text-cyan-300">{activeChannel.contextBenefit}</span>
                   </div>

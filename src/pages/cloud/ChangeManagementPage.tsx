@@ -1060,7 +1060,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
                 </h3>
               </div>
               <div className="flex items-center gap-2">
-                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold shrink-0">
+                <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-[#00A3E0] text-xs font-bold">
                   Planning &bull; Authorization &bull; Execution &bull; Closure
                 </span>
               </div>

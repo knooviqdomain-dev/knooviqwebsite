@@ -651,7 +651,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
               </p>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {(['ALL', 'CLINIC', 'BILLING', 'FULFILLMENT'] as const).map(cat => (
                 <button
                   key={cat}

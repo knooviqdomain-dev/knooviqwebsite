@@ -27,7 +27,6 @@ import {
   PackageCheck,
   Building2,
   ExternalLink,
-  ChevronRight,
   RefreshCw,
   Zap,
   BarChart3
@@ -878,7 +877,7 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
               The Interactive <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500">EXIM Process</span>
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans leading-relaxed">
-              Hover over each phase to inspect how digital data particles travel through statutory validation, carrier dispatch, and final port delivery.
+              Follow the six phases of export and import, from order creation to final delivery.
             </p>
           </div>
 
@@ -901,44 +900,38 @@ export const EximPage: React.FC<EximPageProps> = ({ onOpenContact }) => {
                 const isSelected = activeProcessStep === idx;
 
                 return (
-                  <motion.div
+                  <motion.button
                     key={step.step}
+                    type="button"
+                    aria-pressed={isSelected}
                     onMouseEnter={() => setActiveProcessStep(idx)}
                     onClick={() => setActiveProcessStep(idx)}
                     whileHover={{ y: -4 }}
-                    className={`rounded-2xl p-4 border cursor-pointer transition-all duration-300 flex flex-col justify-between ${isSelected
+                    className={`rounded-2xl p-4 border cursor-pointer transition-all duration-300 flex flex-col text-left ${isSelected
                       ? 'bg-blue-50/70 dark:bg-[#0C1A30] border-2 border-blue-600 dark:border-cyan-400 shadow-xl scale-102'
                       : 'bg-white dark:bg-[#0B1528] border-slate-200 dark:border-white/10 hover:border-blue-400/40 shadow-sm'
                       }`}
                   >
-                    <div>
-                      {/* Step Number & Icon */}
-                      <div className="flex items-center justify-between mb-3">
-                        <div className={`w-9 h-9 rounded-xl flex items-center justify-center font-mono text-xs font-black shadow-sm ${isSelected ? 'bg-blue-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
-                          }`}>
-                          <StepIcon className="h-4 w-4" />
-                        </div>
-                        <span className="font-mono text-[10px] font-bold text-slate-400">
-                          {step.step}
-                        </span>
-                      </div>
-
-                      <span className="font-mono text-[9px] font-bold text-blue-600 dark:text-cyan-400 uppercase tracking-wider block mb-1">
-                        {step.tag}
+                    <span className="flex w-full items-center justify-between mb-3">
+                      <span className={`w-9 h-9 rounded-xl flex items-center justify-center font-mono text-xs font-black shadow-sm ${isSelected ? 'bg-blue-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'
+                        }`}>
+                        <StepIcon className="h-4 w-4" />
                       </span>
-                      <h4 className="font-display text-base font-bold text-slate-900 dark:text-white mb-2 leading-tight">
-                        {step.title}
-                      </h4>
-                      <p className="text-xs text-slate-600 dark:text-slate-300 font-sans leading-relaxed line-clamp-3">
-                        {step.desc}
-                      </p>
-                    </div>
+                      <span className="font-mono text-[10px] font-bold text-slate-400">
+                        {step.step}
+                      </span>
+                    </span>
 
-                    <div className="pt-2 mt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between text-[10px] font-mono text-blue-600 dark:text-cyan-400 font-bold">
-                      <span>Inspect</span>
-                      <ChevronRight className="h-3.5 w-3.5" />
-                    </div>
-                  </motion.div>
+                    <span className="font-mono text-[9px] font-bold text-blue-600 dark:text-cyan-400 uppercase tracking-wider block mb-1">
+                      {step.tag}
+                    </span>
+                    <span className="font-display text-base font-bold text-slate-900 dark:text-white mb-2 leading-tight">
+                      {step.title}
+                    </span>
+                    <span className="text-xs text-slate-600 dark:text-slate-300 font-sans leading-relaxed">
+                      {step.desc}
+                    </span>
+                  </motion.button>
                 );
               })}
             </div>

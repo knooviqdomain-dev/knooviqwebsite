@@ -885,7 +885,7 @@ export const RealEstateManagementPage: React.FC<RealEstateManagementPageProps> =
             </p>
 
             {/* Filter buttons */}
-            <div className="inline-flex items-center p-1 bg-white rounded-xl border border-slate-200 mt-2 shadow-sm">
+            <div className="inline-flex max-w-full flex-wrap items-center gap-1 p-1 bg-white rounded-xl border border-slate-200 mt-2 shadow-sm">
               <button
                 onClick={() => setSelectedLeaseClass('all')}
                 className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${

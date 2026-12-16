@@ -873,7 +873,7 @@ export const DigitalRetailSolutionPage: React.FC<DigitalRetailSolutionPageProps>
           </div>
 
           {/* 5 Highlight Outcomes */}
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             
             <div className="rounded-2xl p-6 bg-slate-50 border border-slate-200 text-center space-y-3 shadow-xs hover:shadow-md transition-shadow">
               <div className="w-12 h-12 mx-auto rounded-xl bg-sky-100 text-[#0077B6] flex items-center justify-center">

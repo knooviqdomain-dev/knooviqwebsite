@@ -1126,7 +1126,7 @@ export const AssetManagementPage: React.FC<AssetManagementPageProps> = ({ onOpen
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 relative z-10">
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 min-[380px]:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center space-y-2 shadow-xs hover:shadow-md transition-shadow">
               <div className="w-10 h-10 mx-auto rounded-xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-[#00A3E0]">
                 <Activity className="w-5 h-5" />

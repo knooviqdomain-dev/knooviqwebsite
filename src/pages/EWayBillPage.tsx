@@ -900,9 +900,16 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
                 <div className="w-full h-[2px] bg-gradient-to-r from-amber-400/40 via-white/70 to-amber-400/40" />
               </div>
 
+              {/* Route progress */}
+              <div className="absolute top-2 left-1/2 -translate-x-1/2 z-40 px-2.5 py-0.5 rounded-full bg-slate-950/90 backdrop-blur-md border border-cyan-400/50 text-[10px] font-mono font-bold text-cyan-300 shadow-md flex items-center gap-1.5 shrink-0 whitespace-nowrap">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
+                <Truck className="h-3.5 w-3.5 text-cyan-400" />
+                <span>Truck • {journeyStages[activeJourneyStep].roadProgress}% On Route</span>
+              </div>
+
               {/* Visual Animated Truck Indicator moving along the route */}
               <div 
-                className={`absolute top-1/2 z-30 flex flex-col items-center pointer-events-none ${
+                className={`absolute top-[60%] z-30 flex flex-col items-center pointer-events-none ${
                   truckAnimationEnabled ? 'transition-all duration-700 ease-out' : ''
                 }`}
                 style={{ 
@@ -912,13 +919,6 @@ export const EWayBillPage: React.FC<EWayBillPageProps> = ({ onOpenContact }) => 
                   transitionProperty: truckAnimationEnabled ? 'left, opacity' : 'none'
                 }}
               >
-                {/* Live Floating Status Badge above Truck */}
-                <div className="mb-1 px-2.5 py-0.5 rounded-full bg-slate-950/90 backdrop-blur-md border border-cyan-400/50 text-[10px] font-mono font-bold text-cyan-300 shadow-md flex items-center gap-1.5 shrink-0 whitespace-nowrap">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
-                  <Truck className="h-3.5 w-3.5 text-cyan-400" />
-                  <span>Truck • {journeyStages[activeJourneyStep].roadProgress}% On Route</span>
-                </div>
-
                 {/* The Truck Vehicle Body with Headlights & Tail Lights */}
                 <div className="relative flex items-center">
                   {/* Conical Headlight Beam spreading forward onto the highway */}

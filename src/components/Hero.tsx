@@ -242,14 +242,14 @@ export const Hero: React.FC<HeroProps> = () => {
                 key={idx}
                 className={`group flex items-center gap-3 p-2.5 sm:p-3.5 rounded-2xl bg-[#061530]/65 hover:bg-[#0A224A]/80 backdrop-blur-md border border-sky-300/20 ${item.border} transition-all duration-300 shadow-xl hover:shadow-sky-500/20 hover:-translate-y-0.5 cursor-default`}
               >
-                <div className={`p-2 rounded-xl bg-white/5 border border-white/10 ${item.color} group-hover:scale-110 transition-transform duration-300`}>
+                <div className={`shrink-0 p-2 rounded-xl bg-white/5 border border-white/10 ${item.color} group-hover:scale-110 transition-transform duration-300`}>
                   <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
                 </div>
                 <div className="min-w-0">
-                  <h4 className="text-xs sm:text-sm font-bold text-white tracking-tight truncate font-display">
+                  <h4 className="text-xs sm:text-sm font-bold text-white tracking-tight font-display">
                     {item.title}
                   </h4>
-                  <p className="text-[10px] sm:text-xs text-[#B8C7D9] truncate font-mono">
+                  <p className="text-[10px] sm:text-xs text-[#B8C7D9] font-mono">
                     {item.desc}
                   </p>
                 </div>
