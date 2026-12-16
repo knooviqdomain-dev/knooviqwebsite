@@ -7,7 +7,7 @@ export interface ClientLogoItem {
   logoSrc: string;
 }
 
-// 40 Authentic enterprise clients using exact original logo assets from reference image
+// Client names, categories, and locally hosted carousel logos.
 export const ALL_CLIENTS: ClientLogoItem[] = [
   // ── ROW 1 ──
   {
@@ -445,23 +445,14 @@ export const ClientLogoMarquee: React.FC<{
           </div>
         )}
 
-        {/* Exact Authentic Logo Image - Uses Full Box Size with Ultra-Crisp Rendering */}
-        <div className="flex-1 w-full flex items-center justify-center px-1 py-0.5 pointer-events-none overflow-hidden">
+        <div className="flex min-h-0 w-full flex-1 items-center justify-center px-1 py-0.5 pointer-events-none">
           <img
-            src={`${client.logoSrc}?v=20261125_ultra_hd_v4`}
+            src={`${client.logoSrc}?v=20261216`}
             alt={client.name}
             data-client-logo=""
             draggable={false}
-            className={`w-full object-contain select-none pointer-events-none ${client.id === 'tata-communications'
-              ? 'h-auto max-w-[176px] sm:max-w-[184px] mix-blend-multiply [clip-path:inset(0_0_8%_0)]'
-              : 'h-full max-h-[92px] sm:max-h-[96px] max-w-[250px] sm:max-w-[265px]'}`}
-            style={{
-              imageRendering: 'auto',
-              WebkitBackfaceVisibility: 'hidden',
-              transform: 'translateZ(0)',
-            }}
-            loading="eager"
-            decoding="sync"
+            className="h-full max-h-[92px] w-full max-w-[250px] object-contain pointer-events-none select-none sm:max-h-24 sm:max-w-[265px]"
+            decoding="async"
           />
         </div>
 

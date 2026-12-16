@@ -17,7 +17,6 @@ import {
   Server,
   Globe2,
   RefreshCw,
-  Boxes,
   Sparkles,
   FileCheck
 } from 'lucide-react';
@@ -429,10 +428,6 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <div className="max-w-3xl mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-blue-100 border border-blue-200 text-xs font-mono font-bold uppercase tracking-wider text-blue-800">
-              <Boxes className="w-3.5 h-3.5" />
-              <span>OUT-OF-THE-BOX CONNECTORS</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-blue-950 tracking-tight">
               Pre-Packaged Enterprise Integration Directory
             </h2>
