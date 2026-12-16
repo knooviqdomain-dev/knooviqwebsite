@@ -152,7 +152,6 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
   const [hoveredRegion, setHoveredRegion] = useState<string | null>(null);
   const [activeNetworkNode, setActiveNetworkNode] = useState<'clients' | 'partners' | 'industries' | 'technology' | 'talent' | 'markets'>('clients');
   const [activeIndustryIndex, setActiveIndustryIndex] = useState(0);
-  const [activeCollabStep, setActiveCollabStep] = useState(0);
 
   // Regional Nodes for Section 1 Globe
   const regionalNodes = [
@@ -837,9 +836,6 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
             <h2 className="font-display text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
               From Local Expertise to <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-emerald-500">Global Impact</span>
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-slate-600 font-sans leading-relaxed">
-              A seamless progressive pathway transforming local engineering excellence into scalable worldwide enterprise value.
-            </p>
           </div>
 
           {/* Desktop Horizontal Connected Flowchart */}
@@ -854,60 +850,29 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
               />
             </div>
 
-            {/* 5 Connected Step Nodes with Colorful Accents */}
-            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4 relative z-10">
-              {collaborationSteps.map((step, idx) => {
-                const isSelected = activeCollabStep === idx;
-
-                const stepColors = [
-                  'border-blue-400 bg-blue-50/40',
-                  'border-amber-400 bg-amber-50/40',
-                  'border-emerald-400 bg-emerald-50/40',
-                  'border-purple-400 bg-purple-50/40',
-                  'border-rose-400 bg-rose-50/40'
-                ];
-
-                return (
-                  <motion.div
-                    key={step.step}
-                    onClick={() => setActiveCollabStep(idx)}
-                    whileHover={{ y: -4 }}
-                    className={`rounded-2xl p-5 border cursor-pointer transition-all duration-300 flex flex-col justify-between bg-white ${isSelected
-                      ? `shadow-lg scale-102 border-2 ${stepColors[idx % stepColors.length]}`
-                      : 'border-slate-200 hover:border-slate-300 shadow-sm'
-                      }`}
-                  >
-                    <div>
-                      {/* Step Number Circle */}
-                      <div className="flex items-center justify-between mb-3">
-                        <div className={`w-9 h-9 rounded-xl flex items-center justify-center font-mono text-xs font-black shadow-sm ${isSelected ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'
-                          }`}>
-                          {step.step}
-                        </div>
-                        <span className="font-mono text-[9px] uppercase font-bold text-slate-500 px-2 py-0.5 rounded bg-slate-100 border border-slate-200">
-                          {step.badge}
-                        </span>
-                      </div>
-
-                      <span className="font-mono text-[10px] font-bold text-blue-600 uppercase tracking-widest block mb-1">
-                        {step.tag}
-                      </span>
-                      <h4 className="font-display text-base font-bold text-slate-900 mb-2 leading-snug">
-                        {step.title}
-                      </h4>
-                      <p className="text-xs text-slate-600 font-sans leading-relaxed">
-                        {step.desc}
-                      </p>
-                    </div>
-
-                    <div className="pt-3 mt-4 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono text-blue-600 font-semibold">
-                      <span>Phase 0{idx + 1}</span>
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </div>
+            <ol className="relative z-10 grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-5">
+              {collaborationSteps.map(step => (
+                <li key={step.step} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <div className="mb-3 flex items-center justify-between gap-2">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-100 font-mono text-xs font-black text-slate-700">
+                      {step.step}
+                    </span>
+                    <span className="rounded border border-slate-200 bg-slate-100 px-2 py-0.5 font-mono text-[9px] font-bold uppercase text-slate-500">
+                      {step.badge}
+                    </span>
+                  </div>
+                  <span className="mb-1 block font-mono text-[10px] font-bold uppercase tracking-widest text-blue-600">
+                    {step.tag}
+                  </span>
+                  <h3 className="mb-2 font-display text-base font-bold leading-snug text-slate-900">
+                    {step.title}
+                  </h3>
+                  <p className="font-sans text-xs leading-relaxed text-slate-600">
+                    {step.desc}
+                  </p>
+                </li>
+              ))}
+            </ol>
 
           </div>
 
