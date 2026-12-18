@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, ArrowUp, ArrowUpRight, Loader2, CheckCircle2, Camera, UsersRound, Play, BriefcaseBusiness, AtSign } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUp, ArrowUpRight, Loader2, CheckCircle2 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/knooviqData';
 import { KnooviqLogo } from './KnooviqLogo';
 import { subscribeNewsletter } from '../lib/supabase';
@@ -10,32 +10,32 @@ const SOCIAL_PROFILES = [
   {
     label: 'Instagram',
     href: 'https://www.instagram.com/knooviq_industries_pvt.ltd?exln=YWMza3g1eGlhMTJi&utm_source=qr',
-    icon: Camera,
-    accent: 'bg-fuchsia-100 text-fuchsia-800 dark:bg-fuchsia-400/15 dark:text-fuchsia-200',
+    logo: '/images/social/instagram.svg',
+    accent: 'bg-fuchsia-100',
   },
   {
     label: 'Facebook',
     href: 'https://www.facebook.com/profile.php?id=61596080467082',
-    icon: UsersRound,
-    accent: 'bg-blue-100 text-blue-800 dark:bg-blue-400/15 dark:text-blue-200',
+    logo: '/images/social/facebook.svg',
+    accent: 'bg-blue-100',
   },
   {
     label: 'YouTube',
     href: 'https://www.youtube.com/@KnooviqConnect',
-    icon: Play,
-    accent: 'bg-rose-100 text-rose-800 dark:bg-rose-400/15 dark:text-rose-200',
+    logo: '/images/social/youtube.svg',
+    accent: 'bg-rose-100',
   },
   {
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/company/knooviq-industries/',
-    icon: BriefcaseBusiness,
-    accent: 'bg-sky-100 text-sky-800 dark:bg-sky-400/15 dark:text-sky-200',
+    logo: '/images/social/linkedin.svg',
+    accent: 'bg-sky-100',
   },
   {
     label: 'X',
     href: 'https://x.com/Knooviqindust',
-    icon: AtSign,
-    accent: 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-100',
+    logo: '/images/social/x-twitter.svg',
+    accent: 'bg-slate-200',
   },
 ];
 
@@ -93,7 +93,7 @@ export const Footer: React.FC = () => {
               Follow KNOOVIQ
             </p>
             <ul className="grid grid-cols-2 gap-2 min-[440px]:grid-cols-3">
-              {SOCIAL_PROFILES.map(({ label, href, icon: Icon, accent }) => (
+              {SOCIAL_PROFILES.map(({ label, href, logo, accent }) => (
                 <li key={label}>
                   <a
                     href={href}
@@ -102,7 +102,7 @@ export const Footer: React.FC = () => {
                     className="group flex min-h-12 items-center gap-1.5 rounded-xl border border-slate-300/80 bg-white/90 px-2 py-1.5 text-xs font-semibold text-slate-900 shadow-sm motion-safe:transition-colors hover:border-sky-400 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-sky-400"
                   >
                     <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-lg ${accent}`}>
-                      <Icon className="h-4 w-4" aria-hidden="true" />
+                      <img src={logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" />
                     </span>
                     {label}
                     <ArrowUpRight className="ml-auto h-3 w-3 shrink-0 text-slate-500 group-hover:text-sky-700 dark:text-slate-300 dark:group-hover:text-sky-200" aria-hidden="true" />

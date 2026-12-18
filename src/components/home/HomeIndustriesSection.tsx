@@ -58,7 +58,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
       tag: 'GxP & FDA',
       categoryLabel: 'Life Sciences & Pharma',
       description: 'Cold-chain telemetry monitoring, serialization track-and-trace, and automated FDA/GMP regulatory audit trails.',
-      image: '/images/home_healthcare_life_sciences.jpg',
+      image: '/images/home-life-sciences-pharma.webp',
       highlights: ['Serialization Vault', 'Regulatory Audit Logs', 'Hospital Inventory'],
       icon: HeartPulse,
       link: '/industries/hospitals-healthcare'
