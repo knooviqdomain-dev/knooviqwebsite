@@ -33,6 +33,14 @@ const CAMERA_POSITION: [number, number, number] = [8, 4.5, -5];
 const INDUSTRY_ROTATION_INTERVAL_MS = 1500;
 const INDUSTRY_REVIEW_PAUSE_MS = 3000;
 const ROUTE_PAIRS = [[0, 1], [1, 2], [2, 5], [5, 4], [4, 7], [7, 3], [3, 8], [8, 6], [6, 0]];
+const FALLBACK_ORBITS = [
+  { tilt: -Math.PI / 6, height: 0.43, speed: 1.15, color: '#7DD3FC' },
+  { tilt: Math.PI / 5.5, height: 0.52, speed: -0.85, color: '#DDD6FE' },
+];
+
+function routePulseStrength(progress: number) {
+  return THREE.MathUtils.smoothstep(Math.min(progress, 1 - progress), 0, 0.12);
+}
 
 function industryPosition({ lat, lon }: IndustryNode, radius: number) {
   const latitude = THREE.MathUtils.degToRad(lat);
@@ -197,10 +205,12 @@ function IndustryScene({
       camera.lookAt(0, 0, 0);
     }
 
-    if (animate && pulses.current) {
-      elapsed.current += step;
+    if (animate) elapsed.current += step;
+    if (pulses.current) {
       pulses.current.children.forEach((pulse, index) => {
-        routes[index].curve.getPoint((elapsed.current * 0.28 + index / routes.length) % 1, pulse.position);
+        const progress = (elapsed.current * 0.28 + (index + 0.5) / routes.length) % 1;
+        routes[index].curve.getPointAt(progress, pulse.position);
+        pulse.scale.setScalar(routePulseStrength(progress));
       });
     }
   });
@@ -265,16 +275,14 @@ function IndustryScene({
           </mesh>
         );
       })}
-      {animate && (
-        <group ref={pulses}>
-          {routes.map(({ from }) => (
-            <mesh key={from.id}>
-              <sphereGeometry args={[0.028, 8, 8]} />
-              <meshBasicMaterial color={from.color} />
-            </mesh>
-          ))}
-        </group>
-      )}
+      <group ref={pulses}>
+        {routes.map(({ from }) => (
+          <mesh key={from.id}>
+            <sphereGeometry args={[0.028, 8, 8]} />
+            <meshBasicMaterial color={from.color} />
+          </mesh>
+        ))}
+      </group>
 
       {CTA_INDUSTRIES.map((industry) => {
         const selected = selectedIndustry === industry;
@@ -326,15 +334,132 @@ function IndustryScene({
   );
 }
 
-function GlobeFallback({ selectedIndustry }: { selectedIndustry: IndustryNode | null }) {
+function GlobeFallback({ selectedIndustry, animate }: {
+  selectedIndustry: IndustryNode | null;
+  animate: boolean;
+}) {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const elapsed = useRef(0);
+
+  const geometry = useMemo(() => {
+    const parallels = Array.from({ length: 11 }, (_, index) =>
+      new THREE.EllipseCurve(0, 0, 1, 1).getPoints(64).map(({ x, y }) => {
+        const latitude = (index - 5) * Math.PI / 12;
+        return new THREE.Vector3(x * Math.cos(latitude), Math.sin(latitude), y * Math.cos(latitude));
+      }),
+    );
+    const meridians = Array.from({ length: 12 }, (_, index) =>
+      new THREE.EllipseCurve(0, 0, 1, 1).getPoints(64).map(({ x, y }) => {
+        const longitude = index * Math.PI / 12;
+        return new THREE.Vector3(x * Math.cos(longitude), y, x * Math.sin(longitude));
+      }),
+    );
+    const routes = ROUTE_PAIRS.map(([from, to]) => ({
+      color: CTA_INDUSTRIES[from].color,
+      points: createRoute(CTA_INDUSTRIES[from], CTA_INDUSTRIES[to]).getSpacedPoints(64)
+        .map((point) => point.divideScalar(GLOBE_RADIUS)),
+    }));
+    return { grid: [...parallels, ...meridians], routes };
+  }, []);
+
+  useEffect(() => {
+    const context = canvas.current?.getContext('2d');
+    if (!context) return;
+
+    let frame = 0;
+    let previousTime: number | undefined;
+    const projected = new THREE.Vector3();
+    const pulse = new THREE.Vector3();
+    const angles = new THREE.Euler(0.27, 0, -0.16, 'ZXY');
+    const rotation = new THREE.Quaternion();
+    const size = context.canvas.width;
+    const center = size / 2;
+    const radius = center / 1.3;
+
+    const light = (x: number, y: number, color: string, opacity: number) => {
+      context.globalAlpha = opacity;
+      context.fillStyle = `${color}45`;
+      context.beginPath();
+      context.arc(x, y, 8, 0, Math.PI * 2);
+      context.fill();
+      context.fillStyle = color;
+      context.beginPath();
+      context.arc(x, y, 3.8, 0, Math.PI * 2);
+      context.fill();
+      context.globalAlpha = 1;
+    };
+
+    const draw = (time?: number) => {
+      if (time !== undefined) {
+        if (previousTime !== undefined) elapsed.current += Math.min((time - previousTime) / 1000, 0.1);
+        previousTime = time;
+      }
+      angles.y = -0.85 + elapsed.current * 0.6;
+      rotation.setFromEuler(angles);
+      context.clearRect(0, 0, size, size);
+
+      function project(point: THREE.Vector3) {
+        projected.copy(point).applyQuaternion(rotation);
+        return projected.z >= 0 || projected.x ** 2 + projected.y ** 2 > 1;
+      }
+
+      const stroke = (points: THREE.Vector3[], color: string, width: number) => {
+        context.beginPath();
+        let drawing = false;
+        for (const point of points) {
+          const visible = project(point);
+          if (visible) {
+            const x = center + projected.x * radius;
+            const y = center - projected.y * radius;
+            if (drawing) context.lineTo(x, y);
+            else context.moveTo(x, y);
+          }
+          drawing = visible;
+        }
+        context.strokeStyle = color;
+        context.lineWidth = width;
+        context.stroke();
+      };
+
+      for (const line of geometry.grid) stroke(line, '#a5d8ff58', 1.3);
+      geometry.routes.forEach(({ points, color }, index) => {
+        stroke(points, `${color}70`, 1.6);
+        const progress = (elapsed.current * 0.32 + (index + 0.5) / geometry.routes.length) % 1;
+        const position = progress * (points.length - 1);
+        const segment = Math.floor(position);
+        pulse.lerpVectors(points[segment], points[segment + 1], position - segment);
+        if (!project(pulse)) return;
+        light(center + projected.x * radius, center - projected.y * radius, color, routePulseStrength(progress));
+      });
+
+      FALLBACK_ORBITS.forEach(({ tilt, height, speed, color }, index) => {
+        const orbitWidth = radius * 1.19;
+        const orbitHeight = radius * height;
+        context.beginPath();
+        context.ellipse(center, center, orbitWidth, orbitHeight, tilt, 0, Math.PI * 2);
+        context.strokeStyle = `${color}65`;
+        context.lineWidth = 1.15;
+        context.stroke();
+        const phase = elapsed.current * speed + index * Math.PI;
+        const x = orbitWidth * Math.cos(phase);
+        const y = orbitHeight * Math.sin(phase);
+        light(center + x * Math.cos(tilt) - y * Math.sin(tilt), center + x * Math.sin(tilt) + y * Math.cos(tilt), color, 1);
+      });
+
+      if (animate) frame = requestAnimationFrame(draw);
+    };
+
+    draw();
+    return () => cancelAnimationFrame(frame);
+  }, [animate, geometry]);
+
   return (
     <div aria-hidden="true" className="grid h-full place-items-center">
       <div
-        className="relative aspect-square h-[74%] max-w-[72%] rounded-full border border-sky-300/50 shadow-[0_0_32px_rgba(56,189,248,0.3)]"
-        style={{ backgroundImage: 'radial-gradient(ellipse at 30% 20%, #4dd9df80, transparent 65%), radial-gradient(ellipse at 78% 68%, #936aff90, transparent 65%), repeating-linear-gradient(0deg, transparent 0 13px, #7dd3fc50 14px 15px), repeating-linear-gradient(90deg, #182851 0 13px, #a5b4fc50 14px 15px)' }}
+        className="relative aspect-square h-[74%] max-w-[72%] rounded-full border border-sky-300/50 bg-[#182851] shadow-[0_0_32px_rgba(56,189,248,0.3)]"
+        style={{ backgroundImage: 'radial-gradient(ellipse at 30% 20%, #4dd9df80, transparent 65%), radial-gradient(ellipse at 78% 68%, #936aff90, transparent 65%)' }}
       >
-        <div className="absolute -inset-x-7 inset-y-[32%] -rotate-[28deg] rounded-[50%] border border-sky-300/55" />
-        <div className="absolute -inset-x-7 inset-y-[28%] rotate-[32deg] rounded-[50%] border border-violet-200/50" />
+        <canvas ref={canvas} width={512} height={512} className="absolute -inset-[15%] h-[130%] w-[130%] max-w-none" />
         {selectedIndustry && (
           <div className="absolute inset-0 grid place-content-center justify-items-center gap-2">
             <span className="rounded-full border border-sky-300/40 bg-[#061838]/95 px-2.5 py-1 text-center text-xs font-semibold text-white">
@@ -376,8 +501,8 @@ export const IndustriesGlobe3D: React.FC = () => {
   const [reviewing, setReviewing] = useState(false);
   const reviewTimer = useRef<number | undefined>(undefined);
   const reducedMotion = useReducedMotion();
-  const animate = visible && !reducedMotion;
-  const autoCycling = animate && !focused && !dragging && !rotationPaused && !reviewing;
+  const animate = visible && !reducedMotion && !rotationPaused;
+  const autoCycling = animate && !focused && !dragging && !reviewing;
 
   const showCanvasFallback = useCallback(() => {
     setDragging(false);
@@ -459,7 +584,7 @@ export const IndustriesGlobe3D: React.FC = () => {
         className="absolute inset-x-0 bottom-16 top-0"
         onLostPointerCapture={() => setDragging(false)}
       >
-        {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback selectedIndustry={selectedIndustry} /></div>}
+        {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback selectedIndustry={selectedIndustry} animate={animate} /></div>}
         {hasWebGL && (
           <GlobeRenderBoundary onError={showCanvasFallback}>
             <Canvas
@@ -478,7 +603,7 @@ export const IndustriesGlobe3D: React.FC = () => {
                   holdIndustryForReview();
                 }}
                 animate={animate}
-                autoRotate={autoCycling && !selectedIndustry}
+                autoRotate={autoCycling}
                 onDragChange={setDragging}
                 onContextLost={showCanvasFallback}
               />
