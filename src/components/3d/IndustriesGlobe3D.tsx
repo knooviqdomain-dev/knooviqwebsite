@@ -1,8 +1,8 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Html, OrbitControls } from '@react-three/drei';
 import { useReducedMotion } from 'framer-motion';
-import { ArrowUpRight, ChevronLeft, ChevronRight, Move3d, X } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight, Move3d, Pause, Play, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import * as THREE from 'three';
 
@@ -30,6 +30,7 @@ export const CTA_INDUSTRIES: IndustryNode[] = [
 
 const GLOBE_RADIUS = 2.15;
 const CAMERA_POSITION: [number, number, number] = [8, 4.5, -5];
+const INDUSTRY_ROTATION_INTERVAL_MS = 1500;
 const ROUTE_PAIRS = [[0, 1], [1, 2], [2, 5], [5, 4], [4, 7], [7, 3], [3, 8], [8, 6], [6, 0]];
 
 function industryPosition({ lat, lon }: IndustryNode, radius: number) {
@@ -126,12 +127,14 @@ function IndustryScene({
   onSelect,
   animate,
   autoRotate,
+  onDragChange,
   onContextLost,
 }: {
   selectedIndustry: IndustryNode | null;
   onSelect: (industry: IndustryNode | null) => void;
   animate: boolean;
   autoRotate: boolean;
+  onDragChange: (dragging: boolean) => void;
   onContextLost: () => void;
 }) {
   const { camera, gl, size, invalidate } = useThree();
@@ -211,7 +214,11 @@ function IndustryScene({
         enableDamping={animate}
         dampingFactor={0.09}
         rotateSpeed={0.65}
-        onStart={() => { focusAngle.current = null; }}
+        onStart={() => {
+          focusAngle.current = null;
+          onDragChange(true);
+        }}
+        onEnd={() => onDragChange(false)}
       />
 
       <mesh ref={surface} onPointerOver={(event) => event.stopPropagation()} onClick={(event) => {
@@ -354,9 +361,18 @@ export const IndustriesGlobe3D: React.FC = () => {
   const [hasWebGL, setHasWebGL] = useState<boolean | null>(null);
   const [canvasReady, setCanvasReady] = useState(false);
   const [selectedIndustry, setSelectedIndustry] = useState<IndustryNode | null>(null);
-  const [interacting, setInteracting] = useState(false);
+  const [hovering, setHovering] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const [rotationPaused, setRotationPaused] = useState(false);
   const reducedMotion = useReducedMotion();
   const animate = visible && !reducedMotion;
+  const autoCycling = animate && !hovering && !focused && !dragging && !rotationPaused;
+
+  const showCanvasFallback = useCallback(() => {
+    setDragging(false);
+    setHasWebGL(false);
+  }, []);
 
   useEffect(() => {
     if (!container.current || typeof IntersectionObserver === 'undefined') {
@@ -379,26 +395,37 @@ export const IndustriesGlobe3D: React.FC = () => {
     }
   }, [visible, hasWebGL]);
 
-  function cycleIndustry(step: -1 | 1) {
+  const cycleIndustry = useCallback((step: -1 | 1) => {
     setSelectedIndustry((current) => {
       const index = current ? CTA_INDUSTRIES.indexOf(current) : step === 1 ? -1 : 0;
       return CTA_INDUSTRIES[(index + step + CTA_INDUSTRIES.length) % CTA_INDUSTRIES.length];
     });
-  }
+  }, []);
+
+  useEffect(() => {
+    if (!autoCycling) return;
+    const interval = window.setInterval(() => cycleIndustry(1), INDUSTRY_ROTATION_INTERVAL_MS);
+    return () => window.clearInterval(interval);
+  }, [autoCycling, cycleIndustry]);
 
   const controlClass = 'grid h-9 w-9 shrink-0 place-items-center rounded-full text-sky-100 transition-colors hover:bg-sky-400/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300';
   const showFallback = !hasWebGL || !canvasReady;
 
   return (
-    <div ref={container} role="group" aria-label="Explore industries" className="relative h-full w-full min-h-[260px] select-none">
-      <div
-        className="absolute inset-x-0 bottom-16 top-0"
-        onPointerEnter={() => setInteracting(true)}
-        onPointerLeave={() => setInteracting(false)}
-      >
+    <div
+      ref={container}
+      role="group"
+      aria-label="Explore industries"
+      className="relative h-full w-full min-h-[260px] select-none"
+      onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
+      onPointerLeave={() => setHovering(false)}
+      onFocus={() => setFocused(true)}
+      onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
+    >
+      <div className="absolute inset-x-0 bottom-16 top-0">
         {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback /></div>}
         {hasWebGL && (
-          <GlobeRenderBoundary onError={() => setHasWebGL(false)}>
+          <GlobeRenderBoundary onError={showCanvasFallback}>
             <Canvas
               camera={{ position: CAMERA_POSITION, fov: 45 }}
               dpr={[1, 1.5]}
@@ -410,21 +437,36 @@ export const IndustriesGlobe3D: React.FC = () => {
             >
               <IndustryScene
                 selectedIndustry={selectedIndustry}
-                onSelect={setSelectedIndustry}
+                onSelect={(industry) => {
+                  setSelectedIndustry(industry);
+                  if (industry) setRotationPaused(true);
+                }}
                 animate={animate}
-                autoRotate={animate && !interacting && !selectedIndustry}
-                onContextLost={() => setHasWebGL(false)}
+                autoRotate={autoCycling && !selectedIndustry}
+                onDragChange={setDragging}
+                onContextLost={showCanvasFallback}
               />
             </Canvas>
           </GlobeRenderBoundary>
         )}
       </div>
 
+      {!reducedMotion && (
+        <button
+          type="button"
+          aria-label={rotationPaused ? 'Resume industry rotation' : 'Pause industry rotation'}
+          className={`${controlClass} absolute right-0 top-0 z-20 border border-indigo-300/35 bg-[#111a37]/95`}
+          onClick={() => setRotationPaused((paused) => !paused)}
+        >
+          {rotationPaused ? <Play aria-hidden="true" className="h-4 w-4" /> : <Pause aria-hidden="true" className="h-4 w-4" />}
+        </button>
+      )}
+
       <div className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50">
         <button type="button" aria-label="Previous industry" className={controlClass} onClick={() => cycleIndustry(-1)}>
           <ChevronLeft aria-hidden="true" className="h-4 w-4" />
         </button>
-        <div className="min-w-0 flex-1" aria-live="polite">
+        <div className="min-w-0 flex-1" aria-live={autoCycling ? 'off' : 'polite'}>
           {selectedIndustry ? (
             <>
               <p className="flex items-center gap-1.5 text-xs font-bold leading-tight text-white">
