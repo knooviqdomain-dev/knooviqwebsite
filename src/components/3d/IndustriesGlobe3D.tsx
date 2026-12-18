@@ -326,7 +326,7 @@ function IndustryScene({
   );
 }
 
-function GlobeFallback() {
+function GlobeFallback({ selectedIndustry }: { selectedIndustry: IndustryNode | null }) {
   return (
     <div aria-hidden="true" className="grid h-full place-items-center">
       <div
@@ -335,6 +335,14 @@ function GlobeFallback() {
       >
         <div className="absolute -inset-x-7 inset-y-[32%] -rotate-[28deg] rounded-[50%] border border-sky-300/55" />
         <div className="absolute -inset-x-7 inset-y-[28%] rotate-[32deg] rounded-[50%] border border-violet-200/50" />
+        {selectedIndustry && (
+          <div className="absolute inset-0 grid place-content-center justify-items-center gap-2">
+            <span className="rounded-full border border-sky-300/40 bg-[#061838]/95 px-2.5 py-1 text-center text-xs font-semibold text-white">
+              {selectedIndustry.name}
+            </span>
+            <span className="h-2 w-2 rounded-full ring-2 ring-white/70" style={{ backgroundColor: selectedIndustry.color }} />
+          </div>
+        )}
       </div>
     </div>
   );
@@ -362,7 +370,6 @@ export const IndustriesGlobe3D: React.FC = () => {
   const [hasWebGL, setHasWebGL] = useState<boolean | null>(null);
   const [canvasReady, setCanvasReady] = useState(false);
   const [selectedIndustry, setSelectedIndustry] = useState<IndustryNode | null>(null);
-  const [hovering, setHovering] = useState(false);
   const [focused, setFocused] = useState(false);
   const [dragging, setDragging] = useState(false);
   const [rotationPaused, setRotationPaused] = useState(false);
@@ -370,7 +377,7 @@ export const IndustriesGlobe3D: React.FC = () => {
   const reviewTimer = useRef<number | undefined>(undefined);
   const reducedMotion = useReducedMotion();
   const animate = visible && !reducedMotion;
-  const autoCycling = animate && !hovering && !focused && !dragging && !rotationPaused && !reviewing;
+  const autoCycling = animate && !focused && !dragging && !rotationPaused && !reviewing;
 
   const showCanvasFallback = useCallback(() => {
     setDragging(false);
@@ -413,6 +420,12 @@ export const IndustriesGlobe3D: React.FC = () => {
 
   useEffect(() => () => window.clearTimeout(reviewTimer.current), []);
 
+  useEffect(() => {
+    const releaseDrag = () => setDragging(false);
+    window.addEventListener('blur', releaseDrag);
+    return () => window.removeEventListener('blur', releaseDrag);
+  }, []);
+
   function holdIndustryForReview() {
     window.clearTimeout(reviewTimer.current);
     setReviewing(true);
@@ -444,10 +457,9 @@ export const IndustriesGlobe3D: React.FC = () => {
     >
       <div
         className="absolute inset-x-0 bottom-16 top-0"
-        onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
-        onPointerLeave={() => setHovering(false)}
+        onLostPointerCapture={() => setDragging(false)}
       >
-        {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback /></div>}
+        {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback selectedIndustry={selectedIndustry} /></div>}
         {hasWebGL && (
           <GlobeRenderBoundary onError={showCanvasFallback}>
             <Canvas
@@ -488,8 +500,7 @@ export const IndustriesGlobe3D: React.FC = () => {
 
       <div
         className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50"
-        onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
-        onPointerLeave={() => setHovering(false)}
+        onPointerDown={() => setFocused(false)}
         onFocus={(event) => setFocused(event.target.matches(':focus-visible'))}
         onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
       >
@@ -518,6 +529,7 @@ export const IndustriesGlobe3D: React.FC = () => {
               to={selectedIndustry.link}
               aria-label={`Explore ${selectedIndustry.name}`}
               className="flex h-9 shrink-0 items-center gap-1 rounded-full bg-[#0070C0] px-2.5 text-xs font-semibold text-white hover:bg-[#0065AE] focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300"
+              onPointerEnter={(event) => { if (event.pointerType === 'mouse') holdIndustryForReview(); }}
             >
               <span className="hidden min-[420px]:inline">Explore</span>
               <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
