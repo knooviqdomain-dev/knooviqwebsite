@@ -31,6 +31,7 @@ export const CTA_INDUSTRIES: IndustryNode[] = [
 const GLOBE_RADIUS = 2.15;
 const CAMERA_POSITION: [number, number, number] = [8, 4.5, -5];
 const INDUSTRY_ROTATION_INTERVAL_MS = 1500;
+const INDUSTRY_REVIEW_PAUSE_MS = 3000;
 const ROUTE_PAIRS = [[0, 1], [1, 2], [2, 5], [5, 4], [4, 7], [7, 3], [3, 8], [8, 6], [6, 0]];
 
 function industryPosition({ lat, lon }: IndustryNode, radius: number) {
@@ -365,9 +366,11 @@ export const IndustriesGlobe3D: React.FC = () => {
   const [focused, setFocused] = useState(false);
   const [dragging, setDragging] = useState(false);
   const [rotationPaused, setRotationPaused] = useState(false);
+  const [reviewing, setReviewing] = useState(false);
+  const reviewTimer = useRef<number | undefined>(undefined);
   const reducedMotion = useReducedMotion();
   const animate = visible && !reducedMotion;
-  const autoCycling = animate && !hovering && !focused && !dragging && !rotationPaused;
+  const autoCycling = animate && !hovering && !focused && !dragging && !rotationPaused && !reviewing;
 
   const showCanvasFallback = useCallback(() => {
     setDragging(false);
@@ -408,6 +411,27 @@ export const IndustriesGlobe3D: React.FC = () => {
     return () => window.clearInterval(interval);
   }, [autoCycling, cycleIndustry]);
 
+  useEffect(() => () => window.clearTimeout(reviewTimer.current), []);
+
+  function holdIndustryForReview() {
+    window.clearTimeout(reviewTimer.current);
+    setReviewing(true);
+    reviewTimer.current = window.setTimeout(() => setReviewing(false), INDUSTRY_REVIEW_PAUSE_MS);
+  }
+
+  function browseIndustry(step: -1 | 1) {
+    cycleIndustry(step);
+    holdIndustryForReview();
+  }
+
+  function toggleRotation() {
+    if (rotationPaused) {
+      window.clearTimeout(reviewTimer.current);
+      setReviewing(false);
+    }
+    setRotationPaused(!rotationPaused);
+  }
+
   const controlClass = 'grid h-9 w-9 shrink-0 place-items-center rounded-full text-sky-100 transition-colors hover:bg-sky-400/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-300';
   const showFallback = !hasWebGL || !canvasReady;
 
@@ -417,12 +441,12 @@ export const IndustriesGlobe3D: React.FC = () => {
       role="group"
       aria-label="Explore industries"
       className="relative h-full w-full min-h-[260px] select-none"
-      onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
-      onPointerLeave={() => setHovering(false)}
-      onFocus={() => setFocused(true)}
-      onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
     >
-      <div className="absolute inset-x-0 bottom-16 top-0">
+      <div
+        className="absolute inset-x-0 bottom-16 top-0"
+        onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
+        onPointerLeave={() => setHovering(false)}
+      >
         {showFallback && <div className="pointer-events-none absolute inset-0"><GlobeFallback /></div>}
         {hasWebGL && (
           <GlobeRenderBoundary onError={showCanvasFallback}>
@@ -439,7 +463,7 @@ export const IndustriesGlobe3D: React.FC = () => {
                 selectedIndustry={selectedIndustry}
                 onSelect={(industry) => {
                   setSelectedIndustry(industry);
-                  if (industry) setRotationPaused(true);
+                  holdIndustryForReview();
                 }}
                 animate={animate}
                 autoRotate={autoCycling && !selectedIndustry}
@@ -456,14 +480,20 @@ export const IndustriesGlobe3D: React.FC = () => {
           type="button"
           aria-label={rotationPaused ? 'Resume industry rotation' : 'Pause industry rotation'}
           className={`${controlClass} absolute right-0 top-0 z-20 border border-indigo-300/35 bg-[#111a37]/95`}
-          onClick={() => setRotationPaused((paused) => !paused)}
+          onClick={toggleRotation}
         >
           {rotationPaused ? <Play aria-hidden="true" className="h-4 w-4" /> : <Pause aria-hidden="true" className="h-4 w-4" />}
         </button>
       )}
 
-      <div className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50">
-        <button type="button" aria-label="Previous industry" className={controlClass} onClick={() => cycleIndustry(-1)}>
+      <div
+        className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50"
+        onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovering(true); }}
+        onPointerLeave={() => setHovering(false)}
+        onFocus={(event) => setFocused(event.target.matches(':focus-visible'))}
+        onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
+      >
+        <button type="button" aria-label="Previous industry" className={controlClass} onClick={() => browseIndustry(-1)}>
           <ChevronLeft aria-hidden="true" className="h-4 w-4" />
         </button>
         <div className="min-w-0 flex-1" aria-live={autoCycling ? 'off' : 'polite'}>
@@ -492,12 +522,16 @@ export const IndustriesGlobe3D: React.FC = () => {
               <span className="hidden min-[420px]:inline">Explore</span>
               <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
             </Link>
-            <button type="button" aria-label="Close industry details" className={controlClass} onClick={() => setSelectedIndustry(null)}>
+            <button type="button" aria-label="Close industry details" className={controlClass} onClick={() => {
+              setFocused(false);
+              setSelectedIndustry(null);
+              holdIndustryForReview();
+            }}>
               <X aria-hidden="true" className="h-4 w-4" />
             </button>
           </>
         )}
-        <button type="button" aria-label="Next industry" className={controlClass} onClick={() => cycleIndustry(1)}>
+        <button type="button" aria-label="Next industry" className={controlClass} onClick={() => browseIndustry(1)}>
           <ChevronRight aria-hidden="true" className="h-4 w-4" />
         </button>
       </div>

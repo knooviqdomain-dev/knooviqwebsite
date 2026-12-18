@@ -91,7 +91,7 @@ export const HomeIndustriesSection: React.FC<HomeIndustriesSectionProps> = () =>
       tag: 'FINANCIAL CORE',
       categoryLabel: 'Financial Operations',
       description: 'Universal journal financial ledger consolidation, automated multi-GAAP reconciliations, and statutory EXIM reporting.',
-      image: '/images/home-banking-financial-services.webp',
+      image: '/images/home-banking-financial-services.webp?v=3',
       imagePosition: 'object-top',
       highlights: ['Universal Journal', 'Multi-GAAP Consolidation', 'Statutory Compliance'],
       icon: Building2,
