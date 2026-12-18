@@ -161,8 +161,8 @@ export const Hero: React.FC<HeroProps> = () => {
         </video>
       )}
 
-      {/* Ultra-Light Bottom Sapphire Contrast Shade: Zero Fog or Blur Over Video */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/35 via-transparent to-transparent z-10 pointer-events-none" />
+      {/* Bottom contrast gradient over the hero background */}
+      <div className="absolute inset-0 bg-gradient-to-t from-[#04122B]/20 via-transparent to-transparent z-10 pointer-events-none" />
 
       {/* Hero Foreground Content: Dynamic Heading, Subtitle & Interactive Telemetry Highlights */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8 sm:py-10 lg:py-16 flex flex-col justify-center items-start text-left">
