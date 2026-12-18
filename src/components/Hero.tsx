@@ -152,7 +152,7 @@ export const Hero: React.FC<HeroProps> = () => {
           preload="auto"
           disablePictureInPicture
           disableRemotePlayback
-          className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none brightness-[.7]"
+          className="absolute inset-0 w-full h-full object-cover object-top pointer-events-none brightness-[.8]"
           style={{
             willChange: 'transform',
           }}
@@ -223,7 +223,7 @@ export const Hero: React.FC<HeroProps> = () => {
               preload="auto"
               disablePictureInPicture
               disableRemotePlayback
-              className="w-full h-full object-cover bg-[#04122B] brightness-[.7]"
+              className="w-full h-full object-cover bg-[#04122B] brightness-[.8]"
               style={{
                 willChange: 'transform',
               }}
