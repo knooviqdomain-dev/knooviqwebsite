@@ -1,7 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { Html, OrbitControls } from '@react-three/drei';
-import { useReducedMotion } from 'framer-motion';
 import { ArrowUpRight, ChevronLeft, ChevronRight, Move3d, Pause, Play, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import * as THREE from 'three';
@@ -185,6 +184,12 @@ function IndustryScene({
       : null;
     invalidate();
   }, [selectedIndustry, invalidate]);
+
+  useEffect(() => {
+    if (animate) {
+      invalidate();
+    }
+  }, [animate, invalidate]);
 
   useFrame((_, delta) => {
     const step = Math.min(delta, 0.05);
@@ -500,8 +505,8 @@ export const IndustriesGlobe3D: React.FC = () => {
   const [rotationPaused, setRotationPaused] = useState(false);
   const [reviewing, setReviewing] = useState(false);
   const reviewTimer = useRef<number | undefined>(undefined);
-  const reducedMotion = useReducedMotion();
-  const animate = visible && !reducedMotion && !rotationPaused;
+  const pointerFocused = useRef(false);
+  const animate = visible && !rotationPaused;
   const autoCycling = animate && !focused && !dragging && !reviewing;
 
   const showCanvasFallback = useCallback(() => {
@@ -510,12 +515,23 @@ export const IndustriesGlobe3D: React.FC = () => {
   }, []);
 
   useEffect(() => {
-    if (!container.current || typeof IntersectionObserver === 'undefined') {
+    const el = container.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
       setVisible(true);
       return;
     }
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
-    observer.observe(container.current);
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight + 100 && rect.bottom > -100) {
+      setVisible(true);
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const latest = entries[entries.length - 1];
+        if (latest) setVisible(latest.isIntersecting);
+      },
+      { threshold: 0.01, rootMargin: '100px 0px' },
+    );
+    observer.observe(el);
     return () => observer.disconnect();
   }, []);
 
@@ -548,7 +564,13 @@ export const IndustriesGlobe3D: React.FC = () => {
   useEffect(() => {
     const releaseDrag = () => setDragging(false);
     window.addEventListener('blur', releaseDrag);
-    return () => window.removeEventListener('blur', releaseDrag);
+    window.addEventListener('pointerup', releaseDrag);
+    window.addEventListener('pointercancel', releaseDrag);
+    return () => {
+      window.removeEventListener('blur', releaseDrag);
+      window.removeEventListener('pointerup', releaseDrag);
+      window.removeEventListener('pointercancel', releaseDrag);
+    };
   }, []);
 
   function holdIndustryForReview() {
@@ -612,22 +634,32 @@ export const IndustriesGlobe3D: React.FC = () => {
         )}
       </div>
 
-      {!reducedMotion && (
-        <button
-          type="button"
-          aria-label={rotationPaused ? 'Resume industry rotation' : 'Pause industry rotation'}
-          className={`${controlClass} absolute right-0 top-0 z-20 border border-indigo-300/35 bg-[#111a37]/95`}
-          onClick={toggleRotation}
-        >
-          {rotationPaused ? <Play aria-hidden="true" className="h-4 w-4" /> : <Pause aria-hidden="true" className="h-4 w-4" />}
-        </button>
-      )}
+      <button
+        type="button"
+        aria-label={rotationPaused ? 'Resume industry rotation' : 'Pause industry rotation'}
+        className={`${controlClass} absolute right-0 top-0 z-20 border border-indigo-300/35 bg-[#111a37]/95`}
+        onClick={toggleRotation}
+      >
+        {rotationPaused ? <Play aria-hidden="true" className="h-4 w-4" /> : <Pause aria-hidden="true" className="h-4 w-4" />}
+      </button>
 
       <div
         className="absolute inset-x-0 bottom-0 z-20 mx-auto flex min-h-[56px] w-full max-w-[365px] items-center gap-1 rounded-2xl border border-indigo-300/35 bg-[#111a37]/95 p-1 shadow-xl shadow-[#020617]/50"
-        onPointerDown={() => setFocused(false)}
-        onFocus={(event) => setFocused(event.target.matches(':focus-visible'))}
-        onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
+        onPointerDown={() => {
+          pointerFocused.current = true;
+          setFocused(false);
+        }}
+        onFocus={(event) => {
+          if (pointerFocused.current) {
+            pointerFocused.current = false;
+            return;
+          }
+          setFocused(event.target.matches(':focus-visible'));
+        }}
+        onBlur={(event) => {
+          pointerFocused.current = false;
+          if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false);
+        }}
       >
         <button type="button" aria-label="Previous industry" className={controlClass} onClick={() => browseIndustry(-1)}>
           <ChevronLeft aria-hidden="true" className="h-4 w-4" />
