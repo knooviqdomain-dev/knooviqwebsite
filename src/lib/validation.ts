@@ -187,9 +187,13 @@ export function validatePhone(phone: string, countryCode: string = '+91'): strin
 export const EnquiryFormSchema = z.object({
   fullName: z
     .string()
-    .min(2, { message: 'Full name must be at least 2 characters' })
-    .max(100, { message: 'Full name cannot exceed 100 characters' })
-    .transform(sanitizeInput),
+    .transform(sanitizeInput)
+    .pipe(
+      z
+        .string()
+        .min(2, { message: 'Full name must be at least 2 characters' })
+        .max(100, { message: 'Full name cannot exceed 100 characters' })
+    ),
   company: z
     .string()
     .max(150, { message: 'Company name cannot exceed 150 characters' })
@@ -241,9 +245,13 @@ export const ClientInquirySchema = z.object({
     .transform(sanitizeInput),
   full_name: z
     .string()
-    .min(2, { message: 'Full name must be at least 2 characters' })
-    .max(100, { message: 'Full name cannot exceed 100 characters' })
-    .transform(sanitizeInput),
+    .transform(sanitizeInput)
+    .pipe(
+      z
+        .string()
+        .min(2, { message: 'Full name must be at least 2 characters' })
+        .max(100, { message: 'Full name cannot exceed 100 characters' })
+    ),
   company_name: z
     .string()
     .max(150, { message: 'Company name cannot exceed 150 characters' })
@@ -307,9 +315,13 @@ export type ClientInquiryFormData = z.infer<typeof ClientInquirySchema>;
 export const ContactSubmissionSchema = z.object({
   name: z
     .string()
-    .min(2, { message: 'Name must be at least 2 characters' })
-    .max(100, { message: 'Name cannot exceed 100 characters' })
-    .transform(sanitizeInput),
+    .transform(sanitizeInput)
+    .pipe(
+      z
+        .string()
+        .min(2, { message: 'Name must be at least 2 characters' })
+        .max(100, { message: 'Name cannot exceed 100 characters' })
+    ),
   company: z
     .string()
     .max(150, { message: 'Company name cannot exceed 150 characters' })
@@ -358,9 +370,13 @@ export const JobApplicationSchema = z.object({
   jobId: z.string().optional(),
   fullName: z
     .string()
-    .min(2, { message: 'Full name must be at least 2 characters' })
-    .max(100, { message: 'Full name cannot exceed 100 characters' })
-    .transform(sanitizeInput),
+    .transform(sanitizeInput)
+    .pipe(
+      z
+        .string()
+        .min(2, { message: 'Full name must be at least 2 characters' })
+        .max(100, { message: 'Full name cannot exceed 100 characters' })
+    ),
   email: z
     .string()
     .max(120, { message: 'Email cannot exceed 120 characters' })
@@ -415,6 +431,9 @@ export function validateResumeFile(file: File): { isValid: boolean; error?: stri
   }
 
   // File size check
+  if (file.size === 0) {
+    return { isValid: false, error: 'The selected file is empty.' };
+  }
   if (file.size > MAX_FILE_SIZE_BYTES) {
     return { isValid: false, error: 'File size exceeds the 5MB maximum limit.' };
   }
