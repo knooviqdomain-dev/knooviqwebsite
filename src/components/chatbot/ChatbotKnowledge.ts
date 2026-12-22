@@ -28,7 +28,7 @@ export interface BotResponse {
 }
 
 export const COMPANY_HEADQUARTERS = {
-  name: 'Knooviq Industries Pvt. Ltd.',
+  name: 'KNOOVIQ Industries Pvt. Ltd.',
   address: '1210, One World by Sanjar, Near NL College, SV Road, Malad West, Mumbai 400064',
   email: 'contact@knooviq.com',
   phone: '+91 9892646003 / +91 9892014002',

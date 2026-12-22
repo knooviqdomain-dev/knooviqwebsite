@@ -89,7 +89,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
       heading: 'Private Cloud Architecture & Design',
       subheading: 'Engineered for Performance, Availability, and Deterministic Latency',
       description:
-        'Private cloud architecture requires deliberate engineering across compute clusters, storage fabrics, leaf-spine network topologies, and virtualization hypervisors. Knooviq designs dedicated private environments tailored to your workload profile, data gravity, compliance mandates, and high availability targets without the uncertainty of multi-tenant resource contention.',
+        'Private cloud architecture requires deliberate engineering across compute clusters, storage fabrics, leaf-spine network topologies, and virtualization hypervisors. KNOOVIQ designs dedicated private environments tailored to your workload profile, data gravity, compliance mandates, and high availability targets without the uncertainty of multi-tenant resource contention.',
       specs: [
         { label: 'Compute Architecture', value: 'High-density multi-socket x86 servers with NUMA-aware allocation' },
         { label: 'Network Fabric', value: 'Non-blocking 25/100GbE leaf-spine switching with BGP EVPN and VXLAN' },
@@ -167,7 +167,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
       heading: 'Data Protection & Disaster Recovery',
       subheading: 'Continuous Replication, Immutable Snapshots, and Deterministic RTO/RPO',
       description:
-        'Resilience in private environments requires structured backup governance, synchronous local data replication, and geographically separated disaster recovery sites. Knooviq implements storage-level replication, automated snapshot lifecycle policies, air-gapped immutable backup vaults, and programmatic failover runbooks to ensure continuous business operations during catastrophic site failures.',
+        'Resilience in private environments requires structured backup governance, synchronous local data replication, and geographically separated disaster recovery sites. KNOOVIQ implements storage-level replication, automated snapshot lifecycle policies, air-gapped immutable backup vaults, and programmatic failover runbooks to ensure continuous business operations during catastrophic site failures.',
       specs: [
         { label: 'Recovery Targets', value: 'RPO under 60 seconds with RTO under 15 minutes for Tier-1 production' },
         { label: 'Replication Mode', value: 'Synchronous metro-clustering (<5ms) with asynchronous cross-region DR' },
@@ -219,7 +219,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
       heading: 'Hybrid Cloud Integration',
       subheading: 'Unified Network Mesh, Direct Interconnects, and Identity Federation',
       description:
-        'Private clouds operate most effectively when seamlessly connected to hyperscaler public clouds for burst capacity, analytics, and global edge delivery. Knooviq implements dedicated low-latency fiber cross-connects (Direct Connect, ExpressRoute), transit routing meshes, federated identity directories, and consistent infrastructure-as-code management across all environments.',
+        'Private clouds operate most effectively when seamlessly connected to hyperscaler public clouds for burst capacity, analytics, and global edge delivery. KNOOVIQ implements dedicated low-latency fiber cross-connects (Direct Connect, ExpressRoute), transit routing meshes, federated identity directories, and consistent infrastructure-as-code management across all environments.',
       specs: [
         { label: 'Dedicated Fiber', value: 'Redundant 10Gbps / 100Gbps cross-connects with BGP dynamic routing' },
         { label: 'Identity Mesh', value: 'Federated Active Directory / Entra ID / Okta across private & public' },
@@ -397,8 +397,8 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
       a: 'Not inherently. Security is not a property of the deployment model itself; it is the direct outcome of architecture, configuration, access controls, patching discipline, and operational governance. While private cloud gives you complete physical and network isolation, you must actively configure zero-trust boundaries, role-based access controls, vulnerability scanning, and robust physical datacenter defenses.'
     },
     {
-      q: 'What hypervisor and virtualization technologies does Knooviq support?',
-      a: 'Knooviq supports enterprise virtualization and container platforms including VMware vSphere (ESXi and vCenter), Kernel-based Virtual Machine (KVM), Nutanix AHV, Red Hat OpenStack, and enterprise Kubernetes runtimes (Red Hat OpenShift, SUSE Rancher, and VMware Tanzu). We select hypervisors based on workload requirements, licensing models, and long-term modernization strategies.'
+      q: 'What hypervisor and virtualization technologies does KNOOVIQ support?',
+      a: 'KNOOVIQ supports enterprise virtualization and container platforms including VMware vSphere (ESXi and vCenter), Kernel-based Virtual Machine (KVM), Nutanix AHV, Red Hat OpenStack, and enterprise Kubernetes runtimes (Red Hat OpenShift, SUSE Rancher, and VMware Tanzu). We select hypervisors based on workload requirements, licensing models, and long-term modernization strategies.'
     },
     {
       q: 'How can our Private Cloud connect securely to AWS, Microsoft Azure, or Google Cloud?',
@@ -410,7 +410,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
     },
     {
       q: 'Who is responsible for day-to-day operations, hardware maintenance, and patching in a Private Cloud?',
-      a: 'Knooviq offers flexible operational models ranging from architecture advisory and initial implementation handoff to complete 24/7 Managed Platform Operations. In a managed model, Knooviq engineers handle hypervisor upgrades, security patch management, telemetry monitoring, backup verification, and incident response, while your internal teams focus on core business applications.'
+      a: 'KNOOVIQ offers flexible operational models ranging from architecture advisory and initial implementation handoff to complete 24/7 Managed Platform Operations. In a managed model, KNOOVIQ engineers handle hypervisor upgrades, security patch management, telemetry monitoring, backup verification, and incident response, while your internal teams focus on core business applications.'
     }
   ];
 
@@ -485,7 +485,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
             </div>
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 font-normal leading-[1.6] drop-shadow-sm max-w-2xl text-left">
-              Build a secure, dedicated cloud environment designed around your organization's infrastructure, governance, performance, and operational requirements. Knooviq helps enterprises design, modernize, and operate private cloud platforms that support critical workloads while maintaining control over data, access, and resources.
+              Build a secure, dedicated cloud environment designed around your organization's infrastructure, governance, performance, and operational requirements. KNOOVIQ helps enterprises design, modernize, and operate private cloud platforms that support critical workloads while maintaining control over data, access, and resources.
             </p>
 
 
@@ -539,7 +539,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
                   Architectural Rigor and Operational Nuance
                 </h3>
                 <p className="font-sora text-[14px] text-[#102A43] dark:text-slate-200 leading-[1.6] font-normal text-left">
-                  Private cloud is not automatically more secure, compliant, or cost-effective in every situation. Optimal enterprise outcomes depend directly on intentional architecture, automated configuration management, disciplined patching, policy-as-code guardrails, and rigorous operational governance. Knooviq assists enterprises in evaluating trade-offs between dedicated capital investment and hyperscaler operational agility to formulate the optimal infrastructure placement strategy.
+                  Private cloud is not automatically more secure, compliant, or cost-effective in every situation. Optimal enterprise outcomes depend directly on intentional architecture, automated configuration management, disciplined patching, policy-as-code guardrails, and rigorous operational governance. KNOOVIQ assists enterprises in evaluating trade-offs between dedicated capital investment and hyperscaler operational agility to formulate the optimal infrastructure placement strategy.
                 </p>
               </div>
             </div>
@@ -969,7 +969,7 @@ export const PrivateCloudPage: React.FC<PrivateCloudPageProps> = ({ onOpenContac
       <CloudConsultationCTA
         onOpenContact={() => onOpenContact && onOpenContact('Private Cloud Strategy & Architecture Consulting')}
         title="Design Your Private Cloud Strategy"
-        description="Engage with Knooviq's enterprise cloud architects to evaluate workload placement, size dedicated compute and storage fabrics, and engineer a compliant, high-performance private cloud foundation."
+        description="Engage with KNOOVIQ's enterprise cloud architects to evaluate workload placement, size dedicated compute and storage fabrics, and engineer a compliant, high-performance private cloud foundation."
         primaryBtnText="Talk to Our Cloud Experts"
         secondaryBtnText="Explore Hybrid Cloud"
         secondaryBtnLink="/cloud-operations/infrastructure/hybrid-cloud"

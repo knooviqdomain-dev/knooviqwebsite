@@ -486,7 +486,7 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow-sm">
               Help enterprises build secure cloud foundations, modern applications, and data-driven solutions with Google Cloud.
-              Knooviq supports cloud architecture, infrastructure modernization, analytics, AI/ML implementation,
+              KNOOVIQ supports cloud architecture, infrastructure modernization, analytics, AI/ML implementation,
               and operational management aligned with business and technical requirements.
             </p>
 
@@ -1627,7 +1627,7 @@ export const GoogleCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => 
 
           <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 max-w-2xl mx-auto leading-[1.6] font-normal">
             Whether you are planning a cloud migration, developing a modern data platform, introducing AI capabilities,
-            or improving your cloud operations, Knooviq can help you define a practical technical roadmap.
+            or improving your cloud operations, KNOOVIQ can help you define a practical technical roadmap.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4">

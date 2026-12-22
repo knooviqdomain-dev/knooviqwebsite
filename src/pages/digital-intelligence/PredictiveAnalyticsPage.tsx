@@ -631,7 +631,7 @@ export const PredictiveAnalyticsPage: React.FC<PredictiveAnalyticsPageProps> = (
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers production-grade predictive intelligence platforms that liberate enterprises from fragile spreadsheets and retrospective reporting. We build stochastic time-series models, automated drift detection shields, and real-time feature stores that write back directly into operational SAP S/4HANA workflows.
+                KNOOVIQ engineers production-grade predictive intelligence platforms that liberate enterprises from fragile spreadsheets and retrospective reporting. We build stochastic time-series models, automated drift detection shields, and real-time feature stores that write back directly into operational SAP S/4HANA workflows.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

@@ -11,12 +11,12 @@ import {
 } from 'lucide-react';
 
 export const ABOUT_TABS = [
-  { path: '/about/the-knooviq-story', altPath: '/about/story', label: 'The Knooviq Story', icon: BookOpen },
+  { path: '/about/the-knooviq-story', altPath: '/about/story', label: 'The KNOOVIQ Story', icon: BookOpen },
   { path: '/about/visionary-leadership', altPath: '/about/leadership', label: 'Visionary Leadership', icon: Award },
   { path: '/about/digital-sap-excellence', altPath: '/about/excellence', label: 'Digital & SAP Excellence', icon: Sparkles },
   { path: '/about/our-global-network', altPath: '/about/network', label: 'Our Global Network', icon: Globe2 },
   { path: '/about/grow-with-us', altPath: '/about/grow', label: 'Grow With Us', icon: TrendingUp },
-  { path: '/about/knooviq-connect', altPath: '/about/connect', label: 'Knooviq Connect', icon: PhoneCall },
+  { path: '/about/knooviq-connect', altPath: '/about/connect', label: 'KNOOVIQ Connect', icon: PhoneCall },
   { path: '/about/global-presence', altPath: '/about/presence', label: 'Global Presence', icon: MapPin },
 ];
 
@@ -33,7 +33,7 @@ export const AboutSubnav: React.FC<{ activeTabTitle?: string }> = ({ activeTabTi
   };
 
   return (
-    <nav aria-label="About Knooviq" className="border-y border-slate-200 bg-white/95 px-4 py-3 backdrop-blur-xl lg:sticky lg:top-[68px] lg:z-40">
+    <nav aria-label="About KNOOVIQ" className="border-y border-slate-200 bg-white/95 px-4 py-3 backdrop-blur-xl lg:sticky lg:top-[68px] lg:z-40">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center">
         {ABOUT_TABS.map(tab => {
           const Icon = tab.icon;

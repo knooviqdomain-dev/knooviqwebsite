@@ -646,7 +646,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated higher education ecosystem on SAP S/4HANA Clean Core. By bridging data across student information systems, research grant contracts, and campus operations, collegiate leaders gain continuous visibility, automated bursar net billing, and defended institutional audits.
+                KNOOVIQ engineers an integrated higher education ecosystem on SAP S/4HANA Clean Core. By bridging data across student information systems, research grant contracts, and campus operations, collegiate leaders gain continuous visibility, automated bursar net billing, and defended institutional audits.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -778,7 +778,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
               Navigating the Complexity of Modern Higher Education
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Siloed departmental information systems and disconnected research ledgers create institutional risk. Knooviq addresses the six systemic challenges collegiate administrators face.
+              Siloed departmental information systems and disconnected research ledgers create institutional risk. KNOOVIQ addresses the six systemic challenges collegiate administrators face.
             </p>
           </motion.div>
 
@@ -1615,7 +1615,7 @@ export const EducationIndustryPage: React.FC<EducationIndustryPageProps> = ({
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your student lifecycle services, sponsored research grant administration, and campus general ledger with Knooviq.
+            Connect your student lifecycle services, sponsored research grant administration, and campus general ledger with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

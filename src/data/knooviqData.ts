@@ -1,7 +1,7 @@
 import { ServiceItem, IndustryItem, DigitalIntelligenceCategory, CaseStudyItem, TrainingProgram, JobOpening, SolutionDetail, InsightArticle, ProcessStepItem } from '../types';
 
 export const COMPANY_INFO = {
-  name: 'Knooviq Industries Private Limited',
+  name: 'KNOOVIQ Industries Private Limited',
   tagline: 'Transforming Businesses Through Intelligent Technology',
   description: 'A premier enterprise technology & SAP consulting partner empowering global businesses with end-to-end digital transformation, SAP S/4HANA migrations, cloud integration, and corporate enablement.',
   headquarters: {
@@ -49,7 +49,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     id: 'sap-application-management',
     title: 'SAP Application Management (AMS)',
     shortDesc: 'Proactive 24/7 lifecycle management, performance monitoring, continuous enhancement, and system health governance.',
-    fullDesc: 'Ensure uninterrupted business continuity with Knooviq AMS. We deliver multi-tier (L1-L4) support, preventative maintenance, quarterly release updates, and SLA-driven issue resolution.',
+    fullDesc: 'Ensure uninterrupted business continuity with KNOOVIQ AMS. We deliver multi-tier (L1-L4) support, preventative maintenance, quarterly release updates, and SLA-driven issue resolution.',
     iconName: 'Server',
     keyFeatures: [
       '24/7/365 Global Incident & Problem Management',

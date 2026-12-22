@@ -644,7 +644,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across retail touchpoints and distribution networks, retail leaders gain continuous visibility, automated order flow, and responsive operations.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across retail touchpoints and distribution networks, retail leaders gain continuous visibility, automated order flow, and responsive operations.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -775,7 +775,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
               Navigating the Complexity of Modern Retail
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed IT platforms and siloed business functions constrain agility. Knooviq addresses the six systemic challenges modern retail leaders face.
+              Disjointed IT platforms and siloed business functions constrain agility. KNOOVIQ addresses the six systemic challenges modern retail leaders face.
             </p>
           </motion.div>
 
@@ -1614,7 +1614,7 @@ export const RetailEcommerceIndustryPage: React.FC<RetailEcommerceIndustryPagePr
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your retail operations, technology, data, and customer experience with Knooviq.
+            Connect your retail operations, technology, data, and customer experience with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

@@ -461,7 +461,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq connect multi-CAD environments (SolidWorks, Revit, Tekla) into SAP S/4HANA?',
+      q: 'How does KNOOVIQ connect multi-CAD environments (SolidWorks, Revit, Tekla) into SAP S/4HANA?',
       a: 'We implement SAP Engineering Control Center (ECTR) coupled with native bi-directional connector plug-ins. Engineers work directly in their familiar CAD/BIM tools while document metadata, revision identifiers, and BOM hierarchies are automatically synchronized into SAP S/4HANA PLM in real time.'
     },
     {
@@ -643,7 +643,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Traditional engineering organizations suffer from disconnected drafting silos, untracked engineering change orders, and delayed progress billing. Knooviq transforms engineering operations into an orchestrated digital thread where every CAD model revision automatically updates bill of materials, procurement lead times, and financial stage gates.
+                Traditional engineering organizations suffer from disconnected drafting silos, untracked engineering change orders, and delayed progress billing. KNOOVIQ transforms engineering operations into an orchestrated digital thread where every CAD model revision automatically updates bill of materials, procurement lead times, and financial stage gates.
               </p>
 
               {/* Information Checklist Grid (Zero Numbers/Percents) */}
@@ -1195,7 +1195,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
               <span>MODULAR SOLUTIONS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Knooviq Engineering Solution Suites
+              KNOOVIQ Engineering Solution Suites
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               Targeted capability packages designed to modernize engineering project delivery without monolithic system downtime.
@@ -1288,7 +1288,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
               <span>ENTERPRISE STANDARDIZATION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Legacy CAD Workflows vs Knooviq Clean Core
+              Legacy CAD Workflows vs KNOOVIQ Clean Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               See how modernizing project engineering architectures eliminates hidden scrap, improves billable utilization, and safeguards contract margins.
@@ -1308,7 +1308,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Native SAP ECTR bi-directional PLM data stream.
@@ -1348,7 +1348,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     BTP digital ECO/ECR workflow with automated scrap ledger.
@@ -1388,7 +1388,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Real-time Earned Value Management in SAP PS.
@@ -1428,7 +1428,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Pre-engineering purchase reservations tied to WBS codes.
@@ -1468,7 +1468,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Digital twin export with verified asset tag hierarchies.
@@ -1506,7 +1506,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
                 <tr className="bg-slate-900 text-white font-mono text-[11px] uppercase tracking-wider">
                   <th className="p-4 sm:p-5">Engineering Dimension</th>
                   <th className="p-4 sm:p-5 text-rose-300">Legacy / Siloed Approach</th>
-                  <th className="p-4 sm:p-5 text-cyan-300">Knooviq S/4HANA Clean Core</th>
+                  <th className="p-4 sm:p-5 text-cyan-300">KNOOVIQ S/4HANA Clean Core</th>
                   <th className="p-4 sm:p-5 text-emerald-300">Measurable Value Impact</th>
                 </tr>
               </thead>
@@ -1840,7 +1840,7 @@ export const EngineeringIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCon
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Synchronize your CAD designs, Work Breakdown Structures, and contract financials with Knooviq.
+            Synchronize your CAD designs, Work Breakdown Structures, and contract financials with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

@@ -210,7 +210,7 @@ export const AutomationEvolvePage: React.FC<AutomationEvolvePageProps> = ({ onOp
               {/* Strategic Suite Pill Tag */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-50 dark:bg-purple-950/40 border-2 border-purple-200 dark:border-purple-800/80 text-xs text-purple-700 dark:text-purple-300 font-semibold shadow-xs">
                 <span className="w-2 h-2 rounded-full bg-purple-500 animate-pulse" />
-                <span className="font-semibold text-slate-900 dark:text-white font-sans">Knooviq Automation Suite</span>
+                <span className="font-semibold text-slate-900 dark:text-white font-sans">KNOOVIQ Automation Suite</span>
                 <span className="text-slate-300 dark:text-slate-600">|</span>
                 <span className="text-purple-600 dark:text-purple-400 font-semibold font-sans">Automation Evolve</span>
               </div>

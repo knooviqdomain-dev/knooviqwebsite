@@ -146,7 +146,7 @@ export const SapS4HanaView: React.FC<SapS4HanaViewProps> = ({ onOpenContact }) =
       a: 'SAP ECC relies on classical relational databases with extensive aggregate and index tables, resulting in batch reporting latency and separate ledgers for FI and CO. SAP S/4HANA runs exclusively on the columnar in-memory SAP HANA database and consolidates all financial and management accounting transactions into a single Universal Journal table (ACDOCA). This provides sub-second real-time reporting, touchless closing, and a modern role-based SAP Fiori user experience.'
     },
     {
-      q: 'How does Knooviq guarantee near-zero downtime during an S/4HANA cutover?',
+      q: 'How does KNOOVIQ guarantee near-zero downtime during an S/4HANA cutover?',
       a: 'Through our downtime-optimized SUM DMO conversion techniques and high-fidelity rehearsal cycles, we execute production database transitions over standard weekend cutover windows (< 12 hours). Selective data transition and parallel-run synchronization ensure that critical production lines, logistics fulfillment, and customer-facing operations remain fully protected with zero transactional data loss.'
     },
     {
@@ -154,7 +154,7 @@ export const SapS4HanaView: React.FC<SapS4HanaViewProps> = ({ onOpenContact }) =
       a: 'Clean Core is an architectural discipline that mandates keeping the central ERP kernel completely unmodified and aligned with standard SAP Best Practices. All custom business logic, bespoke workflows, and partner integrations are decoupled onto the SAP Business Technology Platform (BTP) using public APIs and event meshes. This eliminates future technical debt and enables automated bi-annual SAP cloud release upgrades without custom code regression.'
     },
     {
-      q: 'How does Knooviq determine whether Greenfield, Brownfield, or Selective Data Transition is optimal?',
+      q: 'How does KNOOVIQ determine whether Greenfield, Brownfield, or Selective Data Transition is optimal?',
       a: 'We conduct a structured Clean Core Readiness Audit using automated code diagnostic tools, landscape scanners, and process mining. If your ECC instance has accumulated unsustainable ABAP technical debt and broken chart of accounts, Greenfield provides the cleanest outcome. If your operational logic is mature and continuous audit history is mandatory, Brownfield or Selective Data Transition preserves your investment with minimal disruption.'
     },
     {
@@ -239,7 +239,7 @@ export const SapS4HanaView: React.FC<SapS4HanaViewProps> = ({ onOpenContact }) =
       </section>
 
       {/* =========================================================================
-          2. THE SIGNATURE Knooviq Industries Pvt Ltd SPLIT: "WHAT WE DELIVER" vs "KEY OUTCOMES"
+          2. THE SIGNATURE KNOOVIQ Industries Pvt Ltd SPLIT: "WHAT WE DELIVER" vs "KEY OUTCOMES"
           ========================================================================= */}
       <section className="space-y-8">
         <div>
@@ -486,16 +486,16 @@ export const SapS4HanaView: React.FC<SapS4HanaViewProps> = ({ onOpenContact }) =
       </section>
 
       {/* =========================================================================
-          5. Knooviq Industries Pvt Ltd ONE PIECE FLOW METHODOLOGY (5-Phase Delivery Framework)
+          5. KNOOVIQ Industries Pvt Ltd ONE PIECE FLOW METHODOLOGY (5-Phase Delivery Framework)
           ========================================================================= */}
       <section className="bg-white dark:bg-[#0B1528] rounded-3xl border border-slate-200/80 dark:border-white/10 p-8 sm:p-12 shadow-sm space-y-8">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold text-[#00A3E0] bg-[#00A3E0]/10 border border-[#00A3E0]/20 mb-2">
             <Workflow className="w-3.5 h-3.5 text-[#00A3E0]" />
-            <span>Knooviq Industries Pvt Ltd PROPRIETARY DELIVERY METHODOLOGY</span>
+            <span>KNOOVIQ Industries Pvt Ltd PROPRIETARY DELIVERY METHODOLOGY</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0A1931] dark:text-white tracking-tight">
-            Knooviq Industries Pvt Ltd One Piece Flow for S/4HANA Transformation
+            KNOOVIQ Industries Pvt Ltd One Piece Flow for S/4HANA Transformation
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl mt-1">
             A phase-gated execution model ensuring predictable timelines, zero scope creep, and seamless cutover continuity.
@@ -745,7 +745,7 @@ export const SapS4HanaView: React.FC<SapS4HanaViewProps> = ({ onOpenContact }) =
       </section>
 
       {/* =========================================================================
-          8. FREQUENTLY ASKED QUESTIONS (Knooviq Industries Pvt Ltd FAQ Accordion)
+          8. FREQUENTLY ASKED QUESTIONS (KNOOVIQ Industries Pvt Ltd FAQ Accordion)
           ========================================================================= */}
       <section className="bg-white dark:bg-[#0B1528] rounded-3xl border border-slate-200/80 dark:border-white/10 p-8 sm:p-12 shadow-sm space-y-8">
         <div>

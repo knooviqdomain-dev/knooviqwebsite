@@ -127,7 +127,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
       title: 'Security Assessment & Risk Management',
       tagline: 'Evaluate security posture, identify exposure, prioritize risks, and build actionable roadmaps.',
       description:
-        'Knooviq helps organizations systematically evaluate their security controls against practical operational risks. We identify critical assets, analyze threat exposure across architecture tiers, evaluate existing preventive safeguards, and translate assessment findings into a prioritized, business-aligned security remediation roadmap.',
+        'KNOOVIQ helps organizations systematically evaluate their security controls against practical operational risks. We identify critical assets, analyze threat exposure across architecture tiers, evaluate existing preventive safeguards, and translate assessment findings into a prioritized, business-aligned security remediation roadmap.',
       image: '/images/module-card-photos/backup-team.webp',
       points: [
         'Security posture assessments evaluating technical controls across on-premise, cloud, and hybrid tiers',
@@ -522,7 +522,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow">
-              Knooviq helps organizations strengthen their cybersecurity posture through security assessments, threat and vulnerability management, security architecture, detection and response planning, and governance practices. We help businesses understand their exposure, prioritize security risks, protect critical technology assets, and build security practices aligned with their operational needs.
+              KNOOVIQ helps organizations strengthen their cybersecurity posture through security assessments, threat and vulnerability management, security architecture, detection and response planning, and governance practices. We help businesses understand their exposure, prioritize security risks, protect critical technology assets, and build security practices aligned with their operational needs.
             </p>
 
 
@@ -743,7 +743,7 @@ export const CybersecurityPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               A Coordinated Approach to Enterprise Protection
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations evaluate their security posture, strengthen technical controls, improve threat visibility, and establish practical security governance across their technology environments.
+              KNOOVIQ helps organizations evaluate their security posture, strengthen technical controls, improve threat visibility, and establish practical security governance across their technology environments.
             </p>
           </div>
 

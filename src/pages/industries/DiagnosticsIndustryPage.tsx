@@ -260,7 +260,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
   // Section 8: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq connect SAP S/4HANA with specialized Laboratory Information Systems (LIMS)?',
+      q: 'How does KNOOVIQ connect SAP S/4HANA with specialized Laboratory Information Systems (LIMS)?',
       a: 'We leverage SAP Business Technology Platform (BTP) with HL7 and REST API adapters to create an event-driven data fabric. When a sample is accessioned or results validated in LIMS, test charge codes and reagent consumptions are immediately posted to SAP ledgers without custom ERP code.'
     },
     {
@@ -410,7 +410,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
                 Accelerating High-Volume Diagnostic Throughput with Precise Cost Governance
               </h2>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Diagnostic providers run high-volume, low-margin operations where reagent waste or instrument downtime instantly threatens profitability. Knooviq harmonizes laboratory LIMS accessioning with SAP automated reagent replenishment and client billing.
+                Diagnostic providers run high-volume, low-margin operations where reagent waste or instrument downtime instantly threatens profitability. KNOOVIQ harmonizes laboratory LIMS accessioning with SAP automated reagent replenishment and client billing.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -739,7 +739,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
               Operational Transformation Matrix
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Comparing traditional manual laboratory operations with Knooviq SAP Clean Core orchestration.
+              Comparing traditional manual laboratory operations with KNOOVIQ SAP Clean Core orchestration.
             </p>
           </div>
 
@@ -759,7 +759,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
                     <p className="font-sora text-xs sm:text-sm text-[#102A43] leading-[1.6] font-normal">{impact.before}</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-white border border-emerald-100 space-y-1.5">
-                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">Knooviq Clean Core Delivery</span>
+                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">KNOOVIQ Clean Core Delivery</span>
                     <p className="font-sora text-xs sm:text-sm text-slate-900 font-medium leading-[1.6]">{impact.after}</p>
                   </div>
                 </div>
@@ -846,7 +846,7 @@ export const DiagnosticsIndustryPage: React.FC<DiagnosticsIndustryPageProps> = (
           </h2>
 
           <p className="font-sora text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Schedule an architectural consultation with Knooviq’s laboratory operations and diagnostic supply chain specialists to review your enterprise blueprint.
+            Schedule an architectural consultation with KNOOVIQ’s laboratory operations and diagnostic supply chain specialists to review your enterprise blueprint.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

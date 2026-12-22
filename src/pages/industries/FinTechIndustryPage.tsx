@@ -1584,7 +1584,7 @@ export const FinTechIndustryPage: React.FC<FinTechIndustryPageProps> = ({
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Orchestrate instant payment rails, automate interchange fee matching, and synchronize virtual accounts into clean-core SAP ledgers with Knooviq.
+            Orchestrate instant payment rails, automate interchange fee matching, and synchronize virtual accounts into clean-core SAP ledgers with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

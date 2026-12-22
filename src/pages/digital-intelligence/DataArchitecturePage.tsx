@@ -562,7 +562,7 @@ export const DataArchitecturePage: React.FC<DataArchitecturePageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq constructs production-grade multi-tier data architectures that liberate data from monolithic databases and proprietary cloud formats. We establish decoupled open lakehouses, event-driven streaming backbones, and zero-copy virtualization fabrics that empower modern business intelligence and autonomous AI.
+                KNOOVIQ constructs production-grade multi-tier data architectures that liberate data from monolithic databases and proprietary cloud formats. We establish decoupled open lakehouses, event-driven streaming backbones, and zero-copy virtualization fabrics that empower modern business intelligence and autonomous AI.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

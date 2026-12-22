@@ -171,7 +171,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               {/* Strategic Pill Tag */}
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sky-100/80 dark:bg-cyan-950/80 border border-sky-300 dark:border-cyan-400/40 text-[#0077B6] dark:text-cyan-300 text-xs font-bold tracking-wide shadow-sm">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#00A3E0] animate-ping" />
-                <span className="font-bold text-slate-900 dark:text-white">Knooviq AI Engagement</span>
+                <span className="font-bold text-slate-900 dark:text-white">KNOOVIQ AI Engagement</span>
                 <span className="text-slate-400 dark:text-slate-500">|</span>
                 <span className="text-[#0077B6] dark:text-cyan-300 font-semibold">Conversational Experiences</span>
               </div>
@@ -186,7 +186,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
 
               {/* Subheading */}
               <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl font-normal">
-                Knooviq AI Engagement helps businesses create more relevant, contextual, and intelligent interactions 
+                KNOOVIQ AI Engagement helps businesses create more relevant, contextual, and intelligent interactions
                 across every stage of the customer and employee journey.
               </p>
 
@@ -365,7 +365,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
                 <Sparkles className="w-7 h-7 animate-pulse" />
               </div>
               <span className="text-xs font-bold text-[#0077B6] dark:text-cyan-300 uppercase tracking-wider">
-                Knooviq AI
+                KNOOVIQ AI
               </span>
               <span className="text-xs text-slate-700 dark:text-slate-300 mt-1 font-medium">Context Layer</span>
             </div>
@@ -450,7 +450,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               </span>
             </h2>
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed font-normal">
-              Place Knooviq AI Engagement at the core of all human interactions, from websites to executive memos.
+              Place KNOOVIQ AI Engagement at the core of all human interactions, from websites to executive memos.
             </p>
           </div>
 
@@ -536,7 +536,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-200 dark:border-white/15 pb-2.5">
                       <span className="text-xs font-extrabold uppercase tracking-wider text-[#0077B6] dark:text-cyan-300 flex items-center gap-1.5">
                         <Bot className="w-4 h-4 shrink-0 text-[#00A3E0]" />
-                        Knooviq AI Engagement Response
+                        KNOOVIQ AI Engagement Response
                       </span>
                       <span className="text-xs font-bold text-slate-700 dark:text-slate-300 bg-white dark:bg-white/10 px-2.5 py-0.5 rounded-full border border-slate-300 dark:border-white/10">
                         Zero Repetition
@@ -596,7 +596,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               </span>
             </h2>
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed font-normal">
-              Knooviq AI Engagement understands the context behind interactions so every conversation can feel more relevant, connected, and purposeful.
+              KNOOVIQ AI Engagement understands the context behind interactions so every conversation can feel more relevant, connected, and purposeful.
             </p>
           </div>
 
@@ -656,7 +656,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
                 Unified Experience Architecture
               </h3>
               <p className="text-sm text-slate-200 font-normal">
-                How Knooviq harmonizes touchpoints from initial inquiry to next interaction.
+                How KNOOVIQ harmonizes touchpoints from initial inquiry to next interaction.
               </p>
             </div>
 
@@ -665,7 +665,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               {[
                 { stage: 'Customer', detail: 'Inquirer, employee, or buyer initiated', icon: Users2, badge: 'Origin' },
                 { stage: 'Conversation', detail: 'Natural human question expressed', icon: MessageSquare, badge: 'Inquiry' },
-                { stage: 'Knooviq AI', detail: 'Semantic interpretation of intent', icon: Cpu, badge: 'AI Engine' },
+                { stage: 'KNOOVIQ AI', detail: 'Semantic interpretation of intent', icon: Cpu, badge: 'AI Engine' },
                 { stage: 'Business Context', detail: 'Connected enterprise knowledge verified', icon: Layers, badge: 'Truth Store' },
                 { stage: 'Relevant Response', detail: 'Accurate, empathetic guidance delivered', icon: Sparkles, badge: 'Resolution' },
                 { stage: 'Next Interaction', detail: 'Continuity maintained for future steps', icon: Repeat, badge: 'Memory' }
@@ -714,7 +714,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight font-display">
               Before vs After{' '}
               <span className="bg-gradient-to-r from-[#0077B6] to-[#00A3E0] bg-clip-text text-transparent">
-                Knooviq AI Engagement
+                KNOOVIQ AI Engagement
               </span>
             </h2>
 
@@ -791,7 +791,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               <div className="space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-white/10">
                   <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-cyan-100/90 dark:bg-cyan-950 text-[#0077B6] dark:text-cyan-300 border border-cyan-300 dark:border-cyan-400/50">
-                    After • With Knooviq AI Engagement
+                    After • With KNOOVIQ AI Engagement
                   </span>
                   <span className="text-xs font-bold text-[#00A3E0] dark:text-cyan-400">
                     Persistent Memory
@@ -871,14 +871,14 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
           </h2>
 
           <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl mx-auto font-normal">
-            Knooviq AI Engagement brings intelligence into every interaction, helping businesses create 
+            KNOOVIQ AI Engagement brings intelligence into every interaction, helping businesses create
             experiences that feel more relevant, connected, and human.
           </p>
 
           {/* Final CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button
-              onClick={() => onOpenContact ? onOpenContact('Knooviq AI Engagement Consultation') : null}
+              onClick={() => onOpenContact ? onOpenContact('KNOOVIQ AI Engagement Consultation') : null}
               className="px-8 py-4 rounded-xl bg-[#0077B6] hover:bg-[#006296] text-white font-bold text-sm shadow-lg hover:shadow-cyan-500/25 transition-all flex items-center gap-2 group cursor-pointer hover:scale-102"
             >
               <span>Book a Demo</span>
@@ -889,7 +889,7 @@ export const KnooviqAIEngagementPage: React.FC<KnooviqAIEngagementPageProps> = (
               to="/products/knooviq-ai-consultant"
               className="px-6 py-4 rounded-xl bg-white dark:bg-white/10 hover:bg-slate-100 dark:hover:bg-white/15 border-2 border-slate-300 dark:border-cyan-400/40 text-slate-900 dark:text-white text-sm font-bold transition-all flex items-center gap-2 shadow-sm"
             >
-              <span>Discover Knooviq AI</span>
+              <span>Discover KNOOVIQ AI</span>
               <ChevronRight className="w-4 h-4 text-[#00A3E0]" />
             </Link>
           </div>

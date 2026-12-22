@@ -460,7 +460,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq handle AIA G702 and G703 billing format compliance in SAP S/4HANA?',
+      q: 'How does KNOOVIQ handle AIA G702 and G703 billing format compliance in SAP S/4HANA?',
       a: 'We configure the SAP S/4HANA Billing and Project Systems modules with dedicated Schedule of Values (SOV) tables. The solution automatically aggregates certified physical progress, applies approved change orders, deducts statutory retention percentages, and outputs formatted AIA G702 (Application and Certificate for Payment) and G703 (Continuation Sheet) documents ready for architect certification.'
     },
     {
@@ -642,7 +642,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Mega-EPC projects frequently bleed margin due to disconnected site field logs, contested subcontractor measurements, and multi-week billing compilation cycles. Knooviq orchestrates the physical job site directly with corporate financial ledgers, enabling real-time cost-to-complete visibility and rapid cash cycle turnaround.
+                Mega-EPC projects frequently bleed margin due to disconnected site field logs, contested subcontractor measurements, and multi-week billing compilation cycles. KNOOVIQ orchestrates the physical job site directly with corporate financial ledgers, enabling real-time cost-to-complete visibility and rapid cash cycle turnaround.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -1193,7 +1193,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               <span>MODULAR SOLUTIONS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Knooviq Construction & EPC Solution Suites
+              KNOOVIQ Construction & EPC Solution Suites
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               Targeted capability packages engineered to solve contractor cashflow delays and site margin leakage without project interruption.
@@ -1286,10 +1286,10 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               <span>ENTERPRISE STANDARDIZATION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Legacy Project Spreadsheets vs Knooviq Clean Core
+              Legacy Project Spreadsheets vs KNOOVIQ Clean Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Compare traditional disconnected construction practices against Knooviq&apos;s real-time SAP S/4HANA Clean Core architecture.
+              Compare traditional disconnected construction practices against KNOOVIQ&apos;s real-time SAP S/4HANA Clean Core architecture.
             </p>
           </div>
 
@@ -1306,7 +1306,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Automated Schedule of Values (SOV) generation in SAP.
@@ -1346,7 +1346,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Real-time Cost & Schedule Performance Index (CPI/SPI).
@@ -1386,7 +1386,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Mobile Joint Measurement Sheet (JMS) with digital signatures.
@@ -1426,7 +1426,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Live CANbus telematics automated WBS chargeouts.
@@ -1466,7 +1466,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Automated milestone escrow release notifications.
@@ -1504,7 +1504,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
                 <tr className="bg-slate-900 text-white font-mono text-[11px] uppercase tracking-wider">
                   <th className="p-4 sm:p-5">Construction Dimension</th>
                   <th className="p-4 sm:p-5 text-rose-300">Legacy / Fragmented Approach</th>
-                  <th className="p-4 sm:p-5 text-cyan-300">Knooviq S/4HANA Clean Core</th>
+                  <th className="p-4 sm:p-5 text-cyan-300">KNOOVIQ S/4HANA Clean Core</th>
                   <th className="p-4 sm:p-5 text-emerald-300">Measurable Value Impact</th>
                 </tr>
               </thead>
@@ -1850,7 +1850,7 @@ export const ConstructionEpcIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Synchronize your job sites, progressive milestone billing, and contract financials with Knooviq.
+            Synchronize your job sites, progressive milestone billing, and contract financials with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

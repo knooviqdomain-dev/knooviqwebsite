@@ -1585,7 +1585,7 @@ export const ProfessionalServicesIndustryPage: React.FC<ProfessionalServicesIndu
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Align skills-based staffing, eliminate delinquent timesheets, automate IFRS 15 milestone billing, and protect engagement margins with Knooviq.
+            Align skills-based staffing, eliminate delinquent timesheets, automate IFRS 15 milestone billing, and protect engagement margins with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

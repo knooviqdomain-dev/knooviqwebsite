@@ -56,7 +56,7 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
     { id: 'ams', label: '5. SAP AMS' },
     { id: 'support', label: '6. Application Support' },
     { id: 'basis', label: '7. Basis & Technical Operations' },
-    { id: 'why-knooviq', label: 'Why Knooviq' }
+    { id: 'why-knooviq', label: 'Why KNOOVIQ' }
   ];
 
   return (
@@ -108,7 +108,7 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
               </h1>
 
               <p className="text-base sm:text-lg text-slate-200 font-normal leading-relaxed max-w-2xl">
-                Knooviq helps organizations plan, implement, manage, and continuously optimize their SAP environments. From SAP strategy and assessment to architecture, implementation, application management, support, and technical operations, we help businesses build reliable, scalable, and future-ready SAP ecosystems.
+                KNOOVIQ helps organizations plan, implement, manage, and continuously optimize their SAP environments. From SAP strategy and assessment to architecture, implementation, application management, support, and technical operations, we help businesses build reliable, scalable, and future-ready SAP ecosystems.
               </p>
 
               {/* 4 Core Value Metric Tags */}
@@ -1131,7 +1131,7 @@ export const AdvisoryManagedServicesPage: React.FC<AdvisoryManagedServicesPagePr
               SAP Services Built Around Your Business
             </h2>
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
-              Knooviq combines SAP consulting, technical expertise, application management, and continuous optimization to help organizations create efficient, scalable, and future-ready SAP environments.
+              KNOOVIQ combines SAP consulting, technical expertise, application management, and continuous optimization to help organizations create efficient, scalable, and future-ready SAP environments.
             </p>
           </div>
 

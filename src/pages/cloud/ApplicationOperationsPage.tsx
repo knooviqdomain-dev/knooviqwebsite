@@ -318,7 +318,7 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations maintain stable, responsive, and dependable applications through proactive monitoring, performance analysis, operational management, and service reliability practices. We help teams identify issues earlier, improve application visibility, and support consistent digital operations across enterprise environments.
+              KNOOVIQ helps organizations maintain stable, responsive, and dependable applications through proactive monitoring, performance analysis, operational management, and service reliability practices. We help teams identify issues earlier, improve application visibility, and support consistent digital operations across enterprise environments.
             </p>
 
           </div>
@@ -1094,7 +1094,7 @@ export const ApplicationOperationsPage: React.FC<ChildPageProps> = ({ onOpenCont
               Make Application Operations More Predictable.
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 max-w-2xl mx-auto leading-[1.6] font-normal">
-              Build a clearer view of application health, strengthen operational processes, and support reliable enterprise services with Knooviq.
+              Build a clearer view of application health, strengthen operational processes, and support reliable enterprise services with KNOOVIQ.
             </p>
           </div>
 

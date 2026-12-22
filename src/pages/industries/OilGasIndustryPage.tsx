@@ -494,11 +494,11 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq integrate existing SCADA and DCS systems with SAP S/4HANA Oil & Gas?',
+      q: 'How does KNOOVIQ integrate existing SCADA and DCS systems with SAP S/4HANA Oil & Gas?',
       a: 'We leverage SAP Integration Suite and industrial OPC-UA / MQTT connectors on SAP BTP to ingest high-frequency sensor streams (pressure, temperature, flow meters) directly into S/4HANA without altering your core SCADA safety infrastructure.'
     },
     {
-      q: 'Can Knooviq handle complex Division of Interest (DOI) joint venture partnerships?',
+      q: 'Can KNOOVIQ handle complex Division of Interest (DOI) joint venture partnerships?',
       a: 'Yes. Our SAP PRA implementation models intricate ownership structures, sliding scale royalties, working interests, and state severance tax laws, ensuring automated and audit-ready monthly disbursements.'
     },
     {
@@ -510,7 +510,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
       a: 'Our digital permit module dynamically plots all active hot work, cold work, and confined-space permits onto a 3D plant model, instantly identifying dangerous simultaneous operation conflicts before work orders are issued.'
     },
     {
-      q: 'How does Knooviq support Scope 1 & Scope 2 fugitive methane emissions reporting?',
+      q: 'How does KNOOVIQ support Scope 1 & Scope 2 fugitive methane emissions reporting?',
       a: 'We integrate optical gas imaging (OGI) leak detection logs and flare meter telemetry directly into the SAP Sustainability Control Tower, providing an audit-ready carbon ledger compliant with global regulatory bodies.'
     }
   ];
@@ -678,7 +678,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq bridges operational SCADA field telemetry directly with enterprise financial ledgers on SAP S/4HANA. Eliminating manual reconciliation spreadsheets safeguards joint-venture audit compliance, accelerates turnaround schedules, and mitigates ESG regulatory risks.
+                KNOOVIQ bridges operational SCADA field telemetry directly with enterprise financial ledgers on SAP S/4HANA. Eliminating manual reconciliation spreadsheets safeguards joint-venture audit compliance, accelerates turnaround schedules, and mitigates ESG regulatory risks.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -1338,7 +1338,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
               Standardizing Complex Energy Business Logic
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              How Knooviq eliminates brittle Z-customizations with SAP standard Oil & Gas industry packages.
+              How KNOOVIQ eliminates brittle Z-customizations with SAP standard Oil & Gas industry packages.
             </p>
           </div>
 
@@ -1371,7 +1371,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
             <div className="p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
               <div className="flex items-center gap-2 text-emerald-700 font-mono text-xs font-bold uppercase">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Knooviq S/4HANA Clean Core</span>
+                <span>KNOOVIQ S/4HANA Clean Core</span>
               </div>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
@@ -1666,7 +1666,7 @@ export const OilGasIndustryPage: React.FC<IndustryPageProps> = ({ onOpenContact 
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your upstream wells, midstream pipelines, refinery units, and commercial ledgers with Knooviq.
+            Connect your upstream wells, midstream pipelines, refinery units, and commercial ledgers with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

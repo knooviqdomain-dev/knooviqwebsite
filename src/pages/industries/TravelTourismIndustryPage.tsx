@@ -644,7 +644,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated travel ecosystem on SAP S/4HANA Clean Core. By bridging data across global reservation systems, payment acquirers, and tour allotment inventories, travel leaders gain continuous visibility, automated BSP clearing, and protected operating margins.
+                KNOOVIQ engineers an integrated travel ecosystem on SAP S/4HANA Clean Core. By bridging data across global reservation systems, payment acquirers, and tour allotment inventories, travel leaders gain continuous visibility, automated BSP clearing, and protected operating margins.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -775,7 +775,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
               Navigating the Complexity of Modern Travel
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed global distribution systems and manual accounting reconciliations compress operating margins. Knooviq addresses the six systemic bottlenecks travel operators face.
+              Disjointed global distribution systems and manual accounting reconciliations compress operating margins. KNOOVIQ addresses the six systemic bottlenecks travel operators face.
             </p>
           </motion.div>
 
@@ -1611,7 +1611,7 @@ export const TravelTourismIndustryPage: React.FC<TravelTourismIndustryPageProps>
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your booking aggregators, dynamic package pricing, supplier clearing, and general ledger with Knooviq.
+            Connect your booking aggregators, dynamic package pricing, supplier clearing, and general ledger with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

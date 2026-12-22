@@ -212,7 +212,7 @@ const ARCHITECTURE_PILLARS = [
   {
     title: 'Clean Core Interoperability',
     subtitle: 'Zero ERP Modification Debt',
-    description: 'Knooviq enterprise solutions connect to your SAP S/4HANA core through standard BAPIs, OData services, and RFC interfaces. This clean-core architecture ensures your core ERP remains completely upgrade-safe while business logic evolves rapidly on the edge.',
+    description: 'KNOOVIQ enterprise solutions connect to your SAP S/4HANA core through standard BAPIs, OData services, and RFC interfaces. This clean-core architecture ensures your core ERP remains completely upgrade-safe while business logic evolves rapidly on the edge.',
     highlights: [
       'Standardized API contracts and event-driven webhooks',
       'Zero modification to standard SAP database tables',
@@ -287,7 +287,7 @@ const VALUE_CHAIN_STAGES = [
 
 export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenContact }) => {
   useEffect(() => {
-    document.title = 'Knooviq Enterprise Solutions | Connected Enterprise Suite';
+    document.title = 'KNOOVIQ Enterprise Solutions | Connected Enterprise Suite';
   }, []);
 
   const [activeCategory, setActiveCategory] = useState<ProductCategory>('all');
@@ -331,7 +331,7 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
               >
                 <div className="w-2 h-2 rounded-full bg-[#00A3E0] animate-pulse" />
                 <span className="text-xs font-extrabold uppercase tracking-widest text-[#0077B6] dark:text-cyan-300">
-                  Knooviq Enterprise Solutions • Suite
+                  KNOOVIQ Enterprise Solutions • Suite
                 </span>
               </motion.div>
 
@@ -481,7 +481,7 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border-2 border-slate-300 dark:border-cyan-500/35 bg-white dark:bg-[#0B1528] shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-[#00A3E0]" />
               <span className="text-xs font-extrabold uppercase tracking-wider text-[#0077B6] dark:text-cyan-300">
-                Knooviq Enterprise Solutions Directory
+                KNOOVIQ Enterprise Solutions Directory
               </span>
             </div>
 
@@ -631,7 +631,7 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
             </h2>
 
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 font-normal leading-relaxed">
-              Knooviq enterprise solutions decouple business innovation velocity from ERP customization, ensuring your organization achieves agility with zero technical debt.
+              KNOOVIQ enterprise solutions decouple business innovation velocity from ERP customization, ensuring your organization achieves agility with zero technical debt.
             </p>
           </div>
 
@@ -825,12 +825,12 @@ export const RaapydProductsPage: React.FC<RaapydProductsPageProps> = ({ onOpenCo
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight">
             Accelerate Your Enterprise Transformation with{' '}
             <span className="bg-gradient-to-r from-cyan-400 to-[#00A3E0] bg-clip-text text-transparent">
-              Knooviq Enterprise Solutions.
+              KNOOVIQ Enterprise Solutions.
             </span>
           </h2>
 
           <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed max-w-2xl mx-auto">
-            Schedule an architectural workshop with Knooviq solution engineers to map our purpose-built engines directly against your current SAP landscape.
+            Schedule an architectural workshop with KNOOVIQ solution engineers to map our purpose-built engines directly against your current SAP landscape.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

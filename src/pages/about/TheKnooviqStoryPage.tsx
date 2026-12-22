@@ -67,7 +67,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] leading-[1.15] mb-6"
             >
-              The <span className="hero-gradient-cyan font-black">Knooviq Story</span>
+              The <span className="hero-gradient-cyan font-black">KNOOVIQ Story</span>
             </motion.h1>
 
             <motion.p 
@@ -103,7 +103,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
       </section>
 
       {/* Shared Sub-Navigation Bar */}
-      <AboutSubnav activeTabTitle="The Knooviq Story" />
+      <AboutSubnav activeTabTitle="The KNOOVIQ Story" />
 
       {/* Section 1: WHO WE ARE & Journey Narrative (Established 2006) */}
       <section className="py-20 relative">
@@ -119,15 +119,15 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
 
               <h2 className="font-sora text-[18px] font-bold text-slate-900 dark:text-white tracking-tight leading-[1.2]">
                 Empowering Success: <br />
-                <span className="text-gradient-cyan text-[16px] font-medium font-sora block mt-1">Knooviq's Journey and Vision</span>
+                <span className="text-gradient-cyan text-[16px] font-medium font-sora block mt-1">KNOOVIQ's Journey and Vision</span>
               </h2>
 
               <p className="text-[15.5px] sm:text-[14px] text-[#102A43] sm:text-slate-600 dark:text-slate-200 leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                At Knooviq, we’ve been your trusted partner in SAP Consulting and Solutions since our establishment in 2006. With a firm foundation in strong technical skills and unmatched domain expertise, we have consistently delivered excellence in project management, project support, customized application development, manpower outsourcing, and augmentation. Our project implementation exposure across diverse industries, including Retail, Metals & Mining, Oil & Gas, Manufacturing, and more, has solidified our reputation in the market.
+                At KNOOVIQ, we’ve been your trusted partner in SAP Consulting and Solutions since our establishment in 2006. With a firm foundation in strong technical skills and unmatched domain expertise, we have consistently delivered excellence in project management, project support, customized application development, manpower outsourcing, and augmentation. Our project implementation exposure across diverse industries, including Retail, Metals & Mining, Oil & Gas, Manufacturing, and more, has solidified our reputation in the market.
               </p>
 
               <p className="text-[15.5px] sm:text-[14px] text-[#102A43] sm:text-slate-600 dark:text-slate-200 leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                We take pride in our recognized quality of services, on-time delivery, and our expertise in turnkey business solutions. Knooviq is committed to providing strategic guidance to key sectors like Automotive, Manufacturing & Trading, Distribution, Design, and beyond. We are more than just a company; we are your partner in success, ready to empower your organization with innovative strategies and SAP excellence.
+                We take pride in our recognized quality of services, on-time delivery, and our expertise in turnkey business solutions. KNOOVIQ is committed to providing strategic guidance to key sectors like Automotive, Manufacturing & Trading, Distribution, Design, and beyond. We are more than just a company; we are your partner in success, ready to empower your organization with innovative strategies and SAP excellence.
               </p>
 
               {/* Core Competency Badges */}
@@ -381,7 +381,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
               </h3>
 
               <p className="text-[15.5px] sm:text-[14px] text-[#102A43] sm:text-slate-600 dark:text-slate-200 leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                Knooviq Industries is a Business Consulting & Outsourcing company, promoted by a team of dedicated, highly experienced professionals with the aim of providing cost effective and high quality technical & professional solutions to its customers. As your single stop for comprehensive Solutions, Software Support and Consulting, Knooviq offers you high quality, objective oriented services to suit your IT budget and needs.
+                KNOOVIQ Industries is a Business Consulting & Outsourcing company, promoted by a team of dedicated, highly experienced professionals with the aim of providing cost effective and high quality technical & professional solutions to its customers. As your single stop for comprehensive Solutions, Software Support and Consulting, KNOOVIQ offers you high quality, objective oriented services to suit your IT budget and needs.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-2">
@@ -496,7 +496,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-[16px] text-slate-300 font-sora font-normal leading-[1.6] max-w-2xl mx-auto mb-8"
           >
-            Discover how Knooviq’s deep functional expertise and proven delivery excellence can empower your organization to innovate, scale, and thrive.
+            Discover how KNOOVIQ’s deep functional expertise and proven delivery excellence can empower your organization to innovate, scale, and thrive.
           </motion.p>
 
           <motion.div
@@ -507,7 +507,7 @@ export const TheKnooviqStoryPage: React.FC<{ onOpenContact: (topic?: string) => 
             className="flex items-center justify-center"
           >
             <button
-              onClick={() => onOpenContact('The Knooviq Story: Enterprise Consultation')}
+              onClick={() => onOpenContact('The KNOOVIQ Story: Enterprise Consultation')}
               className="w-full sm:w-auto btn-primary-gradient shimmer-sweep px-8 py-3.5 rounded-xl text-white font-sora text-[14px] font-medium uppercase tracking-wider shadow-xl flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Contact Us</span>

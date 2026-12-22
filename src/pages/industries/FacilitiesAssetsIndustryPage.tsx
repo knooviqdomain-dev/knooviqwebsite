@@ -461,7 +461,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq connect multi-vendor BMS systems (Honeywell, Johnson Controls, Siemens) into SAP?',
+      q: 'How does KNOOVIQ connect multi-vendor BMS systems (Honeywell, Johnson Controls, Siemens) into SAP?',
       a: 'We implement an industrial IoT edge gateway running on SAP BTP. The gateway communicates via standard protocols (BACnet/IP, Modbus TCP, OPC-UA, and MQTT) to poll field controllers without interfering with safety interlocks. Sensor data is normalized, cleansed, and streamed directly into SAP Asset Performance Management.'
     },
     {
@@ -644,7 +644,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Traditional facility management suffers from reactive firefighting: discovering chiller failures only after tenant complaints flood the helpdesk, paper work orders getting lost in transit, and multi-campus BMS systems operating in dark silos. Knooviq transforms facilities operations into an intelligent, closed-loop predictive enterprise running on SAP S/4HANA.
+                Traditional facility management suffers from reactive firefighting: discovering chiller failures only after tenant complaints flood the helpdesk, paper work orders getting lost in transit, and multi-campus BMS systems operating in dark silos. KNOOVIQ transforms facilities operations into an intelligent, closed-loop predictive enterprise running on SAP S/4HANA.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -1195,7 +1195,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
               <span>MODULAR SOLUTIONS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Knooviq Facilities & Asset Solution Suites
+              KNOOVIQ Facilities & Asset Solution Suites
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               Targeted capability packages designed to eliminate equipment downtime, cut energy waste, and streamline facility maintenance teams.
@@ -1288,10 +1288,10 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
               <span>ENTERPRISE STANDARDIZATION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Legacy Facilities Firefighting vs Knooviq Clean Core
+              Legacy Facilities Firefighting vs KNOOVIQ Clean Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Compare reactive facilities management against Knooviq&apos;s predictive, IoT-driven SAP S/4HANA Clean Core architecture.
+              Compare reactive facilities management against KNOOVIQ&apos;s predictive, IoT-driven SAP S/4HANA Clean Core architecture.
             </p>
           </div>
 
@@ -1308,7 +1308,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Predictive APM vibration FFT and thermal anomaly alerts.
@@ -1348,7 +1348,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Offline mobile app with digital schematics and parts reservations.
@@ -1388,7 +1388,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Demand-controlled ventilation tied to occupancy and weather.
@@ -1428,7 +1428,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Automated min-max reordering mapped to equipment BOMs.
@@ -1468,7 +1468,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Digital work sign-offs and automated SLA response time scoring.
@@ -1506,7 +1506,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
                 <tr className="bg-slate-900 text-white font-mono text-[11px] uppercase tracking-wider">
                   <th className="p-4 sm:p-5">Facilities Dimension</th>
                   <th className="p-4 sm:p-5 text-rose-300">Legacy / Reactive Approach</th>
-                  <th className="p-4 sm:p-5 text-cyan-300">Knooviq S/4HANA Clean Core</th>
+                  <th className="p-4 sm:p-5 text-cyan-300">KNOOVIQ S/4HANA Clean Core</th>
                   <th className="p-4 sm:p-5 text-emerald-300">Measurable Value Impact</th>
                 </tr>
               </thead>
@@ -1852,7 +1852,7 @@ export const FacilitiesAssetsIndustryPage: React.FC<IndustryPageProps> = ({ onOp
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Synchronize your building management systems, mobile work orders, and asset lifecycle financials with Knooviq.
+            Synchronize your building management systems, mobile work orders, and asset lifecycle financials with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

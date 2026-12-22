@@ -543,7 +543,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
               Engineering the Autonomous, Zero-Defect Manufacturing Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              From high-velocity Tier-1 automotive sequencing to regulated chemical plants, discover how Knooviq harmonizes shop-floor execution with enterprise planning.
+              From high-velocity Tier-1 automotive sequencing to regulated chemical plants, discover how KNOOVIQ harmonizes shop-floor execution with enterprise planning.
             </p>
           </div>
 
@@ -658,7 +658,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
               Overcoming High-Stakes Industrial Bottlenecks
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Unplanned downtime, disconnected PLCs, and volatile supply lead times destroy operating margins. Knooviq addresses the 6 core operational hurdles.
+              Unplanned downtime, disconnected PLCs, and volatile supply lead times destroy operating margins. KNOOVIQ addresses the 6 core operational hurdles.
             </p>
           </div>
 
@@ -941,7 +941,7 @@ export const IndustrialManufacturingIndustryPage: React.FC<IndustrialManufacturi
               Industrial Transformations in Action
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              See how market leaders modernized shop-floor execution and achieved zero-defect operations with Knooviq.
+              See how market leaders modernized shop-floor execution and achieved zero-defect operations with KNOOVIQ.
             </p>
           </div>
 

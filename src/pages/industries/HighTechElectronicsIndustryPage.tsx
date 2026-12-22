@@ -665,7 +665,7 @@ export const HighTechElectronicsIndustryPage: React.FC<IndustryPageProps> = ({ o
               </div>
 
               <p className="font-sora text-xs sm:text-sm text-slate-300 leading-[1.6] font-normal">
-                Electronics manufacturers face extreme margin pressure from semiconductor volatility, component feeder misloads, and stringent regulatory traceability mandates. When a critical IC experiences a supplier revision or shortage, the factory must pivot instantly without generating obsolete inventory. Knooviq establishes a closed-loop digital manufacturing thread connecting ECAD schematics, SMT pick-and-place lines, and the S/4HANA ERP core.
+                Electronics manufacturers face extreme margin pressure from semiconductor volatility, component feeder misloads, and stringent regulatory traceability mandates. When a critical IC experiences a supplier revision or shortage, the factory must pivot instantly without generating obsolete inventory. KNOOVIQ establishes a closed-loop digital manufacturing thread connecting ECAD schematics, SMT pick-and-place lines, and the S/4HANA ERP core.
               </p>
 
               {/* Information Checklist Grid (Zero Numbers/Percents) */}

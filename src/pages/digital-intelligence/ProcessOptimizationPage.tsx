@@ -622,7 +622,7 @@ export const ProcessOptimizationPage: React.FC<ProcessOptimizationPageProps> = (
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq combines process mining insights with algorithmic what-if simulation to re-engineer core operations. We harmonize master data parameters, eliminate manual review bottlenecks, and deploy closed-loop actions directly into SAP S/4HANA via SAP BTP.
+                KNOOVIQ combines process mining insights with algorithmic what-if simulation to re-engineer core operations. We harmonize master data parameters, eliminate manual review bottlenecks, and deploy closed-loop actions directly into SAP S/4HANA via SAP BTP.
               </p>
 
               <div className="space-y-2.5 pt-1">

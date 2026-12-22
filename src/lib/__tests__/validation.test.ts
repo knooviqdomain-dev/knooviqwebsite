@@ -15,7 +15,7 @@ describe('validation utilities', () => {
   describe('sanitizeInput', () => {
     it('trims whitespace and strips HTML/XSS tags', () => {
       expect(sanitizeInput('  hello world  ')).toBe('hello world');
-      expect(sanitizeInput('<script>alert(1)</script>Knooviq')).toBe('Knooviq');
+      expect(sanitizeInput('<script>alert(1)</script>KNOOVIQ')).toBe('KNOOVIQ');
       expect(sanitizeInput('<img src=x onerror=alert(1)>Safe')).toBe('Safe');
       expect(sanitizeInput('')).toBe('');
     });
@@ -133,7 +133,7 @@ describe('validation utilities', () => {
   describe('EnquiryFormSchema', () => {
     const validPayload = {
       fullName: '  <b>Aarav Mehta</b>  ',
-      company: 'Knooviq',
+      company: 'KNOOVIQ',
       email: 'aarav@knooviq.com',
       phone: '+91 9892646003',
       service: 'SAP S/4HANA',

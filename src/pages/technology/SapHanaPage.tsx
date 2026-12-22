@@ -479,7 +479,7 @@ export const SapHanaPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =>
                 In-Memory Execution Architecture & Pushdown Standards
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Writing row-by-row procedural logic inside modern in-memory databases destroys throughput. Knooviq implements strict set-based declarative modeling that leverages parallel calculation trees directly in hardware cache.
+                Writing row-by-row procedural logic inside modern in-memory databases destroys throughput. KNOOVIQ implements strict set-based declarative modeling that leverages parallel calculation trees directly in hardware cache.
               </p>
             </div>
 

@@ -645,7 +645,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging multi-dimensional article matrices, pre-pack replenishment algorithms, and reverse logistics hubs directly to enterprise ledgers, fashion brands eliminate size-break stockouts, protect gross margins, and accelerate time-to-rack.
+                KNOOVIQ engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging multi-dimensional article matrices, pre-pack replenishment algorithms, and reverse logistics hubs directly to enterprise ledgers, fashion brands eliminate size-break stockouts, protect gross margins, and accelerate time-to-rack.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -776,7 +776,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
               Navigating the Complexity of Fashion & Lifestyle
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Volatile seasonal trends, complex style-color-size variants, and high e-commerce returns challenge profitability. Knooviq solves the six critical friction points modern fashion brands face.
+              Volatile seasonal trends, complex style-color-size variants, and high e-commerce returns challenge profitability. KNOOVIQ solves the six critical friction points modern fashion brands face.
             </p>
           </motion.div>
 
@@ -1617,7 +1617,7 @@ export const FashionLifestyleIndustryPage: React.FC<FashionLifestyleIndustryPage
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your design tech packs, factory CMT production, omnichannel pre-pack allocation, and flagship retail clienteling with Knooviq.
+            Connect your design tech packs, factory CMT production, omnichannel pre-pack allocation, and flagship retail clienteling with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

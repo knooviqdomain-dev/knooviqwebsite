@@ -399,7 +399,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
                 Bridging the Gap Between Engineering Blueprints and Shop-Floor Reality
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] font-normal">
-                In discrete manufacturing, profit margins are lost in the micro-stops, unrecorded scrap, and engineering change delays between design and assembly. Knooviq transforms shop floors into synchronized digital ecosystems with live machine telematics and paperless execution.
+                In discrete manufacturing, profit margins are lost in the micro-stops, unrecorded scrap, and engineering change delays between design and assembly. KNOOVIQ transforms shop floors into synchronized digital ecosystems with live machine telematics and paperless execution.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -676,7 +676,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
               Discrete Transformations in Action
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Real stories of manufacturers elevating machine productivity with Knooviq and SAP.
+              Real stories of manufacturers elevating machine productivity with KNOOVIQ and SAP.
             </p>
           </div>
 
@@ -751,7 +751,7 @@ export const DiscreteManufacturingIndustryPage: React.FC<DiscreteManufacturingIn
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your CNC machining, multi-level BOMs, PLM engineering, and shop-floor MES with Knooviq.
+            Connect your CNC machining, multi-level BOMs, PLM engineering, and shop-floor MES with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

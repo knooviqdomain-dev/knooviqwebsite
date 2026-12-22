@@ -316,7 +316,7 @@ export const IntelligentAutomationPage: React.FC<TechnologyPageProps> = ({ onOpe
                 Order-to-Cash (O2C) Process Bottleneck Explorer
               </h2>
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2">
-                Simulate how Knooviq dismantles friction across high-volume ERP transaction paths.
+                Simulate how KNOOVIQ dismantles friction across high-volume ERP transaction paths.
               </p>
             </div>
 
@@ -340,7 +340,7 @@ export const IntelligentAutomationPage: React.FC<TechnologyPageProps> = ({ onOpe
                     : 'text-slate-600 dark:text-slate-400'
                 }`}
               >
-                After (Knooviq Automated)
+                After (KNOOVIQ Automated)
               </button>
             </div>
           </div>

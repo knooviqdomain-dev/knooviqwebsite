@@ -287,7 +287,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow">
-              Minimize disruption and recover with confidence. Knooviq helps organizations plan, prepare, and restore critical systems, applications, data, and infrastructure after unexpected outages or disruptive events.
+              Minimize disruption and recover with confidence. KNOOVIQ helps organizations plan, prepare, and restore critical systems, applications, data, and infrastructure after unexpected outages or disruptive events.
             </p>
 
 
@@ -400,7 +400,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
               End-to-End Recovery Support
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              From preparation to restoration, Knooviq helps organizations establish the plans, technology practices, and operational procedures needed to recover critical IT services after disruption.
+              From preparation to restoration, KNOOVIQ helps organizations establish the plans, technology practices, and operational procedures needed to recover critical IT services after disruption.
             </p>
           </div>
 
@@ -429,7 +429,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-7 space-y-4">
                   <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                    Effective disaster recovery starts with clear visibility into how technology systems support business operations. Knooviq helps IT teams evaluate server estates, cloud environments, and application interdependencies to define realistic Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO). We design recovery strategies tailored to organizational tolerances—from active-active multi-region deployments to warm standby and rapid automated rebuilds.
+                    Effective disaster recovery starts with clear visibility into how technology systems support business operations. KNOOVIQ helps IT teams evaluate server estates, cloud environments, and application interdependencies to define realistic Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO). We design recovery strategies tailored to organizational tolerances—from active-active multi-region deployments to warm standby and rapid automated rebuilds.
                   </p>
                   <p className="font-sora text-[15px] sm:text-[16px] text-slate-500 dark:text-slate-400 leading-[1.6] font-normal">
                     By documenting recovery procedures, decision trees, and operational prerequisites before disruptions happen, teams gain predictable, auditable guidelines that eliminate guesswork during stressful outages.
@@ -473,7 +473,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
                   Backup &amp; Replication
                 </h3>
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                  Data cannot be recovered if it was never captured or if replication failed unnoticed. Knooviq designs robust backup architectures and streaming replication pipelines that ensure current, intact copies of databases, file shares, and system state are readily accessible during restoration.
+                  Data cannot be recovered if it was never captured or if replication failed unnoticed. KNOOVIQ designs robust backup architectures and streaming replication pipelines that ensure current, intact copies of databases, file shares, and system state are readily accessible during restoration.
                 </p>
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                   <div className="p-3 rounded-xl bg-white dark:bg-[#0B1528] border border-slate-200/70 dark:border-white/5 space-y-1">
@@ -538,7 +538,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
                   Infrastructure Recovery
                 </h3>
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                  Applications require underlying compute, hypervisors, network routes, and storage arrays to function. Knooviq establishes standardized recovery workflows that reconstruct supporting infrastructure across on-premises data centers, private cloud clusters, hyperscaler public clouds, and hybrid configurations.
+                  Applications require underlying compute, hypervisors, network routes, and storage arrays to function. KNOOVIQ establishes standardized recovery workflows that reconstruct supporting infrastructure across on-premises data centers, private cloud clusters, hyperscaler public clouds, and hybrid configurations.
                 </p>
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                   <div className="p-3 rounded-xl bg-white dark:bg-[#0B1528] border border-slate-200/70 dark:border-white/5 space-y-1">
@@ -568,7 +568,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
                   Application Recovery
                 </h3>
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                  Restoring servers in random order causes database deadlocks and service connection errors. Knooviq helps organizations document and execute the correct sequencing of enterprise applications, accounting for database mounts, credential services, message queues, and upstream third-party APIs.
+                  Restoring servers in random order causes database deadlocks and service connection errors. KNOOVIQ helps organizations document and execute the correct sequencing of enterprise applications, accounting for database mounts, credential services, message queues, and upstream third-party APIs.
                 </p>
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                   <div className="p-3 rounded-xl bg-white dark:bg-[#0B1528] border border-slate-200/70 dark:border-white/5 space-y-1">
@@ -633,7 +633,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
                   Testing &amp; Validation
                 </h3>
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                  Untested recovery procedures routinely fail when real disruptions strike. Knooviq designs structured recovery simulations and sandbox restoration drills that prove procedures work as documented, give technical teams practical operational familiarity, and reveal gaps without impacting live production traffic.
+                  Untested recovery procedures routinely fail when real disruptions strike. KNOOVIQ designs structured recovery simulations and sandbox restoration drills that prove procedures work as documented, give technical teams practical operational familiarity, and reveal gaps without impacting live production traffic.
                 </p>
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
                   <div className="p-3 rounded-xl bg-white dark:bg-[#0B1528] border border-slate-200/70 dark:border-white/5 space-y-1">
@@ -674,7 +674,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-7 space-y-4">
                   <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                    Enterprise IT environments change constantly—new microservices launch, databases expand, cloud configurations adapt, and third-party SaaS integrations are introduced. A static recovery plan becomes obsolete quickly. Knooviq implements an ongoing governance rhythm that guarantees disaster recovery plans, runbooks, and automation scripts remain synchronized with technology changes.
+                    Enterprise IT environments change constantly—new microservices launch, databases expand, cloud configurations adapt, and third-party SaaS integrations are introduced. A static recovery plan becomes obsolete quickly. KNOOVIQ implements an ongoing governance rhythm that guarantees disaster recovery plans, runbooks, and automation scripts remain synchronized with technology changes.
                   </p>
                   <p className="font-sora text-[15px] sm:text-[16px] text-slate-500 dark:text-slate-400 leading-[1.6] font-normal">
                     Through recurring architecture audits, periodic procedure reviews, and tracking of post-drill corrective actions, we help organizations maintain long-term technical resilience without operational decay.
@@ -891,7 +891,7 @@ export const DisasterRecoveryPage: React.FC<ChildPageProps> = ({ onOpenContact }
               Disaster Recovery Deliverables
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Actionable engineering assets and operational documentation formulated during a Knooviq disaster recovery engagement.
+              Actionable engineering assets and operational documentation formulated during a KNOOVIQ disaster recovery engagement.
             </p>
           </div>
 

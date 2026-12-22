@@ -125,7 +125,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
       heading: 'Public Cloud Architecture and Design',
       subheading: 'Design Cloud Environments Around Your Business',
       description:
-        'Cloud architecture decisions depend directly on specific application requirements, network boundaries, inter-system dependencies, security controls, and resilience targets. Knooviq evaluates your technical estate to architect structured landing zones, subscription topologies, and workload placement patterns tailored for agility, compliance, and long-term viability.',
+        'Cloud architecture decisions depend directly on specific application requirements, network boundaries, inter-system dependencies, security controls, and resilience targets. KNOOVIQ evaluates your technical estate to architect structured landing zones, subscription topologies, and workload placement patterns tailored for agility, compliance, and long-term viability.',
       capabilities: [
         'Cloud architecture assessment and design',
         'Workload and service placement',
@@ -185,7 +185,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
       heading: 'Cloud Storage and Database Services',
       subheading: 'Build the Right Foundation for Enterprise Data',
       description:
-        'Storage tiers and database services must be selected based on access frequencies, throughput constraints, relational integrity, retention lifecycles, and recovery point objectives. Knooviq architects scalable block volumes, elastic object repositories, managed relational engines, and distributed NoSQL databases with continuous automated protection.',
+        'Storage tiers and database services must be selected based on access frequencies, throughput constraints, relational integrity, retention lifecycles, and recovery point objectives. KNOOVIQ architects scalable block volumes, elastic object repositories, managed relational engines, and distributed NoSQL databases with continuous automated protection.',
       capabilities: [
         'Object, block, and file storage architecture',
         'Managed database service selection',
@@ -245,7 +245,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
       heading: 'Cloud Resilience and Scalability',
       subheading: 'Prepare Your Infrastructure for Changing Demand',
       description:
-        'Resilient systems withstand localized datacenter disruptions through multi-availability zone replication, automated health checks, dynamic scaling, and disciplined failover runbooks. Knooviq architects high-availability cloud topographies that dynamically adapt to traffic surges and ensure rapid recovery from unexpected outages.',
+        'Resilient systems withstand localized datacenter disruptions through multi-availability zone replication, automated health checks, dynamic scaling, and disciplined failover runbooks. KNOOVIQ architects high-availability cloud topographies that dynamically adapt to traffic surges and ensure rapid recovery from unexpected outages.',
       capabilities: [
         'Auto-scaling architecture',
         'Load distribution and availability design',
@@ -377,7 +377,7 @@ export const PublicCloudPage: React.FC<PublicCloudPageProps> = ({ onOpenContact 
             </div>
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 font-normal leading-[1.6] max-w-2xl pt-1">
-              Public cloud provides access to computing, storage, networking, databases, and managed services without requiring organizations to own and maintain all the underlying infrastructure. Knooviq supports the design of cloud environments around application requirements, security policies, infrastructure needs, and long-term technology plans.
+              Public cloud provides access to computing, storage, networking, databases, and managed services without requiring organizations to own and maintain all the underlying infrastructure. KNOOVIQ supports the design of cloud environments around application requirements, security policies, infrastructure needs, and long-term technology plans.
             </p>
 
             {/* Key Architecture Badges */}

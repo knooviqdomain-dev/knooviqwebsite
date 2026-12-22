@@ -97,7 +97,7 @@ export function generateExecutiveInquiryDownload(data: {
 
 Reference ID:      ${refId}
 Submission Date:   ${subDate}
-Form Source:       Knooviq Connect — Executive Inquiry Desk
+Form Source:       KNOOVIQ Connect — Executive Inquiry Desk
 
 --------------------------------------------------------------------------------
 1. EXECUTIVE CONTACT INFORMATION

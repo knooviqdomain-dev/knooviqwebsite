@@ -111,7 +111,7 @@ export const AutomationSuitePage: React.FC<AutomationSuitePageProps> = ({ onOpen
               className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-50 dark:bg-sky-950/50 border-2 border-sky-200 dark:border-sky-800 text-xs font-semibold text-[#0077B6] dark:text-cyan-300 shadow-xs"
             >
               <span className="w-2 h-2 rounded-full bg-[#00A3E0] animate-pulse" />
-              <span className="font-bold font-sans">Knooviq Automation Suite</span>
+              <span className="font-bold font-sans">KNOOVIQ Automation Suite</span>
               <span className="text-slate-300 dark:text-slate-600">|</span>
               <span className="text-[#0077B6] dark:text-cyan-400 font-sans">Enterprise SAP Automation Ecosystem</span>
             </motion.div>
@@ -125,7 +125,7 @@ export const AutomationSuitePage: React.FC<AutomationSuitePageProps> = ({ onOpen
             >
               Unify Desktop Automation, Workflows &amp; Governance Under{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-900 via-[#0A1931] to-[#00A3E0] dark:from-white dark:via-cyan-200 dark:to-[#00A3E0]">
-                Knooviq Automation Suite
+                KNOOVIQ Automation Suite
               </span>
             </motion.h1>
 
@@ -147,7 +147,7 @@ export const AutomationSuitePage: React.FC<AutomationSuitePageProps> = ({ onOpen
               className="flex flex-wrap items-center justify-center gap-4 pt-2"
             >
               <button
-                onClick={() => onOpenContact?.('Knooviq Automation Suite Consultation')}
+                onClick={() => onOpenContact?.('KNOOVIQ Automation Suite Consultation')}
                 className="px-8 py-3.5 rounded-xl bg-[#00A3E0] hover:bg-[#008bc0] text-white font-semibold text-sm shadow-md shadow-cyan-500/20 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2 cursor-pointer"
               >
                 <span>Request Suite Consultation</span>
@@ -548,7 +548,7 @@ export const AutomationSuitePage: React.FC<AutomationSuitePageProps> = ({ onOpen
               Strategic Advantages
             </span>
             <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">
-              Why Global Enterprises Standardize on Knooviq Automation Suite
+              Why Global Enterprises Standardize on KNOOVIQ Automation Suite
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans max-w-2xl mx-auto leading-relaxed">
               Achieve exponential business acceleration while upholding rigorous enterprise architecture standards.
@@ -596,12 +596,12 @@ export const AutomationSuitePage: React.FC<AutomationSuitePageProps> = ({ onOpen
           </h2>
 
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans max-w-2xl mx-auto leading-relaxed">
-            Discover how Knooviq Automation Suite can reduce operational friction, eliminate data errors, and modernize your business operations today.
+            Discover how KNOOVIQ Automation Suite can reduce operational friction, eliminate data errors, and modernize your business operations today.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
             <button
-              onClick={() => onOpenContact?.('Knooviq Automation Suite Consultation')}
+              onClick={() => onOpenContact?.('KNOOVIQ Automation Suite Consultation')}
               className="px-8 py-4 rounded-xl bg-[#00A3E0] hover:bg-[#008bc0] text-white font-semibold text-sm shadow-md shadow-cyan-500/20 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center gap-2 cursor-pointer"
             >
               <span>Schedule Architecture Briefing</span>

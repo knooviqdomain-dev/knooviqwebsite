@@ -658,7 +658,7 @@ export const RpaPage: React.FC<RpaPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers cognitive robotic process automation fleets that liberate human professionals from repetitive swivel-chair administration. We deploy unattended cloud worker swarms, attended desktop copilots, and optical vision models that interface seamlessly with SAP S/4HANA, banking portals, and legacy virtualized terminal environments.
+                KNOOVIQ engineers cognitive robotic process automation fleets that liberate human professionals from repetitive swivel-chair administration. We deploy unattended cloud worker swarms, attended desktop copilots, and optical vision models that interface seamlessly with SAP S/4HANA, banking portals, and legacy virtualized terminal environments.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

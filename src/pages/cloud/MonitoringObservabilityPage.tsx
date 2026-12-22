@@ -316,7 +316,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations gain deeper visibility into applications and infrastructure through application monitoring, centralized logging, metrics, and distributed tracing. Our approach helps teams identify issues earlier, understand service dependencies, investigate root causes, and maintain dependable application operations.
+              KNOOVIQ helps organizations gain deeper visibility into applications and infrastructure through application monitoring, centralized logging, metrics, and distributed tracing. Our approach helps teams identify issues earlier, understand service dependencies, investigate root causes, and maintain dependable application operations.
             </p>
 
           </div>
@@ -437,7 +437,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
               Full Visibility Across Every Layer of the Application Stack
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal max-w-3xl">
-              Knooviq integrates metrics, logs, distributed tracing, and AIOps into a cohesive operational fabric, giving your engineering and SRE teams the real-time context needed to protect critical business outcomes.
+              KNOOVIQ integrates metrics, logs, distributed tracing, and AIOps into a cohesive operational fabric, giving your engineering and SRE teams the real-time context needed to protect critical business outcomes.
             </p>
           </div>
 
@@ -653,7 +653,7 @@ export const MonitoringObservabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
                 Ready to Achieve Complete Application Visibility?
               </h3>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Schedule a technical discovery session with Knooviq architects. We will audit your current telemetry architecture and deliver a concrete observability roadmap.
+                Schedule a technical discovery session with KNOOVIQ architects. We will audit your current telemetry architecture and deliver a concrete observability roadmap.
               </p>
             </div>
 

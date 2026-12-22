@@ -264,7 +264,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
       a: 'When a warranty claim is submitted, the system cross-references machine operating logs (vibration, heat, duty cycles). If the equipment was operated beyond certified design specifications, the claim is flagged or automatically rejected.'
     },
     {
-      q: 'What is the implementation timeline for Knooviq Industrial Products solutions?',
+      q: 'What is the implementation timeline for KNOOVIQ Industrial Products solutions?',
       a: 'Core ETO project governance and plant maintenance typically deploy in 14 to 18 weeks. Customer-facing 3D spare parts portals and IoT telematics integrations can follow sequentially within 8 to 12 weeks.'
     }
   ];
@@ -398,7 +398,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
                 Transforming Capital Machinery Builds into High-Margin Aftermarket Engines
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] font-normal">
-                Industrial equipment leaders know that 60% of lifetime profits occur after machine commissioning. Knooviq harmonizes ETO milestone builds with connected IoT telematics, mobile field service execution, and 3D visual spare parts catalogs to secure customer loyalty.
+                Industrial equipment leaders know that 60% of lifetime profits occur after machine commissioning. KNOOVIQ harmonizes ETO milestone builds with connected IoT telematics, mobile field service execution, and 3D visual spare parts catalogs to secure customer loyalty.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -675,7 +675,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
               <span>PROVEN CLIENT SUCCESS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight">
-              Machinery Leaders Modernizing with Knooviq
+              Machinery Leaders Modernizing with KNOOVIQ
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] max-w-2xl mx-auto font-normal">
               Real results delivered for global turbomachinery, mining equipment, and packaging line builders.
@@ -753,7 +753,7 @@ export const IndustrialProductsIndustryPage: React.FC<IndustrialProductsIndustry
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your ETO project schedules, 3D spare parts catalogs, warranty automation, and asset telematics with Knooviq.
+            Connect your ETO project schedules, 3D spare parts catalogs, warranty automation, and asset telematics with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

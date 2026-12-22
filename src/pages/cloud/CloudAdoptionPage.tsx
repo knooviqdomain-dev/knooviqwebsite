@@ -209,7 +209,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
           Heading: Move to the Cloud with Confidence
           Description: Build a practical cloud adoption strategy that aligns business
           requirements, application dependencies, infrastructure readiness, security,
-          and operational needs. Knooviq helps enterprises plan and execute cloud
+          and operational needs. KNOOVIQ helps enterprises plan and execute cloud
           adoption through a structured, secure, and business-aligned approach.
           CTA buttons: Explore Our Approach | Talk to Our Experts
           ========================================================================= */}
@@ -255,7 +255,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
             </div>
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl pt-1">
-              Build a practical cloud adoption strategy that aligns business requirements, application dependencies, infrastructure readiness, security, and operational needs. Knooviq helps enterprises plan and execute cloud adoption through a structured, secure, and business-aligned approach.
+              Build a practical cloud adoption strategy that aligns business requirements, application dependencies, infrastructure readiness, security, and operational needs. KNOOVIQ helps enterprises plan and execute cloud adoption through a structured, secure, and business-aligned approach.
             </p>
 
             {/* Badges */}
@@ -322,7 +322,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               Cloud Adoption Assessment
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Assess existing infrastructure, applications, workloads, dependencies, and organizational readiness before planning cloud migration. Knooviq conducts rigorous portfolio discovery to eliminate hidden legacy blockers before any workloads move.
+              Assess existing infrastructure, applications, workloads, dependencies, and organizational readiness before planning cloud migration. KNOOVIQ conducts rigorous portfolio discovery to eliminate hidden legacy blockers before any workloads move.
             </p>
           </div>
 
@@ -515,7 +515,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               </h3>
               
               <p className="font-sora text-sm text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                Rather than attempting risky big-bang cutovers, Knooviq groups workloads into tightly coordinated migration batches. Workloads with heavy synchronous coupling are migrated together or isolated with transient network proxy meshes to maintain low latencies during intermediate hybrid states.
+                Rather than attempting risky big-bang cutovers, KNOOVIQ groups workloads into tightly coordinated migration batches. Workloads with heavy synchronous coupling are migrated together or isolated with transient network proxy meshes to maintain low latencies during intermediate hybrid states.
               </p>
 
               {/* 4 Interactive Wave Cards */}
@@ -755,7 +755,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               </h3>
 
               <p className="font-sora text-sm text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                Knooviq provides objective, workload-centric platform guidance. Rather than imposing a single provider, we evaluate compute requirements, licensing footprints, regional latency constraints, and existing enterprise software agreements to establish resilient landing zones.
+                KNOOVIQ provides objective, workload-centric platform guidance. Rather than imposing a single provider, we evaluate compute requirements, licensing footprints, regional latency constraints, and existing enterprise software agreements to establish resilient landing zones.
               </p>
 
               {/* 4 Hyperscaler / Multi-Cloud Workload Fit Blocks (No trademark provider logos) */}
@@ -1295,7 +1295,7 @@ export const CloudAdoptionPage: React.FC<CloudAdoptionPageProps> = ({ onOpenCont
               </h2>
               
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Connect directly with certified Knooviq enterprise architects to evaluate workload readiness, structure deterministic migration waves, and safeguard business continuity across AWS, Azure, and Google Cloud.
+                Connect directly with certified KNOOVIQ enterprise architects to evaluate workload readiness, structure deterministic migration waves, and safeguard business continuity across AWS, Azure, and Google Cloud.
               </p>
             </div>
 

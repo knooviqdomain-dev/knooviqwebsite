@@ -161,7 +161,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
               className="space-y-4 max-w-2xl"
             >
               <p className="text-sm sm:text-base text-blue-100 font-normal leading-relaxed">
-                Eliminate disjointed reporting and fragile data pipelines. With <strong className="text-white font-semibold">SAP Datasphere</strong>, <strong className="text-white font-semibold">SAP Analytics Cloud</strong>, and <strong className="text-white font-semibold">SAP Business AI</strong>, Knooviq harmonizes distributed enterprise data into a live business semantic fabric—delivering real-time predictive steering and autonomous AI agents without costly data replication.
+                Eliminate disjointed reporting and fragile data pipelines. With <strong className="text-white font-semibold">SAP Datasphere</strong>, <strong className="text-white font-semibold">SAP Analytics Cloud</strong>, and <strong className="text-white font-semibold">SAP Business AI</strong>, KNOOVIQ harmonizes distributed enterprise data into a live business semantic fabric—delivering real-time predictive steering and autonomous AI agents without costly data replication.
               </p>
 
               <div className="flex flex-wrap items-center gap-2.5 pt-1">
@@ -356,7 +356,7 @@ export const DataAnalyticsAiPage: React.FC<TechnologyPageProps> = ({ onOpenConta
               Enterprise Data, Analytics & AI Solution Portfolio
             </h2>
             <p className="text-sm sm:text-base text-slate-600">
-              Curated data fabric, advanced analytics, and artificial intelligence solutions deployed by Knooviq certified enterprise architects.
+              Curated data fabric, advanced analytics, and artificial intelligence solutions deployed by KNOOVIQ certified enterprise architects.
             </p>
           </div>
 

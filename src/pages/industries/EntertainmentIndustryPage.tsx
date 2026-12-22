@@ -645,7 +645,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated entertainment ecosystem on SAP S/4HANA Clean Core. By bridging data across rights databases, production sets, and streaming distribution platforms, media executives gain continuous visibility, automated guild settlements, and protected film slate margins.
+                KNOOVIQ engineers an integrated entertainment ecosystem on SAP S/4HANA Clean Core. By bridging data across rights databases, production sets, and streaming distribution platforms, media executives gain continuous visibility, automated guild settlements, and protected film slate margins.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -777,7 +777,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
               Navigating the Complexity of Modern Entertainment
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed rights databases and manual spreadsheet accounting constrain studio and streaming agility. Knooviq addresses the six systemic challenges media leaders face.
+              Disjointed rights databases and manual spreadsheet accounting constrain studio and streaming agility. KNOOVIQ addresses the six systemic challenges media leaders face.
             </p>
           </motion.div>
 
@@ -1613,7 +1613,7 @@ export const EntertainmentIndustryPage: React.FC<EntertainmentIndustryPageProps>
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your intellectual property rights, studio production accounting, streaming billing, and guild residuals with Knooviq.
+            Connect your intellectual property rights, studio production accounting, streaming billing, and guild residuals with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

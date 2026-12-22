@@ -473,7 +473,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       a: 'SAP MDUS leverages in-memory stream processing to validate, estimate, and edit (VEE) interval meter readings in real time, storing summarized billing-relevant data into S/4HANA while retaining raw intervals for analytics.'
     },
     {
-      q: 'How does Knooviq synchronize Esri ArcGIS with SAP S/4HANA for linear utility assets?',
+      q: 'How does KNOOVIQ synchronize Esri ArcGIS with SAP S/4HANA for linear utility assets?',
       a: 'We implement the SAP Geographical Enablement Framework (GEF) to create a bi-directional link between Esri feature layers and SAP Functional Locations, ensuring any asset created in GIS immediately generates a corresponding ERP record.'
     },
     {
@@ -481,7 +481,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       a: 'Yes. The SAP Service and Asset Manager mobile app provides full offline capabilities, caching work orders, substation schematics, and truck inventory so crews can perform repairs in areas with zero cellular reception.'
     },
     {
-      q: 'How does Knooviq help utilities meet strict NERC-CIP reliability compliance standards?',
+      q: 'How does KNOOVIQ help utilities meet strict NERC-CIP reliability compliance standards?',
       a: 'We configure SAP Access Control and security audit logging to continuously verify electronic security perimeter (ESP) access, track software patches on critical cyber assets, and automate audit report generation.'
     },
     {
@@ -653,7 +653,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq equips electric, gas, and water utilities with a high-performance SAP S/4HANA backbone. Unifying smart meter intervals with geospatial asset networks minimizes outage durations, automates dynamic time-of-use billing, and simplifies federal NERC-CIP reliability compliance.
+                KNOOVIQ equips electric, gas, and water utilities with a high-performance SAP S/4HANA backbone. Unifying smart meter intervals with geospatial asset networks minimizes outage durations, automates dynamic time-of-use billing, and simplifies federal NERC-CIP reliability compliance.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -1300,7 +1300,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               Standardizing Complex Utility Operations
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              How Knooviq replaces fragile custom scripts with native SAP for Utilities enterprise standards.
+              How KNOOVIQ replaces fragile custom scripts with native SAP for Utilities enterprise standards.
             </p>
           </div>
 
@@ -1333,7 +1333,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             <div className="p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
               <div className="flex items-center gap-2 text-emerald-700 font-mono text-xs font-bold uppercase">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Knooviq S/4HANA Clean Core</span>
+                <span>KNOOVIQ S/4HANA Clean Core</span>
               </div>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
@@ -1623,7 +1623,7 @@ export const PowerUtilitiesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your substations, transmission lines, smart meters, and customer care with Knooviq.
+            Connect your substations, transmission lines, smart meters, and customer care with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

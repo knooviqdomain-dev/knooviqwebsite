@@ -559,7 +559,7 @@ export const DataStrategyPage: React.FC<DataStrategyPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq helps enterprise leadership transition away from rigid, centralized batch architectures toward modern, domain-driven data meshes. We decouple business semantic models from underlying transactional schemas, empowering business units to self-serve validated analytical products with continuous compliance.
+                KNOOVIQ helps enterprise leadership transition away from rigid, centralized batch architectures toward modern, domain-driven data meshes. We decouple business semantic models from underlying transactional schemas, empowering business units to self-serve validated analytical products with continuous compliance.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

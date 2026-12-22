@@ -165,7 +165,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
       title: 'Change Request & Classification',
       tagline: 'Document proposed modifications, categorize by risk profile, assign ownership, and establish scope.',
       description:
-        'Knooviq helps organizations establish standardized change intake workflows. Every proposal is documented using clear parameters that capture technical intent, business justification, affected configuration items, and target deployment windows. Changes are classified into standard, normal, or emergency tracks to apply the right balance of governance and delivery velocity.',
+        'KNOOVIQ helps organizations establish standardized change intake workflows. Every proposal is documented using clear parameters that capture technical intent, business justification, affected configuration items, and target deployment windows. Changes are classified into standard, normal, or emergency tracks to apply the right balance of governance and delivery velocity.',
       image: '/images/module-photos/consultants-review.webp',
       points: [
         'Standardized Request for Change (RFC) templates ensuring consistent baseline information',
@@ -534,7 +534,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations manage IT changes through structured assessment, approval coordination, implementation planning, and post-change validation. Our approach helps teams understand potential impacts, coordinate stakeholders, prepare implementation and rollback plans, and maintain clear records throughout the change lifecycle.
+              KNOOVIQ helps organizations manage IT changes through structured assessment, approval coordination, implementation planning, and post-change validation. Our approach helps teams understand potential impacts, coordinate stakeholders, prepare implementation and rollback plans, and maintain clear records throughout the change lifecycle.
             </p>
 
           </div>
@@ -740,7 +740,7 @@ export const ChangeManagementPage: React.FC<ChildPageProps> = ({ onOpenContact }
               Govern Changes from Request to Completion
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations establish repeatable change processes that support informed decisions, coordinated implementation, and clear operational records.
+              KNOOVIQ helps organizations establish repeatable change processes that support informed decisions, coordinated implementation, and clear operational records.
             </p>
           </div>
 

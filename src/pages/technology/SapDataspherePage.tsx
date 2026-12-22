@@ -500,7 +500,7 @@ export const SapDataspherePage: React.FC<TechnologyPageProps> = ({ onOpenContact
           </h2>
 
           <p className="text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Eliminate costly data silos. Connect SAP S/4HANA, Snowflake, and Databricks under a single governed semantic layer with Knooviq certified data architects.
+            Eliminate costly data silos. Connect SAP S/4HANA, Snowflake, and Databricks under a single governed semantic layer with KNOOVIQ certified data architects.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

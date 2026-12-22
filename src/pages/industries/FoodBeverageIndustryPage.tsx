@@ -643,7 +643,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging real-time IoT thermal telemetry and digital batch records directly to enterprise ledgers, food and beverage executives safeguard consumer trust, eliminate spoilage, and achieve frictionless audit readiness.
+                KNOOVIQ engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging real-time IoT thermal telemetry and digital batch records directly to enterprise ledgers, food and beverage executives safeguard consumer trust, eliminate spoilage, and achieve frictionless audit readiness.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -775,7 +775,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
               Navigating the Complexity of Food & Beverage
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Perishable lifecycles, volatile ingredient yields, and stringent safety audits constrain operational efficiency. Knooviq solves the six critical friction points modern food enterprises face.
+              Perishable lifecycles, volatile ingredient yields, and stringent safety audits constrain operational efficiency. KNOOVIQ solves the six critical friction points modern food enterprises face.
             </p>
           </motion.div>
 
@@ -1614,7 +1614,7 @@ export const FoodBeverageIndustryPage: React.FC<FoodBeverageIndustryPageProps> =
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your agricultural supply, sterile mixing, cold-chain operations, and retail replenishment with Knooviq.
+            Connect your agricultural supply, sterile mixing, cold-chain operations, and retail replenishment with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

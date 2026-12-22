@@ -722,8 +722,8 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
 
       {/* =========================================================================
           SECTION 1 — WHY GROW WITH KNOOVIQ? (COMPACT 4-COLUMN EDITION)
-          Heading: “Why Grow With Knooviq?”
-          Supporting: “Create opportunities to learn, contribute, innovate, and build a meaningful professional journey with Knooviq.”
+          Heading: “Why Grow With KNOOVIQ?”
+          Supporting: “Create opportunities to learn, contribute, innovate, and build a meaningful professional journey with KNOOVIQ.”
           Compact, elegant 4-column layout for optimal vertical space
           ========================================================================= */}
       <section className="py-14 sm:py-16 relative bg-white dark:bg-[#030712]">
@@ -749,7 +749,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
               transition={{ duration: 0.5, delay: 0.1 }}
               className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-[1.15]"
             >
-              Why Grow With Knooviq?
+              Why Grow With KNOOVIQ?
             </motion.h2>
 
             <motion.p
@@ -759,7 +759,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans leading-relaxed"
             >
-              Create opportunities to learn, contribute, innovate, and build a meaningful professional journey with Knooviq.
+              Create opportunities to learn, contribute, innovate, and build a meaningful professional journey with KNOOVIQ.
             </motion.p>
           </div>
 
@@ -960,7 +960,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
           SECTION 3 — EXPLORE CAREER OPPORTUNITIES
           Section Label: CAREER OPPORTUNITIES
           Heading: “Explore Career Opportunities”
-          Subtitle: “Find the right opportunity to showcase your expertise, contribute to meaningful projects, and grow with Knooviq.”
+          Subtitle: “Find the right opportunity to showcase your expertise, contribute to meaningful projects, and grow with KNOOVIQ.”
           ========================================================================= */}
       <section className="py-20 sm:py-24 relative bg-white dark:bg-[#030712] border-t border-slate-200/80 dark:border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -995,7 +995,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans leading-relaxed max-w-2xl mx-auto"
             >
-              Find the right opportunity to showcase your expertise, contribute to meaningful projects, and grow with Knooviq.
+              Find the right opportunity to showcase your expertise, contribute to meaningful projects, and grow with KNOOVIQ.
             </motion.p>
           </div>
 
@@ -1203,7 +1203,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
             transition={{ duration: 0.5, delay: 0.1 }}
             className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.15]"
           >
-            Ready to Build Your Career with Knooviq?
+            Ready to Build Your Career with KNOOVIQ?
           </motion.h2>
 
           <motion.p
@@ -1281,7 +1281,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
                       Submit Your Application
                     </h2>
                     <p className="text-xs text-slate-500 dark:text-slate-400 font-sans truncate">
-                      Direct confidential submission to Knooviq&apos;s Talent Acquisition team.
+                      Direct confidential submission to KNOOVIQ&apos;s Talent Acquisition team.
                     </p>
                   </div>
 
@@ -1952,7 +1952,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
                         maxLength={1500}
                         value={formData.coverLetter}
                         onChange={(e) => setFormData({ ...formData, coverLetter: e.target.value })}
-                        placeholder="Share a brief note about your enterprise background, technical projects, certifications, or why you want to grow with Knooviq..."
+                        placeholder="Share a brief note about your enterprise background, technical projects, certifications, or why you want to grow with KNOOVIQ..."
                         className="w-full rounded-xl border border-slate-200 dark:border-white/15 hover:border-slate-300 dark:hover:border-white/25 bg-slate-50/60 dark:bg-[#0A1222] px-3.5 py-3 text-xs sm:text-sm text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:bg-white dark:focus:bg-[#0A1222] focus:border-[#0052CC] dark:focus:border-cyan-400 focus:ring-2 focus:ring-[#0052CC]/15 dark:focus:ring-cyan-400/20 focus:outline-hidden font-medium transition-all resize-none"
                       />
                     </div>
@@ -1973,7 +1973,7 @@ export const GrowWithUsPage: React.FC<{ onOpenContact: (topic?: string) => void 
                           className="mt-1 h-4 w-4 rounded border-slate-300 text-[#0052CC] focus:ring-[#0052CC] dark:border-white/20 dark:bg-slate-900"
                         />
                         <span className="text-xs text-slate-600 dark:text-slate-300 font-sans leading-relaxed">
-                          I consent to Knooviq Industries collecting and securely storing my personal details and resume for recruitment, talent evaluation, and background verification in accordance with Knooviq&apos;s <span className="text-[#0052CC] dark:text-cyan-400 font-semibold underline">Privacy Policy</span>. <span className="text-rose-500 font-bold">*</span>
+                          I consent to KNOOVIQ Industries collecting and securely storing my personal details and resume for recruitment, talent evaluation, and background verification in accordance with KNOOVIQ&apos;s <span className="text-[#0052CC] dark:text-cyan-400 font-semibold underline">Privacy Policy</span>. <span className="text-rose-500 font-bold">*</span>
                         </span>
                       </label>
                       {formErrors.privacyConsent && (

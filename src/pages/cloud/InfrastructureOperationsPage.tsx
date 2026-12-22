@@ -430,7 +430,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations maintain dependable IT infrastructure through structured infrastructure management, resource oversight, operational monitoring, and maintenance practices. From servers and storage to networks and cloud-connected environments, we help teams maintain visibility, address operational risks, and support the technology foundations that enterprise applications depend on.
+              KNOOVIQ helps organizations maintain dependable IT infrastructure through structured infrastructure management, resource oversight, operational monitoring, and maintenance practices. From servers and storage to networks and cloud-connected environments, we help teams maintain visibility, address operational risks, and support the technology foundations that enterprise applications depend on.
             </p>
 
           </div>
@@ -556,7 +556,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
               Managing the Technology Behind Your Business
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq supports infrastructure operations through structured management practices designed to improve visibility, maintain operational consistency, and support dependable enterprise technology environments.
+              KNOOVIQ supports infrastructure operations through structured management practices designed to improve visibility, maintain operational consistency, and support dependable enterprise technology environments.
             </p>
           </div>
 
@@ -968,7 +968,7 @@ export const InfrastructureOperationsPage: React.FC<ChildPageProps> = ({ onOpenC
               Infrastructure Operations Across Your Technology Landscape
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Infrastructure operations must account for the relationships between physical systems, virtualized resources, network connectivity, storage, and cloud platforms. Knooviq helps organizations establish consistent operational practices across their infrastructure landscape.
+              Infrastructure operations must account for the relationships between physical systems, virtualized resources, network connectivity, storage, and cloud platforms. KNOOVIQ helps organizations establish consistent operational practices across their infrastructure landscape.
             </p>
           </div>
 

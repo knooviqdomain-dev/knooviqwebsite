@@ -337,7 +337,7 @@ export const CustomCodeMigrationPage: React.FC<CustomCodeMigrationPageProps> = (
               <span>REMEDIATION CAPABILITIES</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#0A1931] dark:text-white">
-              Knooviq Custom Code Modernization Suite
+              KNOOVIQ Custom Code Modernization Suite
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
               Automated code refactoring, dead code decommissioning, and Clean Core decoupling to SAP BTP.
@@ -609,7 +609,7 @@ export const CustomCodeMigrationPage: React.FC<CustomCodeMigrationPageProps> = (
                   Start Your SAP Migration Journey
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-                  Connect with Knooviq’s certified SAP architects for a comprehensive ABAP Test Cockpit code scan, dead code usage analysis, and Clean Core refactoring roadmap.
+                  Connect with KNOOVIQ’s certified SAP architects for a comprehensive ABAP Test Cockpit code scan, dead code usage analysis, and Clean Core refactoring roadmap.
                 </p>
               </div>
 

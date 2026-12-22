@@ -469,7 +469,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
 
     overviewHeading: 'Power the Intelligent Enterprise',
     overviewParagraph1: 'Digital transformation is not merely about adopting technology; it requires reimagining customer experiences, empowering workforce productivity through automation, and building predictive business models.',
-    overviewParagraph2: 'Knooviq combines deep SAP enterprise expertise with artificial intelligence, cloud integration, and process intelligence to elevate your business into an autonomous, proactive digital leader in your industry.',
+    overviewParagraph2: 'KNOOVIQ combines deep SAP enterprise expertise with artificial intelligence, cloud integration, and process intelligence to elevate your business into an autonomous, proactive digital leader in your industry.',
     overviewPills: [
       { label: 'Autonomous Intelligence', icon: <Sparkles className="w-4 h-4 text-[#00A3E0]" /> },
       { label: 'Connected Ecosystem', icon: <Cpu className="w-4 h-4 text-emerald-500" /> },
@@ -587,7 +587,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
 
     overviewHeading: 'Accelerate Cloud Agility with RISE',
     overviewParagraph1: 'RISE with SAP brings together everything your organization needs to transform business operations: cloud ERP software, hyperscaler infrastructure, business process intelligence, and technical managed services under one unified contract.',
-    overviewParagraph2: 'Knooviq serves as your strategic transformation partner, orchestrating clean-core architectural advisory, database migration, side-by-side BTP extensions, and 24x7 enterprise governance to maximize your return on cloud investment.',
+    overviewParagraph2: 'KNOOVIQ serves as your strategic transformation partner, orchestrating clean-core architectural advisory, database migration, side-by-side BTP extensions, and 24x7 enterprise governance to maximize your return on cloud investment.',
     overviewPills: [
       { label: 'One Unified Contract', icon: <Globe className="w-4 h-4 text-[#00A3E0]" /> },
       { label: 'Enterprise Cloud SLA', icon: <ShieldCheck className="w-4 h-4 text-emerald-500" /> },
@@ -690,7 +690,7 @@ const TRANSFORMATION_DATA: Record<TransformationDomainKey, TransformationContent
     ],
 
     ctaBannerHeading: 'Ready to begin your RISE with SAP journey?',
-    ctaBannerSubtext: "Let's architect your seamless transition to the cloud with Knooviq advisory.",
+    ctaBannerSubtext: "Let's architect your seamless transition to the cloud with KNOOVIQ advisory.",
     ctaBannerButton: 'Contact Us'
   }
 };
@@ -746,7 +746,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
   }, [searchParams, initialTab]);
 
   useEffect(() => {
-    document.title = `${TRANSFORMATION_DATA[activeDomain].heroTitle} | Knooviq Enterprise Solutions`;
+    document.title = `${TRANSFORMATION_DATA[activeDomain].heroTitle} | KNOOVIQ Enterprise Solutions`;
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, [activeDomain]);
 
@@ -919,7 +919,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
 
         {activeDomain === 'erp' ? (
           /* =========================================================================
-             Knooviq Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR ERP TRANSFORMATION
+             KNOOVIQ Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR ERP TRANSFORMATION
              ========================================================================= */
           <>
 
@@ -1072,7 +1072,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
 
                     <div className="space-y-4">
                       {[
-                        { title: 'Up to 40% Faster Go-Live Timelines', desc: 'Accelerated implementation cycles driven by pre-configured industry accelerators and the Knooviq Industries Pvt Ltd One Piece Flow methodology.' },
+                        { title: 'Up to 40% Faster Go-Live Timelines', desc: 'Accelerated implementation cycles driven by pre-configured industry accelerators and the KNOOVIQ Industries Pvt Ltd One Piece Flow methodology.' },
                         { title: 'Predictable, Optimized Cloud TCO', desc: 'Single transparent subscription economics eliminating surprise infrastructure costs and expensive hardware refreshes.' },
                         { title: 'Continuous Automated Innovation', desc: 'Direct, zero-disruption access to bi-annual SAP innovations without protracted regression testing cycles.' },
                         { title: 'Sub-Second Real-Time Analytics', desc: 'Instant enterprise-wide operational and financial insights powered by in-memory SAP HANA and embedded Joule AI.' },
@@ -1347,7 +1347,7 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
                   <span>PROPRIETARY DELIVERY METHODOLOGY</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0A1931] dark:text-white tracking-tight">
-                  Knooviq Industries Pvt Ltd One Piece Flow Framework
+                  KNOOVIQ Industries Pvt Ltd One Piece Flow Framework
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl mt-1">
                   A transformation-led delivery framework engineered to compress time-to-value, eliminate operational disruption, and enforce clean core standards.
@@ -1557,17 +1557,17 @@ export const SapS4HanaPage: React.FC<SapS4HanaPageProps> = ({
           </>
         ) : activeDomain === 'digital' ? (
           /* =========================================================================
-             Knooviq Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR DIGITAL TRANSFORMATION
+             KNOOVIQ Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR DIGITAL TRANSFORMATION
              ========================================================================= */
           <DigitalTransformationView onOpenContact={onOpenContact} />
         ) : activeDomain === 'rise' ? (
           /* =========================================================================
-             Knooviq Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR RISE WITH SAP
+             KNOOVIQ Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR RISE WITH SAP
              ========================================================================= */
           <RiseWithSapView onOpenContact={onOpenContact} />
         ) : (
           /* =========================================================================
-             Knooviq Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR SAP S/4HANA TRANSFORMATION
+             KNOOVIQ Industries Pvt Ltd-ALIGNED ENTERPRISE FORMAT FOR SAP S/4HANA TRANSFORMATION
              ========================================================================= */
           <SapS4HanaView onOpenContact={onOpenContact} />
         )}

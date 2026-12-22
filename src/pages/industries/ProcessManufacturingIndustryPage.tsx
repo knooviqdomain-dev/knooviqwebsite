@@ -257,7 +257,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
       a: 'Yes. Our EBR solutions enforce cryptographic dual-witness electronic signatures, automated audit trails for all data modifications, and time-stamped phase state transitions compliant with FDA 21 CFR Part 11 and EU Annex 11.'
     },
     {
-      q: 'Can Knooviq integrate with our existing DCS (DeltaV, ABB 800xA, Honeywell)?',
+      q: 'Can KNOOVIQ integrate with our existing DCS (DeltaV, ABB 800xA, Honeywell)?',
       a: 'Yes. Utilizing OPC UA and dedicated DCS connectors, we establish high-reliability bi-directional communication. SAP downloads recipe setpoints to the DCS and continuously receives phase completion acknowledgments.'
     },
     {
@@ -399,7 +399,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
                 Mastering Continuous Reaction Dynamics and Stringent Batch Integrity
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] font-normal">
-                Process manufacturing requires dynamic flexibility: raw material potencies drift, tank levels fluctuate, and CIP cycles must be rigorously verified. Knooviq transforms static recipes into adaptive in-memory execution engines that ensure high yield and paperless compliance.
+                Process manufacturing requires dynamic flexibility: raw material potencies drift, tank levels fluctuate, and CIP cycles must be rigorously verified. KNOOVIQ transforms static recipes into adaptive in-memory execution engines that ensure high yield and paperless compliance.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -664,7 +664,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
               <span>PROVEN CLIENT SUCCESS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight">
-              Process Leaders Transforming with Knooviq
+              Process Leaders Transforming with KNOOVIQ
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] max-w-2xl mx-auto font-normal">
               See how chemical and ingredient leaders eliminated manual batch records and maximized yield.
@@ -742,7 +742,7 @@ export const ProcessManufacturingIndustryPage: React.FC<ProcessManufacturingIndu
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your recipe execution, active potency compensation, EBR validation, and DCS automation with Knooviq.
+            Connect your recipe execution, active potency compensation, EBR validation, and DCS automation with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

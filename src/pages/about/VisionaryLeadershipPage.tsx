@@ -260,7 +260,7 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-5 text-sm sm:text-base text-slate-600 dark:text-slate-300 font-sans leading-relaxed max-w-2xl mx-auto"
             >
-              Knooviq’s leadership philosophy is focused on innovation, integrity, excellence, collaboration, people development, and long-term value creation.
+              KNOOVIQ’s leadership philosophy is focused on innovation, integrity, excellence, collaboration, people development, and long-term value creation.
             </motion.p>
           </div>
 
@@ -515,7 +515,7 @@ export const VisionaryLeadershipPage: React.FC<{ onOpenContact: (topic?: string)
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-3.5 text-xs sm:text-sm text-slate-300 font-sans leading-relaxed max-w-2xl mx-auto"
             >
-              Knooviq is driven by a future-focused mindset—embracing innovation, technology, collaboration, and new opportunities to create sustainable growth and meaningful impact.
+              KNOOVIQ is driven by a future-focused mindset—embracing innovation, technology, collaboration, and new opportunities to create sustainable growth and meaningful impact.
             </motion.p>
           </div>
 

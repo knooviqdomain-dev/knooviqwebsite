@@ -642,7 +642,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across telematics systems, carrier networks, and distribution yards, logistics leaders eliminate deadhead miles, automate carrier settlement, and maintain continuous shipment visibility.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across telematics systems, carrier networks, and distribution yards, logistics leaders eliminate deadhead miles, automate carrier settlement, and maintain continuous shipment visibility.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -773,7 +773,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
               Navigating the Complexity of Modern Transportation & Logistics
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Volatile carrier rates, empty return legs, and delayed milestone visibility constrain profitability. Knooviq addresses the six systemic challenges logistics leaders face.
+              Volatile carrier rates, empty return legs, and delayed milestone visibility constrain profitability. KNOOVIQ addresses the six systemic challenges logistics leaders face.
             </p>
           </motion.div>
 
@@ -1608,7 +1608,7 @@ export const TransportationLogisticsIndustryPage: React.FC<TransportationLogisti
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your fleets, freight carriers, yards, and logistics partners with Knooviq.
+            Connect your fleets, freight carriers, yards, and logistics partners with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

@@ -166,7 +166,7 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
   // Frequently Asked Questions
   const faqs = [
     {
-      q: 'How does Knooviq guarantee sub-millisecond connectivity in hybrid setups?',
+      q: 'How does KNOOVIQ guarantee sub-millisecond connectivity in hybrid setups?',
       a: 'We architect redundant private interconnects (such as AWS Direct Connect, Azure ExpressRoute, or Google Cloud Interconnect) paired with carrier-neutral colocation facilities and BGP dynamic routing. This bypasses the public internet entirely, ensuring deterministic latency and predictable throughput.'
     },
     {
@@ -182,7 +182,7 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
       a: 'Our hybrid designs incorporate multi-carrier redundancy with automated BGP fast-reroute and dual IPsec VPN tunnels as hot-standby paths. Critical edge and on-premises workloads are architected with local survivability so factory floors or local operations never stop even during WAN disruptions.'
     },
     {
-      q: 'How does Knooviq prevent unexpected cloud egress charges in hybrid environments?',
+      q: 'How does KNOOVIQ prevent unexpected cloud egress charges in hybrid environments?',
       a: 'We design intelligent data placement architectures that keep chatty, transaction-heavy database traffic local. High-volume data transfers utilize dedicated interconnect pricing (which costs up to 60-70% less than public internet egress), complemented by active FinOps telemetry and egress quotas.'
     }
   ];
@@ -237,7 +237,7 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow-sm">
               Bring private infrastructure, public cloud services, and on-premises applications together through a
-              coordinated hybrid cloud architecture. Knooviq helps enterprises establish secure connectivity,
+              coordinated hybrid cloud architecture. KNOOVIQ helps enterprises establish secure connectivity,
               intelligent workload placement, and operational consistency across complex IT environments.
             </p>
 
@@ -1146,7 +1146,7 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
               Where Hybrid Cloud Delivers Immediate Business Value
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Real-world deployment scenarios where enterprise organizations leverage Knooviq hybrid architecture
+              Real-world deployment scenarios where enterprise organizations leverage KNOOVIQ hybrid architecture
               blueprints to solve mission-critical IT challenges.
             </p>
           </div>
@@ -1336,7 +1336,7 @@ export const HybridCloudPage: React.FC<HybridCloudPageProps> = ({ onOpenContact 
                 onClick={handleDiscussRequirements}
                 className="px-4 py-2 rounded-lg bg-[#00A3E0] hover:bg-[#00B4F5] text-white font-semibold text-xs transition-colors shrink-0 cursor-pointer"
               >
-                Consult Knooviq Architects
+                Consult KNOOVIQ Architects
               </button>
             </div>
           </div>

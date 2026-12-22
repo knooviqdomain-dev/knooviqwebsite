@@ -173,7 +173,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
       title: 'Recurring Incident & Trend Analysis',
       tagline: 'Review incident histories, identify repeated symptoms, recognize patterns, and group related incidents.',
       description:
-        'Knooviq helps organizations analyze operational incident records across extended time windows. By aggregating error signatures, stack traces, and component tags, our approach identifies recurring failure modes that might otherwise be dismissed as isolated events, grouping them into prioritized problem investigations.',
+        'KNOOVIQ helps organizations analyze operational incident records across extended time windows. By aggregating error signatures, stack traces, and component tags, our approach identifies recurring failure modes that might otherwise be dismissed as isolated events, grouping them into prioritized problem investigations.',
       image: '/images/module-card-photos/enterprise-planning.webp',
       points: [
         'Historical incident telemetry analysis to detect recurring error signatures and intermittent anomalies',
@@ -523,7 +523,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations investigate recurring IT issues, identify underlying causes, document known errors, and coordinate corrective actions. Our problem management approach focuses on learning from incidents, understanding technical dependencies, and reducing the recurrence of operational disruptions through structured analysis and evidence-based improvement.
+              KNOOVIQ helps organizations investigate recurring IT issues, identify underlying causes, document known errors, and coordinate corrective actions. Our problem management approach focuses on learning from incidents, understanding technical dependencies, and reducing the recurrence of operational disruptions through structured analysis and evidence-based improvement.
             </p>
 
           </div>
@@ -726,7 +726,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
               A Structured Approach to Root-Cause Resolution
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations turn incident history and technical evidence into actionable findings, documented knowledge, and coordinated corrective actions.
+              KNOOVIQ helps organizations turn incident history and technical evidence into actionable findings, documented knowledge, and coordinated corrective actions.
             </p>
           </div>
 
@@ -1424,7 +1424,7 @@ export const ProblemManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 Turn Repeated Issues into Lasting Improvements.
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Build a disciplined approach to root-cause analysis, technical knowledge, and corrective action with Knooviq.
+                Build a disciplined approach to root-cause analysis, technical knowledge, and corrective action with KNOOVIQ.
               </p>
             </div>
 

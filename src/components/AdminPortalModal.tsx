@@ -111,7 +111,7 @@ export const AdminPortalModal: React.FC<AdminPortalModalProps> = ({ isOpen, onCl
             </div>
             <div>
               <h3 className="font-display text-base font-bold text-white flex items-center gap-2">
-                Knooviq Security & Admin Console
+                KNOOVIQ Security & Admin Console
                 <span className="rounded bg-sky-500/15 px-2 py-0.5 text-[10px] font-mono text-cyan-300 border border-sky-400/30">
                   RLS Protected
                 </span>

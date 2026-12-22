@@ -133,7 +133,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       title: 'Data Discovery & Classification',
       tagline: 'Automate content inspection, map sensitive repositories, and enforce structured sensitivity labels.',
       description:
-        'Effective data protection starts with knowing exactly what information you hold. Knooviq deploys automated discovery tools to scan structured databases, cloud object stores, document repositories, and file servers. We establish granular classification schemes—categorizing assets by business value, regulatory scope, and confidentiality—so that security safeguards are applied proportionally.',
+        'Effective data protection starts with knowing exactly what information you hold. KNOOVIQ deploys automated discovery tools to scan structured databases, cloud object stores, document repositories, and file servers. We establish granular classification schemes—categorizing assets by business value, regulatory scope, and confidentiality—so that security safeguards are applied proportionally.',
       image: '/images/module-photos/executive-table.webp',
       points: [
         'Automated discovery across structured SQL/NoSQL databases, cloud S3/blob storage, and file shares',
@@ -193,7 +193,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
       title: 'Privacy & Regulatory Data Handling',
       tagline: 'Align data management with global privacy standards, data minimization, and statutory obligations.',
       description:
-        'Regulatory frameworks such as the EU GDPR and India\'s Digital Personal Data Protection (DPDP) Act 2023 require disciplined personal data stewardship. Knooviq helps organizations embed privacy-by-design principles: documenting lawful business purposes, maintaining consent registers, establishing data minimization gates, and fulfilling Data Subject Access Requests (DSAR).',
+        'Regulatory frameworks such as the EU GDPR and India\'s Digital Personal Data Protection (DPDP) Act 2023 require disciplined personal data stewardship. KNOOVIQ helps organizations embed privacy-by-design principles: documenting lawful business purposes, maintaining consent registers, establishing data minimization gates, and fulfilling Data Subject Access Requests (DSAR).',
       image: '/images/module-card-photos/tooling-workshop.webp',
       points: [
         'Personal data mapping documenting legal bases, cross-border flows, and processing purposes',
@@ -661,7 +661,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow">
-              Knooviq helps organizations protect sensitive information throughout its lifecycle, from creation and collection to storage, sharing, archival, and secure disposal. Our approach combines data discovery, classification, access controls, encryption strategies, data loss prevention, privacy considerations, and governance practices to help businesses manage information responsibly across their technology environments.
+              KNOOVIQ helps organizations protect sensitive information throughout its lifecycle, from creation and collection to storage, sharing, archival, and secure disposal. Our approach combines data discovery, classification, access controls, encryption strategies, data loss prevention, privacy considerations, and governance practices to help businesses manage information responsibly across their technology environments.
             </p>
 
 
@@ -881,7 +881,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
               Build Protection Around the Information That Matters.
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations establish practical data protection controls aligned with information sensitivity, business use, technology architecture, and applicable governance requirements.
+              KNOOVIQ helps organizations establish practical data protection controls aligned with information sensitivity, business use, technology architecture, and applicable governance requirements.
             </p>
           </div>
 
@@ -1090,7 +1090,7 @@ export const DataProtectionPage: React.FC<ChildPageProps> = ({ onOpenContact }) 
               One Data Protection Strategy Across Connected Systems.
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Modern enterprises operate across hybrid environments, multi-cloud storage, collaboration suites, and remote endpoints. Knooviq harmonizes information safeguards across every tier.
+              Modern enterprises operate across hybrid environments, multi-cloud storage, collaboration suites, and remote endpoints. KNOOVIQ harmonizes information safeguards across every tier.
             </p>
           </div>
 

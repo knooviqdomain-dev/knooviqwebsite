@@ -846,7 +846,7 @@ export const CloudOperationsPage: React.FC<ChildPageProps> = ({ onOpenContact })
       {/* FINAL CONSULTATION CTA */}
       <CloudConsultationCTA
         heading="Modernize Your Enterprise on Resilient Cloud Infrastructure"
-        description="Collaborate with Knooviq certified cloud architects to design high-availability landing zones, optimize compute FinOps, and establish 24/7 Site Reliability Engineering."
+        description="Collaborate with KNOOVIQ certified cloud architects to design high-availability landing zones, optimize compute FinOps, and establish 24/7 Site Reliability Engineering."
         primaryBtnText="Consult a Cloud Architect"
         secondaryBtnText="Schedule Advisory Call"
         serviceTopic="Cloud & Operations Consulting"

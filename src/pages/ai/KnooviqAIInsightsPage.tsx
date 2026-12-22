@@ -246,7 +246,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
               {/* Strategic Pill Tag */}
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-100/80 dark:bg-cyan-950/80 border border-cyan-300 dark:border-cyan-400/40 text-[#0077B6] dark:text-cyan-300 text-xs font-bold tracking-wide shadow-sm">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#00A3E0] animate-ping" />
-                <span className="font-bold text-slate-900 dark:text-white">Knooviq AI Insights</span>
+                <span className="font-bold text-slate-900 dark:text-white">KNOOVIQ AI Insights</span>
                 <span className="text-slate-400 dark:text-slate-500">|</span>
                 <span className="text-[#0077B6] dark:text-cyan-300 font-semibold">Enterprise Discovery & Context</span>
               </div>
@@ -261,7 +261,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
 
               {/* Subheading */}
               <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl font-normal">
-                Knooviq AI Insights helps teams explore business information through natural language, connect knowledge
+                KNOOVIQ AI Insights helps teams explore business information through natural language, connect knowledge
                 across systems, and uncover the context behind important questions.
               </p>
 
@@ -400,7 +400,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
               </span>
             </h2>
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed font-normal">
-              Knooviq connects the context behind your information so teams can focus on what matters.
+              KNOOVIQ connects the context behind your information so teams can focus on what matters.
             </p>
           </div>
 
@@ -487,7 +487,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
                   <Cpu className="w-7 h-7 animate-spin-slow" />
                 </div>
                 <span className="text-xs font-bold text-cyan-300 uppercase tracking-wider">
-                  Knooviq Engine
+                  KNOOVIQ Engine
                 </span>
                 <span className="text-xs text-slate-300 mt-1 font-medium">Semantic Graph</span>
               </div>
@@ -631,7 +631,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-200 dark:border-white/15 pb-3">
                       <span className="text-xs font-extrabold uppercase tracking-wider text-[#0077B6] dark:text-cyan-300 flex items-center gap-1.5">
                         <Cpu className="w-4 h-4 text-[#00A3E0]" />
-                        Knooviq AI Insight Synthesis
+                        KNOOVIQ AI Insight Synthesis
                       </span>
                       <span className="text-xs text-slate-700 dark:text-slate-300 font-bold bg-white dark:bg-white/10 px-2.5 py-0.5 rounded-full border border-slate-300 dark:border-white/10">
                         Multi-System Harmonization
@@ -764,13 +764,13 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
           <div className="p-8 sm:p-10 rounded-3xl bg-slate-900 text-white border-2 border-slate-700 dark:border-cyan-500/40 shadow-2xl relative">
             <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
               <span className="text-xs font-bold uppercase tracking-wider text-cyan-300 bg-cyan-950/80 px-3 py-1 rounded-full border border-cyan-400/40 inline-block">
-                Many Sources &rarr; Knooviq AI Insights &rarr; One Connected Understanding
+                Many Sources &rarr; KNOOVIQ AI Insights &rarr; One Connected Understanding
               </span>
               <h3 className="text-2xl sm:text-3xl font-bold text-white">
                 Unified Context Network
               </h3>
               <p className="text-sm text-slate-200 font-normal">
-                Select an enterprise domain to explore how Knooviq AI synthesizes real-time context.
+                Select an enterprise domain to explore how KNOOVIQ AI synthesizes real-time context.
               </p>
             </div>
 
@@ -880,7 +880,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight font-display">
               Before vs After{' '}
               <span className="bg-gradient-to-r from-[#0077B6] to-[#00A3E0] bg-clip-text text-transparent">
-                Knooviq AI Insights
+                KNOOVIQ AI Insights
               </span>
             </h2>
 
@@ -982,7 +982,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pb-3 border-b border-slate-200 dark:border-white/10">
                   <span className="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-cyan-100/90 dark:bg-cyan-950 text-[#0077B6] dark:text-cyan-300 border border-cyan-300 dark:border-cyan-400/50">
-                    After • With Knooviq AI Insights
+                    After • With KNOOVIQ AI Insights
                   </span>
                   <span className="text-[11px] font-semibold text-[#00A3E0] dark:text-cyan-400">
                     Contextual Fabric
@@ -1062,14 +1062,14 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
           </h2>
 
           <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl mx-auto font-normal">
-            Knooviq AI Insights helps teams move beyond searching for information, giving them the context
+            KNOOVIQ AI Insights helps teams move beyond searching for information, giving them the context
             and clarity they need to understand what matters.
           </p>
 
           {/* Final CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button
-              onClick={() => onOpenContact ? onOpenContact('Knooviq AI Insights Consultation') : null}
+              onClick={() => onOpenContact ? onOpenContact('KNOOVIQ AI Insights Consultation') : null}
               className="px-8 py-4 rounded-xl bg-[#0077B6] hover:bg-[#006296] text-white font-bold text-sm shadow-lg hover:shadow-cyan-500/25 transition-all flex items-center gap-2 group cursor-pointer hover:scale-102"
             >
               <span>Book a Demo</span>
@@ -1080,7 +1080,7 @@ export const KnooviqAIInsightsPage: React.FC<KnooviqAIInsightsPageProps> = ({ on
               to="/products/knooviq-ai-consultant"
               className="px-6 py-4 rounded-xl bg-white dark:bg-white/10 hover:bg-slate-100 dark:hover:bg-white/15 border-2 border-slate-300 dark:border-cyan-400/40 text-slate-900 dark:text-white text-sm font-bold transition-all flex items-center gap-2 shadow-sm"
             >
-              <span>Discover Knooviq AI</span>
+              <span>Discover KNOOVIQ AI</span>
               <ChevronRight className="w-4 h-4 text-[#00A3E0]" />
             </Link>
           </div>

@@ -213,7 +213,7 @@ export const AutomationManagerPage: React.FC<AutomationManagerPageProps> = ({ on
               {/* Strategic Suite Pill Tag */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/40 border-2 border-blue-200 dark:border-blue-800/80 text-xs text-blue-700 dark:text-blue-300 font-semibold shadow-xs">
                 <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-                <span className="font-semibold text-slate-900 dark:text-white font-sans">Knooviq Automation Suite</span>
+                <span className="font-semibold text-slate-900 dark:text-white font-sans">KNOOVIQ Automation Suite</span>
                 <span className="text-slate-300 dark:text-slate-600">|</span>
                 <span className="text-blue-600 dark:text-blue-400 font-semibold font-sans">Automation Manager</span>
               </div>

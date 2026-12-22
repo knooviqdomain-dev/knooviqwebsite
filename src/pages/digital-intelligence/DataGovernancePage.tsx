@@ -601,7 +601,7 @@ export const DataGovernancePage: React.FC<DataGovernancePageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq shifts data governance from static documentation into executable architecture. We automate metadata ingestion, trace end-to-end column lineage across distributed lakehouses, and programmatically intercept breaking schema drift before data reaches downstream analytics and machine learning applications.
+                KNOOVIQ shifts data governance from static documentation into executable architecture. We automate metadata ingestion, trace end-to-end column lineage across distributed lakehouses, and programmatically intercept breaking schema drift before data reaches downstream analytics and machine learning applications.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

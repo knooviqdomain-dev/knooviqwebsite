@@ -501,7 +501,7 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow-sm">
               Help enterprises build, modernize, and operate secure cloud environments with Microsoft Azure.
-              Knooviq supports cloud strategy, application modernization, infrastructure migration,
+              KNOOVIQ supports cloud strategy, application modernization, infrastructure migration,
               identity management, enterprise integration, and data-driven solutions aligned with business and
               technical requirements.
             </p>
@@ -1520,7 +1520,7 @@ export const AzureCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
 
           <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 max-w-2xl mx-auto leading-[1.6] font-normal">
             Whether you are planning your first Azure migration, modernizing applications, integrating Microsoft technologies,
-            or strengthening cloud governance, Knooviq can help you define a practical technical roadmap.
+            or strengthening cloud governance, KNOOVIQ can help you define a practical technical roadmap.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4">

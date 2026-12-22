@@ -665,7 +665,7 @@ export const AiAssistantsPracticePage: React.FC<AiAssistantsPracticePageProps> =
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers purpose-built enterprise assistants that bridge natural language queries with live enterprise records across SAP ERP, CRM, and corporate knowledge bases.
+                KNOOVIQ engineers purpose-built enterprise assistants that bridge natural language queries with live enterprise records across SAP ERP, CRM, and corporate knowledge bases.
               </p>
 
               <div className="space-y-2.5 pt-1">

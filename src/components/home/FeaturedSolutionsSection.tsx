@@ -10,7 +10,7 @@ export const FeaturedSolutionsSection: React.FC<{ onOpenContact?: (service?: str
           Ready to transform your enterprise?
         </h2>
         <p className="mt-3 text-sm text-[#d3ddf2] sm:text-base">
-          Turn complex business challenges into intelligent, scalable digital solutions with Knooviq.
+          Turn complex business challenges into intelligent, scalable digital solutions with KNOOVIQ.
         </p>
         <button
           type="button"

@@ -567,7 +567,7 @@ export const ArtificialIntelligencePage: React.FC<ArtificialIntelligencePageProp
               </div>
 
               <p className="text-slate-600 text-sm leading-relaxed">
-                Knooviq engineers bespoke enterprise intelligence architectures on top of SAP S/4HANA Clean Core, cloud vector fabrics, and distributed multi-agent systems. By grounding models in authoritative business context, enterprise leaders achieve accelerated decision throughput, touchless workflows, and sustained compliance.
+                KNOOVIQ engineers bespoke enterprise intelligence architectures on top of SAP S/4HANA Clean Core, cloud vector fabrics, and distributed multi-agent systems. By grounding models in authoritative business context, enterprise leaders achieve accelerated decision throughput, touchless workflows, and sustained compliance.
               </p>
 
               {/* 3 Executive Strategic Pillars */}

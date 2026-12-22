@@ -224,7 +224,7 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
       icon: Users,
       lead: 'In S/4HANA, legacy customer (KNA1) and vendor (LFA1) tables are superseded by the unified Business Partner (BP / BUT000) data model.',
       problem: 'Missing tax numbers, overlapping numbering ranges, duplicate addresses, and unlinked bank accounts abort the conversion engine during the database commit phase.',
-      solution: 'Knooviq CVI Automation Engine executes pre-conversion cleansing in ECC. We auto-resolve numbering collisions, populate missing mandatory fields, and verify 100% synchronization into BUT000 before SUM DMO is initiated.',
+      solution: 'KNOOVIQ CVI Automation Engine executes pre-conversion cleansing in ECC. We auto-resolve numbering collisions, populate missing mandatory fields, and verify 100% synchronization into BUT000 before SUM DMO is initiated.',
       kpis: [
         { label: 'BP Sync Accuracy', value: '100% Verified' },
         { label: 'Collision Resolution', value: 'Automated' },
@@ -390,11 +390,11 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
     },
     {
       q: 'What happens to our custom Z-programs and user exits during System Conversion?',
-      a: 'Your custom code remains in the system. However, code that interacts with simplified SAP tables (such as BSEG, KONV, or obsolete status tables) must be adapted. Using the SAP Custom Code Migration App and ABAP Test Cockpit (ATC), Knooviq automatedly remediates 85%+ of syntax errors using Quick Fixes, ensuring full compatibility with SAP HANA and S/4HANA Clean Core guidelines.'
+      a: 'Your custom code remains in the system. However, code that interacts with simplified SAP tables (such as BSEG, KONV, or obsolete status tables) must be adapted. Using the SAP Custom Code Migration App and ABAP Test Cockpit (ATC), KNOOVIQ automatedly remediates 85%+ of syntax errors using Quick Fixes, ensuring full compatibility with SAP HANA and S/4HANA Clean Core guidelines.'
     },
     {
       q: 'Why is Customer Vendor Integration (CVI) mandatory before System Conversion?',
-      a: 'SAP S/4HANA uses the Business Partner (BP) data model as the single leading entity for all customers and vendors. SUM will fail to convert the database if Customer (KNA1) and Vendor (LFA1) records are not harmonized into Business Partners in ECC first. Knooviq automates this CVI synchronization process completely prior to the conversion cutover.'
+      a: 'SAP S/4HANA uses the Business Partner (BP) data model as the single leading entity for all customers and vendors. SUM will fail to convert the database if Customer (KNA1) and Vendor (LFA1) records are not harmonized into Business Partners in ECC first. KNOOVIQ automates this CVI synchronization process completely prior to the conversion cutover.'
     },
     {
       q: 'What safeguards prevent operational failure during the cutover weekend?',
@@ -802,7 +802,7 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
                     <div className="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
                       <div className="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold uppercase tracking-wider font-mono flex items-center gap-1">
                         <CheckCircle2 className="w-3.5 h-3.5" />
-                        <span>Knooviq Solution:</span>
+                        <span>KNOOVIQ Solution:</span>
                       </div>
                       <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
                         {pillar.solution}
@@ -1098,7 +1098,7 @@ export const SystemConversionPage: React.FC<SystemConversionPageProps> = ({ onOp
                 Ready to Evaluate Your SAP ECC System Conversion?
               </h3>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Connect with Knooviq&apos;s senior SAP conversion architects for a complimentary <strong>SAP Readiness Check 2.0 evaluation</strong> and custom cutover simulation roadmap.
+                Connect with KNOOVIQ&apos;s senior SAP conversion architects for a complimentary <strong>SAP Readiness Check 2.0 evaluation</strong> and custom cutover simulation roadmap.
               </p>
             </div>
 

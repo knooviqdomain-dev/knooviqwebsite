@@ -131,7 +131,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
       title: 'Incident Intake & Triage',
       tagline: 'Systematic report intake, initial validation, categorization, and appropriate routing.',
       description:
-        'Knooviq helps organizations establish rapid, dependable intake channels that capture disruption signals from monitoring tools, support tickets, and service desk notifications. We categorize reports according to business urgency and potential operational reach, validating raw signals to filter false alarms and route genuine disruptions directly to qualified responders.',
+        'KNOOVIQ helps organizations establish rapid, dependable intake channels that capture disruption signals from monitoring tools, support tickets, and service desk notifications. We categorize reports according to business urgency and potential operational reach, validating raw signals to filter false alarms and route genuine disruptions directly to qualified responders.',
       image: '/images/module-photos/system-alert-check.webp',
       points: [
         'Multi-source ingestion aggregating telemetry alerts, user reports, and system exceptions',
@@ -484,7 +484,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations coordinate incident response through structured triage, impact assessment, clear ownership, technical collaboration, and service restoration procedures. Our approach helps teams understand the scope of disruptions, communicate effectively, coordinate corrective actions, and capture operational lessons to strengthen future response readiness.
+              KNOOVIQ helps organizations coordinate incident response through structured triage, impact assessment, clear ownership, technical collaboration, and service restoration procedures. Our approach helps teams understand the scope of disruptions, communicate effectively, coordinate corrective actions, and capture operational lessons to strengthen future response readiness.
             </p>
 
           </div>
@@ -608,7 +608,7 @@ export const IncidentManagementPage: React.FC<ChildPageProps> = ({ onOpenContact
               Coordinated Response from Detection to Restoration
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations establish a clear incident-handling process that brings together technical investigation, service ownership, stakeholder communication, and restoration activities.
+              KNOOVIQ helps organizations establish a clear incident-handling process that brings together technical investigation, service ownership, stakeholder communication, and restoration activities.
             </p>
           </div>
 

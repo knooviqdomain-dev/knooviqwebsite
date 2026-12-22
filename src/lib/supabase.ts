@@ -249,7 +249,7 @@ const INITIAL_ADMIN_PROFILES: AdminProfile[] = [
   {
     id: 'adm-01',
     email: 'admin@knooviq.com',
-    full_name: 'Knooviq Administrator',
+    full_name: 'KNOOVIQ Administrator',
     role: 'super_admin',
     is_active: true,
     created_at: new Date(Date.now() - 86400000 * 30).toISOString(),
@@ -257,7 +257,7 @@ const INITIAL_ADMIN_PROFILES: AdminProfile[] = [
   {
     id: 'adm-02',
     email: 'operations@knooviq.com',
-    full_name: 'Knooviq Operations Admin',
+    full_name: 'KNOOVIQ Operations Admin',
     role: 'admin',
     is_active: true,
     created_at: new Date(Date.now() - 86400000 * 20).toISOString(),
@@ -265,7 +265,7 @@ const INITIAL_ADMIN_PROFILES: AdminProfile[] = [
   {
     id: 'adm-03',
     email: 'editor@knooviq.com',
-    full_name: 'Knooviq Content & Review Editor',
+    full_name: 'KNOOVIQ Content & Review Editor',
     role: 'editor',
     is_active: true,
     created_at: new Date(Date.now() - 86400000 * 10).toISOString(),

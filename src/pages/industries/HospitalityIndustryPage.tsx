@@ -646,7 +646,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated hospitality platform on SAP S/4HANA Clean Core. By bridging data across property management systems, POS terminals, and distribution networks, hotel leaders gain continuous visibility, automated night audit clearing, and responsive guest operations.
+                KNOOVIQ engineers an integrated hospitality platform on SAP S/4HANA Clean Core. By bridging data across property management systems, POS terminals, and distribution networks, hotel leaders gain continuous visibility, automated night audit clearing, and responsive guest operations.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -777,7 +777,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
               Navigating the Complexity of Modern Hospitality
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed property installations and siloed PMS databases constrain guest satisfaction. Knooviq addresses the six systemic challenges hotel and resort operators face.
+              Disjointed property installations and siloed PMS databases constrain guest satisfaction. KNOOVIQ addresses the six systemic challenges hotel and resort operators face.
             </p>
           </motion.div>
 
@@ -1614,7 +1614,7 @@ export const HospitalityIndustryPage: React.FC<HospitalityIndustryPageProps> = (
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your property reservations, guest folios, culinary procurement, and central general ledger with Knooviq.
+            Connect your property reservations, guest folios, culinary procurement, and central general ledger with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

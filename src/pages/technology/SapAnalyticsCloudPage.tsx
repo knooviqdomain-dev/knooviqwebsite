@@ -540,7 +540,7 @@ export const SapAnalyticsCloudPage: React.FC<TechnologyPageProps> = ({ onOpenCon
               Pre-Configured Analytical Business Blueprints
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2">
-              Accelerate time-to-value with Knooviq's verified SAC content blueprints tailored to industry-specific regulatory KPIs and financial reporting standards.
+              Accelerate time-to-value with KNOOVIQ's verified SAC content blueprints tailored to industry-specific regulatory KPIs and financial reporting standards.
             </p>
           </div>
 

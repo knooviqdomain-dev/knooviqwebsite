@@ -617,7 +617,7 @@ export const DataPlatformsPage: React.FC<DataPlatformsPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers high-performance, cost-governed enterprise data platforms that seamlessly bridge operational SAP cores with multi-cloud analytics ecosystems. We unify Apache Iceberg, Delta Lake, SAP Datasphere, and hyperscaler lakehouses into an interoperable, sovereign data foundation with automated FinOps cost controls.
+                KNOOVIQ engineers high-performance, cost-governed enterprise data platforms that seamlessly bridge operational SAP cores with multi-cloud analytics ecosystems. We unify Apache Iceberg, Delta Lake, SAP Datasphere, and hyperscaler lakehouses into an interoperable, sovereign data foundation with automated FinOps cost controls.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

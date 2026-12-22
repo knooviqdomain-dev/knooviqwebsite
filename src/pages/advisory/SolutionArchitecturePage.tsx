@@ -255,7 +255,7 @@ export const SolutionArchitecturePage: React.FC<SolutionArchitecturePageProps> =
             </p>
 
             <p className="text-base sm:text-lg text-slate-200 font-normal leading-relaxed max-w-2xl">
-              Translate complex business strategies into robust, modular, and future-proof enterprise architectures. Knooviq designs decoupled SAP solution blueprints uniting cloud ERP cores, real-time integration meshes, intelligent data fabrics, and multi-cloud platforms.
+              Translate complex business strategies into robust, modular, and future-proof enterprise architectures. KNOOVIQ designs decoupled SAP solution blueprints uniting cloud ERP cores, real-time integration meshes, intelligent data fabrics, and multi-cloud platforms.
             </p>
 
             {/* Mobile-Only Showcase Card (Hidden on Desktop, Visible on Phone/Tablet) */}

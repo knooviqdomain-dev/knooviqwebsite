@@ -639,7 +639,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across surface-mount equipment, optical inspection systems, and component warehouses, electronics leaders gain zero-defect assurance and continuous first-pass yield.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By bridging data across surface-mount equipment, optical inspection systems, and component warehouses, electronics leaders gain zero-defect assurance and continuous first-pass yield.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -770,7 +770,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
               Navigating the Complexity of Advanced Electronics Manufacturing
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              High-speed component placement and harsh reflow environments introduce microscopic risks. Knooviq addresses the six systemic challenges electronics manufacturers face.
+              High-speed component placement and harsh reflow environments introduce microscopic risks. KNOOVIQ addresses the six systemic challenges electronics manufacturers face.
             </p>
           </motion.div>
 
@@ -1605,7 +1605,7 @@ export const ElectronicsIndustryPage: React.FC<ElectronicsIndustryPageProps> = (
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your SMT lines, component supply chain, and quality systems with Knooviq.
+            Connect your SMT lines, component supply chain, and quality systems with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

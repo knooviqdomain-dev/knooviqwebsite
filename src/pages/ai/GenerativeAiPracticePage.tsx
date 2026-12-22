@@ -746,7 +746,7 @@ export const GenerativeAiPracticePage: React.FC<GenerativeAiPracticePageProps> =
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq constructs production-grade Retrieval-Augmented Generation (RAG) fabrics integrated directly into SAP BTP and cloud lakehouses. We eliminate hallucination risk and secure your intellectual property while giving teams instant access to verified corporate knowledge.
+                KNOOVIQ constructs production-grade Retrieval-Augmented Generation (RAG) fabrics integrated directly into SAP BTP and cloud lakehouses. We eliminate hallucination risk and secure your intellectual property while giving teams instant access to verified corporate knowledge.
               </p>
               <div className="space-y-2.5 pt-1">
                 <div className="p-4 rounded-2xl border-2 border-slate-200/90 bg-white shadow-xs hover:border-[#0070C0] hover:shadow-md transition-all flex items-start gap-4">

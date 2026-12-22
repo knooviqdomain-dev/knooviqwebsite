@@ -195,7 +195,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
               </h2>
 
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-                Data migration is the critical bridge in any SAP implementation. Bad legacy data ruins even the most sophisticated S/4HANA deployment. Knooviq provides end-to-end extraction, cleansing, transformation, loading, and reconciliation services for all master data objects and open transactional documents.
+                Data migration is the critical bridge in any SAP implementation. Bad legacy data ruins even the most sophisticated S/4HANA deployment. KNOOVIQ provides end-to-end extraction, cleansing, transformation, loading, and reconciliation services for all master data objects and open transactional documents.
               </p>
 
               <div className="space-y-4 pt-2">
@@ -266,7 +266,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
               Critical Data Migration Roadblocks
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-              Data migration is responsible for over 40% of ERP go-live delays. Knooviq addresses these critical vulnerabilities upfront.
+              Data migration is responsible for over 40% of ERP go-live delays. KNOOVIQ addresses these critical vulnerabilities upfront.
             </p>
           </div>
 
@@ -337,7 +337,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
               <span>DATA MIGRATION SUITE</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#0A1931] dark:text-white">
-              Knooviq Data Migration Capabilities
+              KNOOVIQ Data Migration Capabilities
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
               Industrialized ETL pipelines, pre-built SAP S/4HANA migration templates, and automated reconciliation cockpits.
@@ -609,7 +609,7 @@ export const DataMigrationPage: React.FC<DataMigrationPageProps> = ({ onOpenCont
                   Start Your SAP Migration Journey
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-                  Connect with Knooviq’s certified SAP data migration architects for a comprehensive legacy data quality audit, CVI mapping assessment, and Migration Cockpit scoping.
+                  Connect with KNOOVIQ’s certified SAP data migration architects for a comprehensive legacy data quality audit, CVI mapping assessment, and Migration Cockpit scoping.
                 </p>
               </div>
 

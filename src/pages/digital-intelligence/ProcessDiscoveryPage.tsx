@@ -664,7 +664,7 @@ export const ProcessDiscoveryPage: React.FC<ProcessDiscoveryPageProps> = ({
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq transforms transactional ERP change logs (`CDHDR`, `VBAK`, `EKKO`, `BKPF`) into living digital process twins. We replace guesswork with empirical fact, isolating exact points where cycle time stalls and compliance drifts.
+                KNOOVIQ transforms transactional ERP change logs (`CDHDR`, `VBAK`, `EKKO`, `BKPF`) into living digital process twins. We replace guesswork with empirical fact, isolating exact points where cycle time stalls and compliance drifts.
               </p>
 
               <div className="space-y-2.5 pt-1">

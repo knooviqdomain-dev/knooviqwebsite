@@ -469,7 +469,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
       a: 'We configure SAP Revenue Accounting and Reporting (RAR) integrated with electronic toll collection (ETC/Fastag/RFID) streams. Toll revenues are automatically reconciled against actual traffic volume logs, statutory concession agreements, and debt-service reserve account (DSRA) waterfalls, outputting compliant daily settlement statements.'
     },
     {
-      q: 'Can Knooviq integrate geospatial GIS data (ArcGIS, QGIS) into SAP S/4HANA?',
+      q: 'Can KNOOVIQ integrate geospatial GIS data (ArcGIS, QGIS) into SAP S/4HANA?',
       a: 'Yes. We utilize SAP Geographical Enablement Framework (GEF) to map linear and polygon assets between enterprise GIS databases and SAP S/4HANA. Field engineers can view asset health, maintenance histories, and work orders directly on an interactive GIS map layer from their mobile devices.'
     },
     {
@@ -644,7 +644,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                National infrastructure programs face acute fiscal risks when linear corridors (highways, tunnels, rail networks) lack dynamic chainage maintenance tracking and public-private partnership (PPP) concession ledgers suffer from reconciliation lag. Knooviq delivers an integrated digital core uniting geospatial GIS data, structural health sensors, and sovereign capital governance.
+                National infrastructure programs face acute fiscal risks when linear corridors (highways, tunnels, rail networks) lack dynamic chainage maintenance tracking and public-private partnership (PPP) concession ledgers suffer from reconciliation lag. KNOOVIQ delivers an integrated digital core uniting geospatial GIS data, structural health sensors, and sovereign capital governance.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -1210,7 +1210,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               <span>MODULAR SOLUTIONS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Knooviq Infrastructure Solution Suites
+              KNOOVIQ Infrastructure Solution Suites
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               Targeted capability packages designed to modernize national infrastructure networks without disrupting operational traffic.
@@ -1303,10 +1303,10 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               <span>ENTERPRISE STANDARDIZATION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Legacy Infrastructure Silos vs Knooviq Clean Core
+              Legacy Infrastructure Silos vs KNOOVIQ Clean Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Compare traditional public works administrative bottlenecks against Knooviq&apos;s real-time SAP S/4HANA Clean Core architecture.
+              Compare traditional public works administrative bottlenecks against KNOOVIQ&apos;s real-time SAP S/4HANA Clean Core architecture.
             </p>
           </div>
 
@@ -1323,7 +1323,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     SAP LAM dynamic chainage offsets and GIS visual layers.
@@ -1363,7 +1363,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Real-time ETC tolling gateway integration and automated split.
@@ -1403,7 +1403,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     SAP Funds Management with strict multi-tranche controls.
@@ -1443,7 +1443,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Digital cadastral portal tying clearances to WBS milestones.
@@ -1483,7 +1483,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Continuous IoT strain gauge and vibration data streaming.
@@ -1521,7 +1521,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
                 <tr className="bg-slate-900 text-white font-mono text-[11px] uppercase tracking-wider">
                   <th className="p-4 sm:p-5">Infrastructure Dimension</th>
                   <th className="p-4 sm:p-5 text-rose-300">Legacy / Fragmented Approach</th>
-                  <th className="p-4 sm:p-5 text-cyan-300">Knooviq S/4HANA Clean Core</th>
+                  <th className="p-4 sm:p-5 text-cyan-300">KNOOVIQ S/4HANA Clean Core</th>
                   <th className="p-4 sm:p-5 text-emerald-300">Measurable Value Impact</th>
                 </tr>
               </thead>
@@ -1867,7 +1867,7 @@ export const InfrastructureIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Synchronize your linear assets, concessionaire revenue ledgers, and sovereign grants with Knooviq.
+            Synchronize your linear assets, concessionaire revenue ledgers, and sovereign grants with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

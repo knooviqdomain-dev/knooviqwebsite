@@ -462,15 +462,15 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
     },
     {
       q: 'Will running readiness discovery tools impact our active production systems?',
-      a: 'No. Knooviq utilizes lightweight, agentless discovery protocols that query standard management APIs (WMI, SSH, SNMP, vCenter APIs) with minimal network and compute overhead (under 0.5% CPU utilization). There is zero system disruption or production downtime.'
+      a: 'No. KNOOVIQ utilizes lightweight, agentless discovery protocols that query standard management APIs (WMI, SSH, SNMP, vCenter APIs) with minimal network and compute overhead (under 0.5% CPU utilization). There is zero system disruption or production downtime.'
     },
     {
-      q: 'How does Knooviq handle legacy monolithic applications and proprietary databases?',
+      q: 'How does KNOOVIQ handle legacy monolithic applications and proprietary databases?',
       a: 'We evaluate each legacy workload against our 7 R’s decision framework. If an application is too coupled or reliant on legacy OS runtimes, we determine whether a low-friction Replatform, containerized wrapper, or Retain strategy makes the most technical and economic sense, rather than forcing an expensive, risky rewrite.'
     },
     {
       q: 'Is the readiness assessment neutral across AWS, Microsoft Azure, and Google Cloud?',
-      a: 'Yes. Knooviq provides independent, hyperscaler-agnostic consulting. Our recommendations are driven strictly by your technical workloads, compliance mandates, latency demands, existing enterprise licensing (e.g., Microsoft Enterprise Agreements, SAP contracts), and total cost of ownership (TCO).'
+      a: 'Yes. KNOOVIQ provides independent, hyperscaler-agnostic consulting. Our recommendations are driven strictly by your technical workloads, compliance mandates, latency demands, existing enterprise licensing (e.g., Microsoft Enterprise Agreements, SAP contracts), and total cost of ownership (TCO).'
     },
     {
       q: 'What is the immediate next step after completing the Cloud Readiness Assessment?',
@@ -482,7 +482,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
     <div className="relative w-full max-w-full overflow-x-clip min-h-screen bg-white dark:bg-[#070E1C] text-slate-900 dark:text-slate-100 transition-colors duration-300 cloud-sora-scope">
       
       {/* =========================================================================
-          SECTION 2: HERO SECTION (Cinematic Architectural Hero - Unified Knooviq Suite Format)
+          SECTION 2: HERO SECTION (Cinematic Architectural Hero - Unified KNOOVIQ Suite Format)
          ========================================================================= */}
       <section className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[660px] flex items-center pt-28 sm:pt-32 lg:pt-36 pb-16 sm:pb-20 overflow-hidden bg-black text-white">
         
@@ -526,7 +526,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
             </div>
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl pt-1">
-              Knooviq systematically evaluates existing enterprise IT infrastructure, applications, data stores, security perimeters, operating workflows, and organizational skills before cloud adoption. We uncover hidden technical debt, quantify migration risks, and design a validated roadmap to ensure seamless, predictable modernization with zero core business disruption.
+              KNOOVIQ systematically evaluates existing enterprise IT infrastructure, applications, data stores, security perimeters, operating workflows, and organizational skills before cloud adoption. We uncover hidden technical debt, quantify migration risks, and design a validated roadmap to ensure seamless, predictable modernization with zero core business disruption.
             </p>
 
             {/* Badges */}
@@ -614,7 +614,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
               Build a Strong Foundation for Your Cloud Journey
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-800 dark:text-slate-200 leading-[1.6] font-normal">
-              Moving workloads to the cloud without an objective readiness assessment leads to unexpected cost blowouts, stalled migration waves, compliance violations, and post-cutover performance degradation. Knooviq establishes certainty before a single server is migrated.
+              Moving workloads to the cloud without an objective readiness assessment leads to unexpected cost blowouts, stalled migration waves, compliance violations, and post-cutover performance degradation. KNOOVIQ establishes certainty before a single server is migrated.
             </p>
           </div>
 
@@ -708,7 +708,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
                 Cloud Readiness Assessment Areas
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-800 dark:text-slate-200 leading-[1.6] font-normal">
-                Knooviq examines your enterprise landscape across six interdependent dimensions. Our structured framework evaluates technical feasibility, operational maturity, and governance readiness to form a complete architectural picture.
+                KNOOVIQ examines your enterprise landscape across six interdependent dimensions. Our structured framework evaluates technical feasibility, operational maturity, and governance readiness to form a complete architectural picture.
               </p>
             </div>
           </div>
@@ -882,7 +882,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
               A Structured Path to Cloud Confidence
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-800 dark:text-slate-200 leading-[1.6] font-normal">
-              Knooviq executes a five-stage readiness assessment framework engineered for enterprise rigor. We turn ambiguous IT landscapes into deterministic migration programs backed by empirical data.
+              KNOOVIQ executes a five-stage readiness assessment framework engineered for enterprise rigor. We turn ambiguous IT landscapes into deterministic migration programs backed by empirical data.
             </p>
           </div>
 
@@ -1185,7 +1185,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
             <div className="absolute inset-0 z-0">
               <img
                 src="/images/cloud/cloud_readiness_infra.jpg"
-                alt="Knooviq Cloud Infrastructure and Data Center Environment"
+                alt="KNOOVIQ Cloud Infrastructure and Data Center Environment"
                 className="w-full h-full object-cover opacity-25"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-[#070E1E] via-[#070E1E]/95 to-[#070E1E]/80" />
@@ -1320,7 +1320,7 @@ export const CloudReadinessPage: React.FC<CloudReadinessPageProps> = ({ onOpenCo
               Frequently Asked Questions
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-800 dark:text-slate-200 leading-[1.6] max-w-xl font-normal">
-              Answers to common executive and technical questions regarding Knooviq&apos;s Cloud Readiness Assessment engagement.
+              Answers to common executive and technical questions regarding KNOOVIQ&apos;s Cloud Readiness Assessment engagement.
             </p>
           </div>
 

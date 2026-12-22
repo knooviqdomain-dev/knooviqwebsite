@@ -255,7 +255,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
   // Section 8: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq support FDA UDI and EU MDR compliance simultaneously?',
+      q: 'How does KNOOVIQ support FDA UDI and EU MDR compliance simultaneously?',
       a: 'Our SAP Clean Core templates incorporate a unified regulatory master data model. It maintains core Device Identifiers (DI) alongside dynamic Production Identifiers (PI), generating compliant GS1-128 and 2D DataMatrix labels and validating data against FDA GUDID and EU EUDAMED requirements before shipment.'
     },
     {
@@ -264,7 +264,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
     },
     {
       q: 'Can the solution manage hospital consignment and trunk stock for field sales reps?',
-      a: 'Yes. Knooviq provides mobile Fiori tools enabling field reps to perform barcode audit counts of surgical trunk stock, issue point-of-use consumption from hospital consignment lockers, and auto-trigger billing and replenishment orders in SAP.'
+      a: 'Yes. KNOOVIQ provides mobile Fiori tools enabling field reps to perform barcode audit counts of surgical trunk stock, issue point-of-use consumption from hospital consignment lockers, and auto-trigger billing and replenishment orders in SAP.'
     },
     {
       q: 'What is the implementation timeline for a medical device manufacturing transformation?',
@@ -405,7 +405,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
                 Connecting Engineering Innovation with Strict Device Quality Regulations
               </h2>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Medical technology OEMs must navigate increasingly rigid international standards without slowing design velocity. Knooviq connects CAD engineering to cleanroom assembly lines and hospital field service on a single unified digital thread.
+                Medical technology OEMs must navigate increasingly rigid international standards without slowing design velocity. KNOOVIQ connects CAD engineering to cleanroom assembly lines and hospital field service on a single unified digital thread.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -734,7 +734,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
               Operational Transformation Matrix
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Comparing traditional manual medical device records with Knooviq SAP Clean Core orchestration.
+              Comparing traditional manual medical device records with KNOOVIQ SAP Clean Core orchestration.
             </p>
           </div>
 
@@ -754,7 +754,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
                     <p className="font-sora text-xs sm:text-sm text-[#102A43] leading-[1.6] font-normal">{impact.before}</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-white border border-emerald-100 space-y-1.5">
-                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">Knooviq Clean Core Delivery</span>
+                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">KNOOVIQ Clean Core Delivery</span>
                     <p className="font-sora text-xs sm:text-sm text-slate-900 font-medium leading-[1.6]">{impact.after}</p>
                   </div>
                 </div>
@@ -841,7 +841,7 @@ export const MedicalDevicesIndustryPage: React.FC<MedicalDevicesIndustryPageProp
           </h2>
 
           <p className="font-sora text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Schedule an architectural session with Knooviq’s medical device engineering and regulatory compliance specialists to review your digital thread roadmap.
+            Schedule an architectural session with KNOOVIQ’s medical device engineering and regulatory compliance specialists to review your digital thread roadmap.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

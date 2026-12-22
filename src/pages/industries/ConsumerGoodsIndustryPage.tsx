@@ -642,7 +642,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging distributor management systems, field sales automation, and trade promotion engines directly to enterprise ledgers, FMCG executives eliminate margin leakage, end channel blindspots, and guarantee on-shelf availability.
+                KNOOVIQ engineers a synchronized enterprise architecture on SAP S/4HANA Clean Core. By bridging distributor management systems, field sales automation, and trade promotion engines directly to enterprise ledgers, FMCG executives eliminate margin leakage, end channel blindspots, and guarantee on-shelf availability.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -773,7 +773,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
               Navigating the Complexity of Consumer Goods
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Multi-tiered distribution, untracked trade spend, and unpredictable consumption patterns constrain market agility. Knooviq solves the six critical friction points modern FMCG enterprises face.
+              Multi-tiered distribution, untracked trade spend, and unpredictable consumption patterns constrain market agility. KNOOVIQ solves the six critical friction points modern FMCG enterprises face.
             </p>
           </motion.div>
 
@@ -1613,7 +1613,7 @@ export const ConsumerGoodsIndustryPage: React.FC<ConsumerGoodsIndustryPageProps>
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your primary manufacturing, mother DC logistics, distributor network, and field route-to-market with Knooviq.
+            Connect your primary manufacturing, mother DC logistics, distributor network, and field route-to-market with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

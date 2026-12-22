@@ -265,7 +265,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow">
-              Build resilience into your business with continuity strategies that help essential services remain available during unexpected disruptions. Knooviq helps organizations prepare for operational challenges, coordinate response activities, and develop practical plans for maintaining critical business functions.
+              Build resilience into your business with continuity strategies that help essential services remain available during unexpected disruptions. KNOOVIQ helps organizations prepare for operational challenges, coordinate response activities, and develop practical plans for maintaining critical business functions.
             </p>
 
 
@@ -328,7 +328,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               </h2>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                Understand which business functions must remain available and how disruptions could affect operations. Knooviq helps identify critical processes, dependencies, essential resources, and operational priorities so organizations can make informed continuity decisions.
+                Understand which business functions must remain available and how disruptions could affect operations. KNOOVIQ helps identify critical processes, dependencies, essential resources, and operational priorities so organizations can make informed continuity decisions.
               </p>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] dark:text-slate-400 leading-[1.6] font-normal">
@@ -427,7 +427,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               </p>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] dark:text-slate-400 leading-[1.6] font-normal">
-                Instead of producing dense binder documentation that sits unused during an incident, Knooviq designs practical, modular runbooks tailored to specific operational roles. We structure contingency pathways that outline concrete steps for operating without primary applications, facilities, or critical staff.
+                Instead of producing dense binder documentation that sits unused during an incident, KNOOVIQ designs practical, modular runbooks tailored to specific operational roles. We structure contingency pathways that outline concrete steps for operating without primary applications, facilities, or critical staff.
               </p>
 
               {/* Practical Activities List */}
@@ -487,7 +487,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               </p>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] dark:text-slate-400 leading-[1.6] font-normal">
-                Modern enterprise operations depend on multi-layered ecosystems spanning on-premises systems, hyperscaler clouds, SaaS products, payment gateways, and logistics providers. Knooviq helps organizations map these complex relationships to identify single points of failure and establish contingency mechanisms that maintain service delivery even when specific components fail.
+                Modern enterprise operations depend on multi-layered ecosystems spanning on-premises systems, hyperscaler clouds, SaaS products, payment gateways, and logistics providers. KNOOVIQ helps organizations map these complex relationships to identify single points of failure and establish contingency mechanisms that maintain service delivery even when specific components fail.
               </p>
 
               {/* Practical Activities List */}
@@ -583,7 +583,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               {/* Explanatory & Focus Areas Column */}
               <div className="lg:col-span-6 space-y-5">
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-                  When a disruption strikes, disorganized decision-making and mixed messaging amplify operational stress. Knooviq establishes a disciplined incident command framework that provides operational leaders with clear governance guidelines, escalation triggers, and pre-scripted communications templates for all key audiences.
+                  When a disruption strikes, disorganized decision-making and mixed messaging amplify operational stress. KNOOVIQ establishes a disciplined incident command framework that provides operational leaders with clear governance guidelines, escalation triggers, and pre-scripted communications templates for all key audiences.
                 </p>
 
                 <div className="space-y-3">
@@ -650,7 +650,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               </p>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] dark:text-slate-400 leading-[1.6] font-normal">
-                A business continuity plan is only as reliable as the testing that supports it. Knooviq conducts realistic tabletop exercises, walkthroughs, and simulation drills that place operational teams into realistic disruption scenarios without creating operational risk. We challenge assumptions, verify contact directories, and evaluate procedural handoffs.
+                A business continuity plan is only as reliable as the testing that supports it. KNOOVIQ conducts realistic tabletop exercises, walkthroughs, and simulation drills that place operational teams into realistic disruption scenarios without creating operational risk. We challenge assumptions, verify contact directories, and evaluate procedural handoffs.
               </p>
 
               {/* Practical Activities List */}
@@ -745,7 +745,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               </p>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] dark:text-slate-400 leading-[1.6] font-normal">
-                Business continuity is an ongoing organizational discipline, not a one-time project. As enterprises adopt new SaaS applications, reconfigure cloud environments, onboard new vendors, or acquire businesses, continuity plans must evolve concurrently. Knooviq establishes governance cadences that keep resilience strategies current and actionable.
+                Business continuity is an ongoing organizational discipline, not a one-time project. As enterprises adopt new SaaS applications, reconfigure cloud environments, onboard new vendors, or acquire businesses, continuity plans must evolve concurrently. KNOOVIQ establishes governance cadences that keep resilience strategies current and actionable.
               </p>
 
               {/* Practical Activities List */}
@@ -1018,7 +1018,7 @@ export const BusinessContinuityPage: React.FC<ChildPageProps> = ({ onOpenContact
               Practical Deliverables for Business Resilience
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Structured, auditable deliverables developed during a Knooviq business continuity engagement to guide leadership and operational teams.
+              Structured, auditable deliverables developed during a KNOOVIQ business continuity engagement to guide leadership and operational teams.
             </p>
           </div>
 

@@ -336,7 +336,7 @@ export const BrownfieldPage: React.FC<BrownfieldPageProps> = ({ onOpenContact })
               <span>BROWNFIELD CAPABILITIES</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#0A1931] dark:text-white">
-              Knooviq Brownfield Modernization Suite
+              KNOOVIQ Brownfield Modernization Suite
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
               Industrialized tooling ensuring zero data loss, automated code remediation, and rapid project completion.
@@ -607,7 +607,7 @@ export const BrownfieldPage: React.FC<BrownfieldPageProps> = ({ onOpenContact })
                   Start Your SAP Migration Journey
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-                  Connect with Knooviq’s certified SAP architects for a complimentary Brownfield Readiness Check, custom code remediation assessment, and calibrated cutover runbook.
+                  Connect with KNOOVIQ’s certified SAP architects for a complimentary Brownfield Readiness Check, custom code remediation assessment, and calibrated cutover runbook.
                 </p>
               </div>
 

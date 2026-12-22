@@ -36,12 +36,12 @@ interface AboutPageProps {
 }
 
 const ABOUT_SECTIONS = [
-  { id: 'story', label: 'The Knooviq Story', icon: BookOpen },
+  { id: 'story', label: 'The KNOOVIQ Story', icon: BookOpen },
   { id: 'leadership', label: 'Visionary Leadership', icon: Award },
   { id: 'excellence', label: 'Digital & SAP Excellence', icon: Sparkles },
   { id: 'network', label: 'Our Global Network', icon: Globe2 },
   { id: 'grow-with-us', label: 'Grow With Us', icon: TrendingUp },
-  { id: 'connect', label: 'Knooviq Connect', icon: PhoneCall },
+  { id: 'connect', label: 'KNOOVIQ Connect', icon: PhoneCall },
   { id: 'presence', label: 'Global Presence', icon: MapPin },
 ];
 
@@ -205,15 +205,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
 
               <h2 className="font-sora text-[18px] font-bold text-slate-900 tracking-tight leading-[1.2]">
                 Empowering Success: <br />
-                <span className="text-gradient-cyan text-[16px] font-medium font-sora block mt-1">Knooviq's Journey and Vision</span>
+                <span className="text-gradient-cyan text-[16px] font-medium font-sora block mt-1">KNOOVIQ's Journey and Vision</span>
               </h2>
 
               <p className="text-[15.5px] sm:text-[15px] text-[#102A43] leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                At Knooviq, we’ve been your trusted partner in SAP Consulting and Solutions since our establishment in 2006. With a firm foundation in strong technical skills and unmatched domain expertise, we have consistently delivered excellence in project management, project support, customized application development, manpower outsourcing, and augmentation. Our project implementation exposure across diverse industries, including Retail, Metals & Mining, Oil & Gas, Manufacturing, and more, has solidified our reputation in the market.
+                At KNOOVIQ, we’ve been your trusted partner in SAP Consulting and Solutions since our establishment in 2006. With a firm foundation in strong technical skills and unmatched domain expertise, we have consistently delivered excellence in project management, project support, customized application development, manpower outsourcing, and augmentation. Our project implementation exposure across diverse industries, including Retail, Metals & Mining, Oil & Gas, Manufacturing, and more, has solidified our reputation in the market.
               </p>
 
               <p className="text-[15.5px] sm:text-[15px] text-[#102A43] leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                We take pride in our recognized quality of services, on-time delivery, and our expertise in turnkey business solutions. Knooviq is committed to providing strategic guidance to key sectors like Automotive, Manufacturing & Trading, Distribution, Design, and beyond. We are more than just a company; we are your partner in success, ready to empower your organization with innovative strategies and SAP excellence.
+                We take pride in our recognized quality of services, on-time delivery, and our expertise in turnkey business solutions. KNOOVIQ is committed to providing strategic guidance to key sectors like Automotive, Manufacturing & Trading, Distribution, Design, and beyond. We are more than just a company; we are your partner in success, ready to empower your organization with innovative strategies and SAP excellence.
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
@@ -450,7 +450,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
                 </div>
 
                 <p className="text-[15.5px] sm:text-sm text-[#102A43] sm:text-slate-700 dark:text-slate-200 leading-[1.6] font-sora font-normal text-left [word-spacing:normal] tracking-normal">
-                  Knooviq Industries is a Business Consulting & Outsourcing company, promoted by team of dedicated, highly experienced professionals with the aim of providing cost effective and high quality technical & professional solutions to its customers. As your single stop for comprehensive Solutions, Software Support and Consulting, Knooviq offers you a high quality, objective oriented services to suit your IT budget and needs.
+                  KNOOVIQ Industries is a Business Consulting & Outsourcing company, promoted by team of dedicated, highly experienced professionals with the aim of providing cost effective and high quality technical & professional solutions to its customers. As your single stop for comprehensive Solutions, Software Support and Consulting, KNOOVIQ offers you a high quality, objective oriented services to suit your IT budget and needs.
                 </p>
 
                 {/* Capability Performance Bars */}
@@ -801,7 +801,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
               <span>Section 06</span>
             </div>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight">
-              Knooviq Connect
+              KNOOVIQ Connect
             </h2>
             <p className="mt-4 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed font-sans">
               Connect directly with our enterprise consulting leadership. We provide confidential, zero-obligation architecture assessments.
@@ -870,7 +870,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenContact }) => {
               </div>
               <div className="pt-4 border-t border-slate-200 dark:border-white/10">
                 <button
-                  onClick={() => onOpenContact('Knooviq Connect: 30-Min Assessment')}
+                  onClick={() => onOpenContact('KNOOVIQ Connect: 30-Min Assessment')}
                   className="btn-primary-gradient shimmer-sweep w-full rounded-xl py-2.5 text-xs font-bold uppercase tracking-wider text-white font-display"
                 >
                   Schedule Assessment

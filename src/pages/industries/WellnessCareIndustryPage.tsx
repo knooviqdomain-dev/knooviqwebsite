@@ -259,7 +259,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
     },
     {
       q: 'Can clinic staff manage walk-in sales and appointment check-ins without complex ERP screens?',
-      a: 'Yes. Knooviq integrates intuitive mobile Fiori and POS frontends. Clinic receptionists and practitioners use streamlined touchscreens for patient check-in, retail purchase checkout, and inventory consumption, while SAP handles all accounting and replenishment in the background.'
+      a: 'Yes. KNOOVIQ integrates intuitive mobile Fiori and POS frontends. Clinic receptionists and practitioners use streamlined touchscreens for patient check-in, retail purchase checkout, and inventory consumption, while SAP handles all accounting and replenishment in the background.'
     },
     {
       q: 'How does the system ensure HIPAA and PCI compliance for digital health services?',
@@ -267,7 +267,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
     },
     {
       q: 'What is the implementation timeline for a wellness and care provider network?',
-      a: 'Using Knooviq’s pre-built multi-clinic and subscription accelerators, core procurement, warehouse kitting, and recurring billing modules typically deploy in 14 to 20 weeks.'
+      a: 'Using KNOOVIQ’s pre-built multi-clinic and subscription accelerators, core procurement, warehouse kitting, and recurring billing modules typically deploy in 14 to 20 weeks.'
     }
   ];
 
@@ -404,7 +404,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
                 Scaling Personalized Wellness Delivery Across Physical Clinics & Digital Channels
               </h2>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Modern consumers expect frictionless wellness care: recurring monthly regimens delivered to their doors, seamless cross-clinic booking, and transparent digital accounts. Knooviq coordinates subscription billing, multi-site procurement, and direct fulfillment on SAP S/4HANA.
+                Modern consumers expect frictionless wellness care: recurring monthly regimens delivered to their doors, seamless cross-clinic booking, and transparent digital accounts. KNOOVIQ coordinates subscription billing, multi-site procurement, and direct fulfillment on SAP S/4HANA.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -733,7 +733,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
               Operational Transformation Matrix
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Comparing traditional fragmented wellness operations with Knooviq SAP Clean Core orchestration.
+              Comparing traditional fragmented wellness operations with KNOOVIQ SAP Clean Core orchestration.
             </p>
           </div>
 
@@ -753,7 +753,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
                     <p className="font-sora text-xs sm:text-sm text-[#102A43] leading-[1.6] font-normal">{impact.before}</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-white border border-emerald-100 space-y-1.5">
-                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">Knooviq Clean Core Delivery</span>
+                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">KNOOVIQ Clean Core Delivery</span>
                     <p className="font-sora text-xs sm:text-sm text-slate-900 font-medium leading-[1.6]">{impact.after}</p>
                   </div>
                 </div>
@@ -840,7 +840,7 @@ export const WellnessCareIndustryPage: React.FC<WellnessCareIndustryPageProps> =
           </h2>
 
           <p className="font-sora text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Consult with Knooviq’s digital healthcare and subscription commerce specialists to blueprint your multi-clinic operational roadmap.
+            Consult with KNOOVIQ’s digital healthcare and subscription commerce specialists to blueprint your multi-clinic operational roadmap.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

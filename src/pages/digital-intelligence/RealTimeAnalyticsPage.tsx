@@ -634,7 +634,7 @@ export const RealTimeAnalyticsPage: React.FC<RealTimeAnalyticsPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers enterprise event mesh architectures and sub-second streaming pipelines that unite high-volume telemetry with core business systems. We deploy Apache Kafka, Apache Flink, ClickHouse, and SAP Event Mesh to transform static batch architectures into self-orchestrating event-driven enterprises.
+                KNOOVIQ engineers enterprise event mesh architectures and sub-second streaming pipelines that unite high-volume telemetry with core business systems. We deploy Apache Kafka, Apache Flink, ClickHouse, and SAP Event Mesh to transform static batch architectures into self-orchestrating event-driven enterprises.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

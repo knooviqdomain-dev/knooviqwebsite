@@ -376,7 +376,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations assess, analyze, and optimize application performance across the technology stack. We help teams investigate response-time issues, identify resource constraints, improve application efficiency, and prepare systems to handle changing workloads.
+              KNOOVIQ helps organizations assess, analyze, and optimize application performance across the technology stack. We help teams investigate response-time issues, identify resource constraints, improve application efficiency, and prepare systems to handle changing workloads.
             </p>
 
           </div>
@@ -712,7 +712,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
               Performance Across Your Environment
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Performance management must account for how applications, data services, integrations, and infrastructure interact. Knooviq helps organizations examine these relationships to support consistent application behavior across their technology landscape.
+              Performance management must account for how applications, data services, integrations, and infrastructure interact. KNOOVIQ helps organizations examine these relationships to support consistent application behavior across their technology landscape.
             </p>
           </div>
 
@@ -844,7 +844,7 @@ export const PerformanceManagementPage: React.FC<ChildPageProps> = ({ onOpenCont
                 Build Applications Ready for What's Next.
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Identify performance constraints, improve resource efficiency, and develop a practical approach to application performance with Knooviq.
+                Identify performance constraints, improve resource efficiency, and develop a practical approach to application performance with KNOOVIQ.
               </p>
             </div>
 

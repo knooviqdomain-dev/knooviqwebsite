@@ -641,7 +641,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across staffing requisitions, mobile timesheets, fixed-bid deliverable milestones, and cross-border GCC ledgers, technology services leaders maximize consultant realization and protect practice profitability.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across staffing requisitions, mobile timesheets, fixed-bid deliverable milestones, and cross-border GCC ledgers, technology services leaders maximize consultant realization and protect practice profitability.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -772,7 +772,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
               Navigating the Complexity of Technology Services & Staffing
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Unassigned bench time, delayed timesheets, and manual intercompany reconciliations degrade margins. Knooviq addresses the six systemic challenges services leaders face.
+              Unassigned bench time, delayed timesheets, and manual intercompany reconciliations degrade margins. KNOOVIQ addresses the six systemic challenges services leaders face.
             </p>
           </motion.div>
 
@@ -1607,7 +1607,7 @@ export const TechnologyServicesIndustryPage: React.FC<TechnologyServicesIndustry
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your talent resourcing, mobile timesheets, fixed-bid milestones, and GCC ledgers with Knooviq.
+            Connect your talent resourcing, mobile timesheets, fixed-bid milestones, and GCC ledgers with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

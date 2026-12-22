@@ -188,7 +188,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
               {/* Strategic Pill Tag */}
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sky-100/80 dark:bg-cyan-950/80 border border-sky-300 dark:border-cyan-400/40 text-[#0077B6] dark:text-cyan-300 text-xs font-bold tracking-wide shadow-sm">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#00A3E0] animate-ping" />
-                <span className="font-bold text-slate-900 dark:text-white">Knooviq AI Consultant</span>
+                <span className="font-bold text-slate-900 dark:text-white">KNOOVIQ AI Consultant</span>
                 <span className="text-slate-400 dark:text-slate-500">|</span>
                 <span className="text-[#0077B6] dark:text-cyan-300 font-semibold">Enterprise Assistant</span>
               </div>
@@ -203,7 +203,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
 
               {/* Subheading */}
               <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl font-normal">
-                Knooviq AI Consultant brings intelligent assistance into everyday business work, helping people 
+                KNOOVIQ AI Consultant brings intelligent assistance into everyday business work, helping people
                 find information, understand context, create content, and move work forward through natural conversation.
               </p>
 
@@ -559,7 +559,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
                   <div className="space-y-2">
                     <span className="text-xs font-extrabold uppercase tracking-wider text-[#0077B6] dark:text-cyan-300 flex items-center gap-1.5">
                       <Sparkles className="w-4 h-4 text-[#00A3E0]" />
-                      <span>Knooviq AI Synthesized Response</span>
+                      <span>KNOOVIQ AI Synthesized Response</span>
                     </span>
                     <div className="p-5 rounded-2xl bg-sky-50 dark:bg-cyan-950/40 border-2 border-sky-200 dark:border-cyan-500/40 text-sm sm:text-base text-[#0F172A] dark:text-white leading-relaxed font-semibold shadow-xs">
                       {activeCapability.aiResponse}
@@ -612,7 +612,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
             </h2>
 
             <p className="text-slate-700 dark:text-slate-200 text-base leading-relaxed font-normal">
-              Instead of generic public models, Knooviq AI Consultant operates directly within your enterprise perimeter, 
+              Instead of generic public models, KNOOVIQ AI Consultant operates directly within your enterprise perimeter,
               connecting your people, operational systems, and historical data into one unified conversational experience.
             </p>
           </div>
@@ -725,7 +725,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight font-display">
               Before vs After{' '}
               <span className="bg-gradient-to-r from-[#0077B6] to-[#00A3E0] bg-clip-text text-transparent">
-                Knooviq AI Consultant
+                KNOOVIQ AI Consultant
               </span>
             </h2>
 
@@ -802,7 +802,7 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
               <div className="space-y-4">
                 <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-white/10">
                   <span className="px-3 py-1 rounded-full text-[11px] font-black uppercase tracking-wider bg-cyan-100/90 dark:bg-cyan-950 text-[#0077B6] dark:text-cyan-300 border border-cyan-300 dark:border-cyan-400/50">
-                    After • With Knooviq AI Consultant
+                    After • With KNOOVIQ AI Consultant
                   </span>
                   <span className="text-[11px] font-semibold text-[#00A3E0] dark:text-cyan-400">
                     Intelligent Flow
@@ -885,14 +885,14 @@ export const KnooviqAIConsultantPage: React.FC<KnooviqAIConsultantPageProps> = (
           </h2>
 
           <p className="text-base sm:text-lg text-slate-700 dark:text-slate-200 leading-relaxed max-w-2xl mx-auto font-normal">
-            Knooviq AI Consultant brings intelligent assistance into the flow of everyday business, helping teams spend 
+            KNOOVIQ AI Consultant brings intelligent assistance into the flow of everyday business, helping teams spend
             less time searching, switching, and repeating, and more time moving work forward.
           </p>
 
           {/* Final CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <button
-              onClick={() => onOpenContact ? onOpenContact('Knooviq AI Consultant Consultation') : null}
+              onClick={() => onOpenContact ? onOpenContact('KNOOVIQ AI Consultant Consultation') : null}
               className="px-8 py-4 rounded-xl bg-[#0077B6] hover:bg-[#006296] text-white font-bold text-sm shadow-lg hover:shadow-cyan-500/25 transition-all flex items-center gap-2 group cursor-pointer hover:scale-102"
             >
               <span>Book a Demo</span>

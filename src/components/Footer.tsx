@@ -124,7 +124,7 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2.5 text-sm sm:text-[14.5px] leading-[1.7]">
               <li>
                 <Link to="/about/the-knooviq-story" className="text-[#0F172A] dark:text-slate-100 font-medium hover:text-[#0077CC] dark:hover:text-cyan-400 transition-colors block text-sm sm:text-[14.5px] leading-[1.7]">
-                  The KnoovIQ Story
+                  The KNOOVIQ Story
                 </Link>
               </li>
               <li>
@@ -149,7 +149,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/about/knooviq-connect" className="text-[#0F172A] dark:text-slate-100 font-medium hover:text-[#0077CC] dark:hover:text-cyan-400 transition-colors block text-sm sm:text-[14.5px] leading-[1.7]">
-                  KnoovIQ Connect
+                  KNOOVIQ Connect
                 </Link>
               </li>
               <li>
@@ -188,7 +188,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/products/knooviq-ai-consultant" className="text-[#0F172A] dark:text-slate-100 font-medium hover:text-[#0077CC] dark:hover:text-cyan-400 transition-colors block text-sm sm:text-[14.5px] leading-[1.7]">
-                  Knooviq AI Consultant
+                  KNOOVIQ AI Consultant
                 </Link>
               </li>
               <li>
@@ -491,7 +491,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar: Copyright & Back to Top */}
         <div className="pt-6 mt-6 border-t border-slate-200 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm leading-[1.7] text-[#0F172A] dark:text-slate-200">
           <p className="text-[#0F172A] dark:text-slate-200 text-center sm:text-left">
-            &copy; {new Date().getFullYear()} <strong className="font-bold text-[#0F172A] dark:text-slate-100">Knooviq Industries Pvt Ltd</strong>. All rights reserved.
+            &copy; {new Date().getFullYear()} <strong className="font-bold text-[#0F172A] dark:text-slate-100">KNOOVIQ Industries Pvt Ltd</strong>. All rights reserved.
           </p>
 
           <button

@@ -620,7 +620,7 @@ export const BusinessIntelligencePage: React.FC<BusinessIntelligencePageProps> =
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq transforms legacy, delayed reporting workflows into active, augmented business intelligence fabrics. We harmonize conflicting departmental definitions into canonical enterprise metric models, empower executive decision-makers with natural language conversational querying, and bridge transactional ERP backbones directly to modern analytics visualization suites without staging extract latency.
+                KNOOVIQ transforms legacy, delayed reporting workflows into active, augmented business intelligence fabrics. We harmonize conflicting departmental definitions into canonical enterprise metric models, empower executive decision-makers with natural language conversational querying, and bridge transactional ERP backbones directly to modern analytics visualization suites without staging extract latency.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

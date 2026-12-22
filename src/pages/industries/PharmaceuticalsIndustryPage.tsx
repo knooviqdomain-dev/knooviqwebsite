@@ -254,7 +254,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
   // Section 8: FAQs
   const faqs = [
     {
-      q: 'Does Knooviq’s pharmaceutical solution meet FDA 21 CFR Part 11 and EU Annex 11 requirements?',
+      q: 'Does KNOOVIQ’s pharmaceutical solution meet FDA 21 CFR Part 11 and EU Annex 11 requirements?',
       a: 'Yes. Our SAP S/4HANA Clean Core templates incorporate validated dual electronic signatures, tamper-evident audit trails, strict password security, and validated qualification protocols (IQ/OQ/PQ) ready for FDA and EMA inspections.'
     },
     {
@@ -267,7 +267,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
     },
     {
       q: 'What is the deployment timeline for an EBR or serialization rollout?',
-      a: 'Using Knooviq’s pre-validated Life Sciences accelerators and GAMP 5 documentation packages, core EBR or serialization modules are typically deployed within 18 to 26 weeks, including validation execution.'
+      a: 'Using KNOOVIQ’s pre-validated Life Sciences accelerators and GAMP 5 documentation packages, core EBR or serialization modules are typically deployed within 18 to 26 weeks, including validation execution.'
     }
   ];
 
@@ -404,7 +404,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
                 Maintaining Unyielding Regulatory Compliance While Accelerating Batch Velocity
               </h2>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Modern pharmaceutical manufacturers cannot trade velocity for compliance. Knooviq integrates cleanroom MES execution, automated weighing dispense, and global serialization directly into an uncompromised SAP Clean Core.
+                Modern pharmaceutical manufacturers cannot trade velocity for compliance. KNOOVIQ integrates cleanroom MES execution, automated weighing dispense, and global serialization directly into an uncompromised SAP Clean Core.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -733,7 +733,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
               Operational Transformation Matrix
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Comparing traditional paper-heavy batch operations with Knooviq validated SAP Clean Core execution.
+              Comparing traditional paper-heavy batch operations with KNOOVIQ validated SAP Clean Core execution.
             </p>
           </div>
 
@@ -753,7 +753,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
                     <p className="font-sora text-xs sm:text-sm text-[#102A43] leading-[1.6] font-normal">{impact.before}</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-white border border-emerald-100 space-y-1.5">
-                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">Knooviq Clean Core Delivery</span>
+                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">KNOOVIQ Clean Core Delivery</span>
                     <p className="font-sora text-xs sm:text-sm text-slate-900 font-medium leading-[1.6]">{impact.after}</p>
                   </div>
                 </div>
@@ -840,7 +840,7 @@ export const PharmaceuticalsIndustryPage: React.FC<PharmaceuticalsIndustryPagePr
           </h2>
 
           <p className="font-sora text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Consult with Knooviq’s life sciences regulatory and manufacturing specialists to blueprint your paperless EBR and enterprise serialization roadmap.
+            Consult with KNOOVIQ’s life sciences regulatory and manufacturing specialists to blueprint your paperless EBR and enterprise serialization roadmap.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

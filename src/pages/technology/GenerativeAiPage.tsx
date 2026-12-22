@@ -431,7 +431,7 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
               Interactive 5-Stage Enterprise RAG Pipeline
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed max-w-2xl mx-auto">
-              Explore how Knooviq ingests, indexes, guardrails, and synthesizes answers from petabytes of internal enterprise data with sub-second latency.
+              Explore how KNOOVIQ ingests, indexes, guardrails, and synthesizes answers from petabytes of internal enterprise data with sub-second latency.
             </p>
           </div>
 
@@ -712,7 +712,7 @@ export const GenerativeAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact 
               Instant Intelligence Extracted from Complex Business Records
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-              See how Knooviq GenAI transforms complex contracts, legacy ERP specs, and regulatory policies into executive risk decisions with exact citation proof.
+              See how KNOOVIQ GenAI transforms complex contracts, legacy ERP specs, and regulatory policies into executive risk decisions with exact citation proof.
             </p>
           </div>
 

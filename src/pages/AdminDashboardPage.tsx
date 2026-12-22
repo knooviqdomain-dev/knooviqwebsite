@@ -569,7 +569,7 @@ export const AdminDashboardPage: React.FC = () => {
                 </span>
               </div>
               <p className="text-[11px] text-slate-400 font-sans">
-                Knooviq Industries — Candidate & Client Inquiries Portal
+                KNOOVIQ Industries — Candidate & Client Inquiries Portal
               </p>
             </div>
           </div>

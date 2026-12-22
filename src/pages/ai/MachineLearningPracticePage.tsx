@@ -707,7 +707,7 @@ export const MachineLearningPracticePage: React.FC<MachineLearningPracticePagePr
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq activates in-database machine learning via SAP HANA Automated Predictive Library (APL) and Predictive Analysis Integrator (PAi), embedding real-time predictive scores directly into operational business processes.
+                KNOOVIQ activates in-database machine learning via SAP HANA Automated Predictive Library (APL) and Predictive Analysis Integrator (PAi), embedding real-time predictive scores directly into operational business processes.
               </p>
 
               <div className="space-y-2.5 pt-1">

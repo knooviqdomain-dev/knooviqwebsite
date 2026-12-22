@@ -632,7 +632,7 @@ export const ProcessMiningPage: React.FC<ProcessMiningPageProps> = ({
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq elevates process mining from passive analysis to continuous operational action. By interlinking multi-object transactional data across ERP cores, supply chain systems, and digital customer channels, we empower teams to eliminate operational debt systematically.
+                KNOOVIQ elevates process mining from passive analysis to continuous operational action. By interlinking multi-object transactional data across ERP cores, supply chain systems, and digital customer channels, we empower teams to eliminate operational debt systematically.
               </p>
 
               <div className="space-y-2.5 pt-1">

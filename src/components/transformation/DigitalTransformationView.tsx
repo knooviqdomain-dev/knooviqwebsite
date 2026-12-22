@@ -202,7 +202,7 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
               Autonomous AI Agents
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Embedding SAP Joule and Knooviq cognitive agents into day-to-day operations to automate 3-way matching, demand sensing, and exception handling.
+              Embedding SAP Joule and KNOOVIQ cognitive agents into day-to-day operations to automate 3-way matching, demand sensing, and exception handling.
             </p>
           </div>
 
@@ -245,7 +245,7 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
       </section>
 
       {/* =========================================================================
-          2. THE SIGNATURE Knooviq Industries Pvt Ltd SPLIT: "WHAT WE DELIVER" vs "KEY OUTCOMES"
+          2. THE SIGNATURE KNOOVIQ Industries Pvt Ltd SPLIT: "WHAT WE DELIVER" vs "KEY OUTCOMES"
           ========================================================================= */}
       <section className="space-y-8">
         <div>
@@ -646,16 +646,16 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
       </section>
 
       {/* =========================================================================
-          6. Knooviq Industries Pvt Ltd ONE PIECE FLOW FRAMEWORK FOR DIGITAL TRANSFORMATION (5-Phase Delivery)
+          6. KNOOVIQ Industries Pvt Ltd ONE PIECE FLOW FRAMEWORK FOR DIGITAL TRANSFORMATION (5-Phase Delivery)
           ========================================================================= */}
       <section className="bg-white dark:bg-[#0B1528] rounded-3xl border border-slate-200/80 dark:border-white/10 p-8 sm:p-12 shadow-sm space-y-8">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold text-cyan-600 dark:text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 mb-2">
             <Workflow className="w-3.5 h-3.5" />
-            <span>Knooviq Industries Pvt Ltd PROPRIETARY DELIVERY METHODOLOGY</span>
+            <span>KNOOVIQ Industries Pvt Ltd PROPRIETARY DELIVERY METHODOLOGY</span>
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0A1931] dark:text-white tracking-tight">
-            Knooviq Industries Pvt Ltd One Piece Flow for Digital Transformation
+            KNOOVIQ Industries Pvt Ltd One Piece Flow for Digital Transformation
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl mt-1">
             An agile, iterative delivery framework engineered to compress deployment timelines, de-risk cloud architecture, and realize measurable ROI rapidly.
@@ -779,7 +779,7 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
       </section>
 
       {/* =========================================================================
-          8. REAL ENTERPRISE DIGITAL CASE STUDIES (Knooviq Industries Pvt Ltd Benchmark)
+          8. REAL ENTERPRISE DIGITAL CASE STUDIES (KNOOVIQ Industries Pvt Ltd Benchmark)
           ========================================================================= */}
       <section className="space-y-8">
         <div>
@@ -875,7 +875,7 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
       </section>
 
       {/* =========================================================================
-          10. FREQUENTLY ASKED QUESTIONS (Knooviq Industries Pvt Ltd FAQ Accordion)
+          10. FREQUENTLY ASKED QUESTIONS (KNOOVIQ Industries Pvt Ltd FAQ Accordion)
           ========================================================================= */}
       <section className="bg-white dark:bg-[#0B1528] rounded-3xl border border-slate-200/80 dark:border-white/10 p-8 sm:p-12 shadow-sm space-y-8">
         <div>
@@ -910,7 +910,7 @@ export const DigitalTransformationView: React.FC<DigitalTransformationViewProps>
               a: 'SAP Signavio performs continuous process mining by analyzing your actual transactional logs. It reveals real-world operational bottlenecks, non-standard deviations, rework loops, and manual handoffs across Order-to-Cash and Procure-to-Pay. This enables us to target digital automation precisely where it delivers the highest financial ROI.'
             },
             {
-              q: 'How does Knooviq ensure data security and compliance with external portals and AI?',
+              q: 'How does KNOOVIQ ensure data security and compliance with external portals and AI?',
               a: 'All digital touchpoints employ zero-trust enterprise security: OAuth 2.0 / SAML single sign-on, end-to-end TLS 1.3 encryption, role-based row-level data segregation, and dedicated DMZ reverse-proxy architectures. Sensitive financial and master data never leaves your enterprise perimeter without cryptographic validation.'
             }
           ].map((faq, idx) => {

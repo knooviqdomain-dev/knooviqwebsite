@@ -546,7 +546,7 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
           {/* Clean Interactive Google Map Card */}
           <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-200/90 dark:border-slate-800 shadow-xl bg-white dark:bg-slate-900">
             <iframe
-              title="Knooviq Location - 1210, One World by Sanjar, Near NL College, SV Road, Malad West, Mumbai 400064"
+              title="KNOOVIQ Location - 1210, One World by Sanjar, Near NL College, SV Road, Malad West, Mumbai 400064"
               src="https://maps.google.com/maps?q=1210%2C+One+World+by+Sanjar%2C+Near+NL+College%2C+SV+Road%2C+Malad+West%2C+Mumbai+400064&t=m&z=16&ie=UTF8&iwloc=&output=embed"
               className="w-full h-[380px] sm:h-[460px] lg:h-[500px] border-0 block"
               loading="lazy"
@@ -913,7 +913,7 @@ export const GlobalPresencePage: React.FC<{ onOpenContact: (topic?: string) => v
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-4 text-sm sm:text-base text-slate-300 font-sans leading-relaxed max-w-2xl mx-auto mb-8"
           >
-            Explore opportunities to connect with Knooviq across our Mumbai headquarters, regional engineering hubs in Pune & Bengaluru, and international partner gateways in Dubai & Singapore.
+            Explore opportunities to connect with KNOOVIQ across our Mumbai headquarters, regional engineering hubs in Pune & Bengaluru, and international partner gateways in Dubai & Singapore.
           </motion.p>
 
           <motion.div

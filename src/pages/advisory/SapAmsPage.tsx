@@ -957,7 +957,7 @@ export const SapAmsPage: React.FC<SapAmsPageProps> = ({ onOpenContact }) => {
               Verified Performance Tuning Benchmarks &amp; Value Creation Sprints
             </h2>
             <p className="text-slate-600 text-base mt-2 font-sans">
-              AMS at Knooviq goes beyond maintaining the status quo. We continually identify high-overhead transactions, slow SQL queries, and queue bottlenecks to deliver verified throughput gains and automated business value.
+              AMS at KNOOVIQ goes beyond maintaining the status quo. We continually identify high-overhead transactions, slow SQL queries, and queue bottlenecks to deliver verified throughput gains and automated business value.
             </p>
           </div>
 

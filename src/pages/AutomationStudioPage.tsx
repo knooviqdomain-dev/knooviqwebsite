@@ -205,7 +205,7 @@ export const AutomationStudioPage: React.FC<AutomationStudioPageProps> = ({ onOp
               {/* Strategic Suite Pill Tag */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-50 dark:bg-sky-950/40 border-2 border-sky-200 dark:border-sky-800/80 text-xs text-[#0077B6] dark:text-cyan-300 font-semibold shadow-xs">
                 <span className="w-2 h-2 rounded-full bg-[#00A3E0] animate-pulse" />
-                <span className="font-semibold text-slate-900 dark:text-white font-sans">Knooviq Automation Suite</span>
+                <span className="font-semibold text-slate-900 dark:text-white font-sans">KNOOVIQ Automation Suite</span>
                 <span className="text-slate-300 dark:text-slate-600">|</span>
                 <span className="text-[#0077B6] dark:text-cyan-400 font-semibold font-sans">Automation Studio</span>
               </div>

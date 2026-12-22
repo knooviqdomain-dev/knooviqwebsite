@@ -1599,7 +1599,7 @@ export const BankingIndustryPage: React.FC<BankingIndustryPageProps> = ({
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Modernize your core ledger, automate Basel IV capital compliance, and deliver frictionless ISO 20022 payments with Knooviq.
+            Modernize your core ledger, automate Basel IV capital compliance, and deliver frictionless ISO 20022 payments with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

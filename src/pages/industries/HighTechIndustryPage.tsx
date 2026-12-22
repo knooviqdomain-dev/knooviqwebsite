@@ -638,7 +638,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across foundries, cleanrooms, and testing facilities, semiconductor leaders achieve complete die visibility, automated yield tracking, and high-velocity operations.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across foundries, cleanrooms, and testing facilities, semiconductor leaders achieve complete die visibility, automated yield tracking, and high-velocity operations.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -769,7 +769,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
               Navigating the Complexity of Advanced Silicon Manufacturing
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed fabless portals, uncalibrated cleanrooms, and siloed test data constrain yield. Knooviq addresses the six systemic challenges high-tech leaders face.
+              Disjointed fabless portals, uncalibrated cleanrooms, and siloed test data constrain yield. KNOOVIQ addresses the six systemic challenges high-tech leaders face.
             </p>
           </motion.div>
 
@@ -1604,7 +1604,7 @@ export const HighTechIndustryPage: React.FC<HighTechIndustryPageProps> = ({
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your silicon design, wafer foundries, cleanrooms, and OSAT partners with Knooviq.
+            Connect your silicon design, wafer foundries, cleanrooms, and OSAT partners with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

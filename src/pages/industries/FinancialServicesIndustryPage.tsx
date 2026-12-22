@@ -1584,7 +1584,7 @@ export const FinancialServicesIndustryPage: React.FC<FinancialServicesIndustryPa
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Automate statutory group consolidation, streamline asset management accounting, and calculate OECD BEPS Pillar Two tax compliance with Knooviq.
+            Automate statutory group consolidation, streamline asset management accounting, and calculate OECD BEPS Pillar Two tax compliance with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

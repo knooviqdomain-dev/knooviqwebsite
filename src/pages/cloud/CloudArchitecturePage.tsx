@@ -433,7 +433,7 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 font-normal leading-[1.6] max-w-2xl drop-shadow-sm">
               Design cloud environments around your enterprise applications, infrastructure requirements, security
-              policies, and long-term technology objectives. Knooviq helps organizations define cloud architectures that
+              policies, and long-term technology objectives. KNOOVIQ helps organizations define cloud architectures that
               connect infrastructure, applications, data, integration, and governance into a coherent technical foundation.
             </p>
 
@@ -1298,7 +1298,7 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
               Every architectural decision involves trade-offs. Rather than making subjective choices or relying on
-              vendor marketing, Knooviq evaluates cloud architecture choices through a structured six-pillar decision
+              vendor marketing, KNOOVIQ evaluates cloud architecture choices through a structured six-pillar decision
               framework that balances business outcomes with technical reality.
             </p>
           </div>
@@ -1407,7 +1407,7 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
               Our structured engagement process ensures no component is left undocumented and no trade-off is made
-              in isolation. Here is how Knooviq partners with enterprise engineering teams from initial audit to continuous evolution.
+              in isolation. Here is how KNOOVIQ partners with enterprise engineering teams from initial audit to continuous evolution.
             </p>
           </div>
 
@@ -1601,7 +1601,7 @@ export const CloudArchitecturePage: React.FC<CloudArchitecturePageProps> = ({ on
                 onClick={handleDiscussArchitecture}
                 className="px-4 py-2 rounded-lg bg-[#00A3E0] hover:bg-[#00B4F5] text-white font-semibold text-xs transition-colors shrink-0 cursor-pointer"
               >
-                Consult Knooviq Architects
+                Consult KNOOVIQ Architects
               </button>
             </div>
           </div>

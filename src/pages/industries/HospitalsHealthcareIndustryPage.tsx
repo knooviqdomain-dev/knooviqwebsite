@@ -255,7 +255,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
   // Section 8: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq integrate SAP S/4HANA with our existing EHR (Epic / Cerner)?',
+      q: 'How does KNOOVIQ integrate SAP S/4HANA with our existing EHR (Epic / Cerner)?',
       a: 'We utilize SAP Business Technology Platform (BTP) with native HL7 v2 and FHIR API adapters to create a real-time, bi-directional bridge. Clinical consumption events in the EHR instantly trigger inventory issues and charge captures in SAP without custom code in your core ERP.'
     },
     {
@@ -404,7 +404,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
                 Aligning Bedside Clinical Care with Frictionless Hospital Operations
               </h2>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Hospital executives face the dual imperative of improving patient safety while eliminating operational waste. Knooviq eliminates the barrier between clinical charting and backend supply chain execution, automating ward replenishment and sterile kit preparation.
+                Hospital executives face the dual imperative of improving patient safety while eliminating operational waste. KNOOVIQ eliminates the barrier between clinical charting and backend supply chain execution, automating ward replenishment and sterile kit preparation.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -725,7 +725,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
               Operational Transformation Matrix
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Comparing traditional disconnected hospital supply logistics with Knooviq SAP Clean Core orchestration.
+              Comparing traditional disconnected hospital supply logistics with KNOOVIQ SAP Clean Core orchestration.
             </p>
           </div>
 
@@ -745,7 +745,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
                     <p className="font-sora text-xs sm:text-sm text-[#102A43] leading-[1.6] font-normal">{impact.before}</p>
                   </div>
                   <div className="p-3.5 rounded-xl bg-white border border-emerald-100 space-y-1.5">
-                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">Knooviq Clean Core Delivery</span>
+                    <span className="text-xs font-mono uppercase text-emerald-700 font-bold block">KNOOVIQ Clean Core Delivery</span>
                     <p className="font-sora text-xs sm:text-sm text-slate-900 font-medium leading-[1.6]">{impact.after}</p>
                   </div>
                 </div>
@@ -832,7 +832,7 @@ export const HospitalsHealthcareIndustryPage: React.FC<HospitalsHealthcareIndust
           </h2>
 
           <p className="font-sora text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Schedule an executive architecture consultation with Knooviq's healthcare and clinical supply chain specialists to review your EHR-SAP integration blueprint.
+            Schedule an executive architecture consultation with KNOOVIQ's healthcare and clinical supply chain specialists to review your EHR-SAP integration blueprint.
           </p>
 
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

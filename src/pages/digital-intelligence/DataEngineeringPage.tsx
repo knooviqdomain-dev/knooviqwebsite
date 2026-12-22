@@ -509,7 +509,7 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq transforms legacy, batch-driven data pipelines into continuous, declarative data engineering fabrics. We eliminate overnight job failures, automate schema contract enforcement, and ensure that analytical data products are continuously synchronized with operational ERPs.
+                KNOOVIQ transforms legacy, batch-driven data pipelines into continuous, declarative data engineering fabrics. We eliminate overnight job failures, automate schema contract enforcement, and ensure that analytical data products are continuously synchronized with operational ERPs.
               </p>
 
               {/* 3 Executive Engineering Pillars (Compact 3-Col Grid) */}
@@ -761,7 +761,7 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
               Legacy Monolithic ETL vs. <span className="text-[#0070C0]">Declarative Pipeline Fabric</span>
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              A comprehensive technical comparison contrasting legacy procedural ETL with Knooviq&apos;s modern declarative, event-driven data engineering standard.
+              A comprehensive technical comparison contrasting legacy procedural ETL with KNOOVIQ&apos;s modern declarative, event-driven data engineering standard.
             </p>
           </div>
 
@@ -770,7 +770,7 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
             <div className="grid grid-cols-1 md:grid-cols-12 bg-slate-950 text-white font-mono text-xs font-bold uppercase tracking-wider border-b border-slate-800">
               <div className="md:col-span-4 p-4 text-slate-400">Engineering Dimension</div>
               <div className="md:col-span-4 p-4 text-rose-300 border-t md:border-t-0 md:border-l border-slate-800">Legacy Monolithic ETL</div>
-              <div className="md:col-span-4 p-4 text-cyan-300 border-t md:border-t-0 md:border-l border-slate-800">Knooviq Declarative Fabric</div>
+              <div className="md:col-span-4 p-4 text-cyan-300 border-t md:border-t-0 md:border-l border-slate-800">KNOOVIQ Declarative Fabric</div>
             </div>
 
             <div className="divide-y divide-slate-200">
@@ -840,7 +840,7 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
                   Declarative Pipeline <span className="text-[#0070C0]">Execution Blueprints</span>
                 </h2>
                 <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                  Explore how Knooviq engineers declarative data pipelines from high-throughput log ingestion through Medallion lakehouse structuring and continuous schema contract gating.
+                  Explore how KNOOVIQ engineers declarative data pipelines from high-throughput log ingestion through Medallion lakehouse structuring and continuous schema contract gating.
                 </p>
               </div>
 
@@ -1020,7 +1020,7 @@ export const DataEngineeringPage: React.FC<DataEngineeringPageProps> = ({
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] lg:text-xl text-slate-300 leading-[1.6] font-normal max-w-2xl mx-auto">
-            Partner with Knooviq&apos;s data engineering architects to design declarative ELT workflows, sub-second Change Data Capture, and automated schema contracts tailored to your enterprise systems.
+            Partner with KNOOVIQ&apos;s data engineering architects to design declarative ELT workflows, sub-second Change Data Capture, and automated schema contracts tailored to your enterprise systems.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

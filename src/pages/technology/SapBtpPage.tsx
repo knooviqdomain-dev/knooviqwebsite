@@ -364,7 +364,7 @@ export const SapBtpPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) => 
               Enterprise SAP BTP Service Portfolio
             </h2>
             <p className="text-sm sm:text-base text-slate-600">
-              Core BTP services curated by Knooviq engineers for high availability, enterprise security, and predictable consumption metering.
+              Core BTP services curated by KNOOVIQ engineers for high availability, enterprise security, and predictable consumption metering.
             </p>
           </div>
 

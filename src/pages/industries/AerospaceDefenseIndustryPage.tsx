@@ -645,7 +645,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across maintenance hangars, technical records, and defense program accounting, aerospace leaders achieve rapid turnaround times, flawless audit compliance, and maximum fleet readiness.
+                KNOOVIQ engineers an integrated enterprise ecosystem on SAP S/4HANA Clean Core. By harmonizing data across maintenance hangars, technical records, and defense program accounting, aerospace leaders achieve rapid turnaround times, flawless audit compliance, and maximum fleet readiness.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -776,7 +776,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
               Navigating the Complexity of Modern Aerospace & Defense
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Paper maintenance logs, export control restrictions, and stringent defense contracting create operational friction. Knooviq addresses the six systemic challenges aerospace leaders face.
+              Paper maintenance logs, export control restrictions, and stringent defense contracting create operational friction. KNOOVIQ addresses the six systemic challenges aerospace leaders face.
             </p>
           </motion.div>
 
@@ -1611,7 +1611,7 @@ export const AerospaceDefenseIndustryPage: React.FC<AerospaceDefenseIndustryPage
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your MRO hangars, defense programs, and airworthiness systems with Knooviq.
+            Connect your MRO hangars, defense programs, and airworthiness systems with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

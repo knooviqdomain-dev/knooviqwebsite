@@ -333,7 +333,7 @@ export const SapIntegrationSuitePage: React.FC<TechnologyPageProps> = ({ onOpenC
                 <div className="text-xs font-mono font-bold text-blue-300 uppercase">ENTERPRISE GOVERNANCE</div>
                 <h3 className="text-lg font-bold text-white mt-1">EIP Compliance Guarantee</h3>
                 <p className="text-xs text-slate-300 leading-relaxed mt-2">
-                  All Knooviq iFlows implement standardized logging headers, correlation IDs, and automated alerting channels to Datadog, Dynatrace, or SAP Cloud ALM.
+                  All KNOOVIQ iFlows implement standardized logging headers, correlation IDs, and automated alerting channels to Datadog, Dynatrace, or SAP Cloud ALM.
                 </p>
               </div>
               <div className="pt-4 border-t border-blue-800">

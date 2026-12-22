@@ -103,7 +103,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Eyebrow: CLOUD & OPERATIONS
           Heading: Design a Cloud Operating Model Built for Enterprise Scale
           Description: Establish the people, processes, governance, and technology
-          practices required to manage cloud services effectively. Knooviq helps
+          practices required to manage cloud services effectively. KNOOVIQ helps
           organizations define cloud responsibilities, structure cross-functional
           teams, establish decision-making frameworks, and align cloud delivery
           with enterprise priorities.
@@ -152,7 +152,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
             </div>
 
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl pt-1">
-              Establish the people, processes, governance, and technology practices required to manage cloud services effectively. Knooviq helps organizations define cloud responsibilities, structure cross-functional teams, establish decision-making frameworks, and align cloud delivery with enterprise priorities.
+              Establish the people, processes, governance, and technology practices required to manage cloud services effectively. KNOOVIQ helps organizations define cloud responsibilities, structure cross-functional teams, establish decision-making frameworks, and align cloud delivery with enterprise priorities.
             </p>
 
             {/* Operating Model Pillars Anchor */}
@@ -270,7 +270,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Content: Define the organizational structure required to deliver and manage
           cloud services consistently. Establish clear responsibilities across cloud
           platform teams, application owners, security specialists, infrastructure
-          teams, and business stakeholders. Knooviq helps organizations determine
+          teams, and business stakeholders. KNOOVIQ helps organizations determine
           team responsibilities, ownership boundaries, collaboration practices,
           and decision-making authority to support effective cloud delivery.
           Image: Organizational architecture illustration showing interconnected
@@ -287,7 +287,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Build the Right Teams for Cloud Delivery
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Define the organizational structure required to deliver and manage cloud services consistently. Establish clear responsibilities across cloud platform teams, application owners, security specialists, infrastructure teams, and business stakeholders. Knooviq helps organizations determine team responsibilities, ownership boundaries, collaboration practices, and decision-making authority to support effective cloud delivery.
+              Define the organizational structure required to deliver and manage cloud services consistently. Establish clear responsibilities across cloud platform teams, application owners, security specialists, infrastructure teams, and business stakeholders. KNOOVIQ helps organizations determine team responsibilities, ownership boundaries, collaboration practices, and decision-making authority to support effective cloud delivery.
             </p>
           </div>
 
@@ -391,7 +391,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Content: Create a governance framework that defines how cloud decisions
           are made, who owns them, and how policies are maintained across the
           organization. Establish appropriate controls without creating unnecessary
-          barriers to delivery. Knooviq supports governance structures that align
+          barriers to delivery. KNOOVIQ supports governance structures that align
           platform standards, security requirements, architecture decisions, and
           business accountability.
           Image: Governance framework illustration featuring policy layers and
@@ -408,7 +408,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Establish Clear Rules and Accountable Decisions
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Create a governance framework that defines how cloud decisions are made, who owns them, and how policies are maintained across the organization. Establish appropriate controls without creating unnecessary barriers to delivery. Knooviq supports governance structures that align platform standards, security requirements, architecture decisions, and business accountability.
+              Create a governance framework that defines how cloud decisions are made, who owns them, and how policies are maintained across the organization. Establish appropriate controls without creating unnecessary barriers to delivery. KNOOVIQ supports governance structures that align platform standards, security requirements, architecture decisions, and business accountability.
             </p>
           </div>
 
@@ -512,7 +512,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Content: Define how internal teams request, access, and consume cloud
           services. Establish clear engagement models between cloud platform teams
           and application or business teams, supported by standardized service
-          offerings and transparent delivery processes. Knooviq helps organizations
+          offerings and transparent delivery processes. KNOOVIQ helps organizations
           create service catalogs, request workflows, service ownership practices,
           and collaboration models that improve consistency across cloud delivery.
           Image: Enterprise service delivery illustration showing business teams
@@ -529,7 +529,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Make Cloud Services Easy to Consume
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Define how internal teams request, access, and consume cloud services. Establish clear engagement models between cloud platform teams and application or business teams, supported by standardized service offerings and transparent delivery processes. Knooviq helps organizations create service catalogs, request workflows, service ownership practices, and collaboration models that improve consistency across cloud delivery.
+              Define how internal teams request, access, and consume cloud services. Establish clear engagement models between cloud platform teams and application or business teams, supported by standardized service offerings and transparent delivery processes. KNOOVIQ helps organizations create service catalogs, request workflows, service ownership practices, and collaboration models that improve consistency across cloud delivery.
             </p>
           </div>
 
@@ -634,7 +634,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           capabilities that help application teams provision approved infrastructure
           and deploy workloads consistently. Define how automation, reusable
           templates, platform standards, and self-service capabilities are delivered
-          and maintained. Knooviq supports platform engineering practices that
+          and maintained. KNOOVIQ supports platform engineering practices that
           balance developer autonomy with enterprise standards and operational controls.
           Image: Detailed technical architecture showing shared platform, reusable
           modules, and pipelines (/images/cloud/cloud_op_model_platform_engineering.jpg)
@@ -650,7 +650,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Create Consistent Cloud Experiences for Delivery Teams
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Establish shared cloud platforms and reusable engineering capabilities that help application teams provision approved infrastructure and deploy workloads consistently. Define how automation, reusable templates, platform standards, and self-service capabilities are delivered and maintained. Knooviq supports platform engineering practices that balance developer autonomy with enterprise standards and operational controls.
+              Establish shared cloud platforms and reusable engineering capabilities that help application teams provision approved infrastructure and deploy workloads consistently. Define how automation, reusable templates, platform standards, and self-service capabilities are delivered and maintained. KNOOVIQ supports platform engineering practices that balance developer autonomy with enterprise standards and operational controls.
             </p>
           </div>
 
@@ -754,7 +754,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Content: Define how cloud costs are allocated, reviewed, and managed across
           business units, products, and technology teams. Establish clear financial
           responsibilities and collaborative practices between engineering, finance,
-          and business stakeholders. Knooviq helps organizations incorporate cost
+          and business stakeholders. KNOOVIQ helps organizations incorporate cost
           visibility, resource ownership, budgeting processes, and optimization
           responsibilities into their cloud operating model.
           Image: Enterprise architecture visual showing cloud resource ownership
@@ -772,7 +772,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Connect Cloud Consumption with Business Ownership
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Define how cloud costs are allocated, reviewed, and managed across business units, products, and technology teams. Establish clear financial responsibilities and collaborative practices between engineering, finance, and business stakeholders. Knooviq helps organizations incorporate cost visibility, resource ownership, budgeting processes, and optimization responsibilities into their cloud operating model.
+              Define how cloud costs are allocated, reviewed, and managed across business units, products, and technology teams. Establish clear financial responsibilities and collaborative practices between engineering, finance, and business stakeholders. KNOOVIQ helps organizations incorporate cost visibility, resource ownership, budgeting processes, and optimization responsibilities into their cloud operating model.
             </p>
           </div>
 
@@ -876,7 +876,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           Content: Define how security, risk management, and compliance responsibilities
           are distributed across cloud teams. Establish clear ownership for access
           controls, security policies, risk assessment, evidence collection, and
-          exception handling. Knooviq helps organizations integrate security
+          exception handling. KNOOVIQ helps organizations integrate security
           responsibilities into everyday cloud decisions while maintaining clear
           accountability across technical and business functions.
           Image: Enterprise responsibility architecture illustration showing shared
@@ -894,7 +894,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Embed Security into Every Cloud Responsibility
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Define how security, risk management, and compliance responsibilities are distributed across cloud teams. Establish clear ownership for access controls, security policies, risk assessment, evidence collection, and exception handling. Knooviq helps organizations integrate security responsibilities into everyday cloud decisions while maintaining clear accountability across technical and business functions.
+              Define how security, risk management, and compliance responsibilities are distributed across cloud teams. Establish clear ownership for access controls, security policies, risk assessment, evidence collection, and exception handling. KNOOVIQ helps organizations integrate security responsibilities into everyday cloud decisions while maintaining clear accountability across technical and business functions.
             </p>
           </div>
 
@@ -999,7 +999,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
           ownership, operating reviews, and organizational improvement. Define how
           teams develop expertise, review service delivery, learn from operational
           feedback, and adapt cloud practices as business and technology requirements
-          evolve. Knooviq helps organizations establish improvement mechanisms that
+          evolve. KNOOVIQ helps organizations establish improvement mechanisms that
           support a mature, accountable, and adaptable cloud operating model.
           Image: Enterprise illustration showing connected teams, knowledge-sharing,
           and continuous improvement cycles (/images/cloud/cloud_op_model_continuous_improvement.jpg)
@@ -1015,7 +1015,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               Evolve Your Operating Model as Your Business Changes
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Create a sustainable approach to cloud skills development, service ownership, operating reviews, and organizational improvement. Define how teams develop expertise, review service delivery, learn from operational feedback, and adapt cloud practices as business and technology requirements evolve. Knooviq helps organizations establish improvement mechanisms that support a mature, accountable, and adaptable cloud operating model.
+              Create a sustainable approach to cloud skills development, service ownership, operating reviews, and organizational improvement. Define how teams develop expertise, review service delivery, learn from operational feedback, and adapt cloud practices as business and technology requirements evolve. KNOOVIQ helps organizations establish improvement mechanisms that support a mature, accountable, and adaptable cloud operating model.
             </p>
           </div>
 
@@ -1140,7 +1140,7 @@ export const CloudOperatingModelPage: React.FC<CloudOperatingModelPageProps> = (
               </h2>
 
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Partner with Knooviq enterprise advisors to structure your Cloud Center of Excellence, clarify cross-functional decision rights, and build self-service platform capabilities that scale.
+                Partner with KNOOVIQ enterprise advisors to structure your Cloud Center of Excellence, clarify cross-functional decision rights, and build self-service platform capabilities that scale.
               </p>
             </div>
 

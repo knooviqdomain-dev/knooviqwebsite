@@ -380,7 +380,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations strengthen application availability and operational resilience through service health assessment, failure prevention, recovery planning, and reliability engineering. We help teams understand operational risks, prepare for disruptions, and build dependable application environments that support business continuity.
+              KNOOVIQ helps organizations strengthen application availability and operational resilience through service health assessment, failure prevention, recovery planning, and reliability engineering. We help teams understand operational risks, prepare for disruptions, and build dependable application environments that support business continuity.
             </p>
 
           </div>
@@ -507,7 +507,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
               Building Reliable and Resilient Applications
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations strengthen service continuity by assessing availability risks, improving recovery readiness, and applying practical reliability engineering principles.
+              KNOOVIQ helps organizations strengthen service continuity by assessing availability risks, improving recovery readiness, and applying practical reliability engineering principles.
             </p>
           </div>
 
@@ -890,7 +890,7 @@ export const AvailabilityReliabilityPage: React.FC<ChildPageProps> = ({ onOpenCo
               Availability &amp; Reliability Across Your Environment
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Reliability depends on how applications, infrastructure, databases, integrations, and recovery mechanisms work together. Knooviq helps organizations evaluate these relationships and develop appropriate continuity practices across their technology landscape.
+              Reliability depends on how applications, infrastructure, databases, integrations, and recovery mechanisms work together. KNOOVIQ helps organizations evaluate these relationships and develop appropriate continuity practices across their technology landscape.
             </p>
           </div>
 

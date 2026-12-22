@@ -1343,7 +1343,7 @@ export const AwsCloudPage: React.FC<ChildPageProps> = ({ onOpenContact }) => {
 
           <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 max-w-2xl mx-auto leading-[1.6] font-normal">
             Whether you are planning a cloud migration, modernizing existing applications, or improving an established
-            AWS environment, Knooviq can help you define a practical technical roadmap.
+            AWS environment, KNOOVIQ can help you define a practical technical roadmap.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center justify-center gap-4">

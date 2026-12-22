@@ -620,7 +620,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-200 leading-[1.6] font-normal max-w-2xl drop-shadow">
-              Knooviq helps organizations structure how digital identities are created, authenticated, authorized, governed, and maintained throughout their lifecycle. Our IAM approach helps align access privileges with job responsibilities, strengthen authentication practices, simplify access experiences, and improve visibility into who can access enterprise systems and sensitive resources.
+              KNOOVIQ helps organizations structure how digital identities are created, authenticated, authorized, governed, and maintained throughout their lifecycle. Our IAM approach helps align access privileges with job responsibilities, strengthen authentication practices, simplify access experiences, and improve visibility into who can access enterprise systems and sensitive resources.
             </p>
 
 
@@ -840,7 +840,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
               Build a Structured Identity and Access Foundation.
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Knooviq helps organizations establish identity and access practices that connect authentication, authorization, lifecycle management, governance, and privileged access controls.
+              KNOOVIQ helps organizations establish identity and access practices that connect authentication, authorization, lifecycle management, governance, and privileged access controls.
             </p>
           </div>
 
@@ -1066,7 +1066,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
               One Identity Strategy Across Multiple Platforms.
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Modern enterprises operate across hybrid environments, third-party portals, and automated workloads. Knooviq harmonizes identity governance across all tiers without creating operational friction.
+              Modern enterprises operate across hybrid environments, third-party portals, and automated workloads. KNOOVIQ harmonizes identity governance across all tiers without creating operational friction.
             </p>
           </div>
 
@@ -1397,7 +1397,7 @@ export const IdentityAccessManagementPage: React.FC<ChildPageProps> = ({ onOpenC
                 Make Every Digital Identity Count.
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Build a more consistent approach to identity lifecycle management, authentication, authorization, and access governance with Knooviq.
+                Build a more consistent approach to identity lifecycle management, authentication, authorization, and access governance with KNOOVIQ.
               </p>
             </div>
 

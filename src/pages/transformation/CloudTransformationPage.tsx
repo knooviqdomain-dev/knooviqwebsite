@@ -814,7 +814,7 @@ export const CloudTransformationPage: React.FC<TechnologyPageProps> = ({ onOpenC
               Enterprise SAP Cloud FinOps Governance
             </h2>
             <p className="text-sm sm:text-base text-slate-600">
-              Migrating to the cloud without FinOps guardrails causes unbudgeted cost sprawl. Knooviq implements automated scheduling, memory rightsizing, and multi-year savings plans to reduce cloud TCO by up to 40%.
+              Migrating to the cloud without FinOps guardrails causes unbudgeted cost sprawl. KNOOVIQ implements automated scheduling, memory rightsizing, and multi-year savings plans to reduce cloud TCO by up to 40%.
             </p>
           </div>
 

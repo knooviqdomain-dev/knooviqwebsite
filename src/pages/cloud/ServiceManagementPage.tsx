@@ -432,7 +432,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
 
             {/* Description */}
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal max-w-2xl">
-              Knooviq helps organizations establish consistent IT service management practices that connect people, processes, and technology. From service requests and service-level coordination to knowledge management and operational governance, we help teams organize service delivery, clarify responsibilities, and create more consistent support experiences.
+              KNOOVIQ helps organizations establish consistent IT service management practices that connect people, processes, and technology. From service requests and service-level coordination to knowledge management and operational governance, we help teams organize service delivery, clarify responsibilities, and create more consistent support experiences.
             </p>
 
           </div>
@@ -1190,7 +1190,7 @@ export const ServiceManagementPage: React.FC<ChildPageProps> = ({ onOpenContact 
                 Build a More Structured IT Service Experience.
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                Establish clear service processes, improve coordination, and create a consistent foundation for managing enterprise IT services with Knooviq.
+                Establish clear service processes, improve coordination, and create a consistent foundation for managing enterprise IT services with KNOOVIQ.
               </p>
             </div>
 

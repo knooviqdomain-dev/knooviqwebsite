@@ -723,7 +723,7 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
               Deterministic Forecasting & Prescriptive Supply Chain Autonomy
             </h2>
             <p className="font-sora mt-3 text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-medium">
-              Traditional ERP planning relies on historical averages and static spreadsheets. Knooviq deploys neural probabilistic architectures that ingest real-time market signals, simulate risk curves, and dispatch execution orders into SAP automatically.
+              Traditional ERP planning relies on historical averages and static spreadsheets. KNOOVIQ deploys neural probabilistic architectures that ingest real-time market signals, simulate risk curves, and dispatch execution orders into SAP automatically.
             </p>
           </div>
 
@@ -782,7 +782,7 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
                       "Predictive AI moves modern enterprises from retroactive hindsight to proactive foresight, optimizing capital and eliminating supply disruptions before they occur."
                     </p>
                     <p className="font-sora text-[11px] font-mono text-slate-500 uppercase tracking-wider">
-                      Knooviq Supply Chain & Predictive Intelligence Practice
+                      KNOOVIQ Supply Chain & Predictive Intelligence Practice
                     </p>
                   </div>
                 </div>
@@ -895,7 +895,7 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
               <span>PREDICTIVE COCKPIT ENGINE</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-tight">
-              Knooviq Predictive & Prescriptive Architecture
+              KNOOVIQ Predictive & Prescriptive Architecture
             </h2>
             <p className="font-sora text-slate-300 text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
               8 interlocking core engines powering real-time demand sensing, dynamic safety buffers, and closed-loop SAP execution.
@@ -1083,7 +1083,7 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
                   SAP IBP Time-Series Ingestion & Prescriptive Action Mesh
                 </h3>
                 <p className="font-sora text-[15px] sm:text-[16px] text-slate-300 leading-[1.6] font-normal">
-                  Knooviq integrates SAP Integrated Business Planning and S/4HANA CDS Views directly into distributed time-series feature stores, running in-memory HANA PAL algorithms without moving sensitive master data outside your sovereign boundary.
+                  KNOOVIQ integrates SAP Integrated Business Planning and S/4HANA CDS Views directly into distributed time-series feature stores, running in-memory HANA PAL algorithms without moving sensitive master data outside your sovereign boundary.
                 </p>
                 <div className="pt-2 grid grid-cols-2 gap-3 text-xs font-mono">
                   <div className="p-2.5 rounded-xl bg-white/5 border border-white/10">
@@ -1293,7 +1293,7 @@ export const PredictiveAiPracticePage: React.FC<PredictiveAiPracticePageProps> =
               Real-Time Predictive Forecasting & Demand Sensing Console
             </h2>
             <p className="font-sora text-slate-300 text-[15px] sm:text-[16px] leading-[1.6] font-normal mt-2">
-              Explore how Knooviq ingests continuous POS telemetry, calculates dynamic safety buffers, and generates automated SAP S/4HANA replenishment orders.
+              Explore how KNOOVIQ ingests continuous POS telemetry, calculates dynamic safety buffers, and generates automated SAP S/4HANA replenishment orders.
             </p>
           </div>
 

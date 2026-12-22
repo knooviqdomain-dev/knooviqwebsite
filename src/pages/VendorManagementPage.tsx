@@ -38,7 +38,7 @@ interface VendorManagementPageProps {
 export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOpenContact }) => {
   // Set document title
   useEffect(() => {
-    document.title = 'Accelerated Vendor Management Solution | Knooviq Enterprise Solutions';
+    document.title = 'Accelerated Vendor Management Solution | KNOOVIQ Enterprise Solutions';
   }, []);
 
   // =========================================================================
@@ -1020,7 +1020,7 @@ export const VendorManagementPage: React.FC<VendorManagementPageProps> = ({ onOp
                   READY FOR ENTERPRISE VENDOR AUTOMATION?
                 </span>
                 <h3 className="font-display text-3xl sm:text-4xl font-black leading-tight">
-                  Accelerate Your Vendor Governance With Knooviq
+                  Accelerate Your Vendor Governance With KNOOVIQ
                 </h3>
                 <p className="text-sm sm:text-base text-blue-100 font-sans leading-relaxed">
                   Join leading enterprises running zero-delay, audit-proof vendor management natively inside SAP. Speak with our certified solution architects today.

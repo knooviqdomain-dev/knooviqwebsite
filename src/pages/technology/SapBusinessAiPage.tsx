@@ -395,9 +395,9 @@ const SAP_AI_FAQS: SapAiFaq[] = [
     id: 'faq-8',
     category: 'licensing',
     categoryLabel: 'Licensing & AI Units',
-    q: 'What is Knooviq’s methodology and timeline for implementing our first SAP Business AI use case?',
+    q: 'What is KNOOVIQ’s methodology and timeline for implementing our first SAP Business AI use case?',
     aiTakeaway: 'Our accelerated 4-Phase framework delivers production AI value in as little as 6 to 9 weeks with zero core modification.',
-    a: 'Knooviq guides enterprises through an agile, low-risk adoption lifecycle. We start with a 2-week AI Readiness Diagnostic analyzing your existing transaction data quality and high-friction manual bottlenecks. Next, we configure your SAP BTP Generative AI Hub tenant and establish secure identity federation. Within 4 weeks, we calibrate and deploy an initial high-impact scenario (such as Intelligent Cash Application or Sourcing RFQ synthesis), measuring actual labor hours saved before scaling across other LOBs.',
+    a: 'KNOOVIQ guides enterprises through an agile, low-risk adoption lifecycle. We start with a 2-week AI Readiness Diagnostic analyzing your existing transaction data quality and high-friction manual bottlenecks. Next, we configure your SAP BTP Generative AI Hub tenant and establish secure identity federation. Within 4 weeks, we calibrate and deploy an initial high-impact scenario (such as Intelligent Cash Application or Sourcing RFQ synthesis), measuring actual labor hours saved before scaling across other LOBs.',
     details: [
       'Phase 1: Process mining and AI value discovery (2 Weeks)',
       'Phase 2: BTP AI Hub setup, security guardrails, and tenant provisioning (2 Weeks)',
@@ -1408,7 +1408,7 @@ export const SapBusinessAiPage: React.FC<TechnologyPageProps> = ({ onOpenContact
               <span>PROVEN DELIVERY FRAMEWORK</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-              Knooviq 4-Phase SAP AI Adoption Roadmap
+              KNOOVIQ 4-Phase SAP AI Adoption Roadmap
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-2">
               From initial readiness audit to production autonomous transactions with zero core disruption.

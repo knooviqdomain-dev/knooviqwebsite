@@ -581,7 +581,7 @@ export const SapFioriPage: React.FC<TechnologyPageProps> = ({ onOpenContact }) =
                 Enterprise WCAG 2.1 AA & Horizon Design Token Audit
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Every SAP Fiori application engineered by Knooviq conforms strictly to international accessibility standards, ensuring every employee can operate business workflows regardless of visual, motor, or cognitive abilities.
+                Every SAP Fiori application engineered by KNOOVIQ conforms strictly to international accessibility standards, ensuring every employee can operate business workflows regardless of visual, motor, or cognitive abilities.
               </p>
             </div>
 

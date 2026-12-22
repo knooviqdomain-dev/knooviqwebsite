@@ -462,7 +462,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq automate IFRS 16 and ASC 842 compliance in SAP S/4HANA?',
+      q: 'How does KNOOVIQ automate IFRS 16 and ASC 842 compliance in SAP S/4HANA?',
       a: 'We implement SAP S/4HANA Flexible Real Estate Management (RE-FX) Contract Valuation. The system automatically computes present value calculations, Right-of-Use (RoU) asset amortization schedules, and interest liability postings directly to the Universal Journal (ACDOCA). When lease terms or discount rates change, remeasurement entries are generated automatically.'
     },
     {
@@ -474,7 +474,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
       a: 'Yes. SAP RE-FX supports complex retail lease contracts including base rent, natural and artificial breakpoints, tiered percentage rent rates, and seasonal minimum guarantees. Gross sales certificates submitted via the tenant portal are verified and automatically converted into percentage rent billing documents.'
     },
     {
-      q: 'How does Knooviq manage security deposits and bank guarantees?',
+      q: 'How does KNOOVIQ manage security deposits and bank guarantees?',
       a: 'The system establishes dedicated escrow and balance sheet liability ledgers for each tenant. Security deposits and bank guarantees are tracked with expiry alerts, automated interest accrual (if statutory), and move-out deduction workflows for fit-out restoration before final refund clearance.'
     }
   ];
@@ -645,7 +645,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Property asset managers frequently suffer revenue erosion from delayed CAM reconciliations, overlooked contractual rent step-ups, and spreadsheet-based IFRS 16 calculations. Knooviq transforms real estate portfolios into an orchestrated, audit-proof operational engine where property management, tenant submeters, and corporate finance operate in real time.
+                Property asset managers frequently suffer revenue erosion from delayed CAM reconciliations, overlooked contractual rent step-ups, and spreadsheet-based IFRS 16 calculations. KNOOVIQ transforms real estate portfolios into an orchestrated, audit-proof operational engine where property management, tenant submeters, and corporate finance operate in real time.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -1196,7 +1196,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
               <span>MODULAR SOLUTIONS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Knooviq Real Estate Solution Suites
+              KNOOVIQ Real Estate Solution Suites
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
               Targeted capability packages designed to maximize property yields and streamline tenant lease administration.
@@ -1289,10 +1289,10 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
               <span>ENTERPRISE STANDARDIZATION</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-slate-950 tracking-tight">
-              Legacy Real Estate Spreadsheets vs Knooviq Clean Core
+              Legacy Real Estate Spreadsheets vs KNOOVIQ Clean Core
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              Compare traditional property management spreadsheets against Knooviq&apos;s real-time SAP S/4HANA Clean Core architecture.
+              Compare traditional property management spreadsheets against KNOOVIQ&apos;s real-time SAP S/4HANA Clean Core architecture.
             </p>
           </div>
 
@@ -1309,7 +1309,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Automated SAP RE-FX valuation schedule and RoU ledger.
@@ -1349,7 +1349,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Monthly automated pro-rata pooling based on verified GLA.
@@ -1389,7 +1389,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Automated POS sales ingestion and breakpoint billing.
@@ -1429,7 +1429,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Rule-based automated step-ups triggered on schedule.
@@ -1469,7 +1469,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <div className="p-3 rounded-xl bg-sky-50/70 border border-sky-200/60 space-y-1">
                   <div className="text-[11px] font-mono font-bold uppercase text-[#0070C0] tracking-wider flex items-center gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-[#0070C0] shrink-0" />
-                    <span>Knooviq S/4HANA Clean Core</span>
+                    <span>KNOOVIQ S/4HANA Clean Core</span>
                   </div>
                   <p className="text-xs text-slate-800 font-semibold leading-relaxed">
                     Real-time REIT yield dashboards (NOI, FFO, WALE).
@@ -1507,7 +1507,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
                 <tr className="bg-slate-900 text-white font-mono text-[11px] uppercase tracking-wider">
                   <th className="p-4 sm:p-5">Real Estate Dimension</th>
                   <th className="p-4 sm:p-5 text-rose-300">Legacy / Fragmented Approach</th>
-                  <th className="p-4 sm:p-5 text-cyan-300">Knooviq S/4HANA Clean Core</th>
+                  <th className="p-4 sm:p-5 text-cyan-300">KNOOVIQ S/4HANA Clean Core</th>
                   <th className="p-4 sm:p-5 text-emerald-300">Measurable Value Impact</th>
                 </tr>
               </thead>
@@ -1853,7 +1853,7 @@ export const RealEstateIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCont
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Synchronize your property leases, CAM expense recovery, and REIT portfolio financials with Knooviq.
+            Synchronize your property leases, CAM expense recovery, and REIT portfolio financials with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

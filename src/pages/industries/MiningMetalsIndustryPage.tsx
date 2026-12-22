@@ -475,7 +475,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       a: 'SAP TM models multi-tiered bulk supply chains, synchronizing mine loading sidings, private and common carrier rail slots, car dumper cycles, and port ship loader berthing into a single real-time schedule.'
     },
     {
-      q: 'How does Knooviq manage ore grade blending in SAP S/4HANA?',
+      q: 'How does KNOOVIQ manage ore grade blending in SAP S/4HANA?',
       a: 'We connect laboratory information systems (LIMS) and on-conveyor XRF analyzers directly into SAP Quality Management (QM) and Material Requirements Planning, running blending formulas that balance stockpile chemistry.'
     },
     {
@@ -483,7 +483,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
       a: 'Yes. SAP Commodity Management automatically tracks London Metal Exchange (LME) daily settlement prices, recalculates provisional invoices based on arrival assays, and executes finalized adjustment billing seamlessly.'
     },
     {
-      q: 'How does Knooviq support GISTM compliance for tailings storage facilities?',
+      q: 'How does KNOOVIQ support GISTM compliance for tailings storage facilities?',
       a: 'We aggregate borehole piezometer telemetry, groundwater quality logs, and satellite InSAR ground displacement feeds into the SAP Sustainability Control Tower, producing automated audit evidence aligned with GISTM requirements.'
     },
     {
@@ -654,7 +654,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq integrates mine geology, heavy haul fleets, processing plants, and marine export terminals into SAP S/4HANA. Eliminating operational silos between open pits and ports prevents vessel demurrage, ensures consistent smelter feed chemistry, and delivers auditable tailings dam safety governance.
+                KNOOVIQ integrates mine geology, heavy haul fleets, processing plants, and marine export terminals into SAP S/4HANA. Eliminating operational silos between open pits and ports prevents vessel demurrage, ensures consistent smelter feed chemistry, and delivers auditable tailings dam safety governance.
               </p>
 
               <div className="space-y-2.5 pt-1">
@@ -1297,7 +1297,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
               Standardizing Complex Mining Operations
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              How Knooviq eliminates brittle custom code with SAP standard mining and mill industry packages.
+              How KNOOVIQ eliminates brittle custom code with SAP standard mining and mill industry packages.
             </p>
           </div>
 
@@ -1330,7 +1330,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
             <div className="p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
               <div className="flex items-center gap-2 text-emerald-700 font-mono text-xs font-bold uppercase">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Knooviq S/4HANA Clean Core</span>
+                <span>KNOOVIQ S/4HANA Clean Core</span>
               </div>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
@@ -1619,7 +1619,7 @@ export const MiningMetalsIndustryPage: React.FC<IndustryPageProps> = ({ onOpenCo
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your pits, haul fleets, processing smelters, and bulk export ports with Knooviq.
+            Connect your pits, haul fleets, processing smelters, and bulk export ports with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

@@ -693,7 +693,7 @@ export const EnterpriseAiPracticePage: React.FC<EnterpriseAiPracticePageProps> =
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers production-grade Enterprise AI fabrics that bridge SAP S/4HANA transactional systems, SAP BTP event streaming, and sovereign private foundation models. We empower global enterprises to deploy autonomous decision loops without contaminating the transactional core or leaking proprietary trade secrets.
+                KNOOVIQ engineers production-grade Enterprise AI fabrics that bridge SAP S/4HANA transactional systems, SAP BTP event streaming, and sovereign private foundation models. We empower global enterprises to deploy autonomous decision loops without contaminating the transactional core or leaking proprietary trade secrets.
               </p>
               <div className="space-y-2.5 pt-1">
                 <div className="p-4 rounded-2xl border-2 border-slate-200/90 bg-white shadow-xs hover:border-[#0070C0] hover:shadow-md transition-all flex items-start gap-4">

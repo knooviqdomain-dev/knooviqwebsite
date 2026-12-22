@@ -629,7 +629,7 @@ export const ProcessMonitoringPage: React.FC<ProcessMonitoringPageProps> = ({
                 </p>
               </div>
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq shifts process intelligence from static diagnostics to active, 24/7 operational surveillance. By intercepting live change-data capture streams from SAP S/4HANA, we evaluate process health dynamically, preventing SLA breaches before they manifest.
+                KNOOVIQ shifts process intelligence from static diagnostics to active, 24/7 operational surveillance. By intercepting live change-data capture streams from SAP S/4HANA, we evaluate process health dynamically, preventing SLA breaches before they manifest.
               </p>
 
               <div className="space-y-2.5 pt-1">

@@ -277,7 +277,7 @@ export const MigrationModernizationPage: React.FC<MigrationModernizationPageProp
               Critical Challenges in ECC to S/4HANA Migration
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-              Migrating an active ERP engine is high-stakes. Knooviq addresses the 5 most dangerous failure points upfront with automated tooling and senior advisory.
+              Migrating an active ERP engine is high-stakes. KNOOVIQ addresses the 5 most dangerous failure points upfront with automated tooling and senior advisory.
             </p>
           </div>
 
@@ -348,7 +348,7 @@ export const MigrationModernizationPage: React.FC<MigrationModernizationPageProp
               <span>END-TO-END SUITE</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#0A1931] dark:text-white">
-              Knooviq Full-Lifecycle Migration Capabilities
+              KNOOVIQ Full-Lifecycle Migration Capabilities
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
               From initial advisory to post-go-live hypercare, we provide complete technical, functional, and cloud infrastructure capabilities.
@@ -651,7 +651,7 @@ export const MigrationModernizationPage: React.FC<MigrationModernizationPageProp
                   Start Your SAP Migration Journey
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-                  Connect with Knooviq’s certified SAP Platinum architects for a complimentary SAP Readiness Check 2.0 assessment, custom code audit, and personalized migration roadmap.
+                  Connect with KNOOVIQ’s certified SAP Platinum architects for a complimentary SAP Readiness Check 2.0 assessment, custom code audit, and personalized migration roadmap.
                 </p>
               </div>
 

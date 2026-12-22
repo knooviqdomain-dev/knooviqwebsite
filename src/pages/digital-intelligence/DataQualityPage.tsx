@@ -614,7 +614,7 @@ export const DataQualityPage: React.FC<DataQualityPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq shifts enterprise data quality from reactive manual cleanup spreadsheets into an active, continuous defense fabric. We deploy automated profiling algorithms that detect statistical distribution shifts, enforce declarative schema contracts, and orchestrate automated deduplication without interrupting transactional throughput.
+                KNOOVIQ shifts enterprise data quality from reactive manual cleanup spreadsheets into an active, continuous defense fabric. We deploy automated profiling algorithms that detect statistical distribution shifts, enforce declarative schema contracts, and orchestrate automated deduplication without interrupting transactional throughput.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

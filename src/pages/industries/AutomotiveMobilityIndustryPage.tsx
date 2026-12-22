@@ -247,7 +247,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
 
   const faqs = [
     {
-      q: 'How does Knooviq handle OEM broadcast sequencing changes (DELJIT / 862)?',
+      q: 'How does KNOOVIQ handle OEM broadcast sequencing changes (DELJIT / 862)?',
       a: 'Our EDI buffer engine continuously ingests DELJIT and ANSI X12 862 messages. When an OEM alters chassis order, the system instantly recalculates sequence cart loading order and re-routes line-side AGVs prior to staging.'
     },
     {
@@ -397,7 +397,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
                 Synchronizing High-Speed Automotive Supply Chains with Zero Room for Error
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] font-normal">
-                In modern automotive manufacturing, Tier-1 suppliers cannot afford a single sequence mismatch. Knooviq integrates real-time EDI broadcast messages directly with shop-floor execution systems, dispatching sequence carts and AGVs with sub-second accuracy.
+                In modern automotive manufacturing, Tier-1 suppliers cannot afford a single sequence mismatch. KNOOVIQ integrates real-time EDI broadcast messages directly with shop-floor execution systems, dispatching sequence carts and AGVs with sub-second accuracy.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -657,7 +657,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
               <span>PROVEN CLIENT SUCCESS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight">
-              Automotive Leaders Transforming with Knooviq
+              Automotive Leaders Transforming with KNOOVIQ
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] max-w-2xl mx-auto font-normal">
               See how market leaders eliminated delivery penalties and built connected EV factories.
@@ -735,7 +735,7 @@ export const AutomotiveMobilityIndustryPage: React.FC<AutomotiveMobilityIndustry
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your plant sequencing, EDI communications, shop-floor MES, and EV battery compliance with Knooviq.
+            Connect your plant sequencing, EDI communications, shop-floor MES, and EV battery compliance with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

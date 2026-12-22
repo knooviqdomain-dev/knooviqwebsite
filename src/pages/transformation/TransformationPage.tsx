@@ -1134,7 +1134,7 @@ const TRANSFORMATION_FAQS: TransformationFaq[] = [
     categoryLabel: 'Migration Strategy',
     q: 'How do we choose between Greenfield S/4HANA and RISE Brownfield conversion?',
     aiTakeaway: 'Greenfield is ideal for shedding legacy complexity with Fit-to-Standard processes; Brownfield or Selective Data Transition is preferred when preserving critical historical ledger data.',
-    a: 'If your current SAP ECC instance suffers from over 15+ years of undocumented custom code, disparate charts of accounts, and broken master data, a Greenfield implementation allows you to start fresh on Clean Core standard best practices. If your business requires continuous historical audit continuity and mature customized manufacturing logic, Knooviq\'s Selective Data Transition or System Conversion migrates only essential master and transactional data to RISE with SAP with near-zero downtime.',
+    a: 'If your current SAP ECC instance suffers from over 15+ years of undocumented custom code, disparate charts of accounts, and broken master data, a Greenfield implementation allows you to start fresh on Clean Core standard best practices. If your business requires continuous historical audit continuity and mature customized manufacturing logic, KNOOVIQ\'s Selective Data Transition or System Conversion migrates only essential master and transactional data to RISE with SAP with near-zero downtime.',
     route: '/solutions/rise-with-sap',
     routeLabel: 'Explore RISE with SAP Pathways'
   },
@@ -1143,7 +1143,7 @@ const TRANSFORMATION_FAQS: TransformationFaq[] = [
     categoryLabel: 'Clean Core & Architecture',
     q: 'What happens to existing custom ABAP code during Clean Core transformation?',
     aiTakeaway: 'Custom ABAP code is automatedly analyzed via SAP Custom Code Migration Tool and transpiled to ABAP Cloud RAP or relocated to BTP microservices.',
-    a: 'Knooviq uses AI-accelerated code remediation to analyze your entire repository of Z-programs. Typically, 50-60% of custom code is completely obsolete and purged. The remaining 40% is refactored into released ABAP Cloud language elements or modern cloud-native apps running on SAP BTP, restoring your digital core to standard.',
+    a: 'KNOOVIQ uses AI-accelerated code remediation to analyze your entire repository of Z-programs. Typically, 50-60% of custom code is completely obsolete and purged. The remaining 40% is refactored into released ABAP Cloud language elements or modern cloud-native apps running on SAP BTP, restoring your digital core to standard.',
     route: '/technology/generative-ai',
     routeLabel: 'Explore AI ABAP Modernization'
   },
@@ -1159,7 +1159,7 @@ const TRANSFORMATION_FAQS: TransformationFaq[] = [
   {
     category: 'migration',
     categoryLabel: 'Migration Strategy',
-    q: 'Can Knooviq manage enterprise migrations with near-zero business downtime?',
+    q: 'Can KNOOVIQ manage enterprise migrations with near-zero business downtime?',
     aiTakeaway: 'Yes. Near-Zero Downtime Technology (NZDT) and selective delta cutover protocols keep commercial operations live until the final weekend switch.',
     a: 'We utilize advanced data replication and NZDT tooling to execute data migration and schema conversions in the background while business operations continue in production. The final cutover window is compressed to hours rather than days, ensuring supply chain shipping and invoicing never stop.',
     route: '/solutions/sap-migration',
@@ -1179,7 +1179,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
   const isClickingRef = useRef(false);
 
   useEffect(() => {
-    document.title = 'SAP Transformation Suite | 10 Strategic Practices | Knooviq Enterprise Solutions';
+    document.title = 'SAP Transformation Suite | 10 Strategic Practices | KNOOVIQ Enterprise Solutions';
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, []);
 
@@ -1295,7 +1295,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-base sm:text-lg text-[#E2EAF4] leading-relaxed font-normal max-w-xl pt-1 drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)]"
             >
-              Explore Knooviq's specialized transformation practices across cloud ERP, architecture, automation, clean-core migrations, and enterprise modernization.
+              Explore KNOOVIQ's specialized transformation practices across cloud ERP, architecture, automation, clean-core migrations, and enterprise modernization.
             </motion.p>
 
             {/* Enterprise Trust Indicators */}
@@ -1454,7 +1454,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
                 <span className="text-[#B8C7D9] italic">
-                  Deterministic recommendation based on Knooviq verified enterprise benchmarks.
+                  Deterministic recommendation based on KNOOVIQ verified enterprise benchmarks.
                 </span>
                 <button
                   onClick={() => onOpenContact('Custom AI Blueprint Discussion')}
@@ -1473,7 +1473,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
       </section>
 
       {/* =========================================================================
-          2. STICKY SUB-NAVIGATION BAR (Exact Knooviq Industries Pvt Ltd Format)
+          2. STICKY SUB-NAVIGATION BAR (Exact KNOOVIQ Industries Pvt Ltd Format)
           Sticky bar with clean pill links and Lucide SVG icons (14x14)
           ========================================================================= */}
       <section className="bg-white dark:bg-[#070E1C] border-b border-gray-200 dark:border-white/10 sticky top-16 sm:top-20 z-40 shadow-sm transition-colors duration-200">
@@ -1507,7 +1507,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
       </section>
 
       {/* =========================================================================
-          3. ALL 10 TRANSFORMATION SUB-SECTIONS (Exact Knooviq Industries Pvt Ltd 5-Column Structure)
+          3. ALL 10 TRANSFORMATION SUB-SECTIONS (Exact KNOOVIQ Industries Pvt Ltd 5-Column Structure)
           Clean & compact: NO extra 10-card subgrids underneath!
           Left 60%: Icon, Tagline, Title, Summary, 2-Col Capabilities vs Benefits, CTAs
           Right 40%: Gradient Strategic Value Card + 2 Action Cards
@@ -1852,7 +1852,7 @@ export const TransformationPage: React.FC<{ onOpenContact: (service?: string) =>
       </section>
 
       {/* =========================================================================
-          5. BOTTOM DISCOVERY WORKSHOP CTA BANNER (Exact Knooviq Industries Pvt Ltd Format)
+          5. BOTTOM DISCOVERY WORKSHOP CTA BANNER (Exact KNOOVIQ Industries Pvt Ltd Format)
           ========================================================================= */}
       <section className="py-16 sm:py-20 bg-[#F8FAFC] dark:bg-[#040813] text-center border-t border-slate-200/80 dark:border-white/10">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">

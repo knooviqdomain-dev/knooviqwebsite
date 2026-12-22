@@ -260,7 +260,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
       a: 'Yes. The dangerous goods segregation matrix checks chemical compatibility classes (e.g., oxidizers vs. flammable liquids). If an operator attempts to assign incompatible drums or tanker compartments to the same transport, the shipment is blocked.'
     },
     {
-      q: 'How does Knooviq support digital Permit-to-Work and Lock-Out/Tag-Out (LOTO)?',
+      q: 'How does KNOOVIQ support digital Permit-to-Work and Lock-Out/Tag-Out (LOTO)?',
       a: 'Our solution provides mobile workflows for maintenance crews to request hot work or confined space entry permits. Supervisors verify isolation tags digitally on tablets, ensuring safety protocols comply strictly with OSHA PSM regulations.'
     },
     {
@@ -398,7 +398,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
                 Operating Secure Chemical Plants in an Unforgiving Global Regulatory Landscape
               </h2>
               <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] font-normal">
-                Chemical and materials manufacturers navigate stringent regulatory compliance: an outdated Safety Data Sheet or incorrect tanker placard can hold up an entire shipment. Knooviq automates substance tracking and EHS compliance directly within SAP S/4HANA core.
+                Chemical and materials manufacturers navigate stringent regulatory compliance: an outdated Safety Data Sheet or incorrect tanker placard can hold up an entire shipment. KNOOVIQ automates substance tracking and EHS compliance directly within SAP S/4HANA core.
               </p>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
@@ -669,7 +669,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
               <span>PROVEN CLIENT SUCCESS</span>
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-950 tracking-tight">
-              Chemical Innovators Transforming with Knooviq
+              Chemical Innovators Transforming with KNOOVIQ
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-[#102A43] leading-[1.6] max-w-2xl mx-auto font-normal">
               Real results delivered for global petrochemical, specialty polymer, and solvent distribution leaders.
@@ -747,7 +747,7 @@ export const ChemicalsMaterialsIndustryPage: React.FC<ChemicalsMaterialsIndustry
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your chemical formulations, automated SDS compliance, dangerous goods transport, and tank farm telemetry with Knooviq.
+            Connect your chemical formulations, automated SDS compliance, dangerous goods transport, and tank farm telemetry with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

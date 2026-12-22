@@ -353,7 +353,7 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
               Greenfield Delivery Capabilities
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-              Knooviq combines certified SAP industry practice frameworks with automated cloud deployment engines to engineer rapid, clean-slate success.
+              KNOOVIQ combines certified SAP industry practice frameworks with automated cloud deployment engines to engineer rapid, clean-slate success.
             </p>
           </div>
 
@@ -630,7 +630,7 @@ export const GreenfieldPage: React.FC<GreenfieldPageProps> = ({ onOpenContact })
                   Start Your SAP Migration Journey
                 </h3>
                 <p className="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-                  Partner with Knooviq’s certified SAP architects to architect a clean-slate Greenfield roadmap, evaluate Best Practices for your industry, and calculate your cloud TCO.
+                  Partner with KNOOVIQ’s certified SAP architects to architect a clean-slate Greenfield roadmap, evaluate Best Practices for your industry, and calculate your cloud TCO.
                 </p>
               </div>
 

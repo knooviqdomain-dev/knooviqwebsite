@@ -628,7 +628,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers an integrated distribution ecosystem on SAP S/4HANA Clean Core. By bridging data across yard arrivals, high-bay automated storage, and mobile picking crews, fulfillment leaders gain continuous visibility, automated order flow, and 99.98% inventory accuracy.
+                KNOOVIQ engineers an integrated distribution ecosystem on SAP S/4HANA Clean Core. By bridging data across yard arrivals, high-bay automated storage, and mobile picking crews, fulfillment leaders gain continuous visibility, automated order flow, and 99.98% inventory accuracy.
               </p>
 
               {/* 3 Executive Strategic Pillars */}
@@ -759,7 +759,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
               Navigating the Complexity of Modern Warehousing
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] max-w-2xl mx-auto font-normal">
-              Disjointed warehouse management systems and siloed automation constrain fulfillment speed. Knooviq addresses the six systemic challenges logistics leaders face.
+              Disjointed warehouse management systems and siloed automation constrain fulfillment speed. KNOOVIQ addresses the six systemic challenges logistics leaders face.
             </p>
           </motion.div>
 
@@ -1600,7 +1600,7 @@ export const WarehouseEwmIndustryPage: React.FC<WarehouseEwmIndustryPageProps> =
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your dock scheduling, velocity slotting, MFS robotics, and enterprise inventory ledgers with Knooviq.
+            Connect your dock scheduling, velocity slotting, MFS robotics, and enterprise inventory ledgers with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

@@ -434,7 +434,7 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               A Strategic Approach for a Cloud-First Future
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Moving workloads to the cloud without an overarching strategy frequently produces unpredictable operational spend, fragmented identity silos, security vulnerabilities, and stalled migration programs. Knooviq helps organizations make informed technology decisions, manage enterprise risks, plan capital and operating resources, and establish a scalable cloud foundation tailored to long-term commercial goals.
+              Moving workloads to the cloud without an overarching strategy frequently produces unpredictable operational spend, fragmented identity silos, security vulnerabilities, and stalled migration programs. KNOOVIQ helps organizations make informed technology decisions, manage enterprise risks, plan capital and operating resources, and establish a scalable cloud foundation tailored to long-term commercial goals.
             </p>
           </div>
 
@@ -519,7 +519,7 @@ export const CloudStrategyPage: React.FC<ChildPageProps> = ({ onOpenContact }) =
               Building a Future-Ready Cloud Strategy
             </h2>
             <p className="font-sora text-[15px] sm:text-[16px] text-slate-600 dark:text-slate-300 leading-[1.6] font-normal">
-              Sustainable enterprise transformation requires a balanced framework that spans roadmaps, landing zones, security policies, and FinOps economics. Knooviq anchors your cloud journey across five future-ready pillars.
+              Sustainable enterprise transformation requires a balanced framework that spans roadmaps, landing zones, security policies, and FinOps economics. KNOOVIQ anchors your cloud journey across five future-ready pillars.
             </p>
           </div>
 

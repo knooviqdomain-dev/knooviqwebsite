@@ -470,7 +470,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
   // Section 10: FAQs
   const faqs = [
     {
-      q: 'How does Knooviq integrate multi-vendor wind and solar SCADA into SAP S/4HANA?',
+      q: 'How does KNOOVIQ integrate multi-vendor wind and solar SCADA into SAP S/4HANA?',
       a: 'We deploy standard SAP Integration Suite and industrial OPC-UA / Modbus connectors on SAP BTP to ingest data from heterogeneous OEM systems (Vestas, Siemens Gamesa, SMA, Sungrow) into a single unified asset data model.'
     },
     {
@@ -482,7 +482,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
       a: 'By combining high-frequency vibration sensor telemetry, oil particle count logs, and ambient meteorological data with physics-informed machine learning models, SAP APM forecasts degradation months before critical failure.'
     },
     {
-      q: 'Can Knooviq automate landowner lease and turbine pad royalty payments?',
+      q: 'Can KNOOVIQ automate landowner lease and turbine pad royalty payments?',
       a: 'Yes. Utilizing SAP Flexible Real Estate Management (RE-FX), we tie generation meters directly to landowner contract clauses, calculating and disbursing royalties accurately while maintaining audit trails.'
     },
     {
@@ -653,7 +653,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq integrates heterogeneous wind, solar, and battery storage fleets into SAP S/4HANA Clean Core. Eliminating fragmented OEM dashboards accelerates predictive maintenance response, automates complex PPA settlements, and guarantees auditable carbon credit certification.
+                KNOOVIQ integrates heterogeneous wind, solar, and battery storage fleets into SAP S/4HANA Clean Core. Eliminating fragmented OEM dashboards accelerates predictive maintenance response, automates complex PPA settlements, and guarantees auditable carbon credit certification.
               </p>
 
               <div className="space-y-2.5 pt-1">
@@ -1296,7 +1296,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
               Standardizing Complex Renewable Operations
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              How Knooviq eliminates brittle Z-customizations with SAP standard clean energy industry packages.
+              How KNOOVIQ eliminates brittle Z-customizations with SAP standard clean energy industry packages.
             </p>
           </div>
 
@@ -1329,7 +1329,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
             <div className="p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
               <div className="flex items-center gap-2 text-emerald-700 font-mono text-xs font-bold uppercase">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Knooviq S/4HANA Clean Core</span>
+                <span>KNOOVIQ S/4HANA Clean Core</span>
               </div>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
@@ -1618,7 +1618,7 @@ export const RenewableEnergyIndustryPage: React.FC<IndustryPageProps> = ({ onOpe
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your wind farms, solar plants, battery storage, and energy contracts with Knooviq.
+            Connect your wind farms, solar plants, battery storage, and energy contracts with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

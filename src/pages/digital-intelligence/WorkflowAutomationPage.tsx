@@ -651,7 +651,7 @@ export const WorkflowAutomationPage: React.FC<WorkflowAutomationPageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq engineers end-to-end hyperautomation ecosystems that bridge core operational systems with cognitive AI agents. We deploy modern workflow engines, API-first RPA bots, multimodal document processors, and clean core SAP BTP extensions to liberate enterprise talent from routine swivel-chair administration.
+                KNOOVIQ engineers end-to-end hyperautomation ecosystems that bridge core operational systems with cognitive AI agents. We deploy modern workflow engines, API-first RPA bots, multimodal document processors, and clean core SAP BTP extensions to liberate enterprise talent from routine swivel-chair administration.
               </p>
 
               {/* 3 Executive Pillars (Clear, Large, Highly Legible Text) */}

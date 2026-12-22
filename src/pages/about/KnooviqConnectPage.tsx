@@ -71,7 +71,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
               transition={{ duration: 0.6, delay: 0.1 }}
               className="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] leading-[1.15] mb-6"
             >
-              Knooviq <span className="hero-gradient-cyan font-black">Connect</span>
+              KNOOVIQ <span className="hero-gradient-cyan font-black">Connect</span>
             </motion.h1>
 
             <motion.p 
@@ -107,7 +107,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
       </section>
 
       {/* Shared Sub-Navigation Bar */}
-      <AboutSubnav activeTabTitle="Knooviq Connect" />
+      <AboutSubnav activeTabTitle="KNOOVIQ Connect" />
 
       {/* =========================================================================
           SECTION 1 — CONNECT WITH KNOOVIQ (INTERACTIVE 3D CONNECTION HUB)
@@ -139,7 +139,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
               transition={{ duration: 0.5, delay: 0.1 }}
               className="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-[1.15]"
             >
-              Connect With Knooviq
+              Connect With KNOOVIQ
             </motion.h2>
 
             <motion.p
@@ -853,7 +853,7 @@ export const KnooviqConnectPage: React.FC<{ onOpenContact: (topic?: string) => v
             className="flex items-center justify-center"
           >
             <button
-              onClick={() => onOpenContact('Knooviq Connect: Leadership Consultation')}
+              onClick={() => onOpenContact('KNOOVIQ Connect: Leadership Consultation')}
               className="w-full sm:w-auto btn-primary-gradient shimmer-sweep px-8 py-3.5 rounded-xl text-white font-display text-xs font-bold uppercase tracking-wider shadow-xl flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Contact Us</span>

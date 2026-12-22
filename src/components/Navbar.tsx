@@ -85,12 +85,12 @@ const PRODUCTS_NAV_CATEGORIES: ProductNavCategory[] = [
   },
   {
     id: 'ai-studio',
-    title: 'Knooviq AI Studio',
+    title: 'KNOOVIQ AI Studio',
     badge: 'GEN AI',
     items: [
-      { name: 'Knooviq AI Consultant', path: '/products/knooviq-ai-consultant' },
-      { name: 'Knooviq AI Insights', path: '/products/knooviq-ai-insights' },
-      { name: 'Knooviq AI Engagement', path: '/products/knooviq-ai-engagement' }
+      { name: 'KNOOVIQ AI Consultant', path: '/products/knooviq-ai-consultant' },
+      { name: 'KNOOVIQ AI Insights', path: '/products/knooviq-ai-insights' },
+      { name: 'KNOOVIQ AI Engagement', path: '/products/knooviq-ai-engagement' }
     ]
   },
   {
@@ -1013,7 +1013,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
                   >
                     <div className="rounded-2xl border border-slate-200 dark:border-cyan-500/30 bg-white dark:bg-[#070E1C] p-2 shadow-2xl space-y-0.5">
                       <Link to="/about/the-knooviq-story" onClick={() => setActiveMenu(null)} className="industry-category-item px-2.5 py-1.5 rounded-lg block transition-colors text-slate-700 dark:text-slate-200 hover:text-[#00A3E0] dark:hover:text-cyan-300 hover:bg-slate-100 dark:hover:bg-white/10">
-                        <span className="truncate">The Knooviq Story</span>
+                        <span className="truncate">The KNOOVIQ Story</span>
                       </Link>
                       <Link to="/about/visionary-leadership" onClick={() => setActiveMenu(null)} className="industry-category-item px-2.5 py-1.5 rounded-lg block transition-colors text-slate-700 dark:text-slate-200 hover:text-[#00A3E0] dark:hover:text-cyan-300 hover:bg-slate-100 dark:hover:bg-white/10">
                         <span className="truncate">Visionary Leadership</span>
@@ -1028,7 +1028,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
                         <span className="truncate">Grow With Us</span>
                       </Link>
                       <Link to="/about/knooviq-connect" onClick={() => setActiveMenu(null)} className="industry-category-item px-2.5 py-1.5 rounded-lg block transition-colors text-slate-700 dark:text-slate-200 hover:text-[#00A3E0] dark:hover:text-cyan-300 hover:bg-slate-100 dark:hover:bg-white/10">
-                        <span className="truncate">Knooviq Connect</span>
+                        <span className="truncate">KNOOVIQ Connect</span>
                       </Link>
                       <Link to="/about/global-presence" onClick={() => setActiveMenu(null)} className="industry-category-item px-2.5 py-1.5 rounded-lg block transition-colors text-slate-700 dark:text-slate-200 hover:text-[#00A3E0] dark:hover:text-cyan-300 hover:bg-slate-100 dark:hover:bg-white/10">
                         <span className="truncate">Global Presence</span>
@@ -1407,12 +1407,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
 
               {openSubmenus['about'] && (
                 <div className="pt-2 pl-2 space-y-1 border-t border-slate-200 dark:border-white/5 mt-1.5 text-xs">
-                  <Link to="/about/the-knooviq-story" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• The Knooviq Story</Link>
+                  <Link to="/about/the-knooviq-story" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• The KNOOVIQ Story</Link>
                   <Link to="/about/visionary-leadership" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Visionary Leadership</Link>
                   <Link to="/about/digital-sap-excellence" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Digital & SAP Excellence</Link>
                   <Link to="/about/our-global-network" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Our Global Network</Link>
                   <Link to="/about/grow-with-us" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Grow With Us</Link>
-                  <Link to="/about/knooviq-connect" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Knooviq Connect</Link>
+                  <Link to="/about/knooviq-connect" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• KNOOVIQ Connect</Link>
                   <Link to="/about/global-presence" onClick={() => setMobileMenuOpen(false)} className="block py-1 px-2 rounded-lg text-slate-700 dark:text-slate-300 font-medium hover:text-[#00A3E0] hover:bg-slate-100 dark:hover:bg-white/5">• Global Presence</Link>
                 </div>
               )}

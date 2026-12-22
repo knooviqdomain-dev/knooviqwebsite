@@ -754,7 +754,7 @@ export const AiAgentsPracticePage: React.FC<AiAgentsPracticePageProps> = ({
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq equips global organizations with deterministic multi-agent swarms engineered to decompose complex enterprise goals, trigger schema-validated tool executions, and operate within strict sovereign governance guardrails.
+                KNOOVIQ equips global organizations with deterministic multi-agent swarms engineered to decompose complex enterprise goals, trigger schema-validated tool executions, and operate within strict sovereign governance guardrails.
               </p>
 
               <div className="space-y-2.5 pt-1">

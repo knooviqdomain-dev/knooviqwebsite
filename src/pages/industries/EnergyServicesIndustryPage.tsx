@@ -654,7 +654,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               </div>
 
               <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-                Knooviq bridges remote wellsite technicians, downhole tool workshops, heavy haul transporters, and corporate billing ledgers onto SAP S/4HANA. Eliminating paper tickets accelerates cash flow, prevents downhole motor fatigue failures, and enforces strict contractor safety compliance.
+                KNOOVIQ bridges remote wellsite technicians, downhole tool workshops, heavy haul transporters, and corporate billing ledgers onto SAP S/4HANA. Eliminating paper tickets accelerates cash flow, prevents downhole motor fatigue failures, and enforces strict contractor safety compliance.
               </p>
 
               <div className="space-y-2.5 pt-1">
@@ -1297,7 +1297,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
               Standardizing Complex Energy Services
             </h2>
             <p className="font-sora text-[#102A43] text-[15px] sm:text-[16px] leading-[1.6] font-normal">
-              How Knooviq replaces brittle custom billing and dispatch scripts with SAP standard oilfield industry packages.
+              How KNOOVIQ replaces brittle custom billing and dispatch scripts with SAP standard oilfield industry packages.
             </p>
           </div>
 
@@ -1330,7 +1330,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
             <div className="p-6 rounded-2xl bg-emerald-50/50 border border-emerald-200 space-y-4">
               <div className="flex items-center gap-2 text-emerald-700 font-mono text-xs font-bold uppercase">
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Knooviq S/4HANA Clean Core</span>
+                <span>KNOOVIQ S/4HANA Clean Core</span>
               </div>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                 <li className="flex items-start gap-2">
@@ -1619,7 +1619,7 @@ export const EnergyServicesIndustryPage: React.FC<IndustryPageProps> = ({ onOpen
           </h2>
 
           <p className="font-sora text-[15px] sm:text-[16px] text-sky-100 max-w-2xl mx-auto leading-[1.6] font-normal">
-            Connect your wellsite crews, downhole tools, rig transports, and billing contracts with Knooviq.
+            Connect your wellsite crews, downhole tools, rig transports, and billing contracts with KNOOVIQ.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
